@@ -66,6 +66,7 @@ const staticPages: SitemapURL[] = [
   { loc: '/blog', lastmod: UNKNOWN, changefreq: 'weekly', priority: 0.8 },
   { loc: '/perguntas', lastmod: UNKNOWN, changefreq: 'weekly', priority: 0.7 },
   { loc: '/calculadoras', lastmod: UNKNOWN, changefreq: 'monthly', priority: 0.7 },
+  { loc: '/como-conferir-precatorio-de-familiar-falecido', lastmod: '2026-12-11', changefreq: 'monthly', priority: 0.7 },
   { loc: '/privacidade', lastmod: UNKNOWN, changefreq: 'yearly', priority: 0.2 },
   { loc: '/termos-de-uso', lastmod: UNKNOWN, changefreq: 'yearly', priority: 0.2 },
   { loc: '/advogado-bahia', lastmod: UNKNOWN, changefreq: 'monthly', priority: 0.8 },

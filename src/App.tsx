@@ -35,6 +35,7 @@ import {
   GuiasIndex,
   RiccioAdvocacia,
   PrivacyPolicy,
+  PrecatorioFamiliarFalecido,
   TermsOfUse,
   DynamicQuestionnaire,
   Completed,
@@ -162,6 +163,7 @@ const AnimatedRoutes = () => {
 
         {/* Legal Pages */}
         <Route path="/privacidade" element={<PrivacyPolicy />} />
+        <Route path="/como-conferir-precatorio-de-familiar-falecido" element={<PrecatorioFamiliarFalecido />} />
         <Route path="/termos-de-uso" element={<TermsOfUse />} />
         <Route path="/sitemap" element={<Sitemap />} />
 

@@ -74,6 +74,7 @@ const COMPONENT_PAGES: { route: string; file: string; area: "consumidor" | "prev
   { route: "/prev/sobre", file: "src/pages/prev/PrevSobre.tsx", area: "previdenciario" },
   { route: "/prev/contato", file: "src/pages/prev/PrevContato.tsx", area: "previdenciario" },
   { route: "/privacidade", file: "src/pages/PrivacyPolicy.tsx", area: "institucional" },
+  { route: "/como-conferir-precatorio-de-familiar-falecido", file: "src/pages/PrecatorioFamiliarFalecido.tsx", area: "institucional" },
   { route: "/termos-de-uso", file: "src/pages/TermsOfUse.tsx", area: "institucional" },
   { route: AUTHOR_ROUTE, file: "src/pages/AdvogadoGilbertoRiccio.tsx", area: "institucional" },
   { route: "/calculadora-devolucao-dobro", file: "src/pages/CalculadoraDevolucaoEmDobro.tsx", area: "calc" },

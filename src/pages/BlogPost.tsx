@@ -18,6 +18,18 @@ import { getArticleBySlug, getNicheInfo, getRelatedArticles } from "@/data/blog-
 import { getArticleReadingTime } from "@/utils/reading-time";
 import AuthorBox, { authorSchema } from "@/components/blog/AuthorBox";
 
+// Endereço interno escrito no texto ("riccioadvocacia.online/rota") vira link clicável.
+const linkifyInterno = (texto: string) =>
+  texto.split(/(riccioadvocacia\.online\/[a-z0-9\-/]+)/g).map((parte, i) =>
+    i % 2 ? (
+      <Link key={i} to={parte.replace("riccioadvocacia.online", "")} className="text-primary underline underline-offset-2">
+        {parte}
+      </Link>
+    ) : (
+      parte
+    ),
+  );
+
 /** Área do guia pilar / páginas locais a partir do nicho do artigo. */
 const AREA_BY_NICHE: Record<string, { slug: string; guide: string; lawyer: string }> = {
   trabalhista: { slug: "trabalhista", guide: "Direito Trabalhista", lawyer: "Advogado trabalhista" },
@@ -274,7 +286,7 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
                   <h2 className="text-2xl font-bold mb-4">{section.title}</h2>
                   <div className="space-y-4 text-muted-foreground leading-relaxed">
                     {section.paragraphs.map((p, j) => (
-                      <p key={j}>{p}</p>
+                      <p key={j}>{linkifyInterno(p)}</p>
                     ))}
                   </div>
                 </section>

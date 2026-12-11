@@ -4,6 +4,7 @@ import { newArticles2026 } from "./blog-articles-new";
 import { consorcioArticles } from "./blog-articles-consorcio";
 import { pautaArticles } from "./blog-articles-pauta";
 import { pauta2Articles } from "./blog-articles-pauta2";
+import { precatorioArticles } from "./blog-articles-precatorio";
 export interface BlogArticle {
   id: string;
   nicheId: string;
@@ -4418,6 +4419,7 @@ blogArticles.push(...consorcioArticles);
 blogArticles.push(...pautaArticles);
 // Pauta 2 de 08/11/2026 (_planos/SEO-PAUTA.md)
 blogArticles.push(...pauta2Articles);
+blogArticles.push(...precatorioArticles);
 
 // Helper function to get articles by niche
 // Junta as expansões (src/data/article-expansions) aos artigos curtos

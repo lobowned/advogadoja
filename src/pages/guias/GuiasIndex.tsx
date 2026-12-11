@@ -61,6 +61,19 @@ const GuiasIndex = () => {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link
+                to="/como-conferir-precatorio-de-familiar-falecido"
+                className="block h-full border border-border rounded p-6 bg-card hover:shadow-elegant transition-shadow"
+              >
+                <p className="font-roman text-xs tracking-[0.2em] uppercase text-muted-foreground mb-2">Família e sucessões</p>
+                <h2 className="font-display text-2xl leading-snug mb-3">Como conferir se um familiar falecido deixou precatório ou RPV</h2>
+                <p className="font-sans text-sm text-muted-foreground leading-relaxed">
+                  Guia para a família conferir, nos canais públicos dos tribunais, se um parente falecido deixou precatório ou RPV, e entender a habilitação de herdeiros.
+                </p>
+                <span className="inline-block mt-4 text-sm font-semibold underline underline-offset-4">Ler o guia</span>
+              </Link>
+            </li>
           </ul>
         </main>
 

@@ -485,7 +485,10 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
         "Guias completos e gratuitos sobre direitos trabalhistas, INSS, família, consumidor e defesa criminal, com base legal e perguntas frequentes. OAB/BA 46.638.",
       h1: "Guias jurídicos por área",
       sections: guias.map((g) => ({ h2: g.h1, paragraphs: [g.metaDescription] })),
-      links: guias.map((g) => ({ href: `/guia/${g.slug}`, label: g.h1 })),
+      links: [
+        ...guias.map((g) => ({ href: `/guia/${g.slug}`, label: g.h1 })),
+        { href: "/como-conferir-precatorio-de-familiar-falecido", label: "Como conferir se um familiar falecido deixou precatório ou RPV" },
+      ],
       jsonLd: [
         {
           "@context": "https://schema.org",

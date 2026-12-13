@@ -32,6 +32,7 @@ export const RiccioAdvocacia = lazyPage(() => import("@/pages/RiccioAdvocacia"))
 // Páginas gerais
 export const PrivacyPolicy = lazyPage(() => import("@/pages/PrivacyPolicy"));
 export const PrecatorioFamiliarFalecido = lazyPage(() => import("@/pages/PrecatorioFamiliarFalecido"));
+export const VenderPrecatorio = lazyPage(() => import("@/pages/VenderPrecatorio"));
 export const TermsOfUse = lazyPage(() => import("@/pages/TermsOfUse"));
 export const DynamicQuestionnaire = lazyPage(() => import("@/pages/DynamicQuestionnaire"));
 export const Completed = lazyPage(() => import("@/pages/Completed"));
@@ -112,6 +113,7 @@ const ROUTE_PRELOADS: Array<[RegExp, Preloadable[]]> = [
   [/^\/perguntas\/[^/]+$/, [FAQQuestion]],
   [/^\/privacidade$/, [PrivacyPolicy]],
   [/^\/como-conferir-precatorio-de-familiar-falecido$/, [PrecatorioFamiliarFalecido]],
+  [/^\/vender-precatorio-o-que-saber-antes$/, [VenderPrecatorio]],
   [/^\/termos-de-uso$/, [TermsOfUse]],
   [/^\/sitemap$/, [Sitemap]],
   [/^\/advogado-bahia$/, [AdvogadoBahia]],

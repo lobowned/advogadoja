@@ -75,6 +75,7 @@ const COMPONENT_PAGES: { route: string; file: string; area: "consumidor" | "prev
   { route: "/prev/contato", file: "src/pages/prev/PrevContato.tsx", area: "previdenciario" },
   { route: "/privacidade", file: "src/pages/PrivacyPolicy.tsx", area: "institucional" },
   { route: "/como-conferir-precatorio-de-familiar-falecido", file: "src/pages/PrecatorioFamiliarFalecido.tsx", area: "institucional" },
+  { route: "/vender-precatorio-o-que-saber-antes", file: "src/pages/VenderPrecatorio.tsx", area: "institucional" },
   { route: "/termos-de-uso", file: "src/pages/TermsOfUse.tsx", area: "institucional" },
   { route: AUTHOR_ROUTE, file: "src/pages/AdvogadoGilbertoRiccio.tsx", area: "institucional" },
   { route: "/calculadora-devolucao-dobro", file: "src/pages/CalculadoraDevolucaoEmDobro.tsx", area: "calc" },
@@ -488,6 +489,7 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       links: [
         ...guias.map((g) => ({ href: `/guia/${g.slug}`, label: g.h1 })),
         { href: "/como-conferir-precatorio-de-familiar-falecido", label: "Como conferir se um familiar falecido deixou precatório ou RPV" },
+        { href: "/vender-precatorio-o-que-saber-antes", label: "Vender precatório: o que saber antes de assinar" },
       ],
       jsonLd: [
         {

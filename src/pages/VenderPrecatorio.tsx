@@ -43,7 +43,7 @@ const faqs = [
   {
     question: "Preciso avisar alguém sobre a venda?",
     answer:
-      "A cessão só produz efeitos depois de comunicada, por petição, ao tribunal e ao ente devedor (Constituição, art. 100, § 14).",
+      "A cessão só produz efeitos depois de comunicada, por petição, ao tribunal e ao ente devedor (Constituição, art. 100, § 14). A Resolução nº 705/2026 do Conselho Nacional de Justiça disciplina o procedimento, que passa por escritura pública e registro perante o tribunal.",
   },
   {
     question: "Herdeiro pode vender o precatório de quem faleceu?",
@@ -270,7 +270,9 @@ const VenderPrecatorio = () => (
           <p>
             O advogado contratado pelo credor confere a situação do precatório, estima o valor atualizado, compara a
             venda com as alternativas, analisa as propostas e o contrato e acompanha o registro da cessão no tribunal.
-            Ele representa apenas o vendedor e é remunerado por ele.
+            Ele representa apenas o vendedor e é remunerado por ele. Pelas regras do Conselho Nacional de Justiça, quem
+            intermedeia a venda não pode cobrar percentual sobre o preço nem receber o dinheiro em nome do credor: o
+            pagamento vai para a conta de quem vende.
           </p>
           <p>
             A escolha do profissional é livre. Quem já tem advogado no processo do precatório pode tratar do assunto

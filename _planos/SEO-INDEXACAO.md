@@ -24,6 +24,7 @@ Antes de pedir uma página que acabou de mudar, confira no ar (ou com `node scri
 - [x] https://riccioadvocacia.online/artigos/previdenciario/pericia-inss (pedido em 08/11)
 - [x] https://riccioadvocacia.online/artigos/penal/lesao-corporal (pedido em 08/11)
 - [x] https://riccioadvocacia.online/artigos/trabalhista/fim-da-escala-6x1-jornada-40-horas (pedido em 09/11)
+- [ ] https://riccioadvocacia.online/vender-precatorio-o-que-saber-antes (nova, no ar desde 11/12 f05f6ff; IndexNow ok; PRIMEIRA da fila)
 - [ ] https://riccioadvocacia.online/como-conferir-precatorio-de-familiar-falecido (nova, no ar desde 11/12 f05f6ff; IndexNow ok; PRIMEIRA da fila)
 - [ ] https://riccioadvocacia.online/artigos/previdenciario/rpv-precatorio-inss-falecido-quem-recebe (novo, no ar 11/12 2a158ff)
 - [ ] https://riccioadvocacia.online/artigos/civil/precatorio-estado-da-bahia-servidor-falecido-herdeiros (novo, no ar 11/12 2a158ff)

@@ -10,7 +10,7 @@ import CalculatorDisclaimer from "./CalculatorDisclaimer";
 
 interface CalculationResult {
   total: number;
-  items: { label: string; value: number; description?: string; format?: "currency" | "count" | "percent" }[];
+  items: { label: string; value: number; description?: string; format?: "currency" | "count" | "percent" | "text" }[];
 }
 
 const DeathPensionCalculator = () => {
@@ -84,6 +84,12 @@ const DeathPensionCalculator = () => {
           label: "Cota por Dependente",
           value: cotaPorDependente,
           description: `Divisão entre ${dependentes} dependente(s)`
+        },
+        {
+          label: "Duração estimada",
+          value: 0,
+          description: duracao,
+          format: "text" as const,
         }
       ];
 

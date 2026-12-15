@@ -10,7 +10,7 @@ import { ANO_VIGENTE, SEGURO_DESEMPREGO, brl } from "@/data/valores-vigentes";
 
 interface CalculationResult {
   total: number;
-  items: { label: string; value: number; description?: string; format?: "currency" | "count" | "percent" }[];
+  items: { label: string; value: number; description?: string; format?: "currency" | "count" | "percent" | "text" }[];
 }
 
 const UnemploymentInsuranceCalculator = () => {
@@ -85,7 +85,13 @@ const UnemploymentInsuranceCalculator = () => {
           value: numParcelas,
           description: `${numParcelas} parcelas conforme tempo trabalhado`,
           format: "count" as const,
-        }
+        },
+        ...(numParcelas === 0 ? [{
+          label: "Tempo de trabalho",
+          value: 0,
+          description: `Pelos dados informados, o tempo trabalhado não alcança o mínimo de ${minimoPorSolicitacao} meses desta solicitação`,
+          format: "text" as const,
+        }] : [])
       ];
 
       setResult({

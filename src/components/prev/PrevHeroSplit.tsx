@@ -61,20 +61,26 @@ export default function PrevHeroSplit({
   const name = lawyerName ?? DEFAULT_LAWYER.name;
   const photo = lawyerPhoto ?? DEFAULT_LAWYER.photo;
   const oab = lawyerOAB ?? DEFAULT_LAWYER.oab;
+  // Quem está com economia de dados ligada ou em rede 2G/3G vê a imagem parada, não o vídeo de 1,3 MB.
+  const conexao = typeof navigator !== "undefined" ? (navigator as unknown as { connection?: { saveData?: boolean; effectiveType?: string } }).connection : undefined;
+  const redeLenta = !!conexao && (conexao.saveData === true || /(^|-)(2g|3g)$/.test(conexao.effectiveType ?? ""));
 
   return (
     <section
       className={`bg-prev-navy text-prev-beige ${sectionClassName} relative overflow-hidden`}
     >
-      {/* Video background — INTACTO */}
+      {/* Video background — INTACTO (só não carrega em rede lenta ou com economia de dados) */}
+      {redeLenta ? (
+        <img src="/videos/hero-poster.jpg" alt="" aria-hidden className="absolute inset-0 w-full h-full object-cover" />
+      ) : (
       <video
         className="absolute inset-0 w-full h-full object-cover"
         autoPlay
         muted
         loop
         playsInline
-        preload="auto"
-        poster=""
+        preload="metadata"
+        poster="/videos/hero-poster.jpg"
       >
         <source
           media="(max-width: 767px)"
@@ -83,6 +89,7 @@ export default function PrevHeroSplit({
         />
         <source src="/videos/hero-background.mp4" type="video/mp4" />
       </video>
+      )}
       {/* Overlay sutil — PRESERVADO (gradient navy + dim mobile) */}
       <div className="absolute inset-0 bg-gradient-to-r from-prev-navy/85 via-prev-navy/65 to-prev-navy/25 pointer-events-none" />
       <div className="absolute inset-0 bg-prev-navy/20 pointer-events-none lg:hidden" />

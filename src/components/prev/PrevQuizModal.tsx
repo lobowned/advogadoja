@@ -229,7 +229,7 @@ export default function PrevQuizModal({
                     </p>
                     <button
                       onClick={() => setStep(1)}
-                      className="w-full inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1FB855] text-white px-6 py-3.5 rounded-full font-semibold text-base shadow-lg shadow-[#25D366]/30 transition-all hover:-translate-y-0.5"
+                      className="w-full inline-flex items-center justify-center gap-2 bg-[#1faa59] hover:bg-[#1b9750] text-white px-6 py-3.5 rounded-full font-semibold text-base shadow-lg shadow-[#25D366]/30 transition-all hover:-translate-y-0.5"
                     >
                       Começar
                       <ArrowRight className="w-4 h-4" />
@@ -344,7 +344,7 @@ export default function PrevQuizModal({
 
                     <button
                       onClick={handleSendWhatsapp}
-                      className="w-full inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1FB855] text-white px-6 py-4 rounded-full font-semibold text-base shadow-lg shadow-[#25D366]/30 transition-all hover:-translate-y-0.5"
+                      className="w-full inline-flex items-center justify-center gap-2.5 bg-[#1faa59] hover:bg-[#1b9750] text-white px-6 py-4 rounded-full font-semibold text-base shadow-lg shadow-[#25D366]/30 transition-all hover:-translate-y-0.5"
                     >
                       <MessageCircle className="w-5 h-5" strokeWidth={2.2} />
                       Abrir WhatsApp

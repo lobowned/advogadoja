@@ -238,7 +238,7 @@ export default function PrevLayout({
         <PrevWhatsappButton
           quizKey={quizKey}
           palette={palette}
-          className="w-full inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1FB855] text-white py-3 rounded-full font-semibold text-sm shadow-lg"
+          className="w-full inline-flex items-center justify-center gap-2 bg-[#1faa59] hover:bg-[#1b9750] text-white py-3 rounded-full font-semibold text-sm shadow-lg"
           ariaLabel="Falar pelo WhatsApp"
         >
           <svg viewBox="0 0 24 24" className="w-4 h-4 fill-white" xmlns="http://www.w3.org/2000/svg">

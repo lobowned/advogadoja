@@ -67,7 +67,7 @@ const ObjecionsFAQ = ({ detectedArea }: ObjecionsFAQProps) => {
           {/* Objections Section */}
           <div className="mb-16">
             <div className="text-center mb-12">
-              <div className="inline-flex items-center gap-2 bg-red-500/10 text-red-600 px-4 py-2 rounded-full mb-4">
+              <div className="inline-flex items-center gap-2 bg-[#8a6a1f]/10 text-[#6b4f17] px-4 py-2 rounded-full mb-4">
                 <AlertCircle className="h-5 w-5" />
                 <span className="font-semibold">Preocupações Comuns</span>
               </div>

@@ -53,6 +53,8 @@ interface BlogPostProps {
   slugOverride?: string;
 }
 
+import { triagemDoArtigo } from "@/lib/triagem-por-artigo";
+
 const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
   const params = useParams();
   const nicheId = nicheIdOverride ?? params.nicheId;
@@ -74,6 +76,7 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
   const extraSections = article.content.sections ?? [];
   const readingTime = getArticleReadingTime(article.content);
   const articleUrl = `https://riccioadvocacia.online/artigos/${nicheId}/${slug}`;
+  const triagem = triagemDoArtigo(nicheId, slug);
 
   const tocItems = [
     { id: "introducao", title: "Introdução" },
@@ -384,15 +387,16 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
               <section className="mb-12">
                 <Card className="bg-gradient-to-r from-primary/10 to-primary/5 border-primary/20">
                   <CardHeader>
-                    <CardTitle className="text-xl">Precisa de ajuda com seu caso?</CardTitle>
+                    <CardTitle className="text-xl">{triagem ? triagem.titulo : "Precisa de ajuda com seu caso?"}</CardTitle>
                   </CardHeader>
                   <CardContent className="space-y-4">
                     <p className="text-muted-foreground">
-                      Fale agora com um advogado que atua em {nicheInfo.name}. 
-                      Atendimento online, com sigilo profissional.
+                      {triagem
+                        ? "Três perguntas rápidas e a conversa segue pelo WhatsApp com o escritório do Dr. Gilberto Riccio, OAB/BA 46.638. Não precisa mandar documento agora."
+                        : `Fale com um advogado que atua em ${nicheInfo.name}. Atendimento online, com sigilo profissional.`}
                     </p>
                     <Button asChild size="lg">
-                      <Link to="/">Falar com Advogado Agora</Link>
+                      <Link to={triagem ? triagem.href : "/"}>{triagem ? triagem.botao : "Falar com advogado"}</Link>
                     </Button>
                   </CardContent>
                 </Card>

@@ -1752,6 +1752,62 @@ export const blogArticles: BlogArticle[] = [
     updatedAt: '2025-01-01',
   },
 
+  {
+    id: 'trabalho-sem-carteira-assinada',
+    nicheId: 'trabalhista',
+    slug: 'trabalhei-sem-carteira-assinada-como-provar',
+    title: 'Trabalhei Sem Carteira Assinada: Como Provar e o Que Cobrar',
+    metaTitle: 'Trabalhei sem carteira assinada | Como provar o vínculo',
+    metaDescription: 'Trabalhou sem registro? Veja o que a lei considera vínculo de emprego, que provas servem (mensagens, Pix, testemunhas), o prazo para cobrar e o que pode ser pedido.',
+    keywords: ['trabalhei sem carteira assinada', 'reconhecimento de vínculo empregatício', 'como provar vínculo de emprego', 'trabalho sem registro direitos', 'prazo ação trabalhista sem carteira', 'anotação CTPS'],
+    excerpt: 'O que a lei considera vínculo de emprego, quais provas servem para quem nunca teve um papel assinado, qual é o prazo e o que pode ser cobrado.',
+    content: {
+      intro: 'Falta de registro na carteira não apaga o contrato de trabalho. Para a Justiça do Trabalho vale o que aconteceu de fato, não o que está (ou não está) no papel. Quem trabalhou como empregado sem anotação pode pedir o reconhecimento do vínculo e as verbas do período.',
+      whatIs: 'Vínculo de emprego existe quando a pessoa física trabalha com pessoalidade (é ela, e não outra, quem presta o serviço), de forma habitual, recebendo salário e sob as ordens de quem a contratou (arts. 2º e 3º da CLT). Presentes esses elementos, o nome dado à relação, "bico", "diária", "PJ" ou "prestador", não muda a natureza dela.',
+      whenYouHaveRight: [
+        'Quando havia horário, escala ou rotina definida por quem contratava',
+        'Quando o pagamento era fixo ou periódico (semana, quinzena, mês), mesmo em dinheiro ou Pix',
+        'Quando o serviço tinha de ser feito pela própria pessoa, sem poder mandar outra no lugar',
+        'Quando havia ordens, metas, cobrança ou punição por falta',
+        'Quando a empresa registrou só parte do período ou anotou salário menor que o pago',
+        'No trabalho doméstico, quando o serviço era prestado por mais de dois dias na semana na mesma casa (LC 150/2015)',
+      ],
+      documents: [
+        'Conversas de WhatsApp com o patrão ou o encarregado (ordens, escala, cobrança)',
+        'Comprovantes de Pix, depósitos ou recibos de pagamento',
+        'Fotos e vídeos no local de trabalho, com uniforme ou crachá',
+        'Nome e contato de colegas, clientes ou vizinhos que viam o trabalho',
+        'Registros de entrada (portaria, aplicativo, grupo de escala)',
+        'Qualquer documento com o nome da empresa: ordem de serviço, nota, cartão',
+      ],
+      deadlines: 'A ação tem de ser proposta em até 2 anos depois do fim do trabalho, e alcança as verbas dos 5 anos anteriores ao ajuizamento (art. 7º, XXIX, da Constituição). O pedido apenas de reconhecimento e anotação do vínculo, para servir de prova junto à Previdência, não se sujeita a esse prazo (art. 11, § 1º, da CLT).',
+      faq: [
+        {
+          question: 'Não tenho nenhum documento. Dá para provar?',
+          answer: 'A prova pode ser feita por qualquer meio admitido, inclusive só por testemunhas. Mensagens e comprovantes de pagamento ajudam bastante, mas a falta deles não impede a ação.',
+        },
+        {
+          question: 'O que pode ser cobrado quando o vínculo é reconhecido?',
+          answer: 'Em regra, a anotação da carteira com as datas e o salário reais, os depósitos de FGTS do período, 13º salário, férias com um terço, as verbas da rescisão conforme a forma da saída e os recolhimentos previdenciários. O que cabe em cada caso depende do que foi pago e de como o contrato terminou.',
+        },
+        {
+          question: 'Ainda estou trabalhando sem registro. Preciso sair para reclamar?',
+          answer: 'Não. É possível pedir o registro com o contrato em curso. Como isso costuma tensionar a relação, vale conversar com um advogado antes para avaliar o momento e reunir as provas.',
+        },
+        {
+          question: 'O tempo sem carteira conta para a aposentadoria?',
+          answer: 'O vínculo reconhecido pode ser levado ao INSS para contar como tempo de contribuição. O INSS costuma exigir início de prova material do período, e não apenas a sentença, por isso guardar documentos da época é importante.',
+        },
+        {
+          question: 'Eu recebia como PJ ou MEI. Posso ter vínculo?',
+          answer: 'Depende de como o trabalho acontecia na prática. Se havia subordinação, habitualidade, pessoalidade e salário, a existência de um CNPJ não impede, por si só, o reconhecimento. Cada situação precisa ser analisada.',
+        },
+      ],
+    },
+    relatedActions: ['demissao-sem-justa-causa', 'verbas-rescissorias', 'horas-extras'],
+    updatedAt: '2026-12-14',
+  },
+
   // CONSUMIDOR - Nova Categoria de Alta Demanda
   {
     id: 'atraso-cancelamento-voo',

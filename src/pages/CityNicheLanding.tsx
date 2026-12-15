@@ -9,7 +9,29 @@ import PageTransition from "@/components/motion/PageTransition";
 import {
   getLocalPage, type LocalPageContent, LOCAL_PAGE_ROUTES, LOCAL_CITY_NAMES, LOCAL_NICHE_NAMES} from "@/data/local-pages";
 
+import { trackWhatsappClick } from "@/lib/whatsapp-track";
+
 const WHATSAPP_NUMBER = "5571997036269";
+
+// Áreas com página de triagem própria (quiz de 3 perguntas antes do WhatsApp).
+const TRIAGEM: Record<string, { evento: "whatsapp_click_prev" | "whatsapp_click_trab"; links: { href: string; label: string }[] }> = {
+  trabalhista: {
+    evento: "whatsapp_click_trab",
+    links: [
+      { href: "/trabalhista/demissao-verbas-rescisorias", label: "Fui demitido e a rescisão veio errada ou não veio" },
+      { href: "/trabalhista/sem-carteira-assinada", label: "Trabalhei sem carteira assinada" },
+      { href: "/calculadora-trabalhista", label: "Simular as verbas da rescisão" },
+    ],
+  },
+  previdenciario: {
+    evento: "whatsapp_click_prev",
+    links: [
+      { href: "/prev/auxilio-doenca", label: "O INSS negou ou cortou o auxílio-doença" },
+      { href: "/prev/bpc-loas", label: "O INSS negou o BPC/LOAS" },
+      { href: "/prev/aposentadorias", label: "Quero me aposentar" },
+    ],
+  },
+};
 
 interface CityNicheLandingProps {
   nicheSlug?: string;
@@ -47,6 +69,8 @@ function LocalNichePage({
   const base = "https://riccioadvocacia.online";
   const canonicalUrl = `${base}/advogado-${areaSlug}-${citySlug}`;
   const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(local.whatsappText)}`;
+  const triagem = TRIAGEM[areaSlug];
+  const contarClique = () => { if (triagem) trackWhatsappClick(triagem.evento, `cidade_${areaSlug}_${citySlug}`); };
 
   const legalServiceSchema = {
     "@context": "https://schema.org",
@@ -91,7 +115,7 @@ function LocalNichePage({
           <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
         </Helmet>
 
-        <Navbar onCtaClick={() => { window.location.href = waUrl; }} />
+        <Navbar onCtaClick={() => { contarClique(); window.location.href = waUrl; }} />
 
         <main className="container mx-auto px-4 py-10 md:py-16 max-w-3xl">
           <nav className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground mb-6">
@@ -105,6 +129,25 @@ function LocalNichePage({
           <h1 className="text-3xl md:text-4xl font-bold mb-4 leading-tight">{local.h1}</h1>
           <p className="text-lg text-muted-foreground mb-10">{local.intro}</p>
 
+          {triagem && (
+            <section className="mb-10 rounded-xl border p-5">
+              <h2 className="text-base font-semibold mb-3">Qual é a sua situação?</h2>
+              <ul className="space-y-2">
+                {triagem.links.map((l) => (
+                  <li key={l.href}>
+                    <Link to={l.href} className="flex items-center gap-2 text-primary hover:underline">
+                      <ChevronRight className="h-4 w-4 flex-shrink-0" />
+                      {l.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <p className="text-sm text-muted-foreground mt-3">
+                Três perguntas rápidas e a conversa segue pelo WhatsApp. Não precisa mandar documento agora.
+              </p>
+            </section>
+          )}
+
           {local.sections.map((sec) => (
             <section key={sec.h2} className="mb-8">
               <h2 className="text-xl md:text-2xl font-semibold mb-3">{sec.h2}</h2>
@@ -115,7 +158,7 @@ function LocalNichePage({
           <section className="my-10 rounded-xl border bg-muted/40 p-6 text-center">
             <p className="font-medium mb-4">Fale direto com o Dr. Gilberto Riccio, OAB/BA 46.638.</p>
             <Button size="lg" asChild>
-              <a href={waUrl} target="_blank" rel="noopener noreferrer">
+              <a href={waUrl} target="_blank" rel="noopener noreferrer" onClick={contarClique}>
                 <MessageCircle className="h-5 w-5 mr-2" />
                 Conversar pelo WhatsApp
               </a>

@@ -26,7 +26,7 @@ const PILLARS = [
 
 export default function PrevTrust() {
   return (
-    <section className="py-24 md:py-32 bg-prev-beige">
+    <section className="py-14 md:py-32 bg-prev-beige">
       <div className="max-w-6xl mx-auto px-5">
         <div className="max-w-2xl mb-16">
           <span className="prev-eyebrow mb-4">Como o escritório trabalha</span>

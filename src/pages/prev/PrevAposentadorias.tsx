@@ -67,7 +67,7 @@ export default function PrevAposentadorias() {
 
 
         {/* TIPOS DE APOSENTADORIA — lista editorial numerada */}
-        <section className="py-24 md:py-32 bg-white">
+        <section className="py-14 md:py-32 bg-white">
           <div className="max-w-5xl mx-auto px-5">
             <div className="max-w-xl mb-14">
               <span className="prev-eyebrow mb-4">Os 5 caminhos</span>
@@ -115,7 +115,7 @@ export default function PrevAposentadorias() {
         <PrevFaq items={FAQ_APOSENTADORIAS} />
 
         {/* CTA */}
-        <section className="py-24 md:py-32 bg-prev-beige">
+        <section className="py-14 md:py-32 bg-prev-beige">
           <div className="max-w-2xl mx-auto px-5 text-center">
             <span className="prev-eyebrow mb-4 justify-center">Próximo passo</span>
             <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-prev-navy leading-[1.02] mb-6 mt-3">

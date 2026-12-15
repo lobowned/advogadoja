@@ -87,7 +87,7 @@ export default function PrevContato() {
 
 
         {/* CARDS DE CONTATO — grid editorial sem cantos arredondados */}
-        <section className="py-24 md:py-32 bg-prev-beige">
+        <section className="py-14 md:py-32 bg-prev-beige">
           <div className="max-w-5xl mx-auto px-5">
             <div className="grid md:grid-cols-3 gap-px bg-prev-navy/10 border border-prev-navy/10 mb-20">
               {/* WhatsApp */}

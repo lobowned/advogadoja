@@ -40,7 +40,7 @@ export default function PrevCredibility() {
   const area = useArea();
   const STATS = [...BASE_STATS, area.lastStat];
   return (
-    <section className="relative py-24 md:py-32 bg-prev-navy text-prev-beige overflow-hidden">
+    <section className="relative py-14 md:py-32 bg-prev-navy text-prev-beige overflow-hidden">
       {/* Textura sutil de pontos */}
       <div
         aria-hidden

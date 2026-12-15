@@ -21,7 +21,7 @@ export default function PrevFaq({
   const [openIdx, setOpenIdx] = useState<number | null>(0);
 
   return (
-    <section className="py-24 md:py-32 bg-white">
+    <section className="py-14 md:py-32 bg-white">
       <div className="max-w-3xl mx-auto px-5">
         <div className="mb-14 max-w-xl">
           <span className="prev-eyebrow mb-4">Dúvidas comuns</span>

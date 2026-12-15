@@ -35,7 +35,7 @@ export default function PrevComoFunciona() {
       : ["Saber qual benefício pedir", "Ter a carta do INSS ou os laudos em mãos", "Sair de casa: é tudo a distância"];
 
   return (
-    <section className="py-20 md:py-28 bg-white border-b border-prev-navy/8">
+    <section className="py-12 md:py-28 bg-white border-b border-prev-navy/8">
       <div className="max-w-5xl mx-auto px-5">
         <div className="max-w-2xl mb-12">
           <span className="prev-eyebrow mb-4">Como funciona</span>

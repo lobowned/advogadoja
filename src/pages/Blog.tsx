@@ -178,43 +178,7 @@ const Blog = () => {
 
         {/* Content */}
         <main className="container mx-auto px-4 py-8 md:py-12">
-          {/* Recent News Section */}
-          {!nicheId && (
-            <section className="mb-12">
-              <div className="flex items-center justify-between mb-6">
-                <h2 className="text-xl font-semibold flex items-center gap-2">
-                  <Newspaper className="w-5 h-5 text-primary" />
-                  Notícias Recentes
-                </h2>
-                <Link to="/noticias" className="text-sm text-primary hover:underline flex items-center gap-1">
-                  Ver todas <ArrowRight className="w-4 h-4" />
-                </Link>
-              </div>
-              {isLoadingNews ? (
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-                  {Array.from({ length: 6 }).map((_, i) => (
-                    <div key={i} className="space-y-2">
-                      <Skeleton className="h-4 w-20" />
-                      <Skeleton className="h-5 w-full" />
-                      <Skeleton className="h-4 w-2/3" />
-                    </div>
-                  ))}
-                </div>
-              ) : processedNews && processedNews.length > 0 ? (
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-                  {processedNews.map((article) => (
-                    <NewsCard key={article.id} article={article} variant="compact" />
-                  ))}
-                </div>
-              ) : (
-                <div className="text-center py-8 bg-muted/30 rounded-lg">
-                  <p className="text-muted-foreground">
-                    Sem notícias para mostrar no momento. Os artigos do blog estão logo abaixo.
-                  </p>
-                </div>
-              )}
-            </section>
-          )}
+          
 
           {/* Featured Articles */}
           {featuredArticles.length > 0 && (

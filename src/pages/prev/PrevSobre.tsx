@@ -48,7 +48,7 @@ export default function PrevSobre() {
 
 
         {/* PERFIL — about boutique editorial */}
-        <section className="py-24 md:py-32 bg-white">
+        <section className="py-14 md:py-32 bg-white">
           <div className="max-w-5xl mx-auto px-5">
             <div className="grid md:grid-cols-[1fr_1.4fr] gap-12 lg:gap-20">
               <div className="md:col-span-1">
@@ -145,7 +145,7 @@ export default function PrevSobre() {
         </section>
 
         {/* VALORES — três compromissos editoriais */}
-        <section className="py-24 md:py-32 bg-prev-beige">
+        <section className="py-14 md:py-32 bg-prev-beige">
           <div className="max-w-5xl mx-auto px-5">
             <div className="max-w-2xl mb-16">
               <span className="prev-eyebrow mb-4">O que orienta a atuação</span>
@@ -201,7 +201,7 @@ export default function PrevSobre() {
         <PrevFaq items={PREV_FAQ_GERAL} />
 
         {/* CTA editorial */}
-        <section className="py-24 md:py-32 bg-white">
+        <section className="py-14 md:py-32 bg-white">
           <div className="max-w-2xl mx-auto px-5 text-center">
             <span className="prev-eyebrow mb-4 justify-center">Próximo passo</span>
             <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-prev-navy leading-[1.02] mb-6 mt-3">

@@ -22,7 +22,7 @@ const HomeDestaques = () => (
           Artigos em <em className="not-italic text-primary">destaque</em>
         </h2>
         <p className="text-base sm:text-lg text-muted-foreground font-sans leading-relaxed">
-          Direitos, prazos e documentos explicados em linguagem simples, com a lei conferida no texto em vigor.
+          Direitos, prazos e documentos de trabalho e INSS explicados em linguagem simples.
         </p>
       </div>
 

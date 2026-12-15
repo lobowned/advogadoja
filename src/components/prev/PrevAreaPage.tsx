@@ -7,7 +7,6 @@ import PrevLayout from "./PrevLayout";
 import PrevComoFunciona from "./PrevComoFunciona";
 import PrevFaq from "./PrevFaq";
 import PrevTeam from "./PrevTeam";
-import PrevCredibility from "./PrevCredibility";
 import PrevWhatsappButton from "./PrevWhatsappButton";
 import PrevHeroSplit from "./PrevHeroSplit";
 import { AREAS, PrevAreaProvider, type AreaKey } from "./PrevAreaContext";
@@ -202,7 +201,7 @@ export default function PrevAreaPage({
         <PrevComoFunciona />
 
         {/* QUEM PODE PEDIR */}
-        <section className="py-24 md:py-32 bg-white">
+        <section className="py-14 md:py-32 bg-white">
           <div className="max-w-5xl mx-auto px-5">
             <div className="grid md:grid-cols-[1fr_1.2fr] gap-12 lg:gap-20">
               <div>
@@ -231,7 +230,7 @@ export default function PrevAreaPage({
         </section>
 
         {/* DOCUMENTOS */}
-        <section className="py-24 md:py-32 bg-prev-beige">
+        <section className="py-14 md:py-32 bg-prev-beige">
           <div className="max-w-5xl mx-auto px-5">
             <div className="grid md:grid-cols-[1fr_1.2fr] gap-12 lg:gap-20">
               <div>
@@ -265,7 +264,7 @@ export default function PrevAreaPage({
         </section>
 
         {/* ESTRATÉGIA — coluna estreita editorial com aspas decorativas */}
-        <section className="py-24 md:py-32 bg-white relative overflow-hidden">
+        <section className="py-14 md:py-32 bg-white relative overflow-hidden">
           <div
             aria-hidden
             className="absolute top-16 left-1/2 -translate-x-[24rem] prev-quote-mark hidden md:block"
@@ -289,7 +288,7 @@ export default function PrevAreaPage({
 
         {/* ERROS COMUNS — cards numerados editoriais */}
         {commonMistakes && commonMistakes.length > 0 && (
-          <section className="py-24 md:py-32 bg-prev-navy text-prev-beige relative overflow-hidden">
+          <section className="py-14 md:py-32 bg-prev-navy text-prev-beige relative overflow-hidden">
             <div
               aria-hidden
               className="absolute inset-0 opacity-[0.04]"
@@ -338,9 +337,6 @@ export default function PrevAreaPage({
         {/* NOSSA EQUIPE */}
         <PrevTeam />
 
-        {/* DEFENDEMOS SEUS DIREITOS */}
-        <PrevCredibility />
-
         {/* FAQ */}
         <PrevFaq items={[...faq, ...FAQ_ANTES_DE_CHAMAR.filter((x) => !faq.some((f) => f.q === x.q))]} />
 
@@ -362,7 +358,7 @@ export default function PrevAreaPage({
         )}
 
         {/* CTA FINAL editorial */}
-        <section className="py-24 md:py-32 bg-prev-beige relative overflow-hidden">
+        <section className="py-14 md:py-32 bg-prev-beige relative overflow-hidden">
           <div
             aria-hidden
             className="absolute inset-0 opacity-[0.025]"

@@ -120,7 +120,7 @@ const AREAS = [
   {
     icon: Scale,
     titulo: "Direito Previdenciário",
-    desc: "Quando o INSS nega ou faz você esperar sem explicação, eu analiso o seu caso com atenção e mostro o caminho possível.",
+    desc: "Quando o INSS nega ou faz você esperar sem explicação, a equipe analisa o seu caso com atenção e mostra os caminhos possíveis.",
     cta: "Falar sobre o INSS e benefícios",
     itens: [
       { icon: UserCheck, t: "Aposentadorias (idade, tempo, especial)" },
@@ -150,8 +150,8 @@ const AREAS = [
 const PILARES = [
   {
     icon: UserCheck,
-    t: "Atendimento direto com o advogado",
-    d: "Você conversa com quem cuida do seu caso — não com um atendente de call center.",
+    t: "Atendimento pelo WhatsApp",
+    d: "A equipe ouve o seu caso e o advogado responsável faz a análise.",
   },
   {
     icon: MessageCircle,
@@ -173,23 +173,23 @@ const PILARES = [
 const FAQ = [
   {
     q: "Como funciona o atendimento?",
-    a: "Você me chama no WhatsApp e conta o que está acontecendo. Eu escuto, analiso o seu caso e explico, em português claro, quais são as opções. Do começo ao fim, você fala direto comigo.",
+    a: "Você chama o escritório no WhatsApp e conta o que está acontecendo. A equipe organiza as informações, o advogado responsável analisa o caso e você recebe a explicação, em português claro, de quais são as opções.",
   },
   {
     q: "Preciso ir até o escritório?",
-    a: "Não precisa. O atendimento é pelo WhatsApp e, quando faz sentido, por chamada de vídeo. O escritório é digital e atende assim em toda a Bahia.",
+    a: "Não precisa. O atendimento é pelo WhatsApp. O escritório é digital e atende assim em toda a Bahia.",
   },
   {
     q: "Já tive o pedido negado pelo INSS. Ainda dá pra fazer alguma coisa?",
-    a: "Muitas vezes, sim. Uma negativa nem sempre é o fim do caminho. Eu analiso o motivo da recusa e te explico quais opções existem a partir dali.",
+    a: "Muitas vezes, sim. Uma negativa nem sempre é o fim do caminho. O escritório analisa o motivo da recusa e explica quais opções existem a partir dali.",
   },
   {
     q: "Vou saber como está o meu processo?",
-    a: "Sim. Eu te aviso nas etapas importantes e respondo às suas dúvidas ao longo do caminho. A ideia é que você nunca fique no escuro sobre o próprio caso.",
+    a: "Sim. O escritório informa os andamentos relevantes e responde às suas dúvidas pelo WhatsApp, em horário comercial.",
   },
   {
     q: "Quais documentos eu preciso separar?",
-    a: "Depende do seu caso, e eu te digo certinho na conversa. No geral ajuda ter documento com foto, CPF e o que você já tiver guardado: carta do INSS, carteira de trabalho, holerites, exames. Se faltar algo, eu te oriento sobre como buscar.",
+    a: "Depende do seu caso, e a equipe diz certinho na conversa. No geral ajuda ter documento com foto, CPF e o que você já tiver guardado: carta do INSS, carteira de trabalho, holerites, exames. Se faltar algo, a equipe orienta sobre como buscar.",
   },
 ];
 
@@ -442,7 +442,7 @@ export default function RiccioAdvocacia() {
               </h2>
               <p className="mx-auto mt-4 max-w-lg text-[15px] leading-relaxed text-[#b8b1a4] sm:text-lg">
                 O começo é simples: você manda uma mensagem, conta a sua
-                situação e eu te digo com sinceridade o que é possível fazer no
+                situação e o escritório diz com sinceridade o que é possível fazer no
                 seu caso.
               </p>
               <div className="mt-8 flex justify-center">

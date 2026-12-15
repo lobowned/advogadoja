@@ -52,7 +52,7 @@ export default function PrevHome() {
         <PrevHero />
 
         {/* ÁREAS DE ATUAÇÃO */}
-        <section className="py-24 md:py-32 bg-white">
+        <section className="py-14 md:py-32 bg-white">
           <div className="max-w-6xl mx-auto px-5">
             <div className="max-w-2xl mb-16">
               <span className="prev-eyebrow mb-4">Casos que o escritório atende</span>

@@ -12,7 +12,7 @@ import drGilbertoPhoto from "@/assets/dr-gilberto-riccio.jpg";
 export default function PrevTeam() {
   const area = useArea();
   return (
-    <section className="py-24 md:py-32 bg-prev-beige">
+    <section className="py-14 md:py-32 bg-prev-beige">
       <div className="max-w-4xl mx-auto px-5">
         <div className="max-w-2xl mb-12">
           <span className="prev-eyebrow mb-4">Quem cuida do seu caso</span>

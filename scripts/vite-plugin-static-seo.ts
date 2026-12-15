@@ -614,7 +614,7 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       ...((c.sections || []) as { title: string; paragraphs: string[] }[])
         .filter((s) => s?.title && s.paragraphs?.length)
         .map((s) => ({ h2: s.title, paragraphs: s.paragraphs })),
-      c.whenYouHaveRight?.length && { h2: "Quando você tem direito", paragraphs: [], list: c.whenYouHaveRight },
+      c.whenYouHaveRight?.length && { h2: "Quando esse direito existe", paragraphs: [], list: c.whenYouHaveRight },
       c.documents?.length && { h2: "Documentos necessários", paragraphs: [], list: c.documents },
       c.deadlines && { h2: "Prazos", paragraphs: [c.deadlines] },
     ].filter(Boolean) as Page["sections"];

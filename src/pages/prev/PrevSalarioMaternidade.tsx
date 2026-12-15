@@ -33,7 +33,7 @@ export default function PrevSalarioMaternidade() {
       whoSectionTitle="Quem tem direito"
       whoItems={[
         "Empregada com carteira assinada (até doméstica) — recebe direto pelo empregador, sem carência.",
-        "MEI, contribuinte individual e facultativa — precisa de 10 meses de contribuição (carência).",
+        "MEI, contribuinte individual e facultativa — sem carência: depois da decisão do STF, o INSS deixou de exigir as 10 contribuições (Instrução Normativa 188/2025). É preciso ser segurada na data do parto.",
         "Trabalhadora rural / segurada especial — precisa comprovar 10 meses de atividade rural nos últimos meses antes do parto.",
         "Desempregada com qualidade de segurada — quem perdeu o emprego recentemente e ainda está no período de graça do INSS pode pedir.",
         "Adotantes (qualquer idade da criança) e guardiãs judiciais também têm direito.",

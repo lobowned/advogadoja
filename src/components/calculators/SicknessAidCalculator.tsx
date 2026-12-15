@@ -164,7 +164,7 @@ const SicknessAidCalculator = () => {
       <Card className="p-6 bg-emerald-50 dark:bg-emerald-950/20 border-emerald-200 dark:border-emerald-800">
         <h3 className="font-semibold mb-3">Regras do Auxílio-Doença</h3>
         <ul className="text-sm text-muted-foreground space-y-2">
-          <li>• <strong>Valor:</strong> 91% da média de todos os salários de contribuição</li>
+          <li>• <strong>Valor:</strong> 91% da média de todos os salários de contribuição, sem passar da média dos últimos 12 (limite que esta calculadora não confere)</li>
           <li>• <strong>Carência (comum):</strong> 12 meses de contribuição</li>
           <li>• <strong>Carência (acidentário):</strong> sem carência</li>
           <li>• <strong>Piso:</strong> 1 salário mínimo ({brl(PISO_INSS)})</li>

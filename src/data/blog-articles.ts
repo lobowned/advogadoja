@@ -3537,7 +3537,7 @@ export const blogArticles: BlogArticle[] = [
         },
         {
           question: 'Desempregada tem direito?',
-          answer: 'Sim, se estiver no período de graça (mantendo qualidade de segurada) e tiver carência de 10 meses.',
+          answer: 'Sim, se ainda estiver no período de graça, ou seja, mantendo a qualidade de segurada na data do parto.',
         },
         {
           question: 'Pai tem direito ao salário-maternidade?',
@@ -3545,7 +3545,7 @@ export const blogArticles: BlogArticle[] = [
         },
         {
           question: 'MEI tem direito?',
-          answer: 'Sim, com carência de 10 contribuições. Valor: um salário mínimo.',
+          answer: 'Sim. O INSS deixou de exigir as 10 contribuições (Instrução Normativa 188/2025, depois da decisão do STF); é preciso ser segurada na data do parto. Valor: um salário mínimo.',
         },
       ],
     },

@@ -18,6 +18,7 @@ interface CalculationResult {
 const RetirementCalculator = () => {
   const [sexo, setSexo] = useState<string>("");
   const [idade, setIdade] = useState<string>("");
+  const [filiadoAntes, setFiliadoAntes] = useState<string>("sim");
   const [tempoContribuicao, setTempoContribuicao] = useState<string>("");
   const [salarioMedio, setSalarioMedio] = useState<string>("");
   const [isCalculating, setIsCalculating] = useState(false);
@@ -38,13 +39,16 @@ const RetirementCalculator = () => {
 
     // Regras simplificadas pós-reforma 2019
     const idadeMinima = sexo === "masculino" ? 65 : 62;
-    const tempoMinimo = sexo === "masculino" ? 20 : 15;
+    // EC 103/2019: art. 18 (já filiado até 13/11/2019) pede 15 anos para ambos os sexos;
+    // art. 19 (filiado depois) pede 15 da mulher e 20 do homem.
+    const tempoMinimo = sexo === "masculino" && filiadoAntes === "nao" ? 20 : 15;
+    // Art. 26, § 2º e § 5º: os 2% contam acima de 20 anos (homem) ou 15 (mulher), nas duas regras.
+    const tempoDoAcrescimo = sexo === "masculino" ? 20 : 15;
 
     let elegivel = idadeNum >= idadeMinima && tempoNum >= tempoMinimo;
     
     // Cálculo simplificado do benefício
-    // 60% + 2% por ano acima do mínimo
-    const anosExcedentes = Math.max(0, tempoNum - tempoMinimo);
+    const anosExcedentes = Math.max(0, tempoNum - tempoDoAcrescimo);
     const percentual = Math.min(100, 60 + (anosExcedentes * 2));
     
     const valorEstimado = elegivel ? (salarioNum * percentual) / 100 : 0;
@@ -125,6 +129,21 @@ const RetirementCalculator = () => {
             </Select>
           </div>
 
+          {sexo === "masculino" && (
+            <div className="space-y-2">
+              <Label>Já contribuía para o INSS antes de 13/11/2019 (reforma)?</Label>
+              <Select value={filiadoAntes} onValueChange={setFiliadoAntes}>
+                <SelectTrigger>
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="sim">Sim, já contribuía</SelectItem>
+                  <SelectItem value="nao">Não, comecei depois</SelectItem>
+                </SelectContent>
+              </Select>
+            </div>
+          )}
+
           <CalculatorInput
             id="idade"
             label="Sua Idade"
@@ -185,9 +204,9 @@ const RetirementCalculator = () => {
         <Card className="mt-6 p-4 bg-muted/30 border-dashed">
           <h3 className="font-semibold mb-2 text-sm">💡 Regras após Reforma (2019)</h3>
           <ul className="text-xs text-muted-foreground space-y-1">
-            <li>• Homens: 65 anos de idade + 20 anos de contribuição</li>
+            <li>• Homens: 65 anos de idade + 15 anos de contribuição (20 anos para quem começou a contribuir depois de 13/11/2019)</li>
             <li>• Mulheres: 62 anos de idade + 15 anos de contribuição</li>
-            <li>• Benefício: 60% + 2% por ano acima do mínimo</li>
+            <li>• Benefício: 60% da média + 2% por ano acima de 20 anos (homem) ou 15 anos (mulher)</li>
           </ul>
         </Card>
       </Card>

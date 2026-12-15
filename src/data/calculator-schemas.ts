@@ -126,7 +126,7 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     category: "previdenciario",
     features: ["Idade Mínima", "Tempo Contribuição", "Valor Benefício", "Regras Pós-Reforma"],
     faqs: [
-      { question: "Qual a idade mínima para aposentar?", answer: "Após a reforma de 2019, a idade mínima é 65 anos para homens e 62 anos para mulheres, com tempo mínimo de contribuição de 20 anos (homens) ou 15 anos (mulheres)." },
+      { question: "Qual a idade mínima para aposentar?", answer: "Após a reforma de 2019, a idade mínima é 65 anos para homens e 62 anos para mulheres, com 15 anos de contribuição. O homem que começou a contribuir depois de 13/11/2019 precisa de 20 anos (Emenda 103/2019, arts. 18 e 19)." },
       { question: "Como é calculado o valor da aposentadoria?", answer: "O valor é 60% da média de todos os salários de contribuição desde julho/1994, mais 2% para cada ano que exceder 20 anos de contribuição (homens) ou 15 anos (mulheres)." },
       { question: "Existe aposentadoria por tempo de contribuição?", answer: "A aposentadoria exclusivamente por tempo de contribuição foi extinta pela reforma. Agora é necessário cumprir também a idade mínima, exceto para quem tem direito às regras de transição." }
     ]
@@ -141,7 +141,7 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     faqs: [
       { question: "Quem tem direito à pensão por morte?", answer: "Têm direito os dependentes do segurado falecido: cônjuge/companheiro, filhos menores de 21 anos (ou inválidos/deficientes de qualquer idade), e pais (se comprovada dependência econômica)." },
       { question: "Qual o valor da pensão por morte?", answer: "O valor é 50% da aposentadoria que o falecido recebia ou teria direito, mais 10% por dependente, até o máximo de 100%. O valor mínimo é 1 salário mínimo." },
-      { question: "Por quanto tempo recebo pensão por morte?", answer: "Para cônjuge, a duração varia conforme a idade e tempo de casamento/união. Para filhos, até 21 anos (ou enquanto durar a invalidez/deficiência)." }
+      { question: "Por quanto tempo recebo pensão por morte?", answer: "Para cônjuge, de 3 anos a vitalícia, conforme a idade na data do óbito (vitalícia a partir de 45 anos), se havia 18 contribuições e 2 anos de casamento ou união; sem isso, em regra, 4 meses. Para filhos, até 21 anos (ou enquanto durar a invalidez/deficiência)." }
     ]
   },
   "auxilio-doenca": {

@@ -48,15 +48,17 @@ const DeathPensionCalculator = () => {
       // Cota por dependente
       const cotaPorDependente = valorPensao / dependentes;
       
-      // Duração da pensão para cônjuge (baseada na idade)
+      // Duração para cônjuge: Lei 8.213/1991, art. 77, § 2º, V, com as idades da Portaria ME 424/2020
+      // (óbitos desde 01/01/2021). Lido em gov.br/inss em 15/12/2026.
       let duracao = "";
       if (tipoDependente === "conjuge") {
         if (idade < 22) duracao = "3 anos";
         else if (idade < 28) duracao = "6 anos";
-        else if (idade < 33) duracao = "10 anos";
-        else if (idade < 39) duracao = "15 anos";
-        else if (idade < 44) duracao = "20 anos";
+        else if (idade < 31) duracao = "10 anos";
+        else if (idade < 42) duracao = "15 anos";
+        else if (idade < 45) duracao = "20 anos";
         else duracao = "Vitalícia";
+        duracao += ", se havia 18 contribuições e 2 anos de casamento ou união; sem isso, em regra, 4 meses";
       } else if (tipoDependente === "filho_menor") {
         duracao = "Até os 21 anos";
       } else if (tipoDependente === "filho_invalido") {
@@ -101,7 +103,7 @@ const DeathPensionCalculator = () => {
     }, 800);
   };
 
-  const isValid = valorBeneficio && numDependentes && tipoDependente;
+  const isValid = valorBeneficio && numDependentes && tipoDependente && (tipoDependente !== "conjuge" || parseNumber(idadeConjuge) > 0);
 
   return (
     <div className="space-y-8">
@@ -149,11 +151,11 @@ const DeathPensionCalculator = () => {
           {tipoDependente === "conjuge" && (
             <CalculatorInput
               id="idadeConjuge"
-              label="Idade do Cônjuge"
+              label="Idade do Cônjuge na data do óbito"
               value={idadeConjuge}
               onChange={setIdadeConjuge}
               placeholder="Ex: 35"
-              tooltip="Idade atual do cônjuge/companheiro(a)"
+              tooltip="A lei conta a idade do cônjuge ou companheiro(a) no dia do óbito"
               type="number"
               min={18}
               max={100}
@@ -187,8 +189,8 @@ const DeathPensionCalculator = () => {
         <ul className="text-sm text-muted-foreground space-y-2">
           <li>• <strong>Cálculo:</strong> 50% do valor + 10% por dependente (máximo 100%)</li>
           <li>• <strong>Piso:</strong> 1 salário mínimo ({brl(PISO_INSS)} em {ANO_VIGENTE})</li>
-          <li>• <strong>Cônjuge:</strong> duração varia conforme idade (3 anos a vitalícia)</li>
-          <li>• <strong>Filhos:</strong> até 21 anos (ou 24 se universitário)</li>
+          <li>• <strong>Cônjuge:</strong> de 3 anos a vitalícia, conforme a idade na data do óbito (vitalícia a partir de 45 anos); em regra, 4 meses se não havia 18 contribuições ou 2 anos de casamento ou união</li>
+          <li>• <strong>Filhos:</strong> até 21 anos, mesmo que esteja na faculdade</li>
           <li>• <strong>Filhos inválidos:</strong> enquanto durar a invalidez</li>
           <li>• <strong>Importante:</strong> cada dependente recebe uma cota-parte</li>
         </ul>

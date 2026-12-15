@@ -16,7 +16,7 @@ export default function PrevAuxilioDoenca() {
       ]}
       commonMistakes={[
         "Ir na perícia sem laudos médicos completos e atualizados: sem documento, o perito não tem como confirmar a incapacidade.",
-        "Não pedir prorrogação até 15 dias ANTES da data de alta (perde o direito de continuar recebendo).",
+        "Deixar passar o prazo da prorrogação: o pedido é feito nos últimos 15 dias antes da data marcada para o fim do benefício, pelo Meu INSS ou pelo 135.",
         "Aceitar a alta médica do INSS sem questionar quando ainda não tem condição de trabalhar.",
         "Em acidente de trabalho, deixar a empresa não emitir a CAT: sem ela fica mais difícil mostrar que foi acidente de trabalho.",
         "Recorrer sem ler o motivo da negativa: o recurso precisa responder ao que o INSS escreveu na carta.",
@@ -71,7 +71,7 @@ Se a incapacidade se mostrar permanente, o advogado avalia o pedido de aposentad
         },
         {
           q: "O INSS deu alta mas eu não posso voltar a trabalhar.",
-          a: "Você pode pedir prorrogação do benefício até 15 dias antes da data de alta — pelo Meu INSS ou ligando 135. Se negarem, cabe recurso ou ação na Justiça (com pedido de tutela de urgência se for grave). Voltar a trabalhar doente pode piorar tudo. Não deixa pra última hora.",
+          a: "Você pode pedir a prorrogação nos últimos 15 dias antes da data marcada para o fim do benefício, pelo Meu INSS ou ligando 135. Se o benefício saiu só com o envio do atestado (Atestmed), as regras são outras: confira no 135. Se a prorrogação for negada, cabe recurso em 30 dias ou ação na Justiça (com pedido de tutela de urgência se for grave). Voltar a trabalhar doente pode piorar tudo. Não deixa pra última hora.",
         },
       ]}
       leiaTambem={[{"href":"/artigos/previdenciario/inss-negou-auxilio-doenca-o-que-fazer","label":"INSS negou ou cortou o auxílio-doença: o que fazer"}]}

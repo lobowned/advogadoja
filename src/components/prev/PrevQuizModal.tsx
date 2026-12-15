@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, ArrowRight, MessageCircle, CheckCircle2 } from "lucide-react";
 
@@ -101,7 +101,13 @@ export default function PrevQuizModal({
     }
   };
 
+  // Clique duplo no botão final não pode contar duas conversões nem abrir duas abas.
+  const lastSendRef = useRef(0);
+
   const handleSendWhatsapp = () => {
+    const now = Date.now();
+    if (now - lastSendRef.current < 2000) return;
+    lastSendRef.current = now;
     const finalAnswers: [string, string, string] = [
       answers[0] || "—",
       answers[1] || "—",

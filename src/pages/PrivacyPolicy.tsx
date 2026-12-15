@@ -131,7 +131,7 @@ const PrivacyPolicy = () => {
                   <li><strong className="text-foreground">Execução de contrato:</strong> para prestação dos serviços jurídicos contratados</li>
                   <li><strong className="text-foreground">Cumprimento de obrigação legal:</strong> para atender requisitos legais e regulatórios da advocacia</li>
                   <li><strong className="text-foreground">Legítimo interesse:</strong> para melhoria dos serviços e comunicações relevantes</li>
-                  <li><strong className="text-foreground">Consentimento:</strong> para envio de newsletters e conteúdo promocional</li>
+                  <li><strong className="text-foreground">Consentimento:</strong> quando o tratamento depender da sua autorização</li>
                 </ul>
               </CardContent>
             </Card>

@@ -11,7 +11,7 @@ export const legalNiches: LegalNiche[] = [
   {
     id: 'consumidor',
     name: 'Direito do Consumidor',
-    description: 'Voo cancelado, nome sujo, plano de saúde negou? Indenização garantida!',
+    description: 'Voo cancelado, nome negativado, plano de saúde que negou cobertura',
     icon: ShoppingBag,
     color: 'text-emerald-600',
     actions: consumidorActions,
@@ -43,7 +43,7 @@ export const legalNiches: LegalNiche[] = [
   {
     id: 'previdenciario',
     name: 'Direito Previdenciário',
-    description: 'Seu benefício foi negado? Aposentadoria atrasada? Vamos resolver juntos',
+    description: 'Benefício negado ou cortado pelo INSS, aposentadoria, pensão por morte',
     icon: Heart,
     color: 'text-green-600',
     actions: previdenciarioActions,

@@ -62,7 +62,6 @@ export default function PrevAposentadorias() {
           heroSubtitle="Depois da Reforma de 2019, escolher errado pode te fazer perder muito dinheiro — todo mês, pelo resto da vida. A gente olha junto seu CNIS e mostra qual aposentadoria é a melhor pro seu caso."
           quizKey="aposentadorias"
           whatsappButtonText="Analisar meu caso pelo WhatsApp"
-          lawyerId="andre-silva"
         />
 
 

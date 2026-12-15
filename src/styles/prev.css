@@ -277,7 +277,7 @@ html:has(.prev-scope) {
   left: 0;
   right: 0;
   z-index: 45;
-  background: rgba(11, 27, 43, 0.95);
+  background: rgba(15, 13, 12, 0.95);
   backdrop-filter: blur(12px);
   padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom, 0));
   display: none;
@@ -387,3 +387,11 @@ html:has(.prev-scope) {
   }
 }
 
+
+/* Dourado sobre fundo escuro: tom mais claro para manter contraste de leitura (>= 4,5). */
+.prev-scope .bg-prev-navy .text-prev-gold,
+.prev-scope .bg-prev-navy .text-prev-accent,
+.prev-scope .bg-prev-navy .prev-eyebrow,
+.prev-scope .bg-prev-navy.text-prev-gold {
+  color: #b89a6c;
+}

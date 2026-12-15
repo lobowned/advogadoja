@@ -40,7 +40,7 @@ export default function PrevLayout({
   return (
     <div className={`prev-scope min-h-screen bg-prev-beige text-prev-navy antialiased${palette === "rose" ? " prev-rose-theme" : ""}`}>
       {/* ===== Header ===== */}
-      <header className="sticky top-0 z-40 backdrop-blur-md bg-prev-beige/80 border-b border-prev-navy/10">
+      <header className="sticky top-0 z-40 backdrop-blur-md bg-[#0f0d0c]/95 border-b border-white/10">
         <div className="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between">
           <Link
             to="/"
@@ -48,16 +48,16 @@ export default function PrevLayout({
             aria-label="Voltar para a página inicial"
           >
             {/* Logo discreto: monograma + nome em serifa */}
-            <div className="w-10 h-10 rounded-full bg-prev-navy flex items-center justify-center transition-transform group-hover:scale-105">
-              <span className="font-serif text-prev-gold text-lg leading-none">
+            <div className="w-10 h-10 rounded-full border border-[#e3bd55]/50 bg-[#e3bd55]/10 flex items-center justify-center transition-transform group-hover:scale-105">
+              <span className="font-serif text-[#e3bd55] text-lg leading-none">
                 R
               </span>
             </div>
             <div className="leading-tight">
-              <div className="font-serif text-lg text-prev-navy">
+              <div className="font-serif text-lg text-[#f5efe0]">
                 {area.brand}
               </div>
-              <div className="text-[10px] uppercase tracking-[0.18em] text-prev-navy/60">
+              <div className="text-[10px] uppercase tracking-[0.18em] text-[#cfc6b3]">
                 {area.brandSub}
               </div>
             </div>
@@ -73,8 +73,8 @@ export default function PrevLayout({
                   to={item.to}
                   className={`text-sm transition-colors ${
                     active
-                      ? "text-prev-navy font-medium"
-                      : "text-prev-navy/70 hover:text-prev-navy"
+                      ? "text-[#e3bd55] font-medium"
+                      : "text-[#e9e1cf] hover:text-white"
                   }`}
                 >
                   {item.label}
@@ -84,7 +84,7 @@ export default function PrevLayout({
             <PrevWhatsappButton
               quizKey={quizKey}
               palette={palette}
-              className="text-xs uppercase tracking-[0.18em] font-semibold text-prev-navy border border-prev-gold/60 hover:border-prev-gold hover:bg-prev-gold/10 px-5 py-2.5 rounded-full transition-all"
+              className="text-xs uppercase tracking-[0.18em] font-semibold text-[#f5efe0] border border-[#e3bd55]/60 hover:border-[#e3bd55] hover:bg-[#e3bd55]/10 px-5 py-2.5 rounded-full transition-all"
             >
               Falar agora
             </PrevWhatsappButton>
@@ -93,7 +93,7 @@ export default function PrevLayout({
           {/* Mobile menu button */}
           <button
             onClick={() => setMenuOpen(!menuOpen)}
-            className="lg:hidden p-2 -mr-2 text-prev-navy"
+            className="lg:hidden p-2 -mr-2 text-[#f5efe0]"
             aria-label="Abrir menu"
           >
             {menuOpen ? <X size={24} /> : <Menu size={24} />}
@@ -102,7 +102,7 @@ export default function PrevLayout({
 
         {/* Mobile menu */}
         {menuOpen && (
-          <div className="lg:hidden border-t border-prev-navy/10 bg-prev-beige">
+          <div className="lg:hidden border-t border-white/10 bg-[#0f0d0c]">
             <nav className="max-w-6xl mx-auto px-5 py-4 flex flex-col gap-1">
               {NAV_ITEMS.map((item) => {
                 const active = location.pathname === item.to;
@@ -113,8 +113,8 @@ export default function PrevLayout({
                     onClick={() => setMenuOpen(false)}
                     className={`py-2.5 text-base ${
                       active
-                        ? "text-prev-navy font-medium"
-                        : "text-prev-navy/70"
+                        ? "text-[#e3bd55] font-medium"
+                        : "text-[#e9e1cf]"
                     }`}
                   >
                     {item.label}
@@ -124,7 +124,7 @@ export default function PrevLayout({
               <PrevWhatsappButton
                 quizKey={quizKey}
                 palette={palette}
-                className="mt-3 text-center text-sm font-medium bg-prev-navy text-prev-beige px-5 py-3 rounded-full w-full"
+                className="mt-3 text-center text-sm font-semibold bg-[#1faa59] hover:bg-[#1b9750] text-white px-5 py-3 rounded-full w-full"
               >
                 Falar agora pelo WhatsApp
               </PrevWhatsappButton>
@@ -256,10 +256,10 @@ export default function PrevLayout({
         ariaLabel="Fale conosco pelo WhatsApp"
       >
         <div className="relative">
-          <div className="relative w-14 h-14 rounded-full bg-prev-gold flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform">
+          <div className="relative w-14 h-14 rounded-full bg-[#1faa59] flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform">
             <svg
               viewBox="0 0 24 24"
-              className="w-7 h-7 fill-prev-navy"
+              className="w-7 h-7 fill-white"
               xmlns="http://www.w3.org/2000/svg"
             >
               <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488" />

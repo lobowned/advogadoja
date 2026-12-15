@@ -10,7 +10,7 @@ import CalculatorDisclaimer from "./CalculatorDisclaimer";
 
 interface CalculationResult {
   total: number;
-  items: { label: string; value: number; description?: string; format?: "currency" | "count" | "percent" }[];
+  items: { label: string; value: number; description?: string; format?: "currency" | "count" | "percent" | "text" }[];
 }
 
 const SicknessAidCalculator = () => {
@@ -83,8 +83,8 @@ const SicknessAidCalculator = () => {
         },
         {
           label: "Carência",
-          value: carenciaAtingida ? 1 : 0,
-          description: carenciaAtingida ? "Carência atingida" : mensagemCarencia
+          value: 0, format: "text" as const,
+          description: mensagemCarencia || "Carência atingida"
         }
       ];
 

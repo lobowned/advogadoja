@@ -12,7 +12,7 @@ import CalculatorDisclaimer from "./CalculatorDisclaimer";
 
 interface CalculationResult {
   total: number;
-  items: { label: string; value: number; description?: string; format?: "currency" | "count" | "percent" }[];
+  items: { label: string; value: number; description?: string; format?: "currency" | "count" | "percent" | "text" }[];
 }
 
 const RetirementCalculator = () => {
@@ -57,7 +57,7 @@ const RetirementCalculator = () => {
         items: [
           { 
             label: "Situação", 
-            value: elegivel ? 1 : 0, 
+            value: 0, format: "text" as const,
             description: elegivel ? "Pelos dados informados, idade e tempo da regra geral estão preenchidos" : "Pelos dados informados, a regra geral ainda não está preenchida; há regras de transição que esta calculadora não confere" 
           },
           { 

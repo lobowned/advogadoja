@@ -11,8 +11,9 @@ interface ResultItem {
   label: string;
   value: number;
   description?: string;
-  /** "count" para quantidades (parcelas, anos, horas), "percent" para %; padrão é moeda */
-  format?: "currency" | "count" | "percent";
+  /** "count" para quantidades (parcelas, anos, horas), "percent" para %, "text" para linha só de aviso
+   *  (aparece sempre, sem número); padrão é moeda */
+  format?: "currency" | "count" | "percent" | "text";
 }
 
 interface CalculatorResultProps {
@@ -132,7 +133,7 @@ const CalculatorResult = ({ total, items, specialty, calculatorType }: Calculato
           }}
         >
           <p className="text-sm font-medium text-foreground">Detalhamento:</p>
-          {items.filter(item => item.value > 0).map((item, index) => (
+          {items.filter(item => item.value > 0 || item.format === "text").map((item, index) => (
             <m.div 
               key={index} 
               className="flex justify-between items-center py-2 border-b border-border/50"
@@ -152,7 +153,9 @@ const CalculatorResult = ({ total, items, specialty, calculatorType }: Calculato
                 )}
               </div>
               <p className="text-sm font-semibold">
-                {item.format === "count"
+                {item.format === "text"
+                  ? ""
+                  : item.format === "count"
                   ? item.value.toLocaleString("pt-BR")
                   : item.format === "percent"
                     ? `${item.value.toLocaleString("pt-BR")}%`

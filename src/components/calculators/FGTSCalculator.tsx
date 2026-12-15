@@ -9,7 +9,7 @@ import CalculatorDisclaimer from "./CalculatorDisclaimer";
 
 interface CalculationResult {
   total: number;
-  items: { label: string; value: number; description?: string }[];
+  items: { label: string; value: number; description?: string; format?: "currency" | "count" | "percent" | "text" }[];
 }
 
 const FGTSCalculator = () => {
@@ -111,7 +111,8 @@ const FGTSCalculator = () => {
         {
           label: "Valor Disponível para Saque",
           value: valorSaque,
-          description: descricaoSaque
+          description: descricaoSaque,
+          ...(semSaque ? { format: "text" as const } : {})
         }
       ];
 

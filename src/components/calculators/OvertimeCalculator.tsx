@@ -102,7 +102,7 @@ const OvertimeCalculator = () => {
           </div>
           <div>
             <h2 className="text-xl font-bold">Calculadora de Horas Extras</h2>
-            <p className="text-sm text-muted-foreground">Calcule o que você tem direito</p>
+            <p className="text-sm text-muted-foreground">Simule o valor das horas extras</p>
           </div>
         </div>
 

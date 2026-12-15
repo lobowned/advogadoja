@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { SALARIO_MINIMO, ANO_VIGENTE, brl } from "@/data/valores-vigentes";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -199,6 +200,14 @@ const BPCLOASCalculator = () => {
               </ul>
             </div>
           )}
+
+          <p className="text-sm text-muted-foreground mt-6">
+            Este resultado é uma simulação e olha só a idade e a renda informadas. A análise do caso
+            considera também os documentos e a situação da família.
+          </p>
+          <Button asChild size="lg" className="w-full mt-4">
+            <Link to="/prev/bpc-loas">Contar o meu caso ao escritório</Link>
+          </Button>
         </Card>
       )}
 

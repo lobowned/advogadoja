@@ -169,7 +169,7 @@ const DeathPensionCalculator = () => {
         <CalculatorResult
           total={result.total}
           items={result.items}
-          specialty="familia"
+          specialty="previdenciario"
           calculatorType="pensao-morte"
         />
       )}

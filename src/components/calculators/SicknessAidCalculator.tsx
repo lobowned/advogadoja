@@ -154,7 +154,7 @@ const SicknessAidCalculator = () => {
         <CalculatorResult
           total={result.total}
           items={result.items}
-          specialty="familia"
+          specialty="previdenciario"
           calculatorType="auxilio-doenca"
         />
       )}

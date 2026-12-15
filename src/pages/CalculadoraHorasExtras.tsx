@@ -66,8 +66,8 @@ const CalculadoraHorasExtras = () => {
                 Calculadora de <span className="text-amber-500">Horas Extras</span>
               </h1>
               <p className="text-lg text-muted-foreground">
-                Calcule quanto você tem direito a receber por horas extras não pagas, 
-                incluindo todos os reflexos.
+                Simule uma estimativa das horas extras não pagas, 
+                com os reflexos.
               </p>
             </div>
 

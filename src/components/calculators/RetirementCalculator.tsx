@@ -174,7 +174,7 @@ const RetirementCalculator = () => {
             <CalculatorResult
               total={result.total}
               items={result.items}
-              specialty="trabalhista"
+              specialty="previdenciario"
               calculatorType="aposentadoria"
             />
           </div>

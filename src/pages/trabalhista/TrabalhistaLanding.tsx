@@ -133,7 +133,7 @@ const TrabalhistaLanding = () => {
   return (
     <PageTransition>
       <Helmet>
-        <title>Advogado Trabalhista Online | Demissão, Horas Extras | Riccio Advocacia</title>
+        <title>Advogado Trabalhista Online | Demissão e Horas Extras</title>
         <meta name="description" content="Advogado trabalhista online para demissão, horas extras, pejotização e acidente de trabalho. Atendimento online. OAB/BA 46.638." />
         <link rel="canonical" href="https://riccioadvocacia.online/advogado-trabalhista-online" />
         <script type="application/ld+json">{JSON.stringify(schemaData)}</script>

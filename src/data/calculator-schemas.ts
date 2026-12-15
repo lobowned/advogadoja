@@ -17,7 +17,7 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
   trabalhista: {
     id: "trabalhista",
     name: "Calculadora de Rescisão Trabalhista",
-    description: "Simule uma estimativa das verbas rescisórias: aviso prévio, FGTS com multa de 40%, 13º salário e férias proporcionais. O resultado é uma simulação, não o valor do seu caso.",
+    description: "Simule as verbas rescisórias: aviso prévio, FGTS com multa de 40%, 13º salário e férias proporcionais. É uma simulação, não o valor do seu caso.",
     url: `${BASE_URL}/calculadora-trabalhista`,
     category: "trabalhista",
     features: ["Aviso Prévio", "FGTS + Multa 40%", "13º Proporcional", "Férias + 1/3", "Multas CLT"],

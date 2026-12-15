@@ -4,7 +4,7 @@ import { WHATSAPP_MESSAGES } from "@/lib/prev-config";
 export default function PrevAposentadoriaIdade() {
   return (
     <PrevAreaPage
-      metaTitle="Aposentadoria por Idade — 65 anos (homem) / 62 (mulher) | Como pedir"
+      metaTitle="Aposentadoria por Idade no INSS: regras e como pedir"
       metaDescription="Aposentadoria por idade no INSS: homem com 65, mulher com 62. Veja quanto tempo de INSS precisa, regras de transição e o que conferir antes de pedir."
       canonicalPath="/prev/aposentadoria-por-idade"
       breadcrumb="Aposentadorias / Por idade"

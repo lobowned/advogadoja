@@ -40,7 +40,7 @@ export default function PrevAposentadorias() {
   return (
     <>
       <Helmet>
-        <title>Tipos de Aposentadoria do INSS — Idade, Tempo, Especial, Rural, PCD</title>
+        <title>Tipos de Aposentadoria do INSS: idade, especial, rural e PCD</title>
         <meta
           name="description"
           content="Conheça os 5 tipos de aposentadoria do INSS após a Reforma. O escritório analisa o seu CNIS e compara as regras que se aplicam ao seu caso."

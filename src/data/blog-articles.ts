@@ -296,7 +296,7 @@ export const blogArticles: BlogArticle[] = [
     "nicheId": "trabalhista",
     "slug": "rescisao-indireta",
     "title": "Rescisão Indireta: Quando o Empregado Pode “Demitir” a Empresa",
-    "metaTitle": "Rescisão Indireta | Art. 483 da CLT e Falta Grave do Empregador",
+    "metaTitle": "Rescisão Indireta: Art. 483 da CLT e Falta do Empregador",
     "metaDescription": "A empresa atrasa salário, não deposita FGTS ou comete assédio? Entenda a rescisão indireta (art. 483 da CLT), como pedir, as provas e os direitos envolvidos.",
     "keywords": [
       "rescisão indireta",
@@ -464,7 +464,7 @@ export const blogArticles: BlogArticle[] = [
     "nicheId": "trabalhista",
     "slug": "adicional-noturno-calcular-direitos",
     "title": "Adicional Noturno: Como Calcular e Garantir Seus Direitos",
-    "metaTitle": "Adicional Noturno e Trabalho Noturno | Cálculo e Hora Reduzida",
+    "metaTitle": "Adicional Noturno: Cálculo e Hora Reduzida",
     "metaDescription": "Trabalha à noite? Entenda o adicional noturno de 20%, a hora reduzida de 52min30s, a prorrogação após as 5h, os reflexos e como cobrar valores não pagos.",
     "keywords": [
       "adicional noturno",
@@ -1178,8 +1178,8 @@ export const blogArticles: BlogArticle[] = [
     "nicheId": "previdenciario",
     "slug": "aposentadoria",
     "title": "Aposentadoria pelo INSS: Regras Atuais e Regras de Transição",
-    "metaTitle": "Aposentadoria INSS | Idade, Pontos, Pedágio e Regras de Transição",
-    "metaDescription": "Entenda as regras de aposentadoria após a Reforma de 2019: idade mínima, regra dos pontos, idade progressiva, pedágios de 50% e 100%, cálculo do valor e como pedir.",
+    "metaTitle": "Aposentadoria INSS: Idade, Pontos e Regras de Transição",
+    "metaDescription": "Entenda as regras de aposentadoria após a Reforma de 2019: idade mínima, regra dos pontos, idade progressiva, pedágios de 50% e 100% e como pedir.",
     "keywords": [
       "aposentadoria",
       "regras de transição",
@@ -1758,7 +1758,7 @@ export const blogArticles: BlogArticle[] = [
     slug: 'trabalhei-sem-carteira-assinada-como-provar',
     title: 'Trabalhei Sem Carteira Assinada: Como Provar e o Que Cobrar',
     metaTitle: 'Trabalhei sem carteira assinada | Como provar o vínculo',
-    metaDescription: 'Trabalhou sem registro? Veja o que a lei considera vínculo de emprego, que provas servem (mensagens, Pix, testemunhas), o prazo para cobrar e o que pode ser pedido.',
+    metaDescription: 'Trabalhou sem registro? Veja o que é vínculo de emprego, que provas servem (mensagens, Pix, testemunhas), o prazo para cobrar e o que pode ser pedido.',
     keywords: ['trabalhei sem carteira assinada', 'reconhecimento de vínculo empregatício', 'como provar vínculo de emprego', 'trabalho sem registro direitos', 'prazo ação trabalhista sem carteira', 'anotação CTPS'],
     excerpt: 'O que a lei considera vínculo de emprego, quais provas servem para quem nunca teve um papel assinado, qual é o prazo e o que pode ser cobrado.',
     content: {
@@ -1814,7 +1814,7 @@ export const blogArticles: BlogArticle[] = [
     slug: 'inss-negou-auxilio-doenca-o-que-fazer',
     title: 'INSS Negou ou Cortou o Auxílio-Doença: O Que Fazer',
     metaTitle: 'INSS negou o auxílio-doença | O que fazer agora',
-    metaDescription: 'O INSS negou ou cortou o auxílio-doença? Veja como ler o motivo da negativa, os caminhos possíveis (novo pedido, recurso ou Justiça) e os documentos que fazem diferença.',
+    metaDescription: 'O INSS negou ou cortou o auxílio-doença? Veja como ler o motivo da negativa, os caminhos (novo pedido, recurso ou Justiça) e os documentos que ajudam.',
     keywords: ['inss negou auxilio doença', 'auxilio doença negado', 'pericia inss negada', 'auxilio doença cortado', 'recurso auxilio doença negado', 'beneficio por incapacidade negado'],
     excerpt: 'Como ler o motivo da negativa, quais são os caminhos depois dela e que documentos pesam na hora de mostrar que a pessoa não tem condição de trabalhar.',
     content: {
@@ -1923,7 +1923,7 @@ export const blogArticles: BlogArticle[] = [
     slug: 'empresa-nao-depositou-fgts-o-que-fazer',
     title: 'Empresa Não Depositou o FGTS: Como Conferir e o Que Fazer',
     metaTitle: 'Empresa não depositou o FGTS | O que fazer',
-    metaDescription: 'Descobriu que a empresa não depositou o FGTS? Veja como conferir o extrato, o que pode ser cobrado, o efeito na multa de 40% e quando a falta permite sair do emprego com todos os direitos.',
+    metaDescription: 'A empresa não depositou o FGTS? Veja como conferir o extrato, o que pode ser cobrado, o efeito na multa de 40% e quando a falta permite sair do emprego.',
     keywords: ['empresa não depositou fgts', 'fgts não depositado o que fazer', 'fgts atrasado', 'cobrar fgts na justiça', 'rescisão indireta fgts', 'extrato fgts'],
     excerpt: 'Como conferir os depósitos, o que pode ser cobrado quando faltam, como isso afeta a multa de 40% e em que situação a falta permite pedir a rescisão por culpa da empresa.',
     content: {
@@ -3289,7 +3289,7 @@ export const blogArticles: BlogArticle[] = [
     "slug": "aposentadoria-por-invalidez-incapacidade-permanente",
     "title": "Aposentadoria por Invalidez: Direitos na Incapacidade Permanente",
     "metaTitle": "Aposentadoria por Invalidez | Incapacidade Permanente INSS",
-    "metaDescription": "Não consegue mais trabalhar por doença ou acidente? Entenda os requisitos da aposentadoria por incapacidade permanente, a perícia, o valor, o adicional de 25% e a revisão.",
+    "metaDescription": "Não consegue mais trabalhar por doença ou acidente? Entenda os requisitos da aposentadoria por incapacidade permanente, a perícia, o valor e a revisão.",
     "keywords": [
       "aposentadoria por invalidez",
       "incapacidade permanente",
@@ -3399,7 +3399,7 @@ export const blogArticles: BlogArticle[] = [
     "slug": "pensao-por-morte",
     "title": "Pensão por Morte: Quem Tem Direito, Valor e Duração",
     "metaTitle": "Pensão por Morte INSS | Dependentes, Valor e Duração",
-    "metaDescription": "Perdeu um familiar segurado do INSS? Entenda quem tem direito à pensão por morte, como é calculado o valor, quanto tempo dura, prazos e a acumulação com aposentadoria.",
+    "metaDescription": "Perdeu um familiar segurado do INSS? Entenda quem tem direito à pensão por morte, como é calculado o valor, quanto tempo dura e a acumulação com aposentadoria.",
     "keywords": [
       "pensão por morte",
       "dependentes INSS",

@@ -4,7 +4,7 @@ import { WHATSAPP_MESSAGES } from "@/lib/prev-config";
 export default function PrevSalarioMaternidade() {
   return (
     <PrevAreaPage
-      metaTitle="Salário-Maternidade do INSS — 120 dias remunerados | Como pedir"
+      metaTitle="Salário-Maternidade do INSS: quem pode e como pedir"
       metaDescription="Salário-maternidade do INSS é pra gestante, adotante ou guardiã. Empregada, MEI, autônoma e doméstica podem pedir. INSS negou? Conte o caso ao escritório."
       canonicalPath="/prev/salario-maternidade"
       breadcrumb="Previdenciário / Salário-Maternidade"

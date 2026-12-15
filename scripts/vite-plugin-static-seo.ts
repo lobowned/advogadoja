@@ -900,7 +900,7 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
     const area = s.category || info?.area;
     pages.push({
       route,
-      title: `${s.name} | ${BRAND}`,
+      title: `${s.name} | ${BRAND}`.length > 60 ? `${s.name} | Riccio` : `${s.name} | ${BRAND}`,
       description: s.description,
       h1: s.name,
       intro: s.description,

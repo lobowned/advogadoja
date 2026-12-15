@@ -840,7 +840,7 @@ export const pauta2Articles: BlogArticle[] = [
     title: "Aposentadoria da Pessoa com Deficiência: Tempo, Idade, Valor e Como Pedir",
     metaTitle: "Aposentadoria da Pessoa com Deficiência: Regras e Valor",
     metaDescription:
-      "Aposentadoria da pessoa com deficiência (LC 142/2013): tempo de 20 a 33 anos conforme o grau, por idade aos 55 ou 60 anos, valor, perícia e como pedir no Meu INSS.",
+      "Aposentadoria da pessoa com deficiência (LC 142/2013): por tempo conforme o grau da deficiência ou por idade, valor, perícia e como pedir no Meu INSS.",
     keywords: [
       "aposentadoria pessoa com deficiência",
       "aposentadoria pcd",

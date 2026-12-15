@@ -129,7 +129,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
   },
 
   "previdenciario-salvador": {
-    title: "Advogado Previdenciário (INSS) em Salvador | Riccio Advocacia",
+    title: "Advogado Previdenciário (INSS) em Salvador | Riccio",
     metaDescription:
       "Advogado de INSS em Salvador: aposentadoria, BPC/LOAS, auxílio por incapacidade e pensão por morte. Pedido administrativo e ação na Justiça Federal da Bahia.",
     h1: "Advogado previdenciário (INSS) em Salvador",
@@ -180,7 +180,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
   },
 
   "previdenciario-camacari": {
-    title: "Advogado Previdenciário (INSS) em Camaçari | Riccio Advocacia",
+    title: "Advogado Previdenciário (INSS) em Camaçari | Riccio",
     metaDescription:
       "Advogado de INSS em Camaçari: aposentadoria especial do polo industrial, BPC/LOAS, auxílio por incapacidade e pensão por morte. Orientação pelo WhatsApp.",
     h1: "Advogado previdenciário (INSS) em Camaçari",
@@ -284,7 +284,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
   "trabalhista-camacari": {
     title: "Advogado Trabalhista em Camaçari (BA) | Riccio Advocacia",
     metaDescription:
-      "Advogado trabalhista em Camaçari: polo industrial, insalubridade, periculosidade, turnos de revezamento e terceirizadas. Ações na Vara do Trabalho de Camaçari (TRT5).",
+      "Advogado trabalhista em Camaçari: polo industrial, insalubridade, periculosidade, turnos de revezamento e terceirizadas. Vara do Trabalho de Camaçari (TRT5).",
     h1: "Advogado trabalhista em Camaçari",
     intro:
       "O Polo Industrial de Camaçari reúne indústrias químicas, petroquímicas e muitas prestadoras de serviço. Isso gera demandas trabalhistas bem específicas.",
@@ -488,9 +488,9 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
   },
 
   "previdenciario-lauro-de-freitas": {
-    title: "Advogado Previdenciário (INSS) em Lauro de Freitas | Riccio Advocacia",
+    title: "Advogado Previdenciário (INSS) em Lauro de Freitas | Riccio",
     metaDescription:
-      "Advogado de INSS em Lauro de Freitas: aposentadoria, BPC/LOAS, auxílio por incapacidade, pensão por morte e revisão. Pedido no Meu INSS e ação na Justiça Federal.",
+      "Advogado de INSS em Lauro de Freitas: aposentadoria, BPC/LOAS, auxílio por incapacidade e pensão por morte. Do pedido no Meu INSS à ação na Justiça Federal.",
     h1: "Advogado previdenciário (INSS) em Lauro de Freitas",
     intro:
       "Ação contra o INSS não corre no fórum de Lauro de Freitas: é da Justiça Federal. Quem mora no município precisa entender esse caminho antes de desistir de um benefício negado.",
@@ -539,7 +539,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
   },
 
   "trabalhista-lauro-de-freitas": {
-    title: "Advogado Trabalhista em Lauro de Freitas (BA) | Riccio Advocacia",
+    title: "Advogado Trabalhista em Lauro de Freitas (BA) | Riccio",
     metaDescription:
       "Advogado trabalhista em Lauro de Freitas: rescisão, horas extras, vínculo sem carteira, justa causa e acidente de trabalho. Ações na Justiça do Trabalho (TRT5).",
     h1: "Advogado trabalhista em Lauro de Freitas",
@@ -849,9 +849,9 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
   },
 
   "previdenciario-feira-de-santana": {
-    title: "Advogado Previdenciário (INSS) em Feira de Santana | Riccio Advocacia",
+    title: "Advogado Previdenciário (INSS) em Feira de Santana | Riccio",
     metaDescription:
-      "Advogado de INSS em Feira de Santana: aposentadoria, BPC/LOAS, auxílio por incapacidade e pensão por morte. Pedido no Meu INSS e ação na Subseção Federal de Feira de Santana.",
+      "Advogado de INSS em Feira de Santana: aposentadoria, BPC/LOAS, auxílio por incapacidade e pensão por morte. Pedido no Meu INSS e ação na Justiça Federal.",
     h1: "Advogado previdenciário (INSS) em Feira de Santana",
     intro:
       "Benefício negado, perícia que não reconheceu a doença, aposentadoria calculada a menor. Em Feira de Santana, o caminho passa pelo Meu INSS e, se o INSS insistir no não, pela Justiça Federal – Subseção Judiciária de Feira de Santana, sem precisar ir até Salvador.",
@@ -900,9 +900,9 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
   },
 
   "trabalhista-feira-de-santana": {
-    title: "Advogado Trabalhista em Feira de Santana (BA) | Riccio Advocacia",
+    title: "Advogado Trabalhista em Feira de Santana (BA) | Riccio",
     metaDescription:
-      "Advogado trabalhista em Feira de Santana: comércio, transporte rodoviário, motoristas, horas extras e vínculo. Ações na Justiça do Trabalho de Feira de Santana (TRT5).",
+      "Advogado trabalhista em Feira de Santana: comércio, transporte rodoviário, motoristas, horas extras e vínculo. Justiça do Trabalho de Feira de Santana (TRT5).",
     h1: "Advogado trabalhista em Feira de Santana",
     intro:
       "Feira de Santana vive do comércio, da logística e do transporte rodoviário. As ações trabalhistas mais comuns na cidade refletem isso: motorista com horas extras não pagas, vendedor sem carteira assinada, operador do Centro Industrial do Subaé com adicionais negados.",
@@ -1055,7 +1055,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
   },
 
   "previdenciario-vitoria-da-conquista": {
-    title: "Advogado Previdenciário (INSS) em Vitória da Conquista | Riccio Advocacia",
+    title: "Advogado Previdenciário em Vitória da Conquista | Riccio",
     metaDescription:
       "Advogado de INSS em Vitória da Conquista: aposentadoria especial da saúde, BPC/LOAS, auxílio por incapacidade e pensão por morte. Subseção Federal local.",
     h1: "Advogado previdenciário (INSS) em Vitória da Conquista",
@@ -1106,9 +1106,9 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
   },
 
   "trabalhista-vitoria-da-conquista": {
-    title: "Advogado Trabalhista em Vitória da Conquista (BA) | Riccio Advocacia",
+    title: "Advogado Trabalhista em Vitória da Conquista (BA) | Riccio",
     metaDescription:
-      "Advogado trabalhista em Vitória da Conquista: hospitais, universidades, insalubridade, jornada de enfermagem e professor. Vara do Trabalho de Vitória da Conquista (TRT5).",
+      "Advogado trabalhista em Vitória da Conquista: hospitais, universidades, insalubridade e jornada de enfermagem. Vara do Trabalho de Vitória da Conquista (TRT5).",
     h1: "Advogado trabalhista em Vitória da Conquista",
     intro:
       "Hospitais privados, universidades, clínicas e indústrias emprestam à cidade um perfil de trabalhador bem específico. Enfermagem com jornada de 12×36 não paga direito, professor com acúmulo de função e técnico de laboratório sem adicional estão entre os pedidos mais frequentes na Vara do Trabalho local.",
@@ -1673,7 +1673,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
   },
 
   "previdenciario-juazeiro": {
-    title: "Advogado Previdenciário (INSS) em Juazeiro | Riccio Advocacia",
+    title: "Advogado Previdenciário (INSS) em Juazeiro | Riccio",
     metaDescription:
       "Advogado de INSS em Juazeiro (BA): aposentadoria rural da fruticultura, segurado especial, BPC/LOAS e salário-maternidade. Subseção Federal de Juazeiro.",
     h1: "Advogado previdenciário (INSS) em Juazeiro",
@@ -1879,7 +1879,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
   },
 
   "previdenciario-porto-seguro": {
-    title: "Advogado Previdenciário (INSS) em Porto Seguro | Riccio Advocacia",
+    title: "Advogado Previdenciário (INSS) em Porto Seguro | Riccio",
     metaDescription:
       "Advogado de INSS em Porto Seguro: trabalhador da hotelaria, pescador artesanal, BPC/LOAS e aposentadoria. Pedido no Meu INSS e ação na Justiça Federal.",
     h1: "Advogado previdenciário (INSS) em Porto Seguro",
@@ -2085,7 +2085,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
   },
 
   "previdenciario-barreiras": {
-    title: "Advogado Previdenciário (INSS) em Barreiras | Riccio Advocacia",
+    title: "Advogado Previdenciário (INSS) em Barreiras | Riccio",
     metaDescription:
       "Advogado de INSS em Barreiras: aposentadoria rural do agronegócio, tempo especial por agrotóxicos, BPC/LOAS e benefício negado. Subseção Federal de Barreiras.",
     h1: "Advogado previdenciário (INSS) em Barreiras",
@@ -2138,7 +2138,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
   "trabalhista-barreiras": {
     title: "Advogado Trabalhista em Barreiras (BA) | Riccio Advocacia",
     metaDescription:
-      "Advogado trabalhista em Barreiras: safra de grãos e algodão, contrato de safra, insalubridade por agrotóxicos e acidente agrícola. Vara do Trabalho de Barreiras (TRT5).",
+      "Advogado trabalhista em Barreiras: safra de grãos e algodão, contrato de safra e insalubridade por agrotóxicos. Vara do Trabalho de Barreiras (TRT5).",
     h1: "Advogado trabalhista em Barreiras",
     intro:
       "A safra de soja, algodão e milho dita o calendário trabalhista em Barreiras. Contrato de safra, trabalho com agrotóxico, operação de colheitadeira e empresa de prestação de serviços são o pano de fundo da maioria das ações aqui.",

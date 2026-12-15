@@ -22,7 +22,7 @@ export const precatorioArticles: BlogArticle[] = [
     title: "RPV ou Precatório do INSS de Quem Faleceu: Quem Recebe e Como a Família se Habilita",
     metaTitle: "RPV ou Precatório do INSS de Quem Faleceu: Quem Recebe",
     metaDescription:
-      "O segurado morreu antes de receber a RPV ou o precatório do INSS? Veja quem recebe pelo art. 112 da Lei 8.213/91, como funciona a habilitação e como conferir no TRF1.",
+      "O segurado morreu antes de receber a RPV ou o precatório do INSS? Veja quem recebe pelo art. 112 da Lei 8.213/91, como é a habilitação e como conferir no TRF1.",
     keywords: [
       "rpv de pessoa falecida",
       "precatório inss falecido",

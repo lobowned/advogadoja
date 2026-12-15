@@ -4,7 +4,7 @@ import { WHATSAPP_MESSAGES } from "@/lib/prev-config";
 export default function PrevInvalidez() {
   return (
     <PrevAreaPage
-      metaTitle="Aposentadoria por Invalidez — Quando não dá mais pra trabalhar | INSS"
+      metaTitle="Aposentadoria por Invalidez no INSS: quem pode e como pedir"
       metaDescription="Aposentadoria por invalidez é pra quem não tem mais como trabalhar de forma permanente. INSS negou? Cortou seu benefício? A gente te ajuda."
       canonicalPath="/prev/invalidez"
       breadcrumb="Previdenciário / Aposentadoria por Invalidez"

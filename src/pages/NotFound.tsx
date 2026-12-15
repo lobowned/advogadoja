@@ -56,15 +56,15 @@ const NotFound = () => {
               </Link>
             </Button>
             <Button asChild variant="outline" className="gap-2">
-              <Link to="/perguntas">
+              <Link to="/prev">
                 <Search className="w-4 h-4" />
-                FAQs
+                INSS e benefícios
               </Link>
             </Button>
             <Button asChild variant="outline" className="gap-2">
-              <Link to="/artigos">
+              <Link to="/advogado-trabalhista-online">
                 <FileText className="w-4 h-4" />
-                Artigos
+                Trabalhista
               </Link>
             </Button>
           </div>
@@ -72,13 +72,17 @@ const NotFound = () => {
           {/* CTA */}
           <div className="p-4 rounded-lg bg-primary/5 border border-primary/20">
             <p className="text-sm text-muted-foreground mb-3">
-              Precisa de ajuda jurídica? Conte o seu caso pelo chat ou pelo WhatsApp.
+              Precisa de ajuda jurídica? Conte o seu caso pelo WhatsApp, de segunda a sexta, das 8h às 18h.
             </p>
             <Button asChild size="lg" className="w-full gap-2">
-              <Link to="/">
+              <a
+                href={`https://wa.me/5571997036269?text=${encodeURIComponent("Olá! Preciso falar com um advogado.")}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <MessageCircle className="w-5 h-5" />
-                Falar com Advogado
-              </Link>
+                Falar pelo WhatsApp
+              </a>
             </Button>
           </div>
         </div>

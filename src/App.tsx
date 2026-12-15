@@ -404,10 +404,15 @@ const AnimatedRoutes = () => {
                 />
                 <Route path="sobre" element={<PrevSobre />} />
                 <Route path="contato" element={<PrevContato />} />
+                {/* endereço de /prev que não existe mostrava página em branco */}
+                <Route path="*" element={<Navigate to="/prev" replace />} />
               </Routes>
             </Suspense>
           }
         />
+
+        {/* resto de /trabalhista/... que não existe vai para a página da área */}
+        <Route path="/trabalhista/*" element={<Navigate to="/advogado-trabalhista-online" replace />} />
 
         {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
         <Route path="/guias" element={<GuiasIndex />} />

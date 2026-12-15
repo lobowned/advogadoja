@@ -155,7 +155,7 @@ const TrabalhistaLanding = () => {
                 className="bg-[#25D366] hover:bg-[#20BD5A] text-white gap-1.5 sm:gap-2 px-3 sm:px-4 text-xs sm:text-sm active:scale-95 transition-transform"
               >
                 <a 
-                  onClick={() => trackWhatsappClick("whatsapp_click_trab", "landing_trabalhista")} href={createWhatsAppLink("Olá! Preciso de um advogado trabalhista urgente.")} 
+                  onClick={() => trackWhatsappClick("whatsapp_click_trab", "landing_trabalhista")} href={createWhatsAppLink("Olá! Preciso falar com um advogado trabalhista.")} 
                   target="_blank" 
                   rel="noopener noreferrer"
                   aria-label="Falar pelo WhatsApp"
@@ -217,7 +217,7 @@ const TrabalhistaLanding = () => {
               {/* Título responsivo */}
               <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight">
                 Demitido?{" "}
-                <span className="text-[#D4AF37]">Recupere Seus Direitos</span>
+                <span className="text-[#D4AF37]">Entenda os seus direitos</span>
               </h1>
               
               <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-zinc-400 mb-6 sm:mb-8 md:mb-10 max-w-2xl mx-auto px-2">

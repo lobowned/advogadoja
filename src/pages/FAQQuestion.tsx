@@ -29,7 +29,7 @@ const FAQQuestion = () => {
   if (!faq) {
     return (
       <div className="min-h-screen bg-background">
-        <Navbar onCtaClick={() => {}} />
+        <Navbar />
         <div className="container mx-auto px-4 py-16 text-center">
           <h1 className="text-2xl font-bold mb-4">Pergunta não encontrada</h1>
           <Link to="/perguntas">
@@ -302,9 +302,9 @@ const FAQQuestion = () => {
           <script type="application/ld+json">{JSON.stringify(webPageSchema)}</script>
         </Helmet>
 
-        <Navbar onCtaClick={() => {}} />
+        <Navbar />
 
-        <main className="container mx-auto px-4 py-8">
+        <main className="container mx-auto px-4 pt-24 pb-8">
           {/* Breadcrumb */}
           <nav className="flex items-center gap-2 text-sm text-muted-foreground mb-6">
             <Link to="/" className="hover:text-primary">Início</Link>

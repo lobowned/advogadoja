@@ -141,9 +141,9 @@ const Sitemap = () => {
           <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
         </Helmet>
 
-        <Navbar onCtaClick={() => {}} />
+        <Navbar />
 
-        <main className="container mx-auto px-4 py-8 md:py-12">
+        <main className="container mx-auto px-4 pt-24 pb-8 md:pt-28 md:pb-12">
           <nav className="flex items-center gap-2 text-sm text-muted-foreground mb-6">
             <Link to="/" className="hover:text-primary">Início</Link>
             <ChevronRight className="h-4 w-4" />

@@ -117,18 +117,36 @@ function LocalNichePage({
 
         <Navbar onCtaClick={() => { contarClique(); window.location.href = waUrl; }} />
 
-        <main className="container mx-auto px-4 py-10 md:py-16 max-w-3xl">
-          <nav className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground mb-6">
-            <Link to="/" className="hover:text-primary">Início</Link>
-            <ChevronRight className="h-4 w-4" />
-            <Link to={local.areaLink.href} className="hover:text-primary">{areaName}</Link>
-            <ChevronRight className="h-4 w-4" />
-            <Link to={`/advogado/${citySlug}`} className="hover:text-primary">{cityName}</Link>
-          </nav>
+        <header className="bg-[#0f0d0c] text-[#f5efe0] pt-24 md:pt-32 pb-10 md:pb-14">
+          <div className="container mx-auto px-4 max-w-3xl">
+            <nav className="flex flex-wrap items-center gap-2 text-sm text-[#cfc6b3] mb-6">
+              <Link to="/" className="hover:text-[#e3bd55]">Início</Link>
+              <ChevronRight className="h-4 w-4" />
+              <Link to={local.areaLink.href} className="hover:text-[#e3bd55]">{areaName}</Link>
+              <ChevronRight className="h-4 w-4" />
+              <Link to={`/advogado/${citySlug}`} className="hover:text-[#e3bd55]">{cityName}</Link>
+            </nav>
+            <p className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] uppercase text-[#e3bd55] mb-4">
+              <span className="h-px w-8 bg-[#e3bd55]" aria-hidden="true" />
+              Riccio Advocacia · OAB/BA 46.638
+            </p>
+            <h1 className="font-display text-4xl md:text-5xl mb-5 leading-tight">{local.h1}</h1>
+            <p className="text-lg text-[#e9e1cf] leading-relaxed mb-7">{local.intro}</p>
+            <a
+              href={waUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={contarClique}
+              className="inline-flex items-center justify-center gap-2 min-h-[60px] px-7 rounded-md bg-[#1faa59] hover:bg-[#1b9750] text-white font-semibold w-full sm:w-auto"
+            >
+              <MessageCircle className="h-5 w-5" />
+              Conversar pelo WhatsApp
+            </a>
+            <p className="text-sm text-[#cfc6b3] mt-3">Segunda a sexta, das 8h às 18h. Atendimento online.</p>
+          </div>
+        </header>
 
-          <h1 className="text-3xl md:text-4xl font-bold mb-4 leading-tight">{local.h1}</h1>
-          <p className="text-lg text-muted-foreground mb-10">{local.intro}</p>
-
+        <main className="container mx-auto px-4 py-10 md:py-14 max-w-3xl">
           {triagem && (
             <section className="mb-10 rounded-xl border p-5">
               <h2 className="text-base font-semibold mb-3">Qual é a sua situação?</h2>
@@ -156,8 +174,8 @@ function LocalNichePage({
           ))}
 
           <section className="my-10 rounded-xl border bg-muted/40 p-6 text-center">
-            <p className="font-medium mb-4">Fale direto com o Dr. Gilberto Riccio, OAB/BA 46.638.</p>
-            <Button size="lg" asChild>
+            <p className="font-medium mb-4">Conte o seu caso à equipe da Riccio Advocacia, OAB/BA 46.638.</p>
+            <Button size="lg" asChild className="bg-[#1faa59] hover:bg-[#1b9750] text-white min-h-[56px]">
               <a href={waUrl} target="_blank" rel="noopener noreferrer" onClick={contarClique}>
                 <MessageCircle className="h-5 w-5 mr-2" />
                 Conversar pelo WhatsApp
@@ -220,9 +238,9 @@ function LocalNichePage({
           </section>
         </main>
 
-        <footer className="border-t py-6">
-          <div className="container mx-auto px-4 text-center text-sm text-muted-foreground">
-            <p>Riccio Advocacia | Dr. Gilberto Riccio, OAB/BA 46.638 | Atendimento online em toda a Bahia</p>
+        <footer className="bg-[#131110] py-8">
+          <div className="container mx-auto px-4 text-center text-sm text-[#cfc6b3]">
+            <p>Riccio Advocacia · Advogado responsável: Gilberto Riccio, OAB/BA 46.638 · Trabalhista e INSS · Atendimento online em toda a Bahia</p>
           </div>
         </footer>
       </div>

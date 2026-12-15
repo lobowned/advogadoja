@@ -68,7 +68,7 @@ const FAQIndex = () => {
   const faqListSchema = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "name": "Perguntas Frequentes sobre Direito",
+    "name": "Perguntas frequentes sobre trabalho e INSS",
     "description": "Tire suas dúvidas jurídicas: trabalhista, família, previdenciário, civil, consumidor e penal. Respostas do Dr. Gilberto Riccio, OAB/BA 46.638.",
     "url": canonicalUrl,
     "mainEntity": {
@@ -113,7 +113,7 @@ const FAQIndex = () => {
     <PageTransition>
       <div className="min-h-screen bg-background">
         <Helmet>
-          <title>Perguntas Frequentes sobre Direito | Riccio Advocacia</title>
+          <title>Perguntas frequentes sobre trabalho e INSS | Riccio Advocacia</title>
           <meta 
             name="description" 
             content="Tire suas dúvidas jurídicas: trabalhista, família, previdenciário, civil, consumidor e penal. Respostas claras e objetivas do Dr. Gilberto Riccio, OAB/BA 46.638."
@@ -124,7 +124,7 @@ const FAQIndex = () => {
           />
           <link rel="canonical" href={canonicalUrl} />
           
-          <meta property="og:title" content="Perguntas Frequentes sobre Direito" />
+          <meta property="og:title" content="Perguntas frequentes sobre trabalho e INSS" />
           <meta property="og:description" content="Tire suas dúvidas jurídicas com respostas claras do Dr. Gilberto Riccio, OAB/BA 46.638." />
           <meta property="og:url" content={canonicalUrl} />
           <meta property="og:type" content="website" />
@@ -133,9 +133,9 @@ const FAQIndex = () => {
           <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
         </Helmet>
 
-        <Navbar onCtaClick={() => {}} />
+        <Navbar />
 
-        <main className="container mx-auto px-4 py-8">
+        <main className="container mx-auto px-4 pt-24 pb-8">
           {/* Breadcrumb */}
           <nav className="flex items-center gap-2 text-sm text-muted-foreground mb-6">
             <Link to="/" className="hover:text-primary">Início</Link>
@@ -146,11 +146,11 @@ const FAQIndex = () => {
           {/* Header */}
           <div className="text-center mb-10">
             <h1 className="text-3xl lg:text-4xl font-bold text-foreground mb-4">
-              Perguntas Frequentes sobre Direito
+              Perguntas frequentes sobre trabalho e INSS
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
               Encontre respostas claras e objetivas para suas dúvidas jurídicas. 
-              Conteúdo elaborado pelo Dr. Gilberto Riccio, OAB/BA 46.638.
+              Conteúdo da equipe da Riccio Advocacia, OAB/BA 46.638.
             </p>
           </div>
 

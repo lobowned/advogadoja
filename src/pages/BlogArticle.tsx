@@ -127,7 +127,7 @@ const BlogArticle = () => {
       </Helmet>
 
       <ReadingProgressBar />
-      <Navbar onCtaClick={() => {}} />
+      <Navbar />
       
       <main className="min-h-screen bg-background pt-20">
         <article className="container mx-auto px-4 py-8 max-w-4xl">

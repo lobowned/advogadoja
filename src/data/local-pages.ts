@@ -205,7 +205,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Atendimento",
         body:
-          "Envie pelo WhatsApp a carta do INSS, o CNIS e, se for tempo especial, o PPP. O Dr. Gilberto Riccio (OAB/BA 46.638) avalia o caso e indica o caminho.",
+          "Envie pelo WhatsApp a carta do INSS, o CNIS e, se for tempo especial, o PPP. A equipe da Riccio Advocacia (OAB/BA 46.638) avalia o caso e indica o caminho.",
       },
     ],
     faq: [
@@ -241,7 +241,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Prazo: 2 anos para entrar, 5 anos de direitos",
         body:
-          "A ação deve ser proposta em até 2 anos depois do fim do contrato, e alcança os direitos dos últimos 5 anos contados do ajuizamento (art. 7º, XXIX, da Constituição). Cada mês de demora pode significar um mês de direitos perdido.",
+          "A ação deve ser proposta em até 2 anos depois do fim do contrato, e alcança os direitos dos últimos 5 anos contados do ajuizamento (art. 7º, XXIX, da Constituição).",
       },
       {
         h2: "Casos frequentes na capital",
@@ -256,7 +256,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Atendimento",
         body:
-          "Envie pelo WhatsApp carteira de trabalho, contracheques, termo de rescisão e prints de conversas com a empresa. O Dr. Gilberto Riccio (OAB/BA 46.638) avalia o que pode ser cobrado.",
+          "Envie pelo WhatsApp carteira de trabalho, contracheques, termo de rescisão e prints de conversas com a empresa. A equipe da Riccio Advocacia (OAB/BA 46.638) avalia o que pode ser cobrado.",
       },
     ],
     faq: [
@@ -307,7 +307,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Atendimento",
         body:
-          "Envie pelo WhatsApp carteira, contracheques, termo de rescisão, PPP e escalas de turno. O Dr. Gilberto Riccio (OAB/BA 46.638) avalia o caso.",
+          "Envie pelo WhatsApp carteira, contracheques, termo de rescisão, PPP e escalas de turno. A equipe da Riccio Advocacia (OAB/BA 46.638) avalia o caso.",
       },
     ],
     faq: [
@@ -564,7 +564,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Atendimento",
         body:
-          "Envie pelo WhatsApp carteira de trabalho, contracheques, termo de rescisão e conversas com a empresa. O Dr. Gilberto Riccio (OAB/BA 46.638) avalia o que pode ser cobrado.",
+          "Envie pelo WhatsApp carteira de trabalho, contracheques, termo de rescisão e conversas com a empresa. A equipe da Riccio Advocacia (OAB/BA 46.638) avalia o que pode ser cobrado.",
       },
     ],
     faq: [
@@ -668,7 +668,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Atendimento",
         body:
-          "Envie pelo WhatsApp prints, faturas, extratos, protocolos de atendimento e a consulta do Serasa ou SPC. O Dr. Gilberto Riccio (OAB/BA 46.638) avalia o caso e indica o caminho.",
+          "Envie pelo WhatsApp prints, faturas, extratos, protocolos de atendimento e a consulta do Serasa ou SPC. A equipe da Riccio Advocacia (OAB/BA 46.638) avalia o caso e indica o caminho.",
       },
     ],
     faq: [
@@ -719,7 +719,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Atendimento",
         body:
-          "Envie pelo WhatsApp extratos, contrato, protocolos e prints. O Dr. Gilberto Riccio (OAB/BA 46.638) avalia o caso e orienta sobre Procon, Juizado ou ação comum.",
+          "Envie pelo WhatsApp extratos, contrato, protocolos e prints. A equipe da Riccio Advocacia (OAB/BA 46.638) avalia o caso e orienta sobre Procon, Juizado ou ação comum.",
       },
     ],
     faq: [
@@ -770,7 +770,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Atendimento",
         body:
-          "Envie pelo WhatsApp contrato, comprovantes, fotos e protocolos. O Dr. Gilberto Riccio (OAB/BA 46.638) avalia o caso e indica o caminho.",
+          "Envie pelo WhatsApp contrato, comprovantes, fotos e protocolos. A equipe da Riccio Advocacia (OAB/BA 46.638) avalia o caso e indica o caminho.",
       },
     ],
     faq: [
@@ -874,7 +874,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Atendimento",
         body:
-          "Envie pelo WhatsApp a carta de indeferimento, o CNIS (ambos baixados no Meu INSS) e laudos. O Dr. Gilberto Riccio (OAB/BA 46.638) avalia se cabe recurso administrativo, novo pedido ou ação.",
+          "Envie pelo WhatsApp a carta de indeferimento, o CNIS (ambos baixados no Meu INSS) e laudos. A equipe da Riccio Advocacia (OAB/BA 46.638) avalia se cabe recurso administrativo, novo pedido ou ação.",
       },
     ],
     faq: [
@@ -1286,7 +1286,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Atendimento",
         body:
-          "Envie pelo WhatsApp a carta do INSS, o CNIS e os documentos que mostram a atividade rural ou pesqueira. O Dr. Gilberto Riccio (OAB/BA 46.638) avalia o caso.",
+          "Envie pelo WhatsApp a carta do INSS, o CNIS e os documentos que mostram a atividade rural ou pesqueira. A equipe da Riccio Advocacia (OAB/BA 46.638) avalia o caso.",
       },
     ],
     faq: [
@@ -1492,7 +1492,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Atendimento",
         body:
-          "Envie pelo WhatsApp a carta do INSS, o CNIS e os documentos que mostram a atividade rural ou a incapacidade. O Dr. Gilberto Riccio (OAB/BA 46.638) avalia o caso.",
+          "Envie pelo WhatsApp a carta do INSS, o CNIS e os documentos que mostram a atividade rural ou a incapacidade. A equipe da Riccio Advocacia (OAB/BA 46.638) avalia o caso.",
       },
     ],
     faq: [
@@ -1698,7 +1698,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Atendimento",
         body:
-          "Envie pelo WhatsApp a carta do INSS, o CNIS e os documentos que mostram a atividade rural. O Dr. Gilberto Riccio (OAB/BA 46.638) avalia o caso.",
+          "Envie pelo WhatsApp a carta do INSS, o CNIS e os documentos que mostram a atividade rural. A equipe da Riccio Advocacia (OAB/BA 46.638) avalia o caso.",
       },
     ],
     faq: [
@@ -1904,7 +1904,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Atendimento",
         body:
-          "Envie pelo WhatsApp a carta do INSS, o CNIS, laudos e, se houver, PPP ou registro de pesca. O Dr. Gilberto Riccio (OAB/BA 46.638) avalia o caso e indica o caminho.",
+          "Envie pelo WhatsApp a carta do INSS, o CNIS, laudos e, se houver, PPP ou registro de pesca. A equipe da Riccio Advocacia (OAB/BA 46.638) avalia o caso e indica o caminho.",
       },
     ],
     faq: [
@@ -2110,7 +2110,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Atendimento",
         body:
-          "Envie pelo WhatsApp a carta do INSS, o CNIS, laudos e, se houver, PPP e LTCAT. O Dr. Gilberto Riccio (OAB/BA 46.638) avalia o caso.",
+          "Envie pelo WhatsApp a carta do INSS, o CNIS, laudos e, se houver, PPP e LTCAT. A equipe da Riccio Advocacia (OAB/BA 46.638) avalia o caso.",
       },
     ],
     faq: [

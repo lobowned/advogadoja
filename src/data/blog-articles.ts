@@ -1808,6 +1808,169 @@ export const blogArticles: BlogArticle[] = [
     updatedAt: '2026-12-14',
   },
 
+  {
+    id: 'inss-negou-auxilio-doenca',
+    nicheId: 'previdenciario',
+    slug: 'inss-negou-auxilio-doenca-o-que-fazer',
+    title: 'INSS Negou ou Cortou o Auxílio-Doença: O Que Fazer',
+    metaTitle: 'INSS negou o auxílio-doença | O que fazer agora',
+    metaDescription: 'O INSS negou ou cortou o auxílio-doença? Veja como ler o motivo da negativa, os caminhos possíveis (novo pedido, recurso ou Justiça) e os documentos que fazem diferença.',
+    keywords: ['inss negou auxilio doença', 'auxilio doença negado', 'pericia inss negada', 'auxilio doença cortado', 'recurso auxilio doença negado', 'beneficio por incapacidade negado'],
+    excerpt: 'Como ler o motivo da negativa, quais são os caminhos depois dela e que documentos pesam na hora de mostrar que a pessoa não tem condição de trabalhar.',
+    content: {
+      intro: 'A resposta negativa do INSS não encerra o assunto. Ela vem com um motivo escrito, e é esse motivo que define o que fazer em seguida. Antes de qualquer passo, vale abrir o Meu INSS, baixar a carta de decisão e o laudo da perícia e ler o que foi registrado.',
+      whatIs: 'O auxílio-doença, hoje chamado de auxílio por incapacidade temporária, é devido ao segurado que fica incapaz para o seu trabalho por mais de 15 dias seguidos (Lei 8.213/1991, art. 59). Em regra exige 12 contribuições mensais (art. 25, I), exigência que a lei dispensa em caso de acidente e de algumas doenças graves (art. 26, II). Os motivos mais comuns de negativa são três: a perícia não reconheceu a incapacidade, o INSS entendeu que faltava carência ou que a pessoa já não tinha a qualidade de segurado.',
+      whenYouHaveRight: [
+        'Quando a perícia concluiu que não há incapacidade, mas os laudos do médico que acompanha o caso dizem o contrário',
+        'Quando o benefício foi cortado na data marcada e a pessoa ainda não tem condição de voltar ao trabalho',
+        'Quando o INSS negou por falta de carência, mas há contribuições que não aparecem no extrato (CNIS)',
+        'Quando o INSS disse que a pessoa perdeu a qualidade de segurado, sem considerar o período em que ela continua protegida depois de parar de contribuir',
+        'Quando a doença tem relação com o trabalho e isso não foi considerado',
+      ],
+      documents: [
+        'Carta de decisão do INSS e laudo da perícia (os dois saem pelo Meu INSS)',
+        'Laudos e relatórios médicos recentes, com diagnóstico, CID, tratamento e tempo de afastamento indicado',
+        'Exames, receitas e comprovantes de tratamento',
+        'Extrato de contribuições (CNIS) e carteira de trabalho',
+        'Em caso de acidente ou doença do trabalho: a CAT, se foi emitida',
+        'Descrição da função exercida: o que a pessoa faz no trabalho e por que não consegue fazer agora',
+      ],
+      deadlines: 'O recurso ao Conselho de Recursos da Previdência Social deve ser apresentado em 30 dias, contados da data em que a pessoa tomou ciência da decisão. Quem ainda recebe o benefício e não melhorou pode pedir a prorrogação nos 15 dias anteriores à data marcada para o fim do pagamento. A ação na Justiça não depende de esgotar o recurso administrativo, mas depende de ter havido o pedido no INSS. Por causa desses prazos, a data da carta de decisão é a primeira informação a conferir.',
+      faq: [
+        {
+          question: 'É melhor recorrer no INSS ou ir à Justiça?',
+          answer: 'Depende do motivo da negativa e dos documentos. Quando a discussão é médica, na Justiça o juiz nomeia um perito que não é do INSS, o que dá uma segunda avaliação. Quando o problema é de contribuição que não aparece no extrato, muitas vezes dá para resolver no próprio INSS. A escolha deve ser feita depois de ler a decisão.',
+        },
+        {
+          question: 'Posso fazer um novo pedido em vez de recorrer?',
+          answer: 'Pode, principalmente quando há laudo novo ou piora do quadro. O novo pedido, porém, vale dali para a frente: em regra não recupera o período da negativa anterior. Se o que se quer é o pagamento desde o primeiro pedido, o caminho é o recurso ou a ação.',
+        },
+        {
+          question: 'O INSS deu alta, mas a empresa não me aceita de volta. E agora?',
+          answer: 'É a situação em que o INSS diz que a pessoa pode trabalhar e o médico da empresa diz que não. Nesse intervalo o trabalhador fica sem benefício e sem salário. O caso costuma envolver as duas frentes, a previdenciária e a trabalhista, e deve ser analisado com os documentos das duas.',
+        },
+        {
+          question: 'Sou MEI ou autônomo. Tenho direito ao auxílio-doença?',
+          answer: 'Quem contribui como MEI ou contribuinte individual é segurado e pode pedir o benefício, desde que cumpra a carência e esteja com a qualidade de segurado. A diferença é que o benefício é devido desde o início da incapacidade, se pedido dentro do prazo, e não a partir do 16º dia como no caso do empregado.',
+        },
+        {
+          question: 'Preciso de advogado para recorrer?',
+          answer: 'Não é obrigatório no recurso administrativo, e no Juizado Especial Federal a própria pessoa pode entrar com a ação em causas de até 60 salários mínimos (Lei 10.259/2001). A ajuda de um advogado pesa na escolha do caminho, na organização da prova médica e na formulação dos quesitos para a perícia.',
+        },
+      ],
+    },
+    relatedActions: ['auxilio-doenca', 'bpc-loas', 'revisao-aposentadoria'],
+    updatedAt: '2026-12-14',
+  },
+  {
+    id: 'bpc-loas-negado',
+    nicheId: 'previdenciario',
+    slug: 'bpc-loas-negado-o-que-fazer',
+    title: 'BPC/LOAS Negado: Motivos Mais Comuns e o Que Fazer',
+    metaTitle: 'BPC/LOAS negado | Motivos e o que fazer',
+    metaDescription: 'O INSS negou o BPC/LOAS? Veja os motivos mais comuns (renda, CadÚnico, avaliação da deficiência), o que conferir na decisão e os caminhos depois da negativa.',
+    keywords: ['bpc negado', 'loas negado', 'bpc loas negado o que fazer', 'recurso bpc negado', 'bpc negado por renda', 'bpc autismo negado'],
+    excerpt: 'Os motivos mais comuns de negativa do BPC, o que conferir na decisão do INSS e quais são os caminhos: corrigir o cadastro, recorrer ou ir à Justiça.',
+    content: {
+      intro: 'O BPC é negado com frequência por motivos que dá para identificar na própria decisão: renda acima do limite, cadastro desatualizado ou avaliação que não reconheceu a deficiência. Cada motivo pede uma resposta diferente, por isso o primeiro passo é baixar a decisão no Meu INSS e ler o que está escrito.',
+      whatIs: 'O Benefício de Prestação Continuada garante um salário mínimo por mês ao idoso com 65 anos ou mais e à pessoa com deficiência que não têm meios de se manter nem de ser mantidos pela família (Lei 8.742/1993, art. 20). Não exige contribuição ao INSS. A lei pede renda por pessoa da família igual ou inferior a um quarto do salário mínimo (art. 20, § 3º) e inscrição atualizada no Cadastro Único. Para a pessoa com deficiência, pede impedimento de longo prazo, entendido como o que dura pelo menos dois anos.',
+      whenYouHaveRight: [
+        'Quando a renda foi calculada com pessoas que não moram na casa ou com valores que não entram na conta',
+        'Quando o CadÚnico estava desatualizado e a situação real da família é outra',
+        'Quando a família tem gastos altos e contínuos com saúde, remédios, fraldas ou alimentação especial que não foram considerados',
+        'Quando a avaliação médica ou social não registrou as limitações que a pessoa tem no dia a dia',
+        'Quando se trata de criança com deficiência, inclusive autismo, e a avaliação olhou só o diagnóstico, sem considerar o impacto na vida da criança e da família',
+      ],
+      documents: [
+        'Decisão do INSS com o motivo da negativa (Meu INSS)',
+        'Folha resumo do CadÚnico atualizada (CRAS)',
+        'RG e CPF de todas as pessoas que moram na casa',
+        'Comprovantes de renda de quem trabalha ou recebe benefício',
+        'Laudos e relatórios médicos com diagnóstico, CID e descrição das limitações',
+        'Relatórios de escola, terapias e acompanhamentos, no caso de criança',
+        'Notas e recibos de gastos com saúde, remédios, fraldas e transporte para tratamento',
+      ],
+      deadlines: 'O recurso administrativo deve ser apresentado em 30 dias a partir da ciência da decisão. Quando o problema é cadastro, corrigir o CadÚnico e fazer novo pedido pode ser mais rápido, mas o novo pedido vale dali para a frente. A ação na Justiça pode ser proposta depois da negativa, sem necessidade de aguardar o julgamento do recurso.',
+      faq: [
+        {
+          question: 'A renda da casa passa um pouco de um quarto do salário mínimo. Não tem jeito?',
+          answer: 'O limite de renda é o critério da lei, mas a situação de necessidade pode ser demonstrada por outros elementos, como os gastos com saúde e cuidado. É uma discussão de prova, e o resultado depende do que a família consegue documentar.',
+        },
+        {
+          question: 'O Bolsa Família entra na conta da renda?',
+          answer: 'O regulamento do BPC exclui do cálculo os valores de programas de transferência de renda. Vale conferir na decisão quais rendas o INSS considerou.',
+        },
+        {
+          question: 'Meu filho tem autismo e o BPC foi negado. Por quê?',
+          answer: 'O diagnóstico sozinho não garante o benefício. O que se avalia é o impedimento de longo prazo e as barreiras que a criança enfrenta, além da renda da família. Relatórios de quem acompanha a criança (médico, terapeutas, escola), descrevendo o que ela consegue e o que não consegue fazer, costumam ser a prova mais importante.',
+        },
+        {
+          question: 'Quem recebe BPC pode trabalhar?',
+          answer: 'O BPC não pode ser acumulado com salário de emprego comum: o benefício é suspenso quando a pessoa com deficiência começa a trabalhar. Há regra própria para o contrato de aprendizagem. Antes de aceitar um emprego, vale entender o efeito sobre o benefício.',
+        },
+        {
+          question: 'O BPC paga 13º e deixa pensão?',
+          answer: 'Não. São 12 parcelas por ano e o benefício não gera pensão por morte, porque é assistencial e não previdenciário.',
+        },
+      ],
+    },
+    relatedActions: ['bpc-loas', 'auxilio-doenca', 'revisao-aposentadoria'],
+    updatedAt: '2026-12-14',
+  },
+  {
+    id: 'empresa-nao-depositou-fgts',
+    nicheId: 'trabalhista',
+    slug: 'empresa-nao-depositou-fgts-o-que-fazer',
+    title: 'Empresa Não Depositou o FGTS: Como Conferir e o Que Fazer',
+    metaTitle: 'Empresa não depositou o FGTS | O que fazer',
+    metaDescription: 'Descobriu que a empresa não depositou o FGTS? Veja como conferir o extrato, o que pode ser cobrado, o efeito na multa de 40% e quando a falta permite sair do emprego com todos os direitos.',
+    keywords: ['empresa não depositou fgts', 'fgts não depositado o que fazer', 'fgts atrasado', 'cobrar fgts na justiça', 'rescisão indireta fgts', 'extrato fgts'],
+    excerpt: 'Como conferir os depósitos, o que pode ser cobrado quando faltam, como isso afeta a multa de 40% e em que situação a falta permite pedir a rescisão por culpa da empresa.',
+    content: {
+      intro: 'Muita gente só descobre que o FGTS não foi depositado na hora de sacar, depois da demissão. Conferir o extrato leva poucos minutos e mostra, mês a mês, o que a empresa recolheu. Se houver falhas, o valor pode ser cobrado.',
+      whatIs: 'O empregador é obrigado a depositar todo mês, em conta vinculada do trabalhador, o equivalente a 8% da remuneração (Lei 8.036/1990, art. 15). Na dispensa sem justa causa, deve ainda pagar multa de 40% sobre o total dos depósitos do contrato (art. 18, § 1º). Como a multa é calculada sobre o que deveria estar na conta, depósito faltando significa também multa menor do que a devida.',
+      whenYouHaveRight: [
+        'Quando o extrato mostra meses sem depósito durante o contrato',
+        'Quando o depósito foi feito sobre valor menor que o salário realmente pago (por exemplo, parte paga por fora)',
+        'Quando horas extras, comissões e adicionais habituais não entraram na base do depósito',
+        'Quando a pessoa trabalhou um período sem registro e nesse período nada foi recolhido',
+        'Quando a empresa demitiu, pagou a rescisão e a multa de 40% foi calculada sobre saldo incompleto',
+      ],
+      documents: [
+        'Extrato analítico do FGTS (aplicativo FGTS, da Caixa)',
+        'Carteira de trabalho, física ou digital',
+        'Holerites e comprovantes de pagamento',
+        'Termo de rescisão, se o contrato já acabou',
+        'Mensagens ou e-mails em que a falta de depósito foi cobrada da empresa',
+      ],
+      deadlines: 'A ação trabalhista deve ser proposta em até 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX). Sobre quantos anos para trás é possível cobrar os depósitos, a regra mudou ao longo do tempo e depende da data em que cada depósito deveria ter sido feito; isso precisa ser calculado no caso concreto. Quem ainda está empregado não precisa esperar a saída para cobrar.',
+      faq: [
+        {
+          question: 'Como vejo se a empresa está depositando?',
+          answer: 'Pelo aplicativo FGTS, da Caixa, na opção de extrato. Ele lista cada depósito com a data e o valor. Vale comparar com os holerites: o depósito deve corresponder a 8% da remuneração do mês.',
+        },
+        {
+          question: 'Ainda trabalho na empresa. Posso cobrar sem ser demitido?',
+          answer: 'Pode. É possível cobrar os depósitos com o contrato em andamento. Como isso pode gerar desgaste, convém avaliar antes a forma de fazer: há quem comece por um pedido por escrito à empresa.',
+        },
+        {
+          question: 'A falta de FGTS me permite sair e receber tudo?',
+          answer: 'A CLT permite ao empregado considerar o contrato rescindido quando o empregador não cumpre as obrigações do contrato (art. 483, alínea d). É a chamada rescisão indireta, em que o trabalhador pede na Justiça as mesmas verbas da dispensa sem justa causa. Não é automática: depende de prova e de decisão judicial, e sair do emprego antes de avaliar o caso é um risco.',
+        },
+        {
+          question: 'Vou receber o FGTS atrasado em dinheiro?',
+          answer: 'Em regra, não: os valores cobrados são depositados na conta vinculada, e o saque segue as hipóteses da lei, como a dispensa sem justa causa. Se o contrato já terminou por dispensa sem justa causa, o saque fica liberado.',
+        },
+        {
+          question: 'A empresa fechou. Ainda dá para cobrar?',
+          answer: 'Dá para propor a ação contra a empresa e, conforme o caso, buscar os responsáveis por ela. A chance de receber depende de haver patrimônio, e por isso o tempo conta.',
+        },
+      ],
+    },
+    relatedActions: ['verbas-rescissorias', 'demissao-sem-justa-causa', 'multa-477-atraso-rescisao'],
+    updatedAt: '2026-12-14',
+  },
+
   // CONSUMIDOR - Nova Categoria de Alta Demanda
   {
     id: 'atraso-cancelamento-voo',

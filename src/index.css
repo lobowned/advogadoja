@@ -906,3 +906,11 @@
 .tnum {
   font-variant-numeric: tabular-nums;
 }
+
+/* Trilhas de navegação: o link tem altura mínima de toque; centraliza o texto para alinhar com a seta. */
+nav.text-sm > a,
+nav.text-xs > a,
+nav.text-sm > ol > li > a {
+  display: inline-flex;
+  align-items: center;
+}

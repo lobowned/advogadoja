@@ -463,7 +463,7 @@ export const blogArticles: BlogArticle[] = [
     "id": "adicional-noturno",
     "nicheId": "trabalhista",
     "slug": "adicional-noturno-calcular-direitos",
-    "title": "Adicional Noturno: Como Calcular e Garantir Seus Direitos",
+    "title": "Adicional Noturno: Como Calcular e Quem Tem Direito",
     "metaTitle": "Adicional Noturno: Cálculo e Hora Reduzida",
     "metaDescription": "Trabalha à noite? Entenda o adicional noturno de 20%, a hora reduzida de 52min30s, a prorrogação após as 5h, os reflexos e como cobrar valores não pagos.",
     "keywords": [
@@ -4584,7 +4584,7 @@ export const blogArticles: BlogArticle[] = [
     excerpt: 'Descubra o que fazer quando o INSS nega seu pedido de benefício: recurso administrativo, ação judicial e como aumentar suas chances.',
     content: {
       intro: 'Ter um benefício negado pelo INSS é mais comum do que parece. Muitos pedidos são indeferidos por falta de documentos, erro de análise ou interpretação restritiva. A boa notícia é que você pode recorrer.',
-      whatIs: 'Quando o INSS nega seu pedido, você recebe uma carta com o motivo do indeferimento. A partir daí, pode recorrer administrativamente (dentro do próprio INSS) ou buscar a Justiça para garantir seu direito.',
+      whatIs: 'Quando o INSS nega seu pedido, você recebe uma carta com o motivo do indeferimento. A partir daí, pode recorrer administrativamente (dentro do próprio INSS) ou levar a negativa à Justiça.',
       whenYouHaveRight: [
         'Aposentadoria negada por falta de tempo',
         'Auxílio-doença negado na perícia',

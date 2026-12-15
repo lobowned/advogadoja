@@ -3,6 +3,7 @@ import PageTransition from "@/components/motion/PageTransition";
 import { Link } from "react-router-dom";
 import HeroSection from "@/components/HeroSection";
 import HomePassos from "@/components/HomePassos";
+import HomeAdvogado from "@/components/HomeAdvogado";
 import ObjecionsFAQ from "@/components/ObjecionsFAQ";
 import Navbar from "@/components/Navbar";
 import PracticeAreasSection from "@/components/PracticeAreasSection";
@@ -225,6 +226,8 @@ const Index = () => {
 
         <HomePassos />
 
+        <HomeAdvogado />
+
         <HomeDestaques />
 
         <ObjecionsFAQ />
@@ -255,7 +258,7 @@ const Index = () => {
                     WhatsApp
                   </a>
                 </div>
-                <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 text-xs">
+                <div className="flex flex-wrap justify-center md:justify-end gap-x-5 gap-y-2 text-xs">
                   <Link to="/artigos" className="hover:text-foreground transition-colors relative after:absolute after:w-0 after:h-0.5 after:bottom-0 after:left-0 after:bg-foreground after:transition-all after:duration-300 hover:after:w-full py-2 min-h-[44px] flex items-center justify-center">Artigos</Link>
                   <Link to="/perguntas" className="hover:text-foreground transition-colors relative after:absolute after:w-0 after:h-0.5 after:bottom-0 after:left-0 after:bg-foreground after:transition-all after:duration-300 hover:after:w-full py-2 min-h-[44px] flex items-center justify-center">FAQ</Link>
                   <Link to="/sitemap" className="hover:text-foreground transition-colors relative after:absolute after:w-0 after:h-0.5 after:bottom-0 after:left-0 after:bg-foreground after:transition-all after:duration-300 hover:after:w-full py-2 min-h-[44px] flex items-center justify-center">Sitemap</Link>

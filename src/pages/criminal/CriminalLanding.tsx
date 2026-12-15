@@ -1,7 +1,6 @@
 import { Helmet } from "react-helmet-async";
 import PageTransition from "@/components/motion/PageTransition";
 import { Link } from "react-router-dom";
-import LawyerChatSection from "@/components/LawyerChatSection";
 import Navbar from "@/components/Navbar";
 import { trackWhatsAppConversion } from "@/lib/trackWhatsApp";
 
@@ -134,9 +133,6 @@ const CriminalLanding = () => {
 
         {/* Hero Section — Criminal */}
         <CriminalHeroSection />
-
-        {/* Chat Virtual — assistente virtual (não é advogado) na triagem de flagrante/prisão */}
-        <LawyerChatSection defaultLawyerId="roberto-costa" area="penal" />
 
         {/* Áreas de atuação — 6 principais */}
         <CriminalPracticeAreasSection />

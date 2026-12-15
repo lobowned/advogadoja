@@ -1,4 +1,5 @@
 import { m } from 'framer-motion';
+import { trackWhatsappClick } from "@/lib/whatsapp-track";
 import { useInView } from 'react-intersection-observer';
 import { 
   Briefcase, 
@@ -49,7 +50,10 @@ const PracticeAreasSection = () => {
     threshold: 0.1
   });
 
-  const handleWhatsApp = (message: string) => {
+  const handleWhatsApp = (message: string, areaId?: string) => {
+    // Trabalhista e previdenciário contam a conversão da campanha da área.
+    if (areaId === "trabalhista") trackWhatsappClick("whatsapp_click_trab", "inicio_cartao_trabalhista");
+    if (areaId === "previdenciario") trackWhatsappClick("whatsapp_click_prev", "inicio_cartao_previdenciario");
     const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');
   };
@@ -121,7 +125,7 @@ const PracticeAreasSection = () => {
 
                   <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
                     <button
-                      onClick={() => handleWhatsApp(area.message)}
+                      onClick={() => handleWhatsApp(area.message, area.id)}
                       className="inline-flex items-center gap-2 text-sm font-sans font-medium text-primary border-b border-primary/40 pb-1 hover:border-primary transition-colors"
                     >
                       Falar com advogado

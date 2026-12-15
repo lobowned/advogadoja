@@ -16,7 +16,7 @@ export default function PrevAuxilioDoenca() {
         { number: "30 dias", label: "Prazo para recorrer ao próprio INSS" },
       ]}
       commonMistakes={[
-        "Ir na perícia sem laudos médicos completos e atualizados — principal causa de negativa.",
+        "Ir na perícia sem laudos médicos completos e atualizados: sem documento, o perito não tem como confirmar a incapacidade.",
         "Não pedir prorrogação até 15 dias ANTES da data de alta (perde o direito de continuar recebendo).",
         "Aceitar a alta médica do INSS sem questionar quando ainda não tem condição de trabalhar.",
         "Em acidente de trabalho, deixar a empresa não emitir a CAT — sem isso, perde a estabilidade de 12 meses no retorno.",
@@ -46,7 +46,7 @@ export default function PrevAuxilioDoenca() {
         "Em caso de acidente de trabalho: CAT (a empresa que tem que emitir).",
       ]}
       strategyTitle="Como eu trabalho seu caso"
-      strategyText={`Primeiro a gente olha junto sua situação: tempo de INSS, qual a doença, se já fez perícia, se já foi negado. Se ainda não pediu, eu te ajudo a montar o pedido e te preparo pra perícia — porque perícia mal feita é a principal causa de INSS negar.
+      strategyText={`Primeiro a gente olha junto sua situação: tempo de INSS, qual a doença, se já fez perícia, se já foi negado. Se ainda não pediu, eu te ajudo a montar o pedido e te preparo pra perícia — porque o resultado da perícia pesa muito na resposta do INSS.
 
 Se o INSS já negou ou cortou, a gente vê se vale a pena recorrer pelo próprio INSS (mais lento) ou ir direto pra Justiça (mais rápido em muitos casos). Na Justiça, o juiz costuma nomear um perito novo, o que ajuda muito quando a perícia do INSS foi superficial.
 

@@ -25,7 +25,7 @@ export const LAWYER = {
   addressLine: "" as string, // escritório digital, sem endereço físico
 
   // Horários reais de atendimento (não prometer 24h se não atende 24h)
-  businessHours: "Segunda a sexta, 9h às 18h",
+  businessHours: "Segunda a sexta, 8h às 18h",
 
   // ---- IDENTIDADE DA ÁREA ----
   brandName: "Previdenciário", // sub-marca dentro do Riccio Advocacia

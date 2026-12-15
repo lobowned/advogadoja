@@ -21,7 +21,7 @@ export const blogPosts: BlogPost[] = [
     slug: "como-recorrer-multa-transito-indevida",
     title: "Como Recorrer de Multa de Trânsito Indevida: Guia Completo",
     metaTitle: "Como Recorrer de Multa de Trânsito Indevida: Guia Completo",
-    metaDescription: "Guia completo sobre como recorrer de multas de trânsito indevidas. Conheça seus direitos e aumente suas chances de sucesso.",
+    metaDescription: "Guia completo sobre como recorrer de multas de trânsito indevidas. Conheça os prazos e os documentos necessários.",
     keywords: ["multa de trânsito indevida", "recurso multa", "JARI", "DETRAN", "defesa prévia", "cancelar multa"],
     category: "Trânsito",
     excerpt: "Recebeu uma multa que considera injusta? Saiba como recorrer corretamente e aumentar suas chances de cancelamento.",
@@ -50,7 +50,7 @@ export const blogPosts: BlogPost[] = [
       <h2 class="text-2xl font-bold text-foreground mt-10 mb-4">Principais Motivos para Recorrer</h2>
       
       <h3 class="text-xl font-semibold text-foreground mt-6 mb-3">Erro na Identificação do Veículo</h3>
-      <p class="mb-4">Placas clonadas, erros de digitação ou falhas no sistema OCR (reconhecimento de caracteres) podem resultar em multas para veículos que sequer estavam no local. Se você conseguir provar que seu veículo não poderia estar naquele lugar (estava em oficina, em outra cidade, etc.), o recurso tem grandes chances de sucesso.</p>
+      <p class="mb-4">Placas clonadas, erros de digitação ou falhas no sistema OCR (reconhecimento de caracteres) podem resultar em multas para veículos que sequer estavam no local. Se você conseguir provar que seu veículo não poderia estar naquele lugar (estava em oficina, em outra cidade, etc.), o recurso costuma ter fundamento.</p>
       
       <h3 class="text-xl font-semibold text-foreground mt-6 mb-3">Equipamento Sem Aferição Válida</h3>
       <p class="mb-4">Todo equipamento de fiscalização eletrônica (radar, lombada, etc.) precisa ter certificação do INMETRO com aferição válida. Você pode solicitar informações sobre a aferição do equipamento via Lei de Acesso à Informação. Se estiver vencida, a multa é nula.</p>
@@ -182,7 +182,7 @@ export const blogPosts: BlogPost[] = [
 
       <h2 class="text-2xl font-bold text-foreground mt-10 mb-4">Conclusão</h2>
       
-      <p class="mb-4">Recorrer de uma multa de trânsito indevida é um direito seu. Com organização, documentação adequada e conhecimento dos prazos, você aumenta significativamente suas chances de sucesso. Não deixe de exercer seu direito de defesa.</p>
+      <p class="mb-4">Recorrer de uma multa de trânsito indevida é um direito seu. Com organização, documentação adequada e conhecimento dos prazos, o recurso fica mais bem fundamentado. Não deixe de exercer seu direito de defesa.</p>
       
       <p class="mb-4">Se precisar de orientação especializada, procure um advogado de sua confiança. Entre em contato e saiba como podemos auxiliar no seu caso.</p>
     `

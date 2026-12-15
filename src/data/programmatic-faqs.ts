@@ -1441,7 +1441,7 @@ Desde a Lei 13.846/2019, a declaração do sindicato deixou de ser documento suf
     id: 'geral-1',
     slug: 'como-funciona-atendimento-advogado-ja',
     question: 'Como funciona o atendimento do Riccio Advocacia?',
-    answer: `O atendimento online com advogado é 100% legal e cada vez mais comum.
+    answer: `O atendimento online com advogado é permitido e cada vez mais comum.
 
 **Como funciona:**
 1. **Primeiro contato:** você descreve seu problema pelo chat ou formulário

@@ -26,7 +26,7 @@ const GuiasIndex = () => {
         <title>Guias Jurídicos por Área | Riccio Advocacia</title>
         <meta
           name="description"
-          content="Guias completos e gratuitos sobre direitos trabalhistas, INSS, família, consumidor e defesa criminal, com base legal e perguntas frequentes. OAB/BA 46.638."
+          content="Guias completos sobre direitos trabalhistas, INSS, família, consumidor e defesa criminal, com base legal e perguntas frequentes. OAB/BA 46.638."
         />
         <link rel="canonical" href={`${SITE}/guias`} />
         <script type="application/ld+json">{JSON.stringify(itemList)}</script>

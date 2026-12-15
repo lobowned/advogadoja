@@ -54,7 +54,6 @@ import {
   News,
   Sitemap,
   Conversao,
-  CityConsumerLanding,
   LocalSEOArticle,
   AdvogadoBahia,
   AdvogadoGilbertoRiccio,
@@ -318,12 +317,6 @@ const AnimatedRoutes = () => {
         <Route path="/advogado-civil" element={<NicheLanding />} />
         <Route path="/advogado-previdenciario" element={<NicheLanding />} />
         <Route path="/advogado-criminal" element={<NicheLanding />} />
-
-        {/* City Consumer Landing Pages - Ultra Local SEO (BEFORE generic city+niche) */}
-        <Route
-          path="/advogado-consumidor-:citySlug"
-          element={<CityConsumerLanding />}
-        />
 
         {/* City Landing Pages - Local SEO */}
         <Route path="/advogado/:citySlug" element={<CityLanding />} />

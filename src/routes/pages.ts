@@ -50,7 +50,6 @@ export const SelectAction = lazyPage(() => import("@/pages/SelectAction"));
 export const News = lazyPage(() => import("@/pages/News"));
 export const Sitemap = lazyPage(() => import("@/pages/Sitemap"));
 export const Conversao = lazyPage(() => import("@/pages/Conversao"));
-export const CityConsumerLanding = lazyPage(() => import("@/pages/CityConsumerLanding"));
 export const LocalSEOArticle = lazyPage(() => import("@/pages/LocalSEOArticle"));
 export const AdvogadoBahia = lazyPage(() => import("@/pages/AdvogadoBahia"));
 export const AdvogadoGilbertoRiccio = lazyPage(() => import("@/pages/AdvogadoGilbertoRiccio"));

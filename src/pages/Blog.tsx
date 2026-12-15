@@ -156,7 +156,7 @@ const Blog = () => {
               <p className="text-lg text-muted-foreground mb-6">
                 {selectedNiche 
                   ? selectedNiche.description
-                  : "Artigos completos e gratuitos sobre seus direitos, escritos pelo Dr. Gilberto Riccio (OAB/BA 46.638)."}
+                  : "Artigos completos sobre seus direitos, escritos pelo Dr. Gilberto Riccio (OAB/BA 46.638)."}
               </p>
               
               {/* Search */}

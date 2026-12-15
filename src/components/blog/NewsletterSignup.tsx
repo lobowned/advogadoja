@@ -69,7 +69,7 @@ const NewsletterSignup = ({ nicheId }: NewsletterSignupProps) => {
           Receba artigos no seu email
         </CardTitle>
         <CardDescription>
-          Atualizações jurídicas e novos artigos toda semana. Grátis.
+          Atualizações jurídicas e novos artigos toda semana.
         </CardDescription>
       </CardHeader>
       <CardContent>

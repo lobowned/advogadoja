@@ -109,7 +109,7 @@ const RelatedContent = ({
                     <Card className="hover:shadow-md transition-shadow hover:border-primary/50">
                       <CardContent className="p-4">
                         <Badge variant="secondary" className="mb-2 text-xs">
-                          Gratuita
+                          Estimativa
                         </Badge>
                         <h4 className="font-medium text-sm line-clamp-2 mb-2">
                           {info.title}

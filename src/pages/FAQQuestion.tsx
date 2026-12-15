@@ -362,7 +362,7 @@ const FAQQuestion = () => {
                       </h2>
                     </div>
                     <p className="text-sm text-muted-foreground mb-4">
-                      Use nossas calculadoras gratuitas para simular valores relacionados:
+                      Use nossas calculadoras para simular valores relacionados:
                     </p>
                     <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
                       {relatedCalculators.map((calc) => (

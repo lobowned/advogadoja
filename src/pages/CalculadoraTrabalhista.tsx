@@ -162,8 +162,8 @@ const CalculadoraTrabalhista = () => {
                 Precisa de ajuda com sua rescisão?
               </h2>
               <p className="text-muted-foreground mb-6">
-                O Dr. Gilberto Riccio (OAB/BA 46.638) pode analisar o seu caso
-                e indicar como cobrar as verbas que forem devidas.
+                Conte o seu caso à equipe da Riccio Advocacia (OAB/BA 46.638) pelo WhatsApp
+                e saiba o caminho e os documentos.
               </p>
               <Button onClick={scrollToChat} size="lg" className="gap-2 bg-amber-600 hover:bg-amber-700">
                 <MessageCircle className="w-5 h-5" />

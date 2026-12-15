@@ -26,7 +26,7 @@ export default function PrevSobre() {
         <title>Sobre o Dr. Gilberto Riccio | Advogado Previdenciário (INSS)</title>
         <meta
           name="description"
-          content="Dr. Gilberto Riccio (OAB/BA 46.638) atua em direito previdenciário: aposentadoria, auxílio por incapacidade e BPC/LOAS. Atendimento online a partir de Salvador."
+          content="Dr. Gilberto Riccio (OAB/BA 46.638) atua em direito previdenciário: aposentadoria, auxílio por incapacidade e BPC/LOAS. Atendimento online na Bahia."
         />
         <link rel="canonical" href="https://riccioadvocacia.online/prev/sobre" />
       </Helmet>
@@ -86,7 +86,7 @@ export default function PrevSobre() {
                   O Dr. Gilberto Riccio é advogado inscrito na OAB/BA sob o nº
                   46.638 e conduz pessoalmente os casos do escritório. A Riccio
                   Advocacia é um escritório digital: o atendimento é online, pelo
-                  WhatsApp, a partir de Salvador.
+                  WhatsApp, em toda a Bahia.
                 </p>
 
                 {/* Citação editorial intercalada */}

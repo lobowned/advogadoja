@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { falarPeloWhatsapp } from "@/lib/falar-whatsapp";
 import { ANO_VIGENTE } from "@/data/valores-vigentes";
 import { Link } from "react-router-dom";
 import PageTransition from "@/components/motion/PageTransition";
@@ -29,7 +30,7 @@ const calculadoras = [
 
 const Calculadoras = () => {
   const scrollToChat = () => {
-    window.location.href = "/#lawyer-chat";
+    falarPeloWhatsapp("geral", "calculadoras_rodape", "Olá! Fiz uma simulação na calculadora do site e quero conversar sobre o meu caso.");
   };
 
   const itemListSchema = getCalculatorListSchema();
@@ -139,11 +140,11 @@ const Calculadoras = () => {
                 Quer ajuda com o seu caso?
               </h2>
               <p className="text-muted-foreground mb-6">
-                Conte o caso no chat: o assistente virtual organiza o relato e, se for pertinente, o Dr. Gilberto Riccio (OAB/BA 46.638) assume pelo WhatsApp.
+                Conte o seu caso à equipe da Riccio Advocacia (OAB/BA 46.638) pelo WhatsApp, de segunda a sexta, das 8h às 18h.
               </p>
               <Button onClick={scrollToChat} size="lg" className="gap-2">
                 <MessageCircle className="w-5 h-5" />
-                Conversar no chat
+                Conversar pelo WhatsApp
               </Button>
             </Card>
           </div>

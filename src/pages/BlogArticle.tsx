@@ -236,7 +236,7 @@ const BlogArticle = () => {
                 Precisa de Ajuda Jurídica?
               </h2>
               <p className="text-muted-foreground mb-6 max-w-xl mx-auto">
-                O Dr. Gilberto Riccio (OAB/BA 46.638) pode analisar o seu caso e orientar sobre os próximos passos.
+                Conte o seu caso à equipe da Riccio Advocacia (OAB/BA 46.638) pelo WhatsApp e saiba o caminho e os documentos.
               </p>
               <Button size="lg" asChild>
                 <Link to="/">

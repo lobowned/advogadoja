@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { falarPeloWhatsapp } from "@/lib/falar-whatsapp";
 import { Link } from "react-router-dom";
 import PageTransition from "@/components/motion/PageTransition";
 import { Card } from "@/components/ui/card";
@@ -11,7 +12,7 @@ import RelatedContent from "@/components/RelatedContent";
 
 const CalculadoraNegativacao = () => {
   const scrollToChat = () => {
-    window.location.href = "/#lawyer-chat";
+    falarPeloWhatsapp("geral", "calculadora_negativacao_rodape", "Olá! Fiz uma simulação na calculadora do site e quero conversar sobre o meu caso.");
   };
 
   const schema = {

@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { falarPeloWhatsapp } from "@/lib/falar-whatsapp";
 import { MessageCircle, Scale, Calculator, CheckCircle } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import MoralDamagesCalculator from "@/components/calculators/MoralDamagesCalculator";
@@ -10,7 +11,7 @@ import RelatedContent from "@/components/RelatedContent";
 
 const CalculadoraDanosMorais = () => {
   const scrollToChat = () => {
-    window.location.href = "/#lawyer-chat";
+    falarPeloWhatsapp("geral", "calculadora_danos_morais_rodape", "Olá! Fiz uma simulação na calculadora do site e quero conversar sobre o meu caso.");
   };
 
   const webAppSchema = getWebApplicationSchema("danos-morais");

@@ -20,10 +20,6 @@ const WHATSAPP_URL = `https://wa.me/5571997036269?text=${encodeURIComponent("Ol�
 const AREAS = [
   { href: "/advogado-trabalhista", nome: "Trabalhista", texto: "Rescisão, horas extras, FGTS, vínculo sem carteira e acidente de trabalho." },
   { href: "/advogado-previdenciario", nome: "Previdenciário (INSS)", texto: "Aposentadoria, auxílio por incapacidade, BPC/LOAS, pensão por morte e revisão." },
-  { href: "/advogado-familia", nome: "Família", texto: "Divórcio, pensão alimentícia, guarda, união estável e inventário." },
-  { href: "/advogado-consumidor", nome: "Consumidor", texto: "Cobrança indevida, nome negativado, produto com defeito, voo e plano de saúde." },
-  { href: "/advogado-civil", nome: "Cível", texto: "Contratos, cobranças, indenizações, aluguel e imóveis." },
-  { href: "/advogado-criminal", nome: "Criminal", texto: "Prisão em flagrante, inquérito, audiência de custódia e defesa no processo." },
 ];
 
 const PASSOS = [
@@ -36,7 +32,7 @@ const PASSOS = [
 
 const PERGUNTAS = [
   { question: "Como confirmo que o Dr. Gilberto Riccio é advogado?", answer: "Pelo Cadastro Nacional dos Advogados (CNA), mantido pelo Conselho Federal da OAB, em cna.oab.org.br. Basta pesquisar pelo nome Gilberto Riccio ou pela inscrição 46.638 da seccional da Bahia." },
-  { question: "O escritório atende presencialmente?", answer: "Não. A Riccio Advocacia é um escritório digital: o atendimento é feito pelo WhatsApp, a partir de Salvador, para pessoas de toda a Bahia." },
+  { question: "O escritório atende presencialmente?", answer: "Não. A Riccio Advocacia é um escritório digital: o atendimento é feito pelo WhatsApp, para pessoas de toda a Bahia." },
   { question: "Quem cuida do meu caso?", answer: "O próprio Dr. Gilberto Riccio, que conduz pessoalmente os casos do escritório, do primeiro contato até o fim." },
   { question: "Como são combinados os honorários?", answer: "Antes de qualquer trabalho, o valor e a forma de pagamento são apresentados por escrito, em contrato. O site não divulga valores." },
   { question: "Os textos do site substituem uma consulta?", answer: "Não. Os guias e as respostas explicam direitos em linguagem simples, com base na lei e em fontes oficiais, mas cada caso depende dos documentos e dos fatos." },
@@ -59,8 +55,8 @@ const AdvogadoGilbertoRiccio = () => {
       ...authorSchema,
       image: `https://riccioadvocacia.online${foto}`,
       description:
-        "Advogado inscrito na OAB/BA sob o nº 46.638, responsável pela Riccio Advocacia, escritório digital com atendimento online a partir de Salvador.",
-      knowsAbout: ["Direito Trabalhista", "Direito Previdenciário", "Direito de Família", "Direito do Consumidor", "Direito Civil", "Direito Penal"],
+        "Advogado inscrito na OAB/BA sob o nº 46.638, responsável pela Riccio Advocacia, escritório digital com atendimento online na Bahia.",
+      knowsAbout: ["Direito Trabalhista", "Direito Previdenciário"],
     },
   };
 
@@ -77,10 +73,10 @@ const AdvogadoGilbertoRiccio = () => {
     <PageTransition>
       <Helmet>
         <title>Dr. Gilberto Riccio, advogado OAB/BA 46.638 | Riccio Advocacia</title>
-        <meta name="description" content="Gilberto Riccio é advogado inscrito na OAB/BA sob o nº 46.638 e responsável pela Riccio Advocacia, escritório digital com atendimento online a partir de Salvador." />
+        <meta name="description" content="Gilberto Riccio é advogado inscrito na OAB/BA sob o nº 46.638 e responsável pela Riccio Advocacia, escritório digital com atendimento online na Bahia." />
         <link rel="canonical" href={AUTHOR_URL} />
         <meta property="og:title" content="Dr. Gilberto Riccio, advogado OAB/BA 46.638" />
-        <meta property="og:description" content="Advogado responsável pela Riccio Advocacia, escritório digital com atendimento online a partir de Salvador." />
+        <meta property="og:description" content="Advogado responsável pela Riccio Advocacia, escritório digital com atendimento online na Bahia." />
         <meta property="og:url" content={AUTHOR_URL} />
         <meta property="og:type" content="profile" />
         <script type="application/ld+json">{JSON.stringify(profileSchema)}</script>
@@ -105,7 +101,7 @@ const AdvogadoGilbertoRiccio = () => {
               <div className="text-center md:text-left">
                 <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-3">Dr. Gilberto Riccio</h1>
                 <p className="text-lg text-foreground/80 mb-4">
-                  Advogado, {AUTHOR_OAB} · Riccio Advocacia · escritório digital em Salvador
+                  Advogado, {AUTHOR_OAB} · Riccio Advocacia · escritório digital na Bahia
                 </p>
                 <p className="text-foreground/80 leading-relaxed">
                   Gilberto Riccio é advogado inscrito na Ordem dos Advogados do Brasil, seccional da Bahia, sob o
@@ -137,7 +133,7 @@ const AdvogadoGilbertoRiccio = () => {
             </div>
             <p className="text-foreground/80 mb-6">
               A Riccio Advocacia não tem endereço para atendimento presencial: é um escritório digital. Tudo é feito
-              online, a partir de Salvador, para pessoas de toda a Bahia.
+              online, para pessoas de toda a Bahia.
             </p>
             <ol className="space-y-3">
               {PASSOS.map((passo, i) => (

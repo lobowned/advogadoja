@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { falarPeloWhatsapp } from "@/lib/falar-whatsapp";
 import { Wallet } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import FGTSCalculator from "@/components/calculators/FGTSCalculator";
@@ -8,7 +9,7 @@ import RelatedContent from "@/components/RelatedContent";
 
 const CalculadoraFGTS = () => {
   const scrollToChat = () => {
-    window.location.href = "/#lawyer-chat";
+    falarPeloWhatsapp("trab", "calculadora_f_g_t_s_rodape", "Olá! Fiz uma simulação na calculadora trabalhista do site e quero conversar sobre o meu caso.");
   };
 
   const webAppSchema = getWebApplicationSchema("fgts");

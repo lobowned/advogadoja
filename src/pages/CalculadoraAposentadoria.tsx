@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { falarPeloWhatsapp } from "@/lib/falar-whatsapp";
 import { MessageCircle, Clock, Calculator, CheckCircle } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import RetirementCalculator from "@/components/calculators/RetirementCalculator";
@@ -10,7 +11,7 @@ import RelatedContent from "@/components/RelatedContent";
 
 const CalculadoraAposentadoria = () => {
   const scrollToChat = () => {
-    window.location.href = "/#lawyer-chat";
+    falarPeloWhatsapp("prev", "calculadora_aposentadoria_rodape", "Olá! Fiz uma simulação na calculadora do INSS do site e quero conversar sobre o meu caso.");
   };
 
   const webAppSchema = getWebApplicationSchema("aposentadoria");
@@ -101,7 +102,7 @@ const CalculadoraAposentadoria = () => {
                 Dúvidas sobre sua aposentadoria?
               </h2>
               <p className="text-muted-foreground mb-6">
-                O Dr. Gilberto Riccio (OAB/BA 46.638) pode analisar o seu caso no INSS e indicar a melhor estratégia.
+                Conte o seu caso à equipe da Riccio Advocacia (OAB/BA 46.638) pelo WhatsApp e saiba o caminho e os documentos.
               </p>
               <Button onClick={scrollToChat} size="lg" className="gap-2 bg-emerald-600 hover:bg-emerald-700">
                 <MessageCircle className="w-5 h-5" />

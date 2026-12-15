@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { falarPeloWhatsapp } from "@/lib/falar-whatsapp";
 import { Users, MessageCircle, CheckCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -10,7 +11,7 @@ import RelatedContent from "@/components/RelatedContent";
 
 const CalculadoraPensao = () => {
   const scrollToChat = () => {
-    window.location.href = "/?specialty=familia#lawyer-chat";
+    falarPeloWhatsapp("geral", "calculadora_pensao_rodape", "Olá! Fiz uma simulação na calculadora do site e quero conversar sobre o meu caso.");
   };
 
   const webAppSchema = getWebApplicationSchema("pensao");

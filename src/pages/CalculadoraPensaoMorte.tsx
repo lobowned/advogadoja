@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { falarPeloWhatsapp } from "@/lib/falar-whatsapp";
 import { Heart } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import DeathPensionCalculator from "@/components/calculators/DeathPensionCalculator";
@@ -9,7 +10,7 @@ import { ANO_VIGENTE } from "@/data/valores-vigentes";
 
 const CalculadoraPensaoMorte = () => {
   const scrollToChat = () => {
-    window.location.href = "/#lawyer-chat";
+    falarPeloWhatsapp("prev", "calculadora_pensao_morte_rodape", "Olá! Fiz uma simulação na calculadora do INSS do site e quero conversar sobre o meu caso.");
   };
 
   const webAppSchema = getWebApplicationSchema("pensao-morte");

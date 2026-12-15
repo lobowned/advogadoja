@@ -173,7 +173,7 @@ const CasosSucesso = () => {
               Fale com um advogado e descubra como podemos ajudar você.
             </p>
             <Button asChild size="lg" className="btn-startup text-white gap-2">
-              <Link to="/#lawyer-chat">
+              <Link to="/">
                 <MessageCircle className="w-5 h-5" />
                 Consultar Meu Caso Gratuitamente
               </Link>

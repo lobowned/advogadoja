@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { falarPeloWhatsapp } from "@/lib/falar-whatsapp";
 import { ShieldAlert } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import HazardPayCalculator from "@/components/calculators/HazardPayCalculator";
@@ -9,7 +10,7 @@ import { ANO_VIGENTE } from "@/data/valores-vigentes";
 
 const CalculadoraInsalubridade = () => {
   const scrollToChat = () => {
-    window.location.href = "/#lawyer-chat";
+    falarPeloWhatsapp("trab", "calculadora_insalubridade_rodape", "Olá! Fiz uma simulação na calculadora trabalhista do site e quero conversar sobre o meu caso.");
   };
 
   const webAppSchema = getWebApplicationSchema("insalubridade");

@@ -19,12 +19,8 @@ const bahiaCities = brazilianCities.filter((c) => c.stateCode === "BA" && isCity
 const WHATSAPP_URL = `https://wa.me/5571997036269?text=${encodeURIComponent("Olá, vim pelo site (página da Bahia) e quero falar sobre um caso.")}`;
 
 const legalAreas = [
-  { id: "consumidor", name: "Consumidor", icon: ShoppingBag, color: "text-emerald-600 bg-emerald-50", text: "Cobrança indevida, nome negativado, produto com defeito, voo e plano de saúde." },
   { id: "trabalhista", name: "Trabalhista", icon: Briefcase, color: "text-blue-600 bg-blue-50", text: "Rescisão, horas extras, FGTS, vínculo sem carteira e acidente de trabalho." },
-  { id: "previdenciario", name: "Previdenciário", icon: Shield, color: "text-purple-600 bg-purple-50", text: "Aposentadoria, auxílio-doença, BPC/LOAS, pensão por morte e revisão." },
-  { id: "familia", name: "Família", icon: Users, color: "text-pink-600 bg-pink-50", text: "Divórcio, pensão alimentícia, guarda, união estável e inventário." },
-  { id: "civil", name: "Civil", icon: Scale, color: "text-amber-600 bg-amber-50", text: "Contratos, cobranças, indenizações, aluguel e imóveis." },
-  { id: "criminal", name: "Criminal", icon: Gavel, color: "text-red-600 bg-red-50", text: "Prisão em flagrante, inquérito, audiência de custódia e defesa no processo." }];
+  { id: "previdenciario", name: "Previdenciário", icon: Shield, color: "text-purple-600 bg-purple-50", text: "Aposentadoria, auxílio-doença, BPC/LOAS, pensão por morte e revisão." }];
 
 const localInfo = {
   procon: {
@@ -76,7 +72,7 @@ const AdvogadoBahia = () => {
         "name": "Brasil"
       }
     },
-    "serviceType": ["Direito do Consumidor", "Direito Trabalhista", "Direito Previdenciário", "Direito de Família", "Direito Civil", "Direito Criminal"],
+    "serviceType": ["Direito Trabalhista", "Direito Previdenciário"],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
       "name": "Serviços Jurídicos na Bahia",
@@ -104,8 +100,8 @@ const AdvogadoBahia = () => {
     <PageTransition>
       <Helmet>
         <title>Advogado Online na Bahia | Salvador, Feira de Santana e Mais | Riccio</title>
-        <meta name="description" content="Advogado online na Bahia: Salvador, Feira de Santana, Vitória da Conquista e todas as cidades baianas. Direito do consumidor, trabalhista, previdenciário. Atendimento online." />
-        <meta name="keywords" content="advogado bahia, advogado salvador, advogado feira de santana, advogado online bahia, advogado consumidor bahia, advogado trabalhista bahia, advogado INSS bahia" />
+        <meta name="description" content="Advogado online na Bahia: Salvador, Feira de Santana, Vitória da Conquista e todas as cidades baianas. Trabalhista e INSS. Atendimento online pelo WhatsApp." />
+        <meta name="keywords" content="advogado bahia, advogado salvador, advogado feira de santana, advogado online bahia, advogado trabalhista bahia, advogado INSS bahia" />
         <link rel="canonical" href="https://riccioadvocacia.online/advogado-bahia" />
         
         <meta property="og:title" content="Advogado Online na Bahia | Riccio Advocacia" />
@@ -215,7 +211,7 @@ const AdvogadoBahia = () => {
               Atendimento online nas principais áreas do Direito, para qualquer cidade da Bahia.
             </p>
 
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+            <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
               {legalAreas.map((area) => {
                 const Icon = area.icon;
                 return (

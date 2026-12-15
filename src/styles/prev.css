@@ -381,7 +381,8 @@ html:has(.prev-scope) {
   .prev-scope a, .prev-scope button {
     min-height: 0;
   }
-  .prev-scope .rounded-full {
+  /* so botoes e links: a regra antiga esticava bolinhas e selos decorativos para 44px */
+  .prev-scope a.rounded-full, .prev-scope button.rounded-full {
     min-height: 44px;
   }
 }

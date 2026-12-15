@@ -58,7 +58,7 @@ const RetirementCalculator = () => {
           { 
             label: "Situação", 
             value: elegivel ? 1 : 0, 
-            description: elegivel ? "✅ Você atende aos requisitos mínimos" : "⏳ Ainda não atinge os requisitos" 
+            description: elegivel ? "Pelos dados informados, idade e tempo da regra geral estão preenchidos" : "Pelos dados informados, a regra geral ainda não está preenchida; há regras de transição que esta calculadora não confere" 
           },
           { 
             label: "Idade Mínima Necessária", 

@@ -66,7 +66,12 @@ const FGTSCalculator = () => {
       let valorSaque = 0;
       let descricaoSaque = "";
       
-      if (saqueAniversario === "sim") {
+      const semSaque = tipoDemissao === "pedido" || tipoDemissao === "justa_causa";
+      if (semSaque) {
+        // Pedido de demissão e justa causa não liberam o saque na rescisão: o saldo fica na conta
+        valorSaque = 0;
+        descricaoSaque = "Nesse tipo de saída o saldo não é liberado na rescisão; fica na conta do FGTS";
+      } else if (saqueAniversario === "sim") {
         // No saque-aniversário, só pode sacar parcela anual + multa
         // A parcela anual depende do saldo
         const faixas = [
@@ -85,15 +90,18 @@ const FGTSCalculator = () => {
         descricaoSaque = `Saque-aniversário: parcela anual + multa`;
       } else {
         // Saque-rescisão: saldo integral + multa
-        valorSaque = saldoFGTS + multa;
-        descricaoSaque = "Saque integral do saldo + multa";
+        const parteDoSaldo = tipoDemissao === "acordo" ? 0.8 : 1;
+        valorSaque = saldoFGTS * parteDoSaldo + multa;
+        descricaoSaque = tipoDemissao === "acordo"
+          ? "No acordo: até 80% do saldo + multa de 20%"
+          : "Saque integral do saldo + multa";
       }
 
       const items = [
         {
           label: "Saldo FGTS Estimado",
           value: saldoFGTS,
-          description: `8% do salário × ${meses} meses`
+          description: `Suposição: 8% do último salário × ${meses} meses, sem juros e correção; o valor certo está no extrato`
         },
         {
           label: "Multa Rescisória",

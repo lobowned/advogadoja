@@ -163,7 +163,7 @@ const BPCLOASCalculator = () => {
             )}
             <div>
               <h3 className="text-xl font-bold mb-2">
-                {result.elegivel ? "Você pode ter direito ao BPC/LOAS!" : "Não elegível pelo critério atual"}
+                {result.elegivel ? "Pelos dados informados, os critérios de idade ou deficiência e de renda estão preenchidos" : "Pelos dados informados, algum critério não está preenchido"}
               </h3>
               <p className="text-muted-foreground">{result.motivo}</p>
             </div>

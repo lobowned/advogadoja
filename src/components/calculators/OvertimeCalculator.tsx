@@ -63,7 +63,7 @@ const OvertimeCalculator = () => {
     // Reflexos (média sobre DSR, férias, 13º)
     const mediaHorasExtras = totalHorasExtrasValor / periodoMeses;
     const reflexoDSR = mediaHorasExtras * 0.1667 * periodoMeses; // 1/6 para DSR
-    const reflexoFerias = (mediaHorasExtras * periodoMeses) / 12 * 1.33; // 1/12 + 1/3
+    const reflexoFerias = (mediaHorasExtras * periodoMeses) / 12 * 4 / 3; // 1/12 + 1/3
     const reflexo13 = (mediaHorasExtras * periodoMeses) / 12;
 
     // Se tinha banco de horas irregular, considerar 100%
@@ -80,11 +80,11 @@ const OvertimeCalculator = () => {
         items: [
           { label: "Horas Extras (50%)", value: totalHorasExtrasValor, description: `${totalHorasExtras.toFixed(0)} horas × R$ ${valorHoraExtra.toFixed(2)}` },
           { label: "Horas em Feriados (100%)", value: totalFeriados, description: `${horasFeriadoNum} horas × R$ ${valorHoraFeriado.toFixed(2)}` },
-          ...(adicionalNoturno ? [{ label: "Adicional Noturno (20%)", value: adicionalNoturnoValor, description: "Sobre as horas extras" }] : []),
+          ...(adicionalNoturno ? [{ label: "Adicional Noturno (20%)", value: adicionalNoturnoValor, description: "Suposição: todas as horas extras foram à noite" }] : []),
           { label: "Reflexo no DSR", value: reflexoDSR, description: "Descanso semanal remunerado" },
           { label: "Reflexo nas Férias + 1/3", value: reflexoFerias, description: "Proporcional ao período" },
           { label: "Reflexo no 13º", value: reflexo13, description: "Proporcional ao período" },
-          ...(bancodeHoras === "irregular" ? [{ label: "Ajuste Banco de Horas Irregular", value: ajusteBanco, description: "Banco sem acordo coletivo válido" }] : []),
+          ...(bancodeHoras === "irregular" ? [{ label: "Ajuste Banco de Horas Irregular", value: ajusteBanco, description: "Suposição da calculadora para banco de horas sem acordo válido" }] : []),
         ],
       });
       setIsCalculating(false);

@@ -72,7 +72,7 @@ const HazardPayCalculator = () => {
       const totalDevido = adicionalMensal * meses;
       
       // Reflexos (férias + 1/3, 13º)
-      const reflexoFerias = (adicionalMensal * meses / 12) * 1.33; // férias + 1/3
+      const reflexoFerias = (adicionalMensal * meses / 12) * 4 / 3; // férias + 1/3
       const reflexo13 = (adicionalMensal * meses / 12);
       const totalReflexos = reflexoFerias + reflexo13;
       

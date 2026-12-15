@@ -58,7 +58,7 @@ const DeathPensionCalculator = () => {
         else if (idade < 44) duracao = "20 anos";
         else duracao = "Vitalícia";
       } else if (tipoDependente === "filho_menor") {
-        duracao = "Até 21 anos (ou 24 se universitário)";
+        duracao = "Até os 21 anos";
       } else if (tipoDependente === "filho_invalido") {
         duracao = "Enquanto durar a invalidez";
       } else {

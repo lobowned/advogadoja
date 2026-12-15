@@ -7,7 +7,7 @@ export default function PrevAuxilioDoenca() {
       metaTitle="Auxílio-Doença do INSS — INSS negou? Como recorrer"
       metaDescription="Auxílio-doença do INSS para trabalhador afastado por doença. INSS negou ou cortou? A gente te ajuda a recorrer e ir pra Justiça se precisar."
       canonicalPath="/prev/auxilio-doenca"
-      breadcrumb="Em quais casos eu ajudo / Auxílio-Doença"
+      breadcrumb="Previdenciário / Auxílio-Doença"
       quizKey="auxilio-doenca"
       stats={[
         { number: "91%", label: "Do salário-de-benefício (regra geral)" },

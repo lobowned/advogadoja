@@ -7,7 +7,7 @@ export default function PrevSalarioMaternidade() {
       metaTitle="Salário-Maternidade do INSS — 120 dias remunerados | Como pedir"
       metaDescription="Salário-maternidade do INSS é pra gestante, adotante ou guardiã. Empregada, MEI, autônoma, doméstica — todas têm direito. INSS negou? A gente te ajuda."
       canonicalPath="/prev/salario-maternidade"
-      breadcrumb="Em quais casos eu ajudo / Salário-Maternidade"
+      breadcrumb="Previdenciário / Salário-Maternidade"
       quizKey="salario-maternidade"
       palette="rose"
       stats={[

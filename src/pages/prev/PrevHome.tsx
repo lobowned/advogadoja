@@ -55,7 +55,7 @@ export default function PrevHome() {
         <section className="py-24 md:py-32 bg-white">
           <div className="max-w-6xl mx-auto px-5">
             <div className="max-w-2xl mb-16">
-              <span className="prev-eyebrow mb-4">Em quais casos eu ajudo</span>
+              <span className="prev-eyebrow mb-4">Casos que o escritório atende</span>
               <h2 className="font-serif text-4xl sm:text-5xl text-prev-navy leading-[1.05] mb-5 mt-3">
                 Cada caso tem um{" "}
                 <span className="italic text-prev-gold">caminho diferente</span>.

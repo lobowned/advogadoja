@@ -7,7 +7,7 @@ export default function PrevInvalidez() {
       metaTitle="Aposentadoria por Invalidez — Quando não dá mais pra trabalhar | INSS"
       metaDescription="Aposentadoria por invalidez é pra quem não tem mais como trabalhar de forma permanente. INSS negou? Cortou seu benefício? A gente te ajuda."
       canonicalPath="/prev/invalidez"
-      breadcrumb="Em quais casos eu ajudo / Aposentadoria por Invalidez"
+      breadcrumb="Previdenciário / Aposentadoria por Invalidez"
       quizKey="aposentadoria-por-invalidez"
       stats={[
         { number: "60% + 2%", label: "Coeficiente (com bônus por anos extras)" },

@@ -27,7 +27,7 @@ export default function PrevInvalidez() {
           <span className="italic text-prev-gold">trabalhar?</span>
         </>
       }
-      heroSubtitle="Quando a doença ou acidente impede de trabalhar pra sempre, a aposentadoria por invalidez existe pra isso. Mas o INSS é rigoroso na perícia, nega muito caso e até corta benefícios já concedidos. A gente luta pelo seu direito, do começo ao fim."
+      heroSubtitle="Quando a doença ou acidente impede de trabalhar pra sempre, a aposentadoria por invalidez existe pra isso. A perícia do INSS é rigorosa, e benefício já concedido pode ser revisto. O escritório acompanha o caso do pedido até a decisão."
       whoSectionTitle="Quem tem direito"
       whoItems={[
         "Quem paga INSS regularmente e cumpriu pelo menos 12 meses de carência (dispensado em acidente ou doença grave).",
@@ -51,7 +51,7 @@ export default function PrevInvalidez() {
 
 Quando o INSS nega ou corta antes da hora, vamos pra Justiça. No processo, o juiz costuma nomear perito independente — o que geralmente traz uma avaliação mais cuidadosa do que a perícia rápida do INSS.
 
-Avaliamos também o direito ao acréscimo de 25% (chamado 'grande invalidez'), que é pra quem precisa de outra pessoa cuidando — banho, comida, locomoção. Esse extra nem sempre é concedido administrativamente, mas a gente luta pra conseguir.
+Avaliamos também o direito ao acréscimo de 25% (chamado 'grande invalidez'), que é pra quem precisa de outra pessoa cuidando — banho, comida, locomoção. Esse extra nem sempre é concedido pelo INSS, e pode ser pedido na Justiça.
 
 Por fim, monitoramos o benefício depois de concedido — o INSS pode chamar pra perícia de revisão a cada 2 anos. A gente prepara você pra essas reavaliações com laudos atualizados.`}
       faq={[

@@ -29,7 +29,7 @@ export default function PrevSalarioMaternidade() {
           <br />O INSS paga 120 dias.
         </>
       }
-      heroSubtitle="O salário-maternidade é um direito de QUALQUER mulher que paga INSS — empregada, MEI, autônoma, doméstica, do campo. Mesmo desempregada pode ter direito. Mas o INSS é cheio de regra, e muita gente perde o que tem direito por falta de informação. Eu te ajudo a pedir e receber tudo."
+      heroSubtitle="O salário-maternidade é um benefício de quem é segurada do INSS: empregada, MEI, autônoma, doméstica, trabalhadora do campo. Em alguns casos, mesmo desempregada. As regras mudam conforme a categoria, e o escritório confere a sua antes do pedido."
       whoSectionTitle="Quem tem direito"
       whoItems={[
         "Empregada com carteira assinada (até doméstica) — recebe direto pelo empregador, sem carência.",
@@ -49,13 +49,13 @@ export default function PrevSalarioMaternidade() {
         "Pra desempregada: rescisão do último emprego, comprovantes de tentativa de emprego.",
       ]}
       strategyTitle="Como a gente conduz seu caso"
-      strategyText={`Primeiro a gente confirma sua qualidade de segurada e calcula a carência exata — porque o INSS é rigoroso aqui. MEI e autônoma têm que ter 10 contribuições válidas antes do parto. Desempregada precisa ainda estar no período de graça (que pode chegar a 36 meses em alguns casos). Cada situação tem regra própria.
+      strategyText={`Primeiro a gente confirma sua qualidade de segurada e confere a regra da sua categoria. Para MEI e autônoma, a exigência de 10 contribuições antes do parto deixou de valer em 2024 (veja a pergunta sobre MEI, abaixo). Desempregada precisa ainda estar no período de graça (que pode chegar a 36 meses em alguns casos). Cada situação tem regra própria.
 
 Depois orientamos o pedido pelo Meu INSS — pra empregada com carteira é a empresa que paga, mas pra todas as outras é o INSS direto. Acompanhamos o processo até o pagamento começar.
 
-Quando o INSS nega (motivo mais comum: "perda da qualidade de segurada"), a gente analisa o histórico real. Em muitos casos o INSS conta carência errada, ou ignora vínculo informal que pode ser provado na Justiça. Aí entramos com ação — geralmente com tutela de urgência, porque licença-maternidade tem prazo curto.
+Quando o INSS nega (motivo mais comum: "perda da qualidade de segurada"), a gente analisa o histórico real. Há casos em que a contagem do INSS está errada, ou em que existe vínculo sem registro que pode ser provado na Justiça. Nesses casos, avaliamos a ação, com pedido de tutela de urgência quando cabe.
 
-Salário-maternidade pode ser pedido até 180 dias depois do parto, então não deixe pra depois — quanto antes pedir, antes recebe.`}
+O pedido pode ser feito depois do parto, mas existe prazo. Quanto antes pedir, antes recebe.`}
       faq={[
         {
           q: "Sou MEI. Tenho direito ao salário-maternidade?",

@@ -3,7 +3,7 @@ import { Helmet } from "react-helmet-async";
 import PageTransition from "@/components/motion/PageTransition";
 import { Briefcase, Users, Scale, Shield, Gavel, Newspaper, ArrowRight } from "lucide-react";
 import { BackButton } from "@/components/BackButton";
-import logoAdvogadoOnline from "@/assets/logo-advogado-online.png";
+import Navbar from "@/components/Navbar";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -35,7 +35,9 @@ const nicheColors: Record<string, string> = {
 const Blog = () => {
   const { nicheId } = useParams();
   const selectedNiche = nicheId ? getNicheInfo(nicheId) : null;
-  const articles = nicheId ? getArticlesByNiche(nicheId) : blogArticles;
+  // Sem filtro, os artigos de trabalhista e INSS vêm primeiro: são as áreas do escritório.
+  const fora = (n: string) => Number(!/trabalhista|previdenciario/.test(n));
+  const articles = nicheId ? getArticlesByNiche(nicheId) : [...blogArticles].sort((x, y) => fora(x.nicheId) - fora(y.nicheId));
   
   const { data: recentNews, isLoading: isLoadingNews } = useRecentNews(6);
   
@@ -121,21 +123,9 @@ const Blog = () => {
 
       <div className="min-h-screen bg-background">
         {/* Header */}
-        <header className="border-b bg-gradient-to-b from-primary/5 to-background">
+        <Navbar />
+        <header className="border-b bg-gradient-to-b from-primary/5 to-background pt-16 md:pt-24">
           <div className="container mx-auto px-4 py-6">
-            <div className="flex items-center justify-between mb-6">
-              <Link to="/" className="hover:opacity-80 transition-opacity">
-              <img 
-                  src={logoAdvogadoOnline} 
-                  alt="Riccio Advocacia"
-                  className="h-12 sm:h-14 md:h-16"
-                />
-              </Link>
-              <Button asChild variant="outline" size="sm">
-                <Link to="/">Falar com Advogado</Link>
-              </Button>
-            </div>
-            
             <BackButton 
               to={nicheId ? "/artigos" : "/"} 
               label={nicheId ? "Todos os artigos" : "Voltar ao início"} 
@@ -150,13 +140,13 @@ const Blog = () => {
                     {selectedNiche.name}
                   </span>
                 ) : (
-                  "Central de Conhecimento Jurídico"
+                  "Artigos sobre trabalho e INSS"
                 )}
               </h1>
               <p className="text-lg text-muted-foreground mb-6">
                 {selectedNiche 
                   ? selectedNiche.description
-                  : "Artigos completos sobre seus direitos, escritos pelo Dr. Gilberto Riccio (OAB/BA 46.638)."}
+                  : "Direitos, prazos e documentos explicados em linguagem simples pela equipe da Riccio Advocacia (OAB/BA 46.638)."}
               </p>
               
               {/* Search */}

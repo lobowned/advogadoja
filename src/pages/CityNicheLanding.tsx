@@ -195,7 +195,7 @@ function LocalNichePage({
               <li>
                 <Link to={`/advogado/${citySlug}`} className="flex items-center gap-2 text-primary hover:underline">
                   <ChevronRight className="h-4 w-4" />
-                  Advogado em {cityName}: todas as áreas
+                  Advogado em {cityName}: trabalhista e INSS
                 </Link>
               </li>
               {LOCAL_PAGE_ROUTES.filter((r) => r.nicheSlug === areaSlug && r.citySlug !== citySlug).map((r) => (

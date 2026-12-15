@@ -53,7 +53,8 @@ const FAQIndex = () => {
     programmaticFAQs.forEach(faq => {
       counts[faq.area] = (counts[faq.area] || 0) + 1;
     });
-    return Object.entries(areaLabels).map(([key, label]) => ({
+    const duas = (k: string) => Number(k !== "trabalhista" && k !== "previdenciario");
+    return Object.entries(areaLabels).sort(([a], [b]) => duas(a) - duas(b)).map(([key, label]) => ({
       key,
       label,
       count: counts[key] || 0,

@@ -117,8 +117,8 @@ const faqCategories: FAQCategory[] = [
         answer: "Sim, atendemos causas de todos os valores. Muitas vezes, causas consideradas 'pequenas' representam muito para quem está buscando seus direitos. Cada caso é tratado com a mesma seriedade e dedicação."
       },
       {
-        question: "Atendem em todo o Brasil?",
-        answer: "Sim, nosso atendimento online permite atender clientes de todo o Brasil. Para ações judiciais, contamos com uma rede de advogados correspondentes para audiências presenciais quando necessário."
+        question: "Em quais cidades o escritório atende?",
+        answer: "O foco é a Bahia, com atendimento online pelo WhatsApp em Salvador, Camaçari, Lauro de Freitas e no restante do estado. Casos de outros estados são avaliados um a um."
       }
     ]
   },

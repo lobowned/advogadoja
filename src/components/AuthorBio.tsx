@@ -8,7 +8,7 @@ const AuthorBio = () => {
     },
     {
       icon: Users,
-      text: "Atendimento online em todo o Brasil"
+      text: "Atendimento online na Bahia"
     },
     {
       icon: BookOpen,

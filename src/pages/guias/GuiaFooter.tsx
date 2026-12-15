@@ -6,7 +6,7 @@ export const waLink = (texto: string) =>
   `https://wa.me/${WHATSAPP_GUIAS}?text=${encodeURIComponent(texto)}`;
 
 const GuiaFooter = () => (
-  <footer className="border-t bg-gradient-to-b from-muted/30 to-muted/50 py-8 sm:py-10 safe-bottom">
+  <footer className="border-t border-accent/30 bg-[#131110] text-[#cfc6b3] py-10 sm:py-12 safe-bottom [&_.text-foreground]:text-[#f5efe0] [&_.text-muted-foreground]:text-[#cfc6b3] [&_a:hover]:text-[#f3d98b]">
     <div className="container mx-auto px-4">
       <div className="mb-8 pb-8 border-b border-border/60">
         <SiteLinks />
@@ -14,8 +14,8 @@ const GuiaFooter = () => (
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-center md:text-left text-sm text-muted-foreground">
         <div>
           <p className="font-semibold text-foreground mb-2">Riccio Advocacia</p>
-          <p>Dr. Gilberto Riccio — OAB/BA 46.638</p>
-          <p className="mt-2">Atendimento online em toda a Bahia e no Brasil</p>
+          <p>Advogado responsável: Gilberto Riccio, OAB/BA 46.638</p>
+          <p className="mt-2">Trabalhista e INSS. Atendimento online em toda a Bahia, de segunda a sexta, das 8h às 18h</p>
         </div>
         <nav className="flex flex-wrap justify-center md:justify-end gap-4 text-xs">
           <Link to="/guias" className="hover:text-foreground py-2">Guias</Link>

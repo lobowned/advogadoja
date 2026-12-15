@@ -50,7 +50,7 @@ export function attorneySchema() {
     ],
     knowsLanguage: "pt-BR",
     worksFor: { "@id": `${SITE_URL}/#legalservice` },
-    workLocation: { "@type": "Place", name: "Atendimento online em todo o Brasil" },
+    workLocation: { "@type": "Place", name: "Atendimento online na Bahia" },
   };
 }
 

@@ -160,7 +160,7 @@ const PILARES = [
   },
   {
     icon: MapPin,
-    t: "De Salvador para todo o Brasil",
+    t: "Online em toda a Bahia",
     d: "Atendimento online: onde você estiver, a gente cuida do seu processo.",
   },
   {
@@ -177,7 +177,7 @@ const FAQ = [
   },
   {
     q: "Preciso ir até o escritório?",
-    a: "Não precisa. O atendimento é pelo WhatsApp e, quando faz sentido, por chamada de vídeo. O escritório é digital, com base em Salvador, e eu atendo pessoas de todo o Brasil dessa forma.",
+    a: "Não precisa. O atendimento é pelo WhatsApp e, quando faz sentido, por chamada de vídeo. O escritório é digital e atende assim em toda a Bahia.",
   },
   {
     q: "Já tive o pedido negado pelo INSS. Ainda dá pra fazer alguma coisa?",
@@ -202,7 +202,7 @@ export default function RiccioAdvocacia() {
         </title>
         <meta
           name="description"
-          content="Riccio Advocacia — advocacia previdenciária e trabalhista. Atendimento direto com advogado pelo WhatsApp, de Salvador/BA para todo o Brasil. OAB/BA 46.638."
+          content="Riccio Advocacia — advocacia previdenciária e trabalhista. Atendimento direto com advogado pelo WhatsApp, online, em toda a Bahia. OAB/BA 46.638."
         />
         <meta name="theme-color" content="#0b0b0d" />
         <link
@@ -242,7 +242,7 @@ export default function RiccioAdvocacia() {
               loading="eager"
             />
             <div className="absolute inset-x-0 bottom-0 flex flex-col items-center bg-gradient-to-t from-[#0b0b0d] via-[#0b0b0d]/85 to-transparent px-5 pb-9 pt-28 text-center">
-              <Kicker>OAB/BA 46.638 · Salvador · todo o Brasil</Kicker>
+              <Kicker>OAB/BA 46.638 · Bahia · atendimento online</Kicker>
               <p className="mt-3 max-w-[20rem] text-[15px] leading-relaxed text-[#cfc7b8]">
                 Aqui você fala direto com o advogado, pelo WhatsApp, e entende
                 cada passo do seu caso. Com calma, com honestidade e sem
@@ -289,7 +289,7 @@ export default function RiccioAdvocacia() {
                 className="mx-auto mt-9 max-w-2xl text-center"
               >
                 <Kicker>
-                  OAB/BA 46.638 · Salvador · atendimento em todo o Brasil
+                  OAB/BA 46.638 · atendimento online na Bahia
                 </Kicker>
                 <h1 className="mt-5 font-['Playfair_Display'] text-5xl font-extrabold leading-[1.08] tracking-tight text-[#f6f1e6]">
                   Você não precisa enfrentar o INSS, ou a empresa,{" "}
@@ -393,12 +393,7 @@ export default function RiccioAdvocacia() {
 
           <Reveal className="mt-8 text-center">
             <p className="mx-auto max-w-xl text-sm leading-relaxed text-[#8b857a]">
-              Seu problema é de{" "}
-              <span className="text-[#d7d0c2]">
-                Família, Consumidor, Cível ou Criminal
-              </span>
-              ? Também cuido dessas causas — me conte o que aconteceu que eu te
-              oriento.
+              O escritório atende só estas duas áreas: trabalho e INSS.
             </p>
           </Reveal>
         </section>

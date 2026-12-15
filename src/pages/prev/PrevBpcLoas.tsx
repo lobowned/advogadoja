@@ -5,7 +5,7 @@ export default function PrevBpcLoas() {
   return (
     <PrevAreaPage
       metaTitle="BPC / LOAS — 1 salário pra idoso e pessoa com deficiência"
-      metaDescription="BPC/LOAS é 1 salário mínimo todo mês pra idoso de 65+ ou pessoa com deficiência em família de baixa renda. Não precisa ter contribuído ao INSS. A gente te ajuda a pedir."
+      metaDescription="BPC/LOAS é 1 salário mínimo todo mês pra idoso de 65+ ou pessoa com deficiência em família de baixa renda. Não exige contribuição ao INSS."
       canonicalPath="/prev/bpc-loas"
       breadcrumb="Previdenciário / BPC / LOAS"
       quizKey="bpc-loas"

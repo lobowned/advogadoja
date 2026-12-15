@@ -39,7 +39,7 @@ export default function PrevHome() {
   return (
     <>
       <Helmet>
-        <title>Advogado de INSS — Aposentadoria, Auxílio-Doença, BPC | Atendimento pelo WhatsApp</title>
+        <title>Advogado de INSS: aposentadoria, auxílio-doença e BPC</title>
         <meta
           name="description"
           content="Advogado que atua em INSS. Aposentadoria, auxílio-doença, aposentadoria por invalidez e BPC/LOAS. Atendimento direto pelo WhatsApp, sem juridiquês."

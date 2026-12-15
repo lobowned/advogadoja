@@ -2138,7 +2138,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
   "trabalhista-barreiras": {
     title: "Advogado Trabalhista em Barreiras (BA) | Riccio Advocacia",
     metaDescription:
-      "Advogado trabalhista em Barreiras: safra de grãos e algodão, contrato de safra, insalubricidade por agrotóxicos e acidente agrícola. Vara do Trabalho de Barreiras (TRT5).",
+      "Advogado trabalhista em Barreiras: safra de grãos e algodão, contrato de safra, insalubridade por agrotóxicos e acidente agrícola. Vara do Trabalho de Barreiras (TRT5).",
     h1: "Advogado trabalhista em Barreiras",
     intro:
       "A safra de soja, algodão e milho dita o calendário trabalhista em Barreiras. Contrato de safra, trabalho com agrotóxico, operação de colheitadeira e empresa de prestação de serviços são o pano de fundo da maioria das ações aqui.",

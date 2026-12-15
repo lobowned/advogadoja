@@ -74,7 +74,7 @@ const NotFound = () => {
             <p className="text-sm text-muted-foreground mb-3">
               Precisa de ajuda jurídica? Conte o seu caso pelo WhatsApp, de segunda a sexta, das 8h às 18h.
             </p>
-            <Button asChild size="lg" className="w-full gap-2">
+            <Button asChild size="lg" className="w-full gap-2 bg-[#1faa59] hover:bg-[#1b9750] text-white">
               <a
                 href={`https://wa.me/5571997036269?text=${encodeURIComponent("Olá! Preciso falar com um advogado.")}`}
                 target="_blank"

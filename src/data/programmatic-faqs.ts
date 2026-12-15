@@ -26,13 +26,13 @@ export const areaLabels: Record<string, string> = {
 };
 
 export const areaColors: Record<string, string> = {
-  trabalhista: 'bg-blue-500',
-  familia: 'bg-pink-500',
-  previdenciario: 'bg-green-500',
-  civil: 'bg-purple-500',
-  consumidor: 'bg-orange-500',
-  penal: 'bg-red-500',
-  geral: 'bg-gray-500'
+  trabalhista: 'bg-[#8a6a1f]',
+  familia: 'bg-[#8a6a1f]',
+  previdenciario: 'bg-[#8a6a1f]',
+  civil: 'bg-[#8a6a1f]',
+  consumidor: 'bg-[#8a6a1f]',
+  penal: 'bg-[#8a6a1f]',
+  geral: 'bg-[#8a6a1f]'
 };
 
 export const programmaticFAQs: ProgrammaticFAQ[] = [

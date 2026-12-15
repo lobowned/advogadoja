@@ -152,7 +152,7 @@ export default function PrevHeroSplit({
                   <MessageCircle className="w-5 h-5" strokeWidth={2.2} />
                   {whatsappButtonText}
                 </PrevWhatsappButton>
-                <p className="mt-3 text-prev-beige/55 text-[10px] uppercase tracking-[0.18em] font-semibold">
+                <p className="mt-3 text-prev-beige/80 text-[11px] uppercase tracking-[0.16em] font-semibold">
                   {urgencyText}
                 </p>
               </div>
@@ -161,7 +161,7 @@ export default function PrevHeroSplit({
                 <p className="text-prev-beige font-medium text-sm tracking-tight">
                   {clientsCount}
                 </p>
-                <p className="text-prev-beige/45 text-[10px] uppercase tracking-[0.18em]">
+                <p className="text-prev-beige/75 text-[11px] uppercase tracking-[0.16em]">
                   Escritório digital · Riccio Advocacia
                 </p>
               </div>
@@ -223,7 +223,7 @@ export default function PrevHeroSplit({
                   </div>
 
                   <div className="mt-6 sm:mt-8 pt-5 sm:pt-6 border-t border-prev-beige/10 w-full">
-                    <p className="text-prev-beige/45 text-[10px] uppercase tracking-[0.18em]">
+                    <p className="text-prev-beige/75 text-[11px] uppercase tracking-[0.16em]">
                       Sigilo profissional total
                     </p>
                   </div>

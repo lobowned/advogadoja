@@ -51,7 +51,7 @@ const LaborCalculator = () => {
       items.push({ 
         label: "Saldo de Salário", 
         value: saldoSalario,
-        description: "Dias trabalhados no mês da rescisão"
+        description: "Suposição: 15 dias trabalhados no mês da saída"
       });
 
       // Aviso prévio proporcional
@@ -69,41 +69,46 @@ const LaborCalculator = () => {
       }
 
       // 13º proporcional
-      if (decimoTerceiro) {
+      // Na justa causa não há 13º proporcional nem férias proporcionais
+      const justaCausa = tipoRescisao === "justa-causa";
+      if (decimoTerceiro && !justaCausa) {
         const mesesNoAno = meses % 12 || 12;
         const decimoTerceiroValor = (salarioNum / 12) * Math.min(mesesNoAno, 12);
         items.push({ 
           label: "13º Salário Proporcional", 
           value: decimoTerceiroValor,
-          description: `${Math.min(mesesNoAno, 12)}/12 avos`
+          description: `${Math.min(mesesNoAno, 12)}/12 (suposição: meses contados desde o aniversário do contrato)`
         });
       }
 
       // Férias proporcionais + 1/3
       const mesesDesdeFerias = meses % 12 || 12;
-      const feriasProporcionais = ((salarioNum / 12) * mesesDesdeFerias) * 1.333;
-      items.push({ 
+      const feriasProporcionais = ((salarioNum / 12) * mesesDesdeFerias) * 4 / 3;
+      if (!justaCausa) items.push({ 
         label: "Férias Proporcionais + 1/3", 
         value: feriasProporcionais,
-        description: `${mesesDesdeFerias}/12 avos`
+        description: `${mesesDesdeFerias}/12`
       });
 
       // Férias vencidas + 1/3 (em dobro)
       if (feriasVencidas) {
-        const feriasVencidasValor = salarioNum * 1.333 * 2;
+        const feriasVencidasValor = salarioNum * (4 / 3) * 2;
         items.push({ 
           label: "Férias Vencidas + 1/3 (em dobro)", 
           value: feriasVencidasValor,
-          description: "Art. 137 CLT - dobra por não concessão"
+          description: "Suposição: um período vencido, já fora do prazo para a empresa conceder (art. 137 da CLT)"
         });
       }
 
       // FGTS
       const fgtsTotal = salarioNum * 0.08 * meses;
-      items.push({ 
-        label: "FGTS Depositado", 
+      // No pedido de demissão e na justa causa o saldo do FGTS não é sacado: fica fora da soma
+      if (tipoRescisao !== "pedido-demissao" && !justaCausa) items.push({ 
+        label: "FGTS do período (estimativa)", 
         value: fgtsTotal,
-        description: "8% sobre remuneração mensal"
+        description: tipoRescisao === "acordo"
+          ? "8% do salário por mês; no acordo o saque é de até 80% do saldo"
+          : "8% do salário por mês; é o que deveria estar na sua conta do FGTS"
       });
 
       // Multa 40% FGTS
@@ -129,7 +134,7 @@ const LaborCalculator = () => {
         items.push({ 
           label: "FGTS Não Depositado (estimativa)", 
           value: fgtsNaoDepositadoValor,
-          description: "Depósitos irregulares"
+          description: "Suposição: metade dos depósitos não foi feita; confira no extrato do FGTS"
         });
       }
 

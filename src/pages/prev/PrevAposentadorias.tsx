@@ -20,11 +20,11 @@ const PAGINAS_PREV_EXISTENTES = new Set<string>(["aposentadoria-por-idade"]);
 const FAQ_APOSENTADORIAS = [
   {
     q: "Como sei qual aposentadoria pedir?",
-    a: "Depende de várias coisas: quando você começou a contribuir, há quanto tempo paga INSS, sua idade, se trabalhou em ambiente insalubre ou na roça. A gente analisa seu CNIS e simula TODAS as regras possíveis pra escolher a que paga mais e demora menos. Pedir a errada pode fazer você receber menos todo mês, pelo resto da vida.",
+    a: "Depende de várias coisas: quando você começou a contribuir, há quanto tempo paga INSS, sua idade, se trabalhou em ambiente insalubre ou na roça. A gente analisa seu CNIS e compara as regras que se aplicam ao seu caso antes do pedido. A escolha da regra muda o valor do benefício.",
   },
   {
     q: "O que mudou com a Reforma de 2019?",
-    a: "A Reforma acabou com a aposentadoria por tempo de contribuição pura (aquela só pelo tempo, sem idade mínima) e criou uma regra com idade mínima: 65 anos pra homem, 62 pra mulher. Mas criou regras de transição (pedágio, pontos, idade progressiva) pra quem já contribuía antes. É comum a transição ser mais vantajosa que a regra nova.",
+    a: "A Reforma acabou com a aposentadoria por tempo de contribuição pura (aquela só pelo tempo, sem idade mínima) e criou uma regra com idade mínima: 65 anos pra homem, 62 pra mulher. Mas criou regras de transição (pedágio, pontos, idade progressiva) pra quem já contribuía antes. Há casos em que a transição é mais vantajosa que a regra nova.",
   },
   {
     q: "Vale continuar pagando INSS depois de cumprir o mínimo?",
@@ -43,7 +43,7 @@ export default function PrevAposentadorias() {
         <title>Tipos de Aposentadoria do INSS — Idade, Tempo, Especial, Rural, PCD</title>
         <meta
           name="description"
-          content="Conheça os 5 tipos de aposentadoria do INSS após a Reforma. A gente analisa seu CNIS e indica qual paga mais e demora menos pro seu caso."
+          content="Conheça os 5 tipos de aposentadoria do INSS após a Reforma. O escritório analisa o seu CNIS e compara as regras que se aplicam ao seu caso."
         />
         <link rel="canonical" href="https://riccioadvocacia.online/prev/aposentadorias" />
       </Helmet>
@@ -59,7 +59,7 @@ export default function PrevAposentadorias() {
               <br /> Qual é o seu?
             </>
           }
-          heroSubtitle="Depois da Reforma de 2019, escolher errado pode te fazer perder muito dinheiro — todo mês, pelo resto da vida. A gente olha junto seu CNIS e mostra qual aposentadoria é a melhor pro seu caso."
+          heroSubtitle="Depois da Reforma de 2019, a regra escolhida muda o valor do benefício. O escritório lê o seu CNIS e compara as aposentadorias que se aplicam ao seu caso."
           quizKey="aposentadorias"
           whatsappButtonText="Analisar meu caso pelo WhatsApp"
         />
@@ -123,8 +123,8 @@ export default function PrevAposentadorias() {
               <span className="italic text-prev-gold">errada</span>.
             </h2>
             <p className="text-prev-navy/72 text-lg mb-10 leading-[1.7]">
-              Conta sua situação pelo WhatsApp. Em algumas perguntas eu já
-              indico qual o melhor caminho pro seu caso.
+              Conta sua situação pelo WhatsApp. A equipe organiza as informações
+              e o advogado analisa o seu caso.
             </p>
             <PrevWhatsappButton
               quizKey="aposentadorias"

@@ -25,7 +25,7 @@ export default function PrevAreaCard({
       className="h-full"
     >
       <Link
-        to={`/prev/${slug}`}
+        to={`/prev/${slug === "aposentadoria-por-invalidez" ? "invalidez" : slug}`}
         className="group block h-full bg-prev-paper border border-prev-rule p-7 sm:p-8 transition-colors duration-500 hover:border-prev-accent/40"
       >
         {/* Eyebrow: número + label */}

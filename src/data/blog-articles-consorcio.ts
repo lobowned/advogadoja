@@ -254,7 +254,7 @@ export const consorcioArticles: BlogArticle[] = [
           ],
         },
         {
-          title: "Como estimar quanto você tem a receber",
+          title: "Como estimar o valor da restituição",
           paragraphs: [
             "Veja no extrato o percentual do plano que você já amortizou. A restituição é calculada aplicando esse percentual sobre o valor atualizado do bem, mais os rendimentos, menos o que a lei e o contrato permitem descontar (art. 30 da Lei 11.795/2008).",
             "A administradora deve apresentar essa conta de forma clara. Se ela não fechar, peça a planilha detalhada por escrito.",

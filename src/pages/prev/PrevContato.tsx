@@ -151,7 +151,7 @@ export default function PrevContato() {
                   {cityKnown && (
                     <span className="block mt-3 text-prev-navy/55 text-xs">
                       <MapPin className="inline-block w-3.5 h-3.5 mr-1" strokeWidth={1.5} />
-                      {addressKnown ? LAWYER.addressLine : `${LAWYER.city} · ${LAWYER.state}`}
+                      {addressKnown ? LAWYER.addressLine : "Online em toda a Bahia"}
                     </span>
                   )}
                 </p>
@@ -216,7 +216,7 @@ export default function PrevContato() {
                           type="tel"
                           value={form.phone}
                           onChange={(e) => setForm({ ...form, phone: e.target.value })}
-                          placeholder="(11) 99999-9999"
+                          placeholder="(71) 99999-9999"
                           className="w-full px-4 py-2.5 rounded-lg border border-prev-navy/15 bg-white text-prev-navy placeholder:text-prev-navy/30 focus:outline-none focus:border-prev-gold focus:ring-2 focus:ring-prev-gold/20"
                         />
                       </div>

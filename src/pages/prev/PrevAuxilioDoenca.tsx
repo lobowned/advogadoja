@@ -18,8 +18,8 @@ export default function PrevAuxilioDoenca() {
         "Ir na perícia sem laudos médicos completos e atualizados: sem documento, o perito não tem como confirmar a incapacidade.",
         "Não pedir prorrogação até 15 dias ANTES da data de alta (perde o direito de continuar recebendo).",
         "Aceitar a alta médica do INSS sem questionar quando ainda não tem condição de trabalhar.",
-        "Em acidente de trabalho, deixar a empresa não emitir a CAT — sem isso, perde a estabilidade de 12 meses no retorno.",
-        "Tentar resolver sozinho recursos administrativos cheios de tecnicidade.",
+        "Em acidente de trabalho, deixar a empresa não emitir a CAT: sem ela fica mais difícil mostrar que foi acidente de trabalho.",
+        "Recorrer sem ler o motivo da negativa: o recurso precisa responder ao que o INSS escreveu na carta.",
       ]}
       heroTitle={
         <>
@@ -27,7 +27,7 @@ export default function PrevAuxilioDoenca() {
           o seu auxílio-doença?
         </>
       }
-      heroSubtitle="Você ficou doente e ainda não pediu, já pediu e foi negado, ou está em curso — conte sua situação: a equipe organiza as informações e o advogado analisa o seu caso. Sem juridiquês e sem promessa."
+      heroSubtitle="Você ficou doente e ainda não pediu, já pediu e foi negado, ou o pedido ainda está em análise — conte sua situação: a equipe organiza as informações e o advogado analisa o seu caso. Sem juridiquês e sem promessa."
       whoSectionTitle="Quem tem direito ao auxílio-doença?"
       whoItems={[
         "Quem paga INSS (carteira assinada, MEI, autônomo, doméstica, contribuinte facultativo).",
@@ -49,13 +49,13 @@ export default function PrevAuxilioDoenca() {
 
 Se o INSS já negou ou cortou, a gente vê se vale a pena recorrer pelo próprio INSS (mais lento) ou ir direto pra Justiça (mais rápido em muitos casos). Na Justiça, o juiz costuma nomear um perito novo, o que ajuda muito quando a perícia do INSS foi superficial.
 
-Em casos urgentes (você sem renda, doença grave, sem condições de esperar), entramos com pedido de tutela de urgência — o juiz pode mandar o INSS começar a pagar enquanto o processo continua.
+Em casos urgentes (você sem renda, doença grave, sem condições de esperar), o escritório faz um pedido urgente ao juiz (a chamada tutela de urgência) — o juiz pode mandar o INSS começar a pagar enquanto o processo continua.
 
-Se sua incapacidade vira permanente, a gente converte em aposentadoria por invalidez sem você precisar abrir outro processo.`}
+Se a incapacidade se mostrar permanente, o advogado avalia o pedido de aposentadoria por invalidez.`}
       faq={[
         {
           q: "INSS negou. E agora, posso recorrer?",
-          a: "Pode sim. Tem 2 caminhos: recorrer pelo próprio INSS (Junta de Recursos, prazo de 30 dias) ou ir direto pra Justiça. Quando o motivo foi a perícia médica, ir pra Justiça costuma valer a pena, porque o juiz nomeia perito novo. Vou avaliar o seu caso e dizer qual o melhor caminho.",
+          a: "Pode sim. Tem 2 caminhos: recorrer pelo próprio INSS (Junta de Recursos, prazo de 30 dias) ou ir direto pra Justiça. Quando o motivo foi a perícia médica, ir pra Justiça costuma valer a pena, porque o juiz nomeia perito novo. O advogado avalia o seu caso e explica qual caminho faz mais sentido.",
         },
         {
           q: "Sou MEI / autônomo. Recebo auxílio-doença?",

@@ -55,7 +55,7 @@ export default function TrabSemCarteira() {
         "Nome e telefone de colegas e clientes que viram você trabalhando.",
       ]}
       strategyTitle="Como o escritório conduz o seu caso"
-      strategyText={`Começo entendendo a rotina: quando você entrou, quando saiu, quanto recebia, quem dava as ordens e como era o horário. Depois vejo com você quais provas já existem e quais ainda dá para reunir.
+      strategyText={`O escritório começa entendendo a rotina: quando você entrou, quando saiu, quanto recebia, quem dava as ordens e como era o horário. Depois vê com você quais provas já existem e quais ainda dá para reunir.
 
 Com o vínculo reconhecido, a empresa tem que anotar a carteira com as datas certas e pagar o que ficou para trás no período: férias com um terço, 13º salário, FGTS e, se você foi dispensado, as verbas da rescisão. O tempo trabalhado também passa a contar para o INSS.
 

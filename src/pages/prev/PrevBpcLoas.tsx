@@ -52,7 +52,7 @@ No caso de pessoa com deficiência, o INSS faz 2 avaliações: uma com médico, 
 
 Se o INSS negar por renda, dá para discutir na Justiça: mesmo com a renda formal acima do limite, os gastos com saúde, medicamentos e cuidado podem mostrar que a família é vulnerável. Cada caso depende da prova que se consegue reunir.
 
-Casos urgentes (idoso sem condições, PCD sem atendimento) podem ter tutela de urgência — pagamento durante o processo, quando o juiz vê que tem risco grave.`}
+Casos urgentes (idoso sem condições, PCD sem atendimento) podem ter um pedido urgente ao juiz (a chamada tutela de urgência): se ele vê risco grave, o pagamento pode começar durante o processo.`}
       faq={[
         {
           q: "Preciso ter contribuído pro INSS pra receber BPC?",

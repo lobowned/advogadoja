@@ -379,7 +379,7 @@ export default function PrevAreaPage({
             </h2>
             <p className="text-prev-navy/72 text-lg mb-10 leading-[1.7] max-w-lg mx-auto">
               {finalText ??
-                "Conta sua situação — se já pediu, se pretende pedir, se foi negado. Te indico o caminho concreto."}
+                "Conte a sua situação: se já pediu, se pretende pedir, se foi negado. O escritório explica o caminho."}
             </p>
             <PrevWhatsappButton
               quizKey={quizKey || ""}

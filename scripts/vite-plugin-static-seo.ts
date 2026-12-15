@@ -780,7 +780,7 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
         route,
         title: meta.title,
         description: meta.description,
-        h1: `Advogado em ${c.name}: atendimento jurídico online`,
+        h1: `Advogado em ${c.name}: trabalhista e INSS, atendimento online`,
         intro: meta.intro,
         sections: [
           { h2: `Advocacia em ${c.name}`, paragraphs: [c.localContext].filter(Boolean) },

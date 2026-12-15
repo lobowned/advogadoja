@@ -84,7 +84,7 @@ export const brazilianCities: CityData[] = [
       "Crescente demanda trabalhista"
     ],
     courtInfo: "TRT-5 (Tribunal Regional do Trabalho da 5ª Região) e TJBA (Tribunal de Justiça da Bahia)",
-    localContext: "Salvador apresenta alta demanda em questões trabalhistas no setor de turismo e comércio, além de direito de família."
+    localContext: "Salvador concentra empregos no comércio, nos serviços e no turismo, o que gera muitas dúvidas sobre rescisão, horas extras e trabalho sem registro, além de pedidos de benefício no INSS."
   },
   {
     slug: "fortaleza",
@@ -1243,7 +1243,7 @@ export const brazilianCities: CityData[] = [
       "Polo industrial Ford/JAC"
     ],
     courtInfo: "TRT-5 e TJBA - Fórum de Camaçari",
-    localContext: "Camaçari abriga o maior polo petroquímico do Hemisfério Sul, com forte demanda trabalhista industrial e questões ambientais."
+    localContext: "Camaçari abriga o maior polo petroquímico do Hemisfério Sul, com forte demanda trabalhista ligada à indústria e às empresas terceirizadas."
   },
   {
     slug: "lauro-de-freitas",
@@ -1258,7 +1258,7 @@ export const brazilianCities: CityData[] = [
       "Polo residencial de alto padrão"
     ],
     courtInfo: "TRT-5 e TJBA - Fórum de Lauro de Freitas",
-    localContext: "Lauro de Freitas é cidade-dormitório de Salvador, com crescente demanda em direito imobiliário e do consumidor."
+    localContext: "Lauro de Freitas fica na região metropolitana de Salvador e reúne comércio, serviços e empresas de logística, com dúvidas frequentes sobre rescisão, horas extras e benefícios do INSS."
   },
   {
     slug: "itabuna",
@@ -1288,7 +1288,7 @@ export const brazilianCities: CityData[] = [
       "Aeroporto regional"
     ],
     courtInfo: "TRT-5 e TJBA - Fórum de Ilhéus",
-    localContext: "Ilhéus combina turismo e agricultura, com demandas em direito trabalhista rural e do consumidor no setor hoteleiro."
+    localContext: "Ilhéus combina turismo e agricultura, com demandas trabalhistas no campo e no setor hoteleiro."
   },
   {
     slug: "juazeiro",

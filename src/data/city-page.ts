@@ -8,15 +8,15 @@ type CityRef = Pick<CityData, "name" | "stateCode">;
 
 export const cityPageMeta = (city: CityRef) => ({
   title: `Advogado em ${city.name} ${city.stateCode} | Riccio Advocacia`,
-  description: `Advogado em ${city.name} online. Atendimento jurídico online em Trabalhista, Família, Previdenciário e mais, para ${city.name} e região.`,
-  intro: `Fale com o Dr. Gilberto Riccio (OAB/BA 46.638) pelo WhatsApp. Atendimento online para quem mora em ${city.name} e região.`,
+  description: `Advogado trabalhista e do INSS para quem mora em ${city.name}. Atendimento online pelo WhatsApp, de segunda a sexta. Riccio Advocacia, OAB/BA 46.638.`,
+  intro: `Problema no trabalho ou com o INSS? Conte o que aconteceu pelo WhatsApp: a equipe organiza as informações e o advogado responsável, Dr. Gilberto Riccio (OAB/BA 46.638), analisa o caso. Atendimento online para quem mora em ${city.name} e região.`,
 });
 
 /** Mesmas perguntas na página e no JSON-LD (o Google pede que o FAQPage reflita o texto visível). */
 export const cityFaq = (city: CityRef) => [
   {
     q: `Como encontrar um advogado em ${city.name}?`,
-    a: `Você pode falar com o advogado pelo WhatsApp ou pelo chat do site da Riccio Advocacia. O atendimento é online: basta clicar em "Falar com Advogado" e contar o caso.`,
+    a: `O escritório atende casos trabalhistas e do INSS de quem mora em ${city.name}, pelo WhatsApp (71) 99703-6269, de segunda a sexta, das 8h às 18h. Basta escrever e contar o que aconteceu.`,
   },
   {
     q: `Qual o valor de uma consulta com advogado em ${city.name}?`,

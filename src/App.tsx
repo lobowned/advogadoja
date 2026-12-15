@@ -110,6 +110,8 @@ const ConditionalFloatingWhatsApp = () => {
   )
     return null;
   if (/^\/(admin|concluido|questionario|conversao)/.test(location.pathname)) return null;
+  // A página geral de cada cidade tem os próprios botões de WhatsApp.
+  if (/^\/advogado\/[a-z-]+\/?$/.test(location.pathname)) return null;
   // Estas duas páginas usam o layout de área, que já traz barra fixa e botão próprios.
   if (/^\/trabalhista\/(sem-carteira-assinada|demissao-verbas-rescisorias)\/?$/.test(location.pathname)) return null;
   // Páginas por cidade têm o próprio botão, com a cidade na mensagem.

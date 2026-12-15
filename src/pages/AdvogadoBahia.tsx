@@ -54,7 +54,7 @@ const AdvogadoBahia = () => {
 
   // Get Bahia FAQs
   const bahiaFaqs = programmaticFAQs
-    .filter(faq => faq.id.startsWith('bahia-'))
+    .filter(faq => faq.id.startsWith('bahia-') && (faq.area === 'trabalhista' || faq.area === 'previdenciario'))
     .slice(0, 6);
 
   const schema = {
@@ -208,7 +208,7 @@ const AdvogadoBahia = () => {
               Áreas de Atuação na Bahia
             </h2>
             <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-              Atendimento online nas principais áreas do Direito, para qualquer cidade da Bahia.
+              O escritório atende direito do trabalho e INSS, online, para qualquer cidade da Bahia.
             </p>
 
             <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
@@ -251,13 +251,13 @@ const AdvogadoBahia = () => {
               <Card>
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
-                    <ShoppingBag className="w-5 h-5 text-primary" />
-                    PROCON-BA
+                    <Users className="w-5 h-5 text-primary" />
+                    INSS
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-2">
-                  <p className="text-sm"><strong>Site oficial:</strong> <a href={`https://www.${localInfo.procon.site}`} target="_blank" rel="noopener noreferrer" className="underline">{localInfo.procon.site}</a></p>
-                  <p className="text-sm text-muted-foreground">Endereços, telefones e horários das unidades estão no site oficial.</p>
+                  <p className="text-sm"><strong>Site oficial:</strong> <a href="https://meu.inss.gov.br" target="_blank" rel="noopener noreferrer" className="underline">meu.inss.gov.br</a></p>
+                  <p className="text-sm text-muted-foreground">Pedidos, perícia e extrato de contribuições pelo Meu INSS ou pela Central 135.</p>
                 </CardContent>
               </Card>
 
@@ -319,7 +319,7 @@ const AdvogadoBahia = () => {
                   <Card className="h-full hover:shadow-md transition-shadow hover:border-primary/50">
                     <CardContent className="p-6">
                       <h3 className="font-semibold mb-2 line-clamp-2">{faq.question}</h3>
-                      <p className="text-sm text-muted-foreground line-clamp-2">{faq.answer.substring(0, 150)}...</p>
+                      <p className="text-sm text-muted-foreground line-clamp-2">{faq.answer.replace(/\*\*/g, '').substring(0, 150)}...</p>
                       <div className="flex items-center mt-3 text-sm text-primary">
                         <span>Ler resposta completa</span>
                         <ArrowRight className="w-4 h-4 ml-1" />
@@ -348,8 +348,8 @@ const AdvogadoBahia = () => {
               Precisa de Advogado na Bahia?
             </h2>
             <p className="text-xl opacity-90 mb-8 max-w-2xl mx-auto">
-              Fale com o Dr. Gilberto Riccio pelo WhatsApp. Conte o caso e receba a orientação sobre
-              o caminho e os documentos.
+              Conte o que aconteceu pelo WhatsApp: a equipe organiza as informações e o advogado
+              responsável analisa o caso. Segunda a sexta, das 8h às 18h.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

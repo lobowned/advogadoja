@@ -8,6 +8,8 @@ interface CityLocalGuideProps {
   tribunalInfo?: string;
   /** Optional PROCON / órgão de defesa address line. */
   proconAddress?: string;
+  /** Texto voltado só a trabalho e INSS (página geral da cidade). */
+  duasAreas?: boolean;
 }
 
 /**
@@ -27,6 +29,7 @@ export function CityLocalGuide({
   area = "atendimento jurídico generalista",
   tribunalInfo,
   proconAddress,
+  duasAreas,
 }: CityLocalGuideProps) {
   const variant = hashSlug(city.slug) % 3;
   const regionPhrase = REGION_PHRASES[city.region] ?? city.region;
@@ -67,6 +70,37 @@ export function CityLocalGuide({
     `Para quem está em ${city.name}, a recomendação prática é simples: junte os documentos que você tem, descreva a situação em uma linha do tempo curta e fale com um advogado antes de aceitar acordo, assinar contrato ou desistir. A maior parte dos prejuízos que vemos vem de decisões tomadas sem orientação na hora certa.`,
     `Cada caso em ${city.name} tem um caminho próprio — alguns se resolvem em semanas pelo juizado, outros exigem ação na justiça comum, outros nem precisam de processo. O atendimento pelo WhatsApp serve justamente para identificar isso antes de gastar tempo e dinheiro em uma estratégia que não cabe ao seu problema.`,
   ][variant];
+
+  if (duasAreas) {
+    const abertura = [
+      `${city.name} tem população estimada em ${city.population} de habitantes. Em cidades desse porte, as dúvidas mais comuns de quem trabalha costumam ser as mesmas: rescisão paga a menos, trabalho sem registro, horas extras e benefício negado ou cortado pelo INSS.`,
+      `Quem mora em ${city.name} e tem um problema no trabalho ou com o INSS não precisa se deslocar para ser atendido. A conversa, o envio de documentos e a assinatura são feitos a distância, e os processos correm em meio eletrônico.`,
+    ][variant % 2];
+    return (
+      <section className="py-12 md:py-16 bg-background">
+        <div className="container mx-auto px-4">
+          <div className="max-w-3xl mx-auto">
+            <h2 className="text-2xl md:text-3xl font-bold mb-6 text-foreground">
+              Trabalho e INSS em {city.name}: o que vale saber antes de procurar um advogado
+            </h2>
+            <div className="prose prose-lg max-w-none text-foreground/90 space-y-4 leading-relaxed">
+              <p>{abertura}</p>
+              <p>
+                Ações trabalhistas tramitam na Justiça do Trabalho; ações contra o INSS, em regra, na Justiça Federal.
+                Órgãos que atendem a cidade: {courtText}.
+              </p>
+              <p>{city.localContext}</p>
+              <p>
+                Antes de conversar, ajuda ter em mãos o que você já tem: carteira de trabalho, contracheques, termo de
+                rescisão, extrato do FGTS, ou a carta de decisão do INSS e os laudos médicos. Se faltar algum documento,
+                a equipe explica como conseguir.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    );
+  }
 
   return (
     <section className="py-12 md:py-16 bg-background">

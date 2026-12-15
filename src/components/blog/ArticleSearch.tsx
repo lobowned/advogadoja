@@ -53,7 +53,8 @@ const ArticleSearch = ({ onResultSelect }: ArticleSearchProps) => {
       <div className="relative">
         <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
         <Input
-          type="search"
+          type="text"
+          inputMode="search"
           placeholder="Buscar artigos..."
           value={query}
           onChange={(e) => {
@@ -90,8 +91,8 @@ const ArticleSearch = ({ onResultSelect }: ArticleSearchProps) => {
                     onClick={handleSelect}
                     className="block p-3 hover:bg-muted transition-colors"
                   >
-                    <span className={`text-xs font-medium ${nicheColors[article.nicheId]}`}>
-                      {article.nicheId.charAt(0).toUpperCase() + article.nicheId.slice(1)}
+                    <span className="text-xs font-medium text-[#6b4f17]">
+                      {({ trabalhista: "Trabalhista", previdenciario: "INSS", familia: "Família", civil: "Civil", penal: "Penal", consumidor: "Consumidor" } as Record<string, string>)[article.nicheId] ?? article.nicheId}
                     </span>
                     <p className="font-medium text-sm line-clamp-1">{article.title}</p>
                     <p className="text-xs text-muted-foreground line-clamp-1">{article.excerpt}</p>

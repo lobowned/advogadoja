@@ -1,11 +1,10 @@
 import { useParams, Link, Navigate } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { 
-  MapPin, Scale, Phone, MessageCircle, CheckCircle, 
-  Briefcase, Heart, Building, HeartPulse, Gavel, ShoppingBag,
+  MapPin, Scale, MessageCircle, CheckCircle, 
+  Briefcase, HeartPulse,
   Clock, Shield, Award, ChevronRight
 } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import Navbar from "@/components/Navbar";
@@ -14,6 +13,10 @@ import { getCityBySlug, brazilianCities, isCityIndexable } from "@/data/cities";
 import { LOCAL_PAGE_ROUTES, LOCAL_NICHE_NAMES } from "@/data/local-page-keys";
 import { cityFaq, cityPageMeta } from "@/data/city-page";
 import { CityLocalGuide } from "@/components/CityLocalGuide";
+import { trackWhatsappClick } from "@/lib/whatsapp-track";
+
+const WHATSAPP = "5571997036269";
+const BOTAO_VERDE = "inline-flex min-h-[52px] items-center justify-center gap-2 rounded-md bg-[#1faa59] hover:bg-[#1b9750] px-6 py-3 text-base font-semibold text-white transition-colors";
 
 const CityLanding = () => {
   const { citySlug } = useParams<{ citySlug: string }>();
@@ -29,50 +32,29 @@ const CityLanding = () => {
   const meta = cityPageMeta(city);
   const faqItems = cityFaq(city);
 
+  const linkTrab = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`Olá! Sou de ${city.name} e preciso de orientação sobre um problema trabalhista.`)}`;
+  const linkInss = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`Olá! Sou de ${city.name} e preciso de orientação sobre um benefício do INSS.`)}`;
+
   const practiceAreas = [
     {
       icon: <Briefcase className="h-6 w-6" />,
-      name: "Direito Trabalhista",
-      description: `Rescisão, horas extras, FGTS e direitos trabalhistas em ${city.name}`,
-      color: "text-blue-600 bg-blue-100"
-    },
-    {
-      icon: <Heart className="h-6 w-6" />,
-      name: "Direito de Família",
-      description: `Divórcio, pensão alimentícia, guarda de filhos em ${city.name}`,
-      color: "text-pink-600 bg-pink-100"
+      name: "Direito do Trabalho",
+      description: `Rescisão e verbas não pagas, trabalho sem carteira, horas extras, FGTS e justa causa, para quem trabalha em ${city.name}.`,
+      href: "/advogado-trabalhista-online",
     },
     {
       icon: <HeartPulse className="h-6 w-6" />,
-      name: "Direito Previdenciário",
-      description: `Aposentadoria, auxílio-doença, BPC/LOAS em ${city.name}`,
-      color: "text-green-600 bg-green-100"
+      name: "INSS",
+      description: `Auxílio-doença, BPC/LOAS, aposentadorias e benefício negado ou cortado, para quem mora em ${city.name}.`,
+      href: "/prev",
     },
-    {
-      icon: <Building className="h-6 w-6" />,
-      name: "Direito Civil",
-      description: `Contratos, indenizações, cobranças em ${city.name}`,
-      color: "text-amber-600 bg-amber-100"
-    },
-    {
-      icon: <ShoppingBag className="h-6 w-6" />,
-      name: "Direito do Consumidor",
-      description: `Defeitos, cobranças indevidas, negativação em ${city.name}`,
-      color: "text-purple-600 bg-purple-100"
-    },
-    {
-      icon: <Gavel className="h-6 w-6" />,
-      name: "Direito Penal",
-      description: `Defesa criminal, habeas corpus em ${city.name}`,
-      color: "text-red-600 bg-red-100"
-    }
   ];
 
   const benefits = [
     {
       icon: <MessageCircle className="h-5 w-5" />,
       title: "Atendimento Online",
-      description: `Fale com o advogado pelo WhatsApp, de qualquer bairro de ${city.name}`
+      description: `Tudo pelo WhatsApp, de qualquer bairro de ${city.name}`
     },
     {
       icon: <Clock className="h-5 w-5" />,
@@ -81,8 +63,8 @@ const CityLanding = () => {
     },
     {
       icon: <Shield className="h-5 w-5" />,
-      title: "Sigilo Garantido",
-      description: "Suas informações protegidas por sigilo profissional"
+      title: "Sigilo profissional",
+      description: "O que você conta fica protegido pelo sigilo da advocacia"
     },
     {
       icon: <Award className="h-5 w-5" />,
@@ -96,7 +78,7 @@ const CityLanding = () => {
     "@context": "https://schema.org",
     "@type": "LegalService",
     "name": "Riccio Advocacia",
-    "description": `Atendimento jurídico online para quem mora em ${city.name}, ${city.state}: Direito Trabalhista, Família, Previdenciário, Civil, Consumidor e Criminal. Dr. Gilberto Riccio, OAB/BA 46.638.`,
+    "description": `Atendimento online em direito do trabalho e INSS para quem mora em ${city.name}, ${city.state}. Riccio Advocacia, OAB/BA 46.638.`,
     "url": canonicalUrl,
     "telephone": "+55-71-99703-6269",
     "areaServed": {
@@ -108,12 +90,8 @@ const CityLanding = () => {
       }
     },
     "serviceType": [
-      "Direito Trabalhista",
-      "Direito de Família",
-      "Direito Previdenciário",
-      "Direito Civil",
-      "Direito do Consumidor",
-      "Direito Penal"
+      "Direito do Trabalho",
+      "Direito Previdenciário"
     ]};
 
   const breadcrumbSchema = {
@@ -149,19 +127,16 @@ const CityLanding = () => {
     }))
   };
 
-  const handleCTA = () => {
-    window.location.href = "/?cidade=" + city.slug;
-  };
 
   // Get nearby cities for internal linking
-  const cityAreaPages = LOCAL_PAGE_ROUTES.filter((r) => r.citySlug === city.slug).map((r) => ({
+  const cityAreaPages = LOCAL_PAGE_ROUTES.filter((r) => r.citySlug === city.slug && /trabalhista|previdenciario/.test(r.nicheSlug)).map((r) => ({
     href: `/advogado-${r.key}`,
     area: (LOCAL_NICHE_NAMES[r.nicheSlug] ?? r.nicheSlug).toLowerCase(),
   }));
 
   const nearbyCities = brazilianCities
-    .filter(c => c.region === city.region && c.slug !== city.slug)
-    .slice(0, 4);
+    .filter(c => c.stateCode === city.stateCode && c.slug !== city.slug && isCityIndexable(c.slug))
+    .slice(0, 8);
 
   return (
     <PageTransition>
@@ -171,27 +146,27 @@ const CityLanding = () => {
           <meta name="description" content={meta.description} />
           <meta 
             name="keywords" 
-            content={`advogado ${city.name}, advogado online ${city.name}, consulta jurídica ${city.name}, advogado trabalhista ${city.name}, advogado família ${city.name}, advogado ${city.stateCode}`} 
+            content={`advogado ${city.name}, advogado online ${city.name}, consulta jurídica ${city.name}, advogado trabalhista ${city.name}, advogado INSS ${city.name}, advogado ${city.stateCode}`} 
           />
           <link rel="canonical" href={canonicalUrl} />
           {!indexable && (
             <meta name="robots" content="noindex, follow" />
           )}
           
-          <meta property="og:title" content={`Advogado em ${city.name} | Fale com advogado`} />
-          <meta property="og:description" content={`Atendimento jurídico online para quem mora em ${city.name}. Dr. Gilberto Riccio, OAB/BA 46.638, pelo WhatsApp.`} />
+          <meta property="og:title" content={`Advogado em ${city.name} | Trabalhista e INSS`} />
+          <meta property="og:description" content={`Atendimento online em direito do trabalho e INSS para quem mora em ${city.name}. Riccio Advocacia, OAB/BA 46.638.`} />
           <meta property="og:url" content={canonicalUrl} />
           <meta property="og:type" content="website" />
 
           <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={`Advogado em ${city.name} | Fale com advogado`} />
+          <meta name="twitter:title" content={`Advogado em ${city.name} | Trabalhista e INSS`} />
 
           <script type="application/ld+json">{JSON.stringify(localBusinessSchema)}</script>
           <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
           <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
         </Helmet>
 
-        <Navbar onCtaClick={handleCTA} />
+        <Navbar />
 
         <main>
           {/* Hero Section */}
@@ -218,23 +193,22 @@ const CityLanding = () => {
                 
                 <h1 className="text-3xl md:text-5xl font-bold mb-6 leading-tight">
                   Advogado em {city.name}
-                  <span className="text-primary block mt-2">Atendimento Jurídico Online</span>
+                  <span className="text-primary block mt-2">Trabalhista e INSS, atendimento online</span>
                 </h1>
                 
                 <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl">{meta.intro}</p>
 
-                <div className="flex flex-col sm:flex-row gap-4">
-                  <Button size="lg" className="text-lg px-8" onClick={handleCTA}>
-                    <MessageCircle className="h-5 w-5 mr-2" />
-                    Falar com Advogado Agora
-                  </Button>
-                  <Button size="lg" variant="outline" className="text-lg" asChild>
-                    <a href="tel:+5571997036269">
-                      <Phone className="h-5 w-5 mr-2" />
-                      Ligar Agora
-                    </a>
-                  </Button>
+                <div className="flex flex-col sm:flex-row gap-3">
+                  <a href={linkTrab} target="_blank" rel="noopener noreferrer" className={BOTAO_VERDE} onClick={() => trackWhatsappClick('whatsapp_click_trab', 'cidade-geral')}>
+                    <MessageCircle className="h-5 w-5" />
+                    Problema no trabalho
+                  </a>
+                  <a href={linkInss} target="_blank" rel="noopener noreferrer" className={BOTAO_VERDE} onClick={() => trackWhatsappClick('whatsapp_click_prev', 'cidade-geral')}>
+                    <MessageCircle className="h-5 w-5" />
+                    Problema com o INSS
+                  </a>
                 </div>
+                <p className="mt-3 text-sm text-muted-foreground">Os dois botões abrem a conversa no WhatsApp do escritório. Segunda a sexta, das 8h às 18h.</p>
 
                 {/* Trust badges */}
                 <div className="flex flex-wrap gap-4 mt-8 text-sm text-muted-foreground">
@@ -290,30 +264,32 @@ const CityLanding = () => {
             </div>
           </section>
 
-          <CityLocalGuide city={city} area="atendimento jurídico generalista" />
+          <CityLocalGuide city={city} duasAreas />
 
 
           {/* Practice Areas */}
           <section className="py-12 md:py-16">
             <div className="container mx-auto px-4">
               <h2 className="text-2xl md:text-3xl font-bold text-center mb-4">
-                Áreas de Atuação em {city.name}
+                Duas áreas de atuação em {city.name}
               </h2>
               <p className="text-center text-muted-foreground mb-10 max-w-2xl mx-auto">
-                Atendimento online nas principais áreas do direito para {city.name} e região
+                O escritório atende só direito do trabalho e INSS, online, para {city.name} e região.
               </p>
 
-              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="grid sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
                 {practiceAreas.map((area, idx) => (
-                  <Card key={idx} className="hover:shadow-lg transition-shadow">
-                    <CardContent className="pt-6">
-                      <div className={`w-12 h-12 rounded-lg ${area.color} flex items-center justify-center mb-4`}>
-                        {area.icon}
-                      </div>
-                      <h3 className="font-semibold text-lg mb-2">{area.name}</h3>
-                      <p className="text-sm text-muted-foreground">{area.description}</p>
-                    </CardContent>
-                  </Card>
+                  <Link key={idx} to={area.href} className="block">
+                    <Card className="h-full hover:shadow-lg transition-shadow">
+                      <CardContent className="pt-6">
+                        <div className="w-12 h-12 rounded-lg bg-[#8a6a1f]/10 text-[#6b4f17] flex items-center justify-center mb-4">
+                          {area.icon}
+                        </div>
+                        <h3 className="font-semibold text-lg mb-2">{area.name}</h3>
+                        <p className="text-sm text-muted-foreground">{area.description}</p>
+                      </CardContent>
+                    </Card>
+                  </Link>
                 ))}
               </div>
             </div>
@@ -365,21 +341,16 @@ const CityLanding = () => {
             <div className="container mx-auto px-4 text-center">
               <Scale className="h-12 w-12 mx-auto mb-6 opacity-80" />
               <h2 className="text-2xl md:text-3xl font-bold mb-4">
-                Precisa de um advogado em {city.name}?
+                Problema no trabalho ou com o INSS em {city.name}?
               </h2>
               <p className="text-lg opacity-90 mb-8 max-w-2xl mx-auto">
-                Fale com o escritório pelo WhatsApp. Atendimento online para
-                moradores de {city.name} e região.
+                Conte o que aconteceu pelo WhatsApp. Atendimento online, de segunda a sexta,
+                das 8h às 18h, para moradores de {city.name} e região.
               </p>
-              <Button 
-                size="lg" 
-                variant="secondary" 
-                className="text-lg px-8"
-                onClick={handleCTA}
-              >
-                <MessageCircle className="h-5 w-5 mr-2" />
-                Falar com Advogado Agora
-              </Button>
+              <a href={linkTrab} target="_blank" rel="noopener noreferrer" className={BOTAO_VERDE} onClick={() => trackWhatsappClick('whatsapp_click_trab', 'cidade-geral-fim')}>
+                <MessageCircle className="h-5 w-5" />
+                Falar pelo WhatsApp
+              </a>
             </div>
           </section>
 
@@ -412,7 +383,7 @@ const CityLanding = () => {
             <section className="py-12">
               <div className="container mx-auto px-4">
                 <h2 className="text-xl font-bold mb-6">
-                  Advogados em outras cidades do {city.region}
+                  Atendimento em outras cidades {city.stateCode === "BA" ? "da Bahia" : `de ${city.state}`}
                 </h2>
                 <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
                   {nearbyCities.map((nearbyCity) => (

@@ -23,7 +23,6 @@ import {
 import { m, useReducedMotion } from "framer-motion";
 import PageTransition from "@/components/motion/PageTransition";
 import BackButton from "@/components/BackButton";
-import LawyerChatSection from "@/components/LawyerChatSection";
 
 const WHATSAPP_NUMBER = "5571997036269";
 
@@ -242,8 +241,44 @@ const TrabalhistaLanding = () => {
           </div>
         </MotionSection>
 
-        {/* Chat de triagem virtual (Assistente Virtual trabalhista) */}
-        <LawyerChatSection area="trabalhista" />
+        {/* Entrada para as duas páginas de atendimento (molde do /prev) */}
+        <section className="py-10 sm:py-14 bg-black">
+          <div className="container mx-auto px-4">
+            <h2 className="text-center text-xl sm:text-2xl font-bold text-white mb-6">
+              Comece pelo que aconteceu com você
+            </h2>
+            <div className="grid sm:grid-cols-2 gap-4 max-w-4xl mx-auto">
+              <Link
+                to="/trabalhista/demissao-verbas-rescisorias"
+                className="block rounded-xl border border-[#D4AF37]/40 bg-zinc-900 p-5 sm:p-6 hover:border-[#D4AF37] transition-colors"
+              >
+                <span className="block text-lg font-semibold text-white mb-1">
+                  Fui demitido e não recebi tudo
+                </span>
+                <span className="block text-sm text-zinc-300">
+                  Rescisão atrasada ou menor, FGTS sem depósito, multa de 40%.
+                </span>
+                <span className="mt-3 inline-block text-sm font-semibold text-[#D4AF37]">
+                  Ver como funciona
+                </span>
+              </Link>
+              <Link
+                to="/trabalhista/sem-carteira-assinada"
+                className="block rounded-xl border border-[#D4AF37]/40 bg-zinc-900 p-5 sm:p-6 hover:border-[#D4AF37] transition-colors"
+              >
+                <span className="block text-lg font-semibold text-white mb-1">
+                  Trabalhei sem carteira assinada
+                </span>
+                <span className="block text-sm text-zinc-300">
+                  Reconhecimento do vínculo, registro na carteira e o que ficou sem pagar.
+                </span>
+                <span className="mt-3 inline-block text-sm font-semibold text-[#D4AF37]">
+                  Ver como funciona
+                </span>
+              </Link>
+            </div>
+          </div>
+        </section>
 
 
         {/* Problemas Grid - Mobile Cards */}

@@ -226,7 +226,7 @@ const CalculadoraPlanoSaude = () => {
                 em até 48h para obrigar o plano a cobrir seu procedimento.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button onClick={scrollToChat} size="lg" className="gap-2 bg-rose-500 hover:bg-rose-600">
+                <Button onClick={scrollToChat} size="lg" className="gap-2 bg-[#1faa59] hover:bg-[#1b9750] text-white">
                   <MessageCircle className="w-5 h-5" />
                   Falar com Advogado Urgente
                 </Button>

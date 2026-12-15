@@ -104,7 +104,7 @@ const CalculadoraDanosMorais = () => {
               <p className="text-muted-foreground mb-6">
                 Nossos advogados podem avaliar seu caso gratuitamente e indicar o melhor caminho.
               </p>
-              <Button onClick={scrollToChat} size="lg" className="gap-2 bg-purple-600 hover:bg-purple-700">
+              <Button onClick={scrollToChat} size="lg" className="gap-2 bg-[#1faa59] hover:bg-[#1b9750] text-white">
                 <MessageCircle className="w-5 h-5" />
                 Falar com Advogado
               </Button>

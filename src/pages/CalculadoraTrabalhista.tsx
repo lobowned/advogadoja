@@ -165,7 +165,7 @@ const CalculadoraTrabalhista = () => {
                 Conte o seu caso à equipe da Riccio Advocacia (OAB/BA 46.638) pelo WhatsApp
                 e saiba o caminho e os documentos.
               </p>
-              <Button onClick={scrollToChat} size="lg" className="gap-2 bg-amber-600 hover:bg-amber-700">
+              <Button onClick={scrollToChat} size="lg" className="gap-2 bg-[#1faa59] hover:bg-[#1b9750] text-white">
                 <MessageCircle className="w-5 h-5" />
                 Conversar pelo WhatsApp
               </Button>

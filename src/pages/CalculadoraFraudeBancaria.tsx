@@ -226,7 +226,7 @@ const CalculadoraFraudeBancaria = () => {
                 responsabilizar o banco e recuperar seu prejuízo com danos morais.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button onClick={scrollToChat} size="lg" className="gap-2 bg-blue-500 hover:bg-blue-600">
+                <Button onClick={scrollToChat} size="lg" className="gap-2 bg-[#1faa59] hover:bg-[#1b9750] text-white">
                   <MessageCircle className="w-5 h-5" />
                   Falar com Advogado
                 </Button>

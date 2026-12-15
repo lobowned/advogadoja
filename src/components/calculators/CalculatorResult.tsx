@@ -65,7 +65,7 @@ const CalculatorResult = ({ total, items, specialty, calculatorType }: Calculato
       );
       return;
     }
-    navigate(`/?specialty=${specialty}&estimatedValue=${total}&source=${calculatorType}`);
+    window.open(whatsappLink("Olá! Fiz uma simulação na calculadora do site e quero conversar sobre o meu caso."), "_blank", "noopener");
   };
 
   const handleShare = async () => {
@@ -197,7 +197,7 @@ const CalculatorResult = ({ total, items, specialty, calculatorType }: Calculato
           >
             <Button 
               onClick={handleContactLawyer}
-              className="w-full gap-2"
+              className="w-full gap-2 bg-[#1faa59] hover:bg-[#1b9750] text-white"
               size="lg"
             >
               <MessageCircle className="w-4 h-4" />

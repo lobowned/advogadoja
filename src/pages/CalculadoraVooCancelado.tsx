@@ -240,7 +240,7 @@ const CalculadoraVooCancelado = () => {
                 seu caso gratuitamente e garantir sua indenização.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button onClick={scrollToChat} size="lg" className="gap-2 bg-orange-500 hover:bg-orange-600">
+                <Button onClick={scrollToChat} size="lg" className="gap-2 bg-[#1faa59] hover:bg-[#1b9750] text-white">
                   <MessageCircle className="w-5 h-5" />
                   Falar com Advogado Agora
                 </Button>

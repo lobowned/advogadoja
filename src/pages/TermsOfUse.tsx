@@ -74,8 +74,8 @@ const TermsOfUse = () => {
             <Alert className="border-amber-500/50 bg-amber-50 dark:bg-amber-950/20">
               <AlertCircle className="h-5 w-5 text-amber-600" />
               <AlertDescription className="text-amber-800 dark:text-amber-200">
-                <strong>Aviso Importante:</strong> O atendimento inicial pelo chat é realizado por 
-                um assistente virtual para triagem e organização das informações. A análise jurídica 
+                <strong>Aviso Importante:</strong> O atendimento inicial pelo WhatsApp pode ser feito por 
+                um assistente virtual da equipe, para triagem e organização das informações. A análise jurídica 
                 e pareceres formais são realizados exclusivamente por advogados habilitados na OAB.
               </AlertDescription>
             </Alert>
@@ -106,7 +106,7 @@ const TermsOfUse = () => {
                   O Riccio Advocacia é uma plataforma de atendimento jurídico que oferece:
                 </p>
                 <ul className="list-disc pl-5 space-y-1">
-                  <li><strong className="text-foreground">Triagem inicial:</strong> coleta de informações sobre seu caso por meio de assistente virtual</li>
+                  <li><strong className="text-foreground">Triagem inicial:</strong> coleta de informações sobre o seu caso pelo WhatsApp, que pode ser feita por assistente virtual da equipe</li>
                   <li><strong className="text-foreground">Análise preliminar:</strong> leitura do relato pelo advogado, para indicar caminhos e documentos</li>
                   <li><strong className="text-foreground">Orientação jurídica:</strong> esclarecimento de dúvidas e direcionamento sobre possíveis ações</li>
                   <li><strong className="text-foreground">Representação judicial:</strong> mediante contratação formal de serviços advocatícios</li>

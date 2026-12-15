@@ -165,7 +165,7 @@ const GuiaPage = () => {
                     <div className="my-8 border-l-4 border-accent bg-card p-5 rounded-r">
                       <p className="font-display text-xl mb-2">Quer que alguém olhe o seu caso?</p>
                       <p className="text-base text-muted-foreground mb-4">
-                        {triagem ? "Três perguntas rápidas e a conversa segue pelo WhatsApp com o escritório. Não precisa mandar documento agora." : "Conte o que aconteceu no chat ou pelo WhatsApp. A primeira análise indica quais direitos se aplicam e quais documentos faltam."}
+                        {triagem ? "Três perguntas rápidas e a conversa segue pelo WhatsApp com o escritório. Não precisa mandar documento agora." : "Conte o que aconteceu pelo WhatsApp. A equipe explica o caminho e quais documentos reunir."}
                       </p>
                       <div className="flex flex-wrap gap-3">
                         {triagem ? (

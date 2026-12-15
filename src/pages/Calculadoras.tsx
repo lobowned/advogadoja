@@ -142,7 +142,7 @@ const Calculadoras = () => {
               <p className="text-muted-foreground mb-6">
                 Conte o seu caso à equipe da Riccio Advocacia (OAB/BA 46.638) pelo WhatsApp, de segunda a sexta, das 8h às 18h.
               </p>
-              <Button onClick={scrollToChat} size="lg" className="gap-2">
+              <Button onClick={scrollToChat} size="lg" className="gap-2 bg-[#1faa59] hover:bg-[#1b9750] text-white">
                 <MessageCircle className="w-5 h-5" />
                 Conversar pelo WhatsApp
               </Button>

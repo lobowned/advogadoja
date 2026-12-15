@@ -229,10 +229,10 @@ const Blog = () => {
           <div className="container mx-auto px-4 text-center">
             <h2 className="text-2xl font-bold mb-3">Tem dúvidas sobre seu caso?</h2>
             <p className="text-muted-foreground mb-6 max-w-xl mx-auto">
-              Fale com o advogado pelo WhatsApp ou comece pelo chat, com o assistente virtual.
+              Conte o seu caso à equipe pelo WhatsApp, de segunda a sexta, das 8h às 18h.
             </p>
             <Button asChild size="lg">
-              <Link to="/">Falar com o advogado</Link>
+              <Link to="/">Falar com o escritório</Link>
             </Button>
           </div>
         </section>

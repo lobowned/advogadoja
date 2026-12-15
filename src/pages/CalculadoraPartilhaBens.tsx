@@ -104,7 +104,7 @@ const CalculadoraPartilhaBens = () => {
               <p className="text-muted-foreground mb-6">
                 O Dr. Gilberto Riccio (OAB/BA 46.638) pode orientar sobre a melhor forma de conduzir a partilha.
               </p>
-              <Button onClick={scrollToChat} size="lg" className="gap-2 bg-blue-600 hover:bg-blue-700">
+              <Button onClick={scrollToChat} size="lg" className="gap-2 bg-[#1faa59] hover:bg-[#1b9750] text-white">
                 <MessageCircle className="w-5 h-5" />
                 Falar com Advogado de Família
               </Button>

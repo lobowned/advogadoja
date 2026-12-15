@@ -29,7 +29,7 @@ export default function PrevTrust() {
     <section className="py-24 md:py-32 bg-prev-beige">
       <div className="max-w-6xl mx-auto px-5">
         <div className="max-w-2xl mb-16">
-          <span className="prev-eyebrow mb-4">Como eu trabalho</span>
+          <span className="prev-eyebrow mb-4">Como o escritório trabalha</span>
           <h2 className="font-serif text-4xl sm:text-5xl text-prev-navy leading-[1.05] mb-5 mt-3">
             Quatro coisas que{" "}
             <span className="italic text-prev-gold">não são marketing</span>.

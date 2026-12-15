@@ -44,7 +44,7 @@ export default function PrevAuxilioDoenca() {
         "Receitas dos remédios que você está tomando, atestados, comprovantes de tratamento.",
         "Em caso de acidente de trabalho: CAT (a empresa que tem que emitir).",
       ]}
-      strategyTitle="Como eu trabalho seu caso"
+      strategyTitle="Como o escritório conduz o seu caso"
       strategyText={`Primeiro a gente olha junto sua situação: tempo de INSS, qual a doença, se já fez perícia, se já foi negado. Se ainda não pediu, o escritório ajuda a montar o pedido e orienta você para a perícia — porque o resultado da perícia pesa muito na resposta do INSS.
 
 Se o INSS já negou ou cortou, a gente vê se vale a pena recorrer pelo próprio INSS (mais lento) ou ir direto pra Justiça (mais rápido em muitos casos). Na Justiça, o juiz costuma nomear um perito novo, o que ajuda muito quando a perícia do INSS foi superficial.

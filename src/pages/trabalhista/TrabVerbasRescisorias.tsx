@@ -56,7 +56,7 @@ export default function TrabVerbasRescisorias() {
         "Extrato do FGTS (sai pelo aplicativo FGTS da Caixa).",
         "Conversas, e-mails, escalas e fotos que mostrem horário e função.",
       ]}
-      strategyTitle="Como eu trabalho seu caso"
+      strategyTitle="Como o escritório conduz o seu caso"
       strategyText={`Primeiro eu confiro os números com você: data de entrada e de saída, salário, o que foi pago e o que está no extrato do FGTS. Com isso dá para saber se a rescisão veio certa ou quanto ficou faltando.
 
 Se faltou, o primeiro passo costuma ser cobrar a empresa por escrito. Muita coisa se resolve aí, e fica a prova de que você tentou.

@@ -94,7 +94,7 @@ export const HOME_DESTAQUES: { href: string; area: string; label: string }[] = [
   {
     href: "/artigos/previdenciario/aposentadoria-2026-regras",
     area: "INSS",
-    label: "Aposentadoria em 2026: regras de transição, idade mínima e pontos",
+    label: "Aposentadoria em 2026 e 2027: regras de transição, idade mínima e pontos",
   },
 ];
 

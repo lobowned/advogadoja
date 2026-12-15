@@ -79,7 +79,7 @@ Na Justiça do Trabalho existe uma audiência em que as partes podem fazer acord
         },
         {
           q: "Assinei o termo de rescisão. Ainda posso reclamar?",
-          a: "Em regra, sim. A assinatura comprova o recebimento dos valores que estão escritos no termo; o que não foi pago ou foi pago a menos pode ser discutido. Cada caso depende do que foi assinado, por isso eu preciso ver o documento.",
+          a: "Em regra, sim. A assinatura comprova o recebimento dos valores que estão escritos no termo; o que não foi pago ou foi pago a menos pode ser discutido. Cada caso depende do que foi assinado, por isso é preciso ver o documento.",
         },
         {
           q: "Pedi demissão. Tenho direito a quê?",

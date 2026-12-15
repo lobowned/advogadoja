@@ -59,9 +59,9 @@ export default function TrabSemCarteira() {
 
 Com o vínculo reconhecido, a empresa tem que anotar a carteira com as datas certas e pagar o que ficou para trás no período: férias com um terço, 13º salário, FGTS e, se você foi dispensado, as verbas da rescisão. O tempo trabalhado também passa a contar para o INSS.
 
-A ação corre na Justiça do Trabalho. Existe uma audiência em que as partes podem fazer acordo, e em geral é nela que as testemunhas são ouvidas. Eu explico cada etapa antes, para você saber o que vai acontecer.
+A ação corre na Justiça do Trabalho. Existe uma audiência em que as partes podem fazer acordo, e em geral é nela que as testemunhas são ouvidas. Cada etapa é explicada antes, para você saber o que vai acontecer.
 
-Se você era contratado como pessoa jurídica ou como autônomo, o caso pede uma análise à parte: o Supremo Tribunal Federal está julgando esse tipo de contratação e isso afeta o andamento dos processos. Eu olho a sua situação e explico o que muda.`}
+Se você era contratado como pessoa jurídica ou como autônomo, o caso pede uma análise à parte: o Supremo Tribunal Federal está julgando esse tipo de contratação e isso afeta o andamento dos processos. O escritório analisa a sua situação e explica o que muda.`}
       faq={[
         {
           q: "Trabalhei sem carteira. Tenho os mesmos direitos de quem é registrado?",

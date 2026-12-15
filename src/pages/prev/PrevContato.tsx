@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { trackWhatsappClick } from "@/lib/whatsapp-track";
 import { useState } from "react";
 import { motion } from "framer-motion";
 import {
@@ -96,6 +97,7 @@ export default function PrevContato() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.4 }}
                 href={whatsappLink(WHATSAPP_MESSAGES.contato)}
+                onClick={() => trackWhatsappClick("whatsapp_click_prev", "contato_link")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group bg-prev-beige p-8 hover:bg-white transition-colors duration-500"
@@ -117,6 +119,7 @@ export default function PrevContato() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: 0.08 }}
                 href={whatsappLink(WHATSAPP_MESSAGES.contato)}
+                onClick={() => trackWhatsappClick("whatsapp_click_prev", "contato_link")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group bg-prev-beige p-8 hover:bg-white transition-colors duration-500"

@@ -1,4 +1,5 @@
 import React from "react";
+import { trackWhatsappClick } from "@/lib/whatsapp-track";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
@@ -154,7 +155,7 @@ const TrabalhistaLanding = () => {
                 className="bg-[#25D366] hover:bg-[#20BD5A] text-white gap-1.5 sm:gap-2 px-3 sm:px-4 text-xs sm:text-sm active:scale-95 transition-transform"
               >
                 <a 
-                  href={createWhatsAppLink("Olá! Preciso de um advogado trabalhista urgente.")} 
+                  onClick={() => trackWhatsappClick("whatsapp_click_trab", "landing_trabalhista")} href={createWhatsAppLink("Olá! Preciso de um advogado trabalhista urgente.")} 
                   target="_blank" 
                   rel="noopener noreferrer"
                   aria-label="Falar pelo WhatsApp"
@@ -231,7 +232,7 @@ const TrabalhistaLanding = () => {
                   size="lg" 
                   className="bg-[#D4AF37] hover:bg-[#B8860B] text-black text-base sm:text-lg px-6 sm:px-8 py-5 sm:py-6 gap-2 shadow-lg font-semibold active:scale-95 transition-transform w-full sm:w-auto"
                 >
-                  <a href={createWhatsAppLink("Olá! Preciso de orientação sobre meus direitos trabalhistas.")} target="_blank" rel="noopener noreferrer">
+                  <a onClick={() => trackWhatsappClick("whatsapp_click_trab", "landing_trabalhista")} href={createWhatsAppLink("Olá! Preciso de orientação sobre meus direitos trabalhistas.")} target="_blank" rel="noopener noreferrer">
                     <MessageCircle className="h-5 w-5" />
                     Falar com Advogado
                   </a>

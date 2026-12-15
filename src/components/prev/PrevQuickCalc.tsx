@@ -1,4 +1,5 @@
 import { useState, useMemo } from "react";
+import { trackWhatsappClick } from "@/lib/whatsapp-track";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, Calculator } from "lucide-react";
 import { whatsappLink, WHATSAPP_MESSAGES } from "@/lib/prev-config";
@@ -175,6 +176,7 @@ export default function PrevQuickCalc() {
               )}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => trackWhatsappClick("whatsapp_click_prev", "calculo_rapido")}
               className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-prev-navy hover:text-prev-gold transition-colors"
             >
               Quero a análise completa

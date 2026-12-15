@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { trackWhatsappClick } from "@/lib/whatsapp-track";
 import { motion } from "framer-motion";
 import { Briefcase, MapPin, Scale, Shield, MessageCircle } from "lucide-react";
 
@@ -213,6 +214,7 @@ export default function PrevSobre() {
             </p>
             <a
               href={whatsappLink(WHATSAPP_MESSAGES.sobre)}
+              onClick={() => trackWhatsappClick("whatsapp_click_prev", "sobre")}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2.5 bg-[#25D366] hover:bg-[#1FB855] text-white px-9 py-4 rounded-full font-semibold text-lg shadow-xl shadow-[#25D366]/30 transition-all hover:-translate-y-0.5"

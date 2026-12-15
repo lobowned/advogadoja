@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { CheckCircle2, MessageCircle, Mail, FileText } from "lucide-react";
-import { useNavigate, useSearchParams } from "react-router-dom";
+import { Navigate, useNavigate, useSearchParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import PageTransition from "@/components/motion/PageTransition";
 
@@ -9,6 +9,9 @@ const Completed = () => {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const protocolId = searchParams.get("protocol");
+
+  // Sem protocolo ninguém enviou nada: a tela não pode dizer "informações recebidas".
+  if (!protocolId) return <Navigate to="/" replace />;
 
   const handleWhatsAppClick = () => {
     const phoneNumber = "5571997036269";

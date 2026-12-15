@@ -121,7 +121,7 @@ export const blogArticles: BlogArticle[] = [
       faq: [
         {
           question: 'Quais verbas eu tenho direito a receber?',
-          answer: 'Você tem direito a: saldo de salário, aviso prévio (trabalhado ou indenizado), férias vencidas e proporcionais + 1/3, 13º salário proporcional, multa de 40% sobre o FGTS e liberação do FGTS.',
+          answer: 'Na dispensa sem justa causa a lei prevê: saldo de salário, aviso prévio (trabalhado ou indenizado), férias vencidas e proporcionais + 1/3, 13º salário proporcional, multa de 40% sobre o FGTS e liberação do FGTS.',
         },
         {
           question: 'Posso receber seguro-desemprego?',
@@ -175,7 +175,7 @@ export const blogArticles: BlogArticle[] = [
         },
         {
           question: 'Tenho estabilidade após acidente de trabalho?',
-          answer: 'Sim, você tem direito a 12 meses de estabilidade no emprego após receber alta do INSS, desde que tenha recebido auxílio-doença acidentário (B91).',
+          answer: 'Sim. A lei prevê 12 meses de estabilidade no emprego após receber alta do INSS, desde que tenha recebido auxílio-doença acidentário (B91).',
         },
         {
           question: 'Posso pedir indenização da empresa?',
@@ -413,7 +413,7 @@ export const blogArticles: BlogArticle[] = [
     metaTitle: 'Verbas Rescisórias | Calcular Rescisão Trabalhista',
     metaDescription: 'Saiba exatamente o que você deve receber na demissão: FGTS, multa 40%, férias, 13º. Entenda cada verba e como calcular sua rescisão.',
     keywords: ['verbas rescisórias', 'calcular rescisão', 'o que recebo demissão', 'quanto vou receber', 'rescisão trabalhista', 'acerto trabalhista'],
-    excerpt: 'Guia completo sobre todas as verbas que você tem direito ao ser demitido ou pedir demissão. Entenda cada valor e evite ser lesado.',
+    excerpt: 'Guia completo sobre as verbas previstas em lei para quem é demitido ou pede demissão. Entenda cada parcela e como conferir o cálculo.',
     content: {
       intro: 'Ao encerrar um contrato de trabalho, o empregado tem direito a receber diversas verbas rescisórias. O valor e os direitos variam conforme o tipo de demissão. Conhecer seus direitos é fundamental para não sair no prejuízo.',
       whatIs: 'Verbas rescisórias são todos os valores que o empregado deve receber quando o contrato de trabalho é encerrado. Incluem salários pendentes, férias, 13º, FGTS e, dependendo do tipo de demissão, multa e aviso prévio.',
@@ -1658,7 +1658,7 @@ export const blogArticles: BlogArticle[] = [
     metaTitle: 'Insalubridade e Periculosidade | Adicional CLT',
     metaDescription: 'Trabalha em ambiente insalubre ou perigoso? Saiba se tem direito ao adicional de 10%, 20%, 30% ou 40%. Guia completo com advogado.',
     keywords: ['adicional insalubridade', 'trabalho insalubre', 'periculosidade CLT', 'adicional 30%', 'laudo insalubridade', 'trabalho perigoso direitos', 'NR-15'],
-    excerpt: 'Conheça as diferenças entre insalubridade e periculosidade, quando você tem direito e como calcular o adicional.',
+    excerpt: 'Conheça as diferenças entre insalubridade e periculosidade, quando cada adicional é devido e como calcular o adicional.',
     content: {
       intro: 'Milhares de trabalhadores brasileiros têm direito a adicionais de insalubridade ou periculosidade e não recebem. Esses adicionais são devidos quando o trabalho expõe a pessoa a agentes nocivos à saúde ou a riscos de vida.',
       whatIs: 'Insalubridade é a exposição a agentes físicos, químicos ou biológicos prejudiciais à saúde (ruído, calor, produtos químicos, vírus). Periculosidade é a exposição a risco de vida (eletricidade, explosivos, inflamáveis, segurança). São adicionais diferentes que não se acumulam.',
@@ -1708,7 +1708,7 @@ export const blogArticles: BlogArticle[] = [
     slug: 'multa-477-atraso-rescisao',
     title: 'Multa do Artigo 477: Atraso nas Verbas Rescisórias',
     metaTitle: 'Multa 477 CLT | Atraso no Pagamento da Rescisão',
-    metaDescription: 'A empresa atrasou o pagamento das verbas rescisórias? Você tem direito à multa de um salário. Saiba como cobrar.',
+    metaDescription: 'A empresa atrasou o pagamento das verbas rescisórias? A lei prevê multa de um salário nesse caso. Entenda quando ela se aplica.',
     keywords: ['multa 477 CLT', 'atraso verbas rescisórias', 'multa rescisão', 'prazo pagamento demissão', 'TRCT atrasado', 'homologação rescisão'],
     excerpt: 'Entenda o prazo legal para pagamento das verbas rescisórias e como cobrar a multa quando a empresa atrasa.',
     content: {
@@ -2629,7 +2629,7 @@ export const blogArticles: BlogArticle[] = [
     slug: 'intervalo-intrajornada-almoco',
     title: 'Intervalo Intrajornada: Seus Direitos ao Horário de Almoço',
     metaTitle: 'Intervalo Intrajornada | Horário Almoço Não Concedido',
-    metaDescription: 'Não tem intervalo de almoço completo? Saiba que você tem direito a receber hora extra. Entenda a CLT e como cobrar.',
+    metaDescription: 'Não tem intervalo de almoço completo? Veja o que a CLT prevê para o intervalo não concedido e como conferir o seu caso.',
     keywords: ['intervalo intrajornada', 'horário almoço', 'intervalo trabalho', 'descanso não concedido', 'hora extra intervalo', 'CLT intervalo'],
     excerpt: 'Saiba quais são seus direitos em relação ao intervalo de almoço e o que fazer quando a empresa não concede o tempo mínimo.',
     content: {
@@ -2759,7 +2759,7 @@ export const blogArticles: BlogArticle[] = [
         },
         {
           question: 'Tenho direito a horas extras no home office?',
-          answer: 'Depende do controle de jornada. Se há controle (ponto eletrônico, horário fixo), você tem direito a horas extras.',
+          answer: 'Depende do controle de jornada. Se há controle (ponto eletrônico, horário fixo), pode haver direito a horas extras.',
         },
         {
           question: 'A empresa pode exigir câmera ligada o dia todo?',
@@ -3562,7 +3562,7 @@ export const blogArticles: BlogArticle[] = [
     keywords: ['revisão aposentadoria', 'revisão INSS', 'aumentar aposentadoria', 'revisão vida toda', 'revisão teto', 'buraco negro INSS'],
     excerpt: 'Conheça as principais teses de revisão de aposentadoria e descubra se você pode aumentar seu benefício do INSS.',
     content: {
-      intro: 'Muitas aposentadorias foram calculadas com erros ou podem ser recalculadas por teses jurídicas. Conheça as principais revisões e veja se você tem direito.',
+      intro: 'Muitas aposentadorias foram calculadas com erros ou podem ser recalculadas por teses jurídicas. Conheça as principais revisões e entenda quando cada uma se aplica.',
       whatIs: 'Revisão de aposentadoria é o pedido para recalcular o valor do benefício, seja por erro do INSS, inclusão de novos períodos, ou aplicação de teses jurídicas favoráveis.',
       whenYouHaveRight: [
         'Erro no cálculo do INSS',

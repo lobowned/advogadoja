@@ -31,6 +31,7 @@ export default function PrevBpcLoas() {
       whoItems={[
         "Idoso a partir de 65 anos que mora no Brasil.",
         "Pessoa com deficiência de qualquer idade — com impedimento de pelo menos 2 anos que dificulta vida em sociedade.",
+        "Criança ou adulto com autismo (TEA) também pode pedir, quando a avaliação do INSS confirma o impedimento de longo prazo e a renda da família se enquadra.",
         "Renda da família dividida pelo número de pessoas tem que dar menos de 1/4 do salário mínimo (em alguns casos é possível chegar até 1/2).",
         "Não pode estar recebendo outro benefício do INSS ou aposentadoria. Bolsa Família pode acumular.",
         "Família tem que estar inscrita no CadÚnico (o CRAS do seu bairro faz isso, é grátis).",

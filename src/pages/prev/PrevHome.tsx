@@ -84,7 +84,7 @@ export default function PrevHome() {
         {/* FAQ */}
         <PrevFaq
           title="Dúvidas mais frequentes"
-          subtitle="As perguntas que mais escuto no WhatsApp."
+          subtitle="As perguntas que mais chegam pelo WhatsApp."
           items={FAQ_HOME}
         />
 

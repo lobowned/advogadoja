@@ -1441,37 +1441,24 @@ Desde a Lei 13.846/2019, a declaração do sindicato deixou de ser documento suf
     id: 'geral-1',
     slug: 'como-funciona-atendimento-advogado-ja',
     question: 'Como funciona o atendimento do Riccio Advocacia?',
-    answer: `O atendimento online com advogado é permitido e cada vez mais comum.
+    answer: `O escritório atende casos de direito do trabalho e do INSS, e tudo é feito pelo WhatsApp (71) 99703-6269, de segunda a sexta, das 8h às 18h.
 
 **Como funciona:**
-1. **Primeiro contato:** você descreve seu problema pelo chat ou formulário
-2. **Análise inicial:** advogado avalia se pode ajudar
-3. **Consulta:** por videochamada, telefone ou chat
-4. **Documentos:** enviados por e-mail ou WhatsApp
-5. **Acompanhamento:** tudo digital, com atualizações frequentes
+1. **Primeiro contato:** você escreve pelo WhatsApp e conta o que aconteceu
+2. **Organização:** a equipe faz as perguntas necessárias e diz quais documentos reunir
+3. **Análise:** o advogado responsável, Dr. Gilberto Riccio (OAB/BA 46.638), analisa a situação
+4. **Documentos:** enviados por foto ou PDF pelo próprio WhatsApp
+5. **Acompanhamento:** o processo corre em meio eletrônico e você recebe as atualizações
 
-**Vantagens:**
-- Atendimento de qualquer lugar do Brasil
-- Horários mais flexíveis
-- Economia de tempo e deslocamento
-- Documentação organizada digitalmente
-- Comunicação mais ágil
+**O que ajuda a ter em mãos:**
+- Trabalho: carteira de trabalho, contracheques, termo de rescisão, extrato do FGTS
+- INSS: carta de decisão do benefício, laudos e exames, extrato de contribuições (CNIS)
 
-**O que pode ser feito online:**
-- Consultas e orientações
-- Elaboração de contratos e petições
-- Acompanhamento de processos
-- Recursos e defesas
-- Acordos e negociações
-
-**Segurança:**
-- Advogados regularmente inscritos na OAB
-- Sigilo profissional garantido
-- Documentos protegidos por criptografia
-- Pagamentos seguros
+**Sigilo:**
+O que você conta fica protegido pelo sigilo profissional da advocacia. Os honorários são combinados por escrito antes de qualquer medida.
 
 **É válido judicialmente?**
-Sim! O processo judicial brasileiro é digital. Petições, audiências e até julgamentos podem ser online.`,
+Sim. O processo judicial brasileiro é eletrônico: petições e audiências podem ser feitas a distância.`,
     area: 'geral',
     keywords: ['advogado online', 'atendimento jurídico online', 'consulta advogado internet', 'advogado digital'],
     relatedQuestions: ['geral-2', 'geral-3', 'geral-4'],

@@ -328,7 +328,7 @@ const FAQQuestion = () => {
                     <Badge className={`${areaColors[faq.area]} text-white`}>
                       {areaLabels[faq.area]}
                     </Badge>
-                    <Button variant="ghost" size="icon" onClick={shareOnWhatsApp}>
+                    <Button variant="ghost" size="icon" onClick={shareOnWhatsApp} aria-label="Compartilhar esta pergunta pelo WhatsApp">
                       <Share2 className="h-4 w-4" />
                     </Button>
                   </div>

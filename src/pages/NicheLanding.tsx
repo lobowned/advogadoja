@@ -244,7 +244,7 @@ const NicheLanding = () => {
               Quer entender o seu caso?
             </h2>
             <p className="text-primary-foreground/80 mb-8 max-w-xl mx-auto">
-              {triagem ? "Conte o que aconteceu pelo WhatsApp." : "Conte o que aconteceu pelo WhatsApp ou pelo chat."} A primeira resposta indica quais
+              Conte o que aconteceu pelo WhatsApp. A primeira resposta indica quais
               documentos reunir e quais prazos observar em {nicheInfo.name}.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -300,11 +300,11 @@ const NicheLanding = () => {
         <section className="py-16">
           <div className="container mx-auto px-4">
             <h2 className="text-xl font-bold text-center mb-8">
-              Outras Áreas de Atuação
+              {triagem ? "A outra área do escritório" : "Outras Áreas de Atuação"}
             </h2>
             <div className="flex flex-wrap justify-center gap-3">
               {niches
-                .filter(n => n.id !== nicheId)
+                .filter(n => n.id !== nicheId && (!triagem || n.id === "trabalhista" || n.id === "previdenciario"))
                 .map((niche) => (
                   <Link 
                     key={niche.id} 

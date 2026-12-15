@@ -389,7 +389,7 @@ export default function PrevAreaPage({
               <MessageCircle className="w-5 h-5" strokeWidth={2.2} />
               Falar agora pelo WhatsApp
             </PrevWhatsappButton>
-            <p className="text-xs text-prev-navy/50 mt-5 tracking-wide">
+            <p className="text-xs text-prev-navy/70 mt-5 tracking-wide">
               Atendimento online pelo WhatsApp · Sigilo profissional
             </p>
           </div>

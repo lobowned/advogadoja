@@ -19,11 +19,11 @@ const BlogCard = ({ article, variant = "default" }: BlogCardProps) => {
   const isNew = new Date(article.updatedAt) > new Date(Date.now() - 7 * 24 * 60 * 60 * 1000);
   
   const nicheColors: Record<string, string> = {
-    trabalhista: "bg-blue-500/10 text-blue-600 border-blue-200",
-    familia: "bg-pink-500/10 text-pink-600 border-pink-200",
-    civil: "bg-amber-500/10 text-amber-600 border-amber-200",
-    previdenciario: "bg-green-500/10 text-green-600 border-green-200",
-    penal: "bg-red-500/10 text-red-600 border-red-200",
+    trabalhista: "bg-[#8a6a1f]/10 text-[#6b4f17] border-[#8a6a1f]/30",
+    familia: "bg-[#8a6a1f]/10 text-[#6b4f17] border-[#8a6a1f]/30",
+    civil: "bg-[#8a6a1f]/10 text-[#6b4f17] border-[#8a6a1f]/30",
+    previdenciario: "bg-[#8a6a1f]/10 text-[#6b4f17] border-[#8a6a1f]/30",
+    penal: "bg-[#8a6a1f]/10 text-[#6b4f17] border-[#8a6a1f]/30",
   };
 
   if (variant === "compact") {

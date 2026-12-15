@@ -69,7 +69,7 @@ const FAQIndex = () => {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     "name": "Perguntas frequentes sobre trabalho e INSS",
-    "description": "Tire suas dúvidas jurídicas: trabalhista, família, previdenciário, civil, consumidor e penal. Respostas do Dr. Gilberto Riccio, OAB/BA 46.638.",
+    "description": "Dúvidas sobre trabalho e INSS respondidas em linguagem simples pela equipe da Riccio Advocacia, OAB/BA 46.638.",
     "url": canonicalUrl,
     "mainEntity": {
       "@type": "ItemList",

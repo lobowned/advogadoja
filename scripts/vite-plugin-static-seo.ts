@@ -485,7 +485,7 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       route: "/guias",
       title: `Guias Jurídicos por Área | ${BRAND}`,
       description:
-        "Guias completos e gratuitos sobre direitos trabalhistas, INSS, família, consumidor e defesa criminal, com base legal e perguntas frequentes. OAB/BA 46.638.",
+        "Guias completos sobre direitos trabalhistas e INSS, com base legal e perguntas frequentes. OAB/BA 46.638.",
       h1: "Guias jurídicos por área",
       sections: guias.map((g) => ({ h2: g.h1, paragraphs: [g.metaDescription] })),
       links: [
@@ -674,7 +674,7 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       route: "/artigos",
       title: `Artigos Jurídicos | ${BRAND}`,
       description:
-        "Central de conhecimento jurídico. Artigos completos sobre Direito Trabalhista, Família, Civil, Previdenciário e Criminal.",
+        "Artigos sobre direito do trabalho e benefícios do INSS: direitos, prazos e documentos explicados em linguagem simples.",
       h1: "Artigos jurídicos",
       linkGroups: niches.map((n) => ({
         h2: n.name,
@@ -751,10 +751,10 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
     const areas = [...new Set(faqs.map((f) => f.area))];
     pages.push({
       route: "/perguntas",
-      title: `Perguntas Frequentes sobre Direito | ${BRAND}`,
+      title: `Perguntas frequentes sobre trabalho e INSS | ${BRAND}`,
       description:
-        "Dúvidas jurídicas respondidas em linguagem simples, com a base legal: trabalhista, família, previdenciário, civil, consumidor e penal.",
-      h1: "Perguntas Frequentes sobre Direito",
+        "Dúvidas sobre trabalho e INSS respondidas em linguagem simples, com a base legal.",
+      h1: "Perguntas frequentes sobre trabalho e INSS",
       linkGroups: areas.map((a) => ({
         h2: areaLabels[a] || a,
         links: faqs.filter((f) => f.area === a).map((f) => ({ href: `/perguntas/${f.slug}`, label: f.question })),

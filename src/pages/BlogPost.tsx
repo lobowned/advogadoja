@@ -2,6 +2,7 @@ import { Link, useParams, Navigate } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { ArrowLeft, Scale, Clock, CheckCircle, FileText, AlertCircle, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import Navbar from "@/components/Navbar";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -89,11 +90,11 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
   ];
 
   const nicheColors: Record<string, string> = {
-    trabalhista: "bg-blue-500/10 text-blue-600 border-blue-200",
-    familia: "bg-pink-500/10 text-pink-600 border-pink-200",
-    civil: "bg-amber-500/10 text-amber-600 border-amber-200",
-    previdenciario: "bg-green-500/10 text-green-600 border-green-200",
-    penal: "bg-red-500/10 text-red-600 border-red-200",
+    trabalhista: "bg-[#8a6a1f]/10 text-[#6b4f17] border-[#8a6a1f]/30",
+    familia: "bg-[#8a6a1f]/10 text-[#6b4f17] border-[#8a6a1f]/30",
+    civil: "bg-[#8a6a1f]/10 text-[#6b4f17] border-[#8a6a1f]/30",
+    previdenciario: "bg-[#8a6a1f]/10 text-[#6b4f17] border-[#8a6a1f]/30",
+    penal: "bg-[#8a6a1f]/10 text-[#6b4f17] border-[#8a6a1f]/30",
   };
 
   // Schema.org Article - Enhanced for rich snippets
@@ -196,23 +197,10 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
       <ReadingProgressBar />
 
       <div className="min-h-screen bg-background">
-        {/* Header */}
-        <header className="border-b">
-          <div className="container mx-auto px-4 py-4">
-            <div className="flex items-center justify-between">
-              <Link to="/" className="flex items-center gap-2 text-primary hover:opacity-80 transition-opacity">
-                <Scale className="w-6 h-6" />
-                <span className="font-bold text-lg">Riccio Advocacia</span>
-              </Link>
-              <Button asChild variant="outline" size="sm">
-                <Link to={triagem ? triagem.href : "/"}>{triagem ? triagem.botao : "Falar com Advogado"}</Link>
-              </Button>
-            </div>
-          </div>
-        </header>
+        <Navbar />
 
         {/* Breadcrumb (Início › Artigos › Área › título) */}
-        <nav className="border-b bg-muted/30">
+        <nav className="border-b bg-muted/30 pt-16 md:pt-20">
           <div className="container mx-auto px-4 py-3">
             <Breadcrumbs items={breadcrumbItems} className="font-sans" />
           </div>
@@ -326,7 +314,7 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
                     <ul className="grid sm:grid-cols-2 gap-3">
                       {article.content.documents.map((doc, index) => (
                         <li key={index} className="flex items-center gap-2 text-sm">
-                          <div className="w-2 h-2 rounded-full bg-blue-600" />
+                          <div className="w-2 h-2 rounded-full bg-[#8a6a1f]" />
                           {doc}
                         </li>
                       ))}
@@ -395,7 +383,7 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
                         ? "Três perguntas rápidas e a conversa segue pelo WhatsApp com o escritório do Dr. Gilberto Riccio, OAB/BA 46.638. Não precisa mandar documento agora."
                         : `Fale com um advogado que atua em ${nicheInfo.name}. Atendimento online, com sigilo profissional.`}
                     </p>
-                    <Button asChild size="lg">
+                    <Button asChild size="lg" className="bg-[#1faa59] hover:bg-[#1b9750] text-white">
                       <Link to={triagem ? triagem.href : "/"}>{triagem ? triagem.botao : "Falar com advogado"}</Link>
                     </Button>
                   </CardContent>

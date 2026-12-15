@@ -25,11 +25,11 @@ const nicheIcons: Record<string, React.ReactNode> = {
 };
 
 const nicheColors: Record<string, string> = {
-  trabalhista: "bg-blue-500/10 text-blue-600 hover:bg-blue-500/20 border-blue-200",
-  familia: "bg-pink-500/10 text-pink-600 hover:bg-pink-500/20 border-pink-200",
-  civil: "bg-amber-500/10 text-amber-600 hover:bg-amber-500/20 border-amber-200",
-  previdenciario: "bg-green-500/10 text-green-600 hover:bg-green-500/20 border-green-200",
-  penal: "bg-red-500/10 text-red-600 hover:bg-red-500/20 border-red-200",
+  trabalhista: "bg-[#8a6a1f]/10 text-[#6b4f17] hover:bg-[#8a6a1f]/20 border-[#8a6a1f]/30",
+  familia: "bg-[#8a6a1f]/10 text-[#6b4f17] hover:bg-[#8a6a1f]/20 border-[#8a6a1f]/30",
+  civil: "bg-[#8a6a1f]/10 text-[#6b4f17] hover:bg-[#8a6a1f]/20 border-[#8a6a1f]/30",
+  previdenciario: "bg-[#8a6a1f]/10 text-[#6b4f17] hover:bg-[#8a6a1f]/20 border-[#8a6a1f]/30",
+  penal: "bg-[#8a6a1f]/10 text-[#6b4f17] hover:bg-[#8a6a1f]/20 border-[#8a6a1f]/30",
 };
 
 const Blog = () => {
@@ -50,7 +50,7 @@ const Blog = () => {
   
   const pageDescription = selectedNiche
     ? `Leia artigos completos sobre ${selectedNiche.name}. ${selectedNiche.description}`
-    : "Central de conhecimento jurídico. Artigos completos sobre Direito Trabalhista, Família, Civil, Previdenciário e Criminal.";
+    : "Artigos sobre direito do trabalho e benefícios do INSS: direitos, prazos e documentos explicados em linguagem simples.";
 
   // Decode HTML entities in news titles
   const processedNews = recentNews?.map(article => ({

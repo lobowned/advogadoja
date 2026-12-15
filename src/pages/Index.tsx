@@ -2,7 +2,7 @@ import { Helmet } from "react-helmet-async";
 import PageTransition from "@/components/motion/PageTransition";
 import { Link } from "react-router-dom";
 import HeroSection from "@/components/HeroSection";
-import LawyerChatSection from "@/components/LawyerChatSection";
+import HomePassos from "@/components/HomePassos";
 import ObjecionsFAQ from "@/components/ObjecionsFAQ";
 import Navbar from "@/components/Navbar";
 import PracticeAreasSection from "@/components/PracticeAreasSection";
@@ -36,7 +36,7 @@ const Index = () => {
       "height": 512
     },
     "image": "https://riccioadvocacia.online/og-image.png",
-    "description": "Escritório de advocacia online que atua em todas as áreas do direito. Trabalhista, Família, Consumidor, Previdenciário, Civil e Criminal. Atendimento via WhatsApp.",
+    "description": "Escritório de advocacia online que atua em direito do trabalho e em benefícios do INSS. Atendimento pelo WhatsApp.",
     "telephone": "+55-71-99703-6269",
     "legalName": "Riccio Advocacia",
     "taxID": "50.947.818/0001-94",
@@ -48,12 +48,9 @@ const Index = () => {
     },
     "slogan": "Seu direito, nossa missão",
     "knowsAbout": [
-      "Direito Trabalhista",
-      "Direito de Família",
-      "Direito do Consumidor",
+      "Direito do Trabalho",
       "Direito Previdenciário",
-      "Direito Civil",
-      "Direito Penal"
+      "Benefícios do INSS"
     ],
     "contactPoint": [
       {
@@ -81,7 +78,7 @@ const Index = () => {
     "@id": "https://riccioadvocacia.online/#localbusiness",
     "name": "Riccio Advocacia",
     "image": "https://riccioadvocacia.online/og-image.png",
-    "description": "Escritório de advocacia online. Trabalhista, Família, Consumidor, Previdenciário, Civil e Criminal. Atendimento online em todo o Brasil.",
+    "description": "Escritório de advocacia online: direito do trabalho e benefícios do INSS. Atendimento pelo WhatsApp na Bahia.",
     "url": "https://riccioadvocacia.online",
     "telephone": "+55-71-99703-6269",
     "currenciesAccepted": "BRL",
@@ -98,7 +95,7 @@ const Index = () => {
     "@type": "LegalService",
     "@id": "https://riccioadvocacia.online/#legalservice",
     "name": "Riccio Advocacia - Escritório de Advocacia Online",
-    "description": "Escritório que atua em Direito Trabalhista, Família, Consumidor, Previdenciário, Civil e Criminal. Atendimento via WhatsApp em todo o Brasil.",
+    "description": "Escritório que atua em direito do trabalho e em benefícios do INSS. Atendimento pelo WhatsApp na Bahia.",
     "url": "https://riccioadvocacia.online",
     "telephone": "+55-71-99703-6269",
     "areaServed": {
@@ -107,15 +104,12 @@ const Index = () => {
     },
     "serviceType": [
       "Reclamação Trabalhista",
-      "Divórcio e Guarda de Filhos",
-      "Pensão Alimentícia",
+      "Verbas Rescisórias",
+      "Reconhecimento de Vínculo de Emprego",
       "Aposentadoria INSS",
       "Auxílio-Doença",
-      "Indenização Consumidor",
-      "Voo Cancelado",
-      "Negativação Indevida",
-      "Inventário e Herança",
-      "Defesa Criminal"
+      "BPC/LOAS",
+      "Pensão por Morte"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
@@ -127,22 +121,6 @@ const Index = () => {
             "@type": "Service",
             "name": "Direito Trabalhista",
             "description": "Demissão, verbas rescisórias, horas extras, assédio moral"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Direito de Família",
-            "description": "Divórcio, guarda de filhos, pensão alimentícia, inventário"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Direito do Consumidor",
-            "description": "Voo cancelado, plano de saúde, negativação indevida"
           }
         },
         {
@@ -178,8 +156,8 @@ const Index = () => {
   const webPageSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Advogado em Salvador e Online | Riccio Advocacia",
-    "description": "Precisa de advogado? Atuação em Direito Trabalhista, Família, Consumidor, Previdenciário, Civil e Criminal. Atendimento via WhatsApp. Atendimento online.",
+    "name": "Advogado Trabalhista e do INSS na Bahia | Riccio Advocacia",
+    "description": "Riccio Advocacia (OAB/BA 46.638): direito do trabalho e benefícios do INSS. Atendimento online pelo WhatsApp em Salvador, Camaçari e em toda a Bahia.",
     "url": "https://riccioadvocacia.online",
     "isPartOf": {
       "@type": "WebSite",
@@ -202,19 +180,19 @@ const Index = () => {
   return (
     <PageTransition variant="slideUp">
       <Helmet>
-        <title>Advogado em Salvador e Online | Riccio Advocacia</title>
-        <meta name="description" content="Riccio Advocacia (OAB/BA 46.638): trabalhista, INSS, família, consumidor, cível e criminal, em Salvador, Camaçari, Lauro de Freitas e online pelo WhatsApp." />
-        <meta name="keywords" content="advogado online, advogado trabalhista, advogado família, advogado consumidor, advogado previdenciário INSS, advogado civil, advogado criminal, divórcio online, pensão alimentícia, demissão sem justa causa, verbas rescisórias, aposentadoria INSS, auxílio-doença, BPC LOAS, voo cancelado, plano de saúde negou, nome sujo, negativação indevida, inventário, defesa criminal, falar com advogado agora" />
+        <title>Advogado Trabalhista e do INSS na Bahia | Riccio Advocacia</title>
+        <meta name="description" content="Riccio Advocacia (OAB/BA 46.638): direito do trabalho e benefícios do INSS. Atendimento online pelo WhatsApp em Salvador, Camaçari e em toda a Bahia." />
+        <meta name="keywords" content="advogado trabalhista, advogado previdenciário, advogado INSS, verbas rescisórias, trabalho sem carteira assinada, auxílio-doença negado, BPC LOAS, aposentadoria, advogado online Bahia, advogado Salvador, advogado Camaçari" />
         <link rel="canonical" href="https://riccioadvocacia.online" />
         
-        <meta property="og:title" content="Advogado em Salvador e Online | Riccio Advocacia" />
-        <meta property="og:description" content="Riccio Advocacia (OAB/BA 46.638): trabalhista, INSS, família, consumidor, cível e criminal. Atendimento online pelo WhatsApp." />
+        <meta property="og:title" content="Advogado Trabalhista e do INSS na Bahia | Riccio Advocacia" />
+        <meta property="og:description" content="Riccio Advocacia (OAB/BA 46.638): direito do trabalho e benefícios do INSS. Atendimento online pelo WhatsApp em Salvador, Camaçari e em toda a Bahia." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://riccioadvocacia.online" />
         
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Advogado em Salvador e Online | Riccio Advocacia" />
-        <meta name="twitter:description" content="Riccio Advocacia (OAB/BA 46.638): trabalhista, INSS, família, consumidor, cível e criminal. Atendimento online pelo WhatsApp." />
+        <meta name="twitter:title" content="Advogado Trabalhista e do INSS na Bahia | Riccio Advocacia" />
+        <meta name="twitter:description" content="Riccio Advocacia (OAB/BA 46.638): direito do trabalho e benefícios do INSS. Atendimento online pelo WhatsApp em Salvador, Camaçari e em toda a Bahia." />
 
         
         <script type="application/ld+json">
@@ -243,10 +221,9 @@ const Index = () => {
         {/* Hero Section */}
         <HeroSection />
 
-        {/* Chat Virtual — triagem automática 24/7 que vira WhatsApp pro Dr. Gilberto */}
-        <LawyerChatSection />
-
         <PracticeAreasSection />
+
+        <HomePassos />
 
         <HomeDestaques />
 
@@ -254,9 +231,9 @@ const Index = () => {
 
 
         {/* Footer */}
-        <footer className="border-t bg-gradient-to-b from-muted/30 to-muted/50 py-8 sm:py-10 safe-bottom">
+        <footer className="border-t border-accent/30 bg-[#131110] text-[#cfc6b3] py-10 sm:py-12 safe-bottom [&_.text-foreground]:text-[#f5efe0] [&_.text-muted-foreground]:text-[#cfc6b3] [&_a:hover]:text-[#f3d98b]">
           <div className="container mx-auto px-4">
-            <div className="mb-8 pb-8 border-b border-border/60">
+            <div className="mb-8 pb-8 border-b border-[#d4af37]/25">
               <SiteLinks />
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-center md:text-left text-sm text-muted-foreground">
@@ -264,7 +241,7 @@ const Index = () => {
                 <p className="font-semibold text-foreground mb-2">Riccio Advocacia</p>
                 <p>OAB/BA 46.638 | CNPJ 50.947.818/0001-94</p>
                 <p>© {new Date().getFullYear()}</p>
-                <p className="mt-2">Atendimento: seg-sex 8h às 20h</p>
+                <p className="mt-2">Atendimento: segunda a sexta, das 8h às 18h</p>
               </div>
               <div className="flex flex-col items-center md:items-end gap-3">
                 <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4">

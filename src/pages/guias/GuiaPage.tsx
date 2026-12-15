@@ -2,7 +2,6 @@ import { useParams, Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import Navbar from "@/components/Navbar";
 import PageTransition from "@/components/motion/PageTransition";
-import LawyerChatSection from "@/components/LawyerChatSection";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import NotFound from "@/pages/NotFound";
 import { getGuia, ancora, contarPalavras } from "@/data/guias";
@@ -173,11 +172,7 @@ const GuiaPage = () => {
                           <Link to={triagem.href} className="inline-flex items-center min-h-[44px] px-5 rounded bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90">
                             Contar o meu caso
                           </Link>
-                        ) : (
-                          <a href="#chat" className="inline-flex items-center min-h-[44px] px-5 rounded bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90">
-                            Conversar no chat
-                          </a>
-                        )}
+                        ) : null}
                         <a href={whatsapp} target="_blank" rel="noopener noreferrer" onClick={contarWhatsapp}
                           className="inline-flex items-center min-h-[44px] px-5 rounded border border-foreground text-foreground text-sm font-semibold hover:bg-foreground hover:text-background">
                           Falar no WhatsApp
@@ -234,11 +229,6 @@ const GuiaPage = () => {
           </main>
         </div>
 
-        {!triagem && (
-          <section id="chat" className="scroll-mt-20">
-            <LawyerChatSection area={guia.chatArea} />
-          </section>
-        )}
 
         <GuiaFooter />
       </div>

@@ -50,18 +50,21 @@ const Navbar = ({ onCtaClick }: NavbarProps) => {
               Antes: "#"/"#advogados" (quebrados fora da home), Casos (resultados com valor,
               vedado pela OAB), Notícias (conteúdo de terceiros) e Mapa. */}
           <div className="flex items-center gap-3 sm:gap-5 md:gap-8">
-            <Link to="/" className={`${linkClass} text-xs md:text-sm`}>
-              Início
+            <Link to="/" className="font-display text-base md:text-xl text-[#f5efe0] tracking-wide whitespace-nowrap" aria-label="Riccio Advocacia, página inicial">
+              Riccio <span className="text-[#e3bd55]">Advocacia</span>
             </Link>
-            <Link to="/guias" className={`${linkClass} text-xs md:text-sm`}>
-              Guias
+            <Link to="/advogado-trabalhista-online" className={`${linkClass} text-xs md:text-sm`}>
+              Trabalhista
             </Link>
-            <Link to="/artigos" className={`${linkClass} text-xs md:text-sm`}>
-              Artigos
+            <Link to="/prev" className={`${linkClass} text-xs md:text-sm`}>
+              INSS
             </Link>
-            <Link to="/calculadoras" className={`${linkClass} text-xs md:text-sm`}>
+            <Link to="/calculadoras" className={`${linkClass} text-xs md:text-sm hidden sm:inline`}>
               <Calculator className="w-3.5 h-3.5 sm:w-4 sm:h-4 inline-block align-middle mr-1" />
-              <span className="hidden sm:inline align-middle">Calculadoras</span>
+              <span className="align-middle">Calculadoras</span>
+            </Link>
+            <Link to="/artigos" className={`${linkClass} text-xs md:text-sm hidden md:inline`}>
+              Artigos
             </Link>
           </div>
 

@@ -94,7 +94,6 @@ import {
 
 // Components
 import { FloatingWhatsApp } from "./components/FloatingWhatsApp";
-import { FloatingChatWidget, INLINE_CHAT_ROUTES } from "./components/FloatingChatWidget";
 
 const queryClient = new QueryClient();
 
@@ -110,8 +109,9 @@ const ConditionalFloatingWhatsApp = () => {
     location.pathname.startsWith("/riccioadvocacia")
   )
     return null;
-  // Uma bolinha só por página: onde o chat flutuante aparece, o WhatsApp flutuante some.
-  if (!INLINE_CHAT_ROUTES.some((r) => r.test(location.pathname))) return null;
+  if (/^\/(admin|concluido|questionario|conversao)/.test(location.pathname)) return null;
+  // Páginas por cidade têm o próprio botão, com a cidade na mensagem.
+  if (/^\/advogado-(trabalhista|previdenciario)-[a-z]/.test(location.pathname) && location.pathname !== "/advogado-trabalhista-online") return null;
   return <FloatingWhatsApp />;
 };
 
@@ -431,7 +431,6 @@ const App = () => (
               >
                 <AnimatedRoutes />
                 <ConditionalFloatingWhatsApp />
-                <FloatingChatWidget />
               </BrowserRouter>
             </LawyerPresenceProvider>
           </TooltipProvider>

@@ -1,167 +1,102 @@
-import { m } from 'framer-motion';
+import { Link } from "react-router-dom";
+import { Briefcase, HeartPulse, ArrowRight, Check } from "lucide-react";
 import { trackWhatsappClick } from "@/lib/whatsapp-track";
-import { useInView } from 'react-intersection-observer';
-import { 
-  Briefcase, 
-  Users, 
-  ShoppingCart, 
-  Heart, 
-  Scale, 
-  Shield,
-  ArrowRight,
-  MessageCircle
-} from 'lucide-react';
-import { Link } from 'react-router-dom';
-import { Button } from '@/components/ui/button';
-import { HOME_AREAS, HOME_INTRO, type HomeArea } from '@/data/home-content';
+import { HOME_AREAS, HOME_INTRO, type HomeArea } from "@/data/home-content";
 
-const WHATSAPP_NUMBER = '5571997036269';
+const WHATSAPP_NUMBER = "5571997036269";
 
-const areaIcons: Record<HomeArea['id'], typeof Briefcase> = {
+const areaIcons: Record<HomeArea["id"], typeof Briefcase> = {
   trabalhista: Briefcase,
-  familia: Users,
-  consumidor: ShoppingCart,
-  previdenciario: Heart,
-  civil: Scale,
-  criminal: Shield,
+  previdenciario: HeartPulse,
 };
 
-// Textos e links em src/data/home-content.ts (os mesmos vão no HTML pronto da home).
-const practiceAreas = HOME_AREAS.map((area) => ({ ...area, icon: areaIcons[area.id] }));
-
-const fadeInUp = {
-  hidden: { opacity: 0, y: 20 },
-  visible: { opacity: 1, y: 0 }
-};
-
-const staggerContainer = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: {
-      staggerChildren: 0.1
-    }
-  }
-};
-
-const PracticeAreasSection = () => {
-  const [ref, inView] = useInView({
-    triggerOnce: true,
-    threshold: 0.1
-  });
-
-  const handleWhatsApp = (message: string, areaId?: string) => {
-    // Trabalhista e previdenciário contam a conversão da campanha da área.
-    if (areaId === "trabalhista") trackWhatsappClick("whatsapp_click_trab", "inicio_cartao_trabalhista");
-    if (areaId === "previdenciario") trackWhatsappClick("whatsapp_click_prev", "inicio_cartao_previdenciario");
-    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-    window.open(url, '_blank');
-  };
-
-  return (
-    <section ref={ref} className="py-16 sm:py-20 bg-background border-b border-accent/30">
-      <div className="container mx-auto px-4">
-        <m.div
-          initial="hidden"
-          animate={inView ? "visible" : "hidden"}
-          variants={staggerContainer}
-          className="space-y-12"
-        >
-          {/* Header */}
-          <m.div variants={fadeInUp} className="text-center max-w-3xl mx-auto">
-            <div className="inline-flex items-center gap-3 mb-5">
-              <span className="h-px w-8 bg-accent" />
-              <span className="text-[11px] sm:text-xs font-sans font-medium tracking-[0.25em] uppercase text-[#8a6a1f]">
-                Áreas de atuação
-              </span>
-              <span className="h-px w-8 bg-accent" />
-            </div>
-            <h2 className="font-display text-3xl md:text-5xl text-foreground mb-4 leading-tight">
-              Um escritório, <em className="not-italic text-primary">seis áreas</em> do direito.
-            </h2>
-            <p className="text-base sm:text-lg text-muted-foreground font-sans leading-relaxed">
-              {HOME_INTRO}
-            </p>
-          </m.div>
-
-          {/* Practice Areas Grid */}
-          <m.div
-            variants={staggerContainer}
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-accent/30 border border-accent/30"
-          >
-            {practiceAreas.map((area) => {
-              const Icon = area.icon;
-              return (
-                <m.article
-                  key={area.id}
-                  variants={fadeInUp}
-                  className="group bg-card p-7 sm:p-8 transition-colors duration-300 hover:bg-muted/50"
-                >
-                  <div className="flex items-center justify-between mb-5">
-                    <div className="w-12 h-12 border border-accent/60 flex items-center justify-center">
-                      <Icon className="w-6 h-6 text-primary" strokeWidth={1.5} />
-                    </div>
-                    <span className="text-[10px] font-sans font-medium uppercase tracking-[0.2em] text-[#8a6a1f]">
-                      Direito
-                    </span>
-                  </div>
-
-                  <h3 className="font-display text-2xl text-foreground mb-3">
-                    {area.title}
-                  </h3>
-
-                  <p className="text-sm text-muted-foreground font-sans mb-5 leading-relaxed">
-                    {area.description}
-                  </p>
-
-                  <ul className="space-y-1.5 mb-6">
-                    {area.services.slice(0, 3).map((service, i) => (
-                      <li key={i} className="flex items-center gap-2 text-xs font-sans text-foreground/80">
-                        <span className="w-1 h-1 rounded-full bg-accent" />
-                        {service}
-                      </li>
-                    ))}
-                  </ul>
-
-                  <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
-                    <button
-                      onClick={() => handleWhatsApp(area.message, area.id)}
-                      className="inline-flex items-center gap-2 text-sm font-sans font-medium text-primary border-b border-primary/40 pb-1 hover:border-primary transition-colors"
-                    >
-                      Falar com advogado
-                      <ArrowRight className="w-4 h-4" />
-                    </button>
-                    <Link
-                      to={area.href}
-                      className="text-sm font-sans text-muted-foreground underline underline-offset-4 decoration-accent/60 hover:text-foreground transition-colors"
-                    >
-                      Saiba mais sobre {area.linkLabel}
-                    </Link>
-                  </div>
-                </m.article>
-              );
-            })}
-          </m.div>
-
-          {/* CTA */}
-          <m.div variants={fadeInUp} className="text-center pt-4">
-            <p className="text-muted-foreground font-sans mb-5 text-sm sm:text-base">
-              Não sabe em qual área se enquadra seu caso? Conte o que aconteceu pelo WhatsApp.
-            </p>
-            <Button
-              size="lg"
-              onClick={() => handleWhatsApp("Olá! Preciso falar com um advogado.")}
-              className="bg-primary hover:bg-primary/90 text-primary-foreground font-sans font-medium rounded-sm px-8 h-12 shadow-button"
-            >
-              <MessageCircle className="w-5 h-5 mr-2" />
-              Falar com Advogado
-              <ArrowRight className="w-5 h-5 ml-2" />
-            </Button>
-          </m.div>
-        </m.div>
+/** As duas áreas do escritório. Textos e links em src/data/home-content.ts (os mesmos vão no HTML pronto da home). */
+const PracticeAreasSection = () => (
+  <section id="areas" className="py-16 sm:py-24 bg-background border-b border-accent/30">
+    <div className="container mx-auto px-5">
+      <div className="max-w-3xl mb-12">
+        <p className="inline-flex items-center gap-3 text-[11px] sm:text-xs font-sans font-semibold tracking-[0.22em] uppercase text-[#8a6a1f] mb-4">
+          <span className="h-px w-8 bg-accent" />
+          Áreas de atuação
+        </p>
+        <h2 className="font-display font-medium text-4xl md:text-5xl text-foreground leading-[1.1] mb-5">
+          Duas áreas. É só nisso que o escritório trabalha.
+        </h2>
+        <p className="text-base sm:text-lg text-muted-foreground font-sans leading-relaxed">{HOME_INTRO}</p>
       </div>
-    </section>
-  );
-};
+
+      <div className="grid gap-6 lg:grid-cols-2">
+        {HOME_AREAS.map((area) => {
+          const Icon = areaIcons[area.id];
+          const evento = area.id === "trabalhista" ? "whatsapp_click_trab" : "whatsapp_click_prev";
+          return (
+            <article
+              key={area.id}
+              className="flex flex-col rounded-lg border border-accent/40 bg-card shadow-[0_12px_40px_-24px_rgba(19,17,16,0.45)] overflow-hidden"
+            >
+              <div className="bg-[#131110] text-[#f5efe0] px-7 py-7 sm:px-9 sm:py-8">
+                <div className="flex items-center gap-4">
+                  <span className="w-12 h-12 rounded-full border border-[#e3bd55]/60 flex items-center justify-center shrink-0">
+                    <Icon className="w-6 h-6 text-[#e3bd55]" strokeWidth={1.5} />
+                  </span>
+                  <div>
+                    <p className="text-[11px] font-sans font-semibold uppercase tracking-[0.22em] text-[#e3bd55]">{area.title}</p>
+                    <h3 className="font-display font-medium text-3xl leading-tight">{area.chamada}</h3>
+                  </div>
+                </div>
+                <p className="mt-4 text-[15px] font-sans leading-relaxed text-[#e9e1cf]">{area.description}</p>
+              </div>
+
+              <div className="flex-1 flex flex-col px-7 py-7 sm:px-9 sm:py-8">
+                <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-2.5 mb-7">
+                  {area.services.map((service) => (
+                    <li key={service} className="flex items-start gap-2.5 text-[15px] font-sans text-foreground">
+                      <Check className="w-4 h-4 mt-1 text-[#8a6a1f] shrink-0" strokeWidth={2.5} />
+                      {service}
+                    </li>
+                  ))}
+                </ul>
+
+                <ul className="mb-8 divide-y divide-accent/25 border-y border-accent/25">
+                  {area.topics.map((t) => (
+                    <li key={t.href}>
+                      <Link
+                        to={t.href}
+                        className="group flex items-center justify-between gap-4 py-3.5 text-[15px] font-sans font-medium text-foreground hover:text-[#8a6a1f] transition-colors"
+                      >
+                        {t.label}
+                        <ArrowRight className="w-4 h-4 shrink-0 text-[#8a6a1f] transition-transform group-hover:translate-x-1" />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+
+                <div className="mt-auto flex flex-col sm:flex-row sm:items-center gap-4">
+                  <a
+                    href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(area.message)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => trackWhatsappClick(evento, `inicio_cartao_${area.id}`)}
+                    data-testid={`cartao-whatsapp-${area.id}`}
+                    className="inline-flex items-center justify-center gap-2.5 min-h-[52px] px-6 rounded-md bg-[#1faa59] hover:bg-[#1b9750] text-white text-[15px] font-sans font-semibold transition-colors"
+                  >
+                    <svg viewBox="0 0 24 24" className="w-5 h-5 fill-current shrink-0" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.03c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.5-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg>
+                    {area.botao}
+                  </a>
+                  <Link
+                    to={area.href}
+                    className="text-sm font-sans text-muted-foreground underline underline-offset-4 decoration-accent/60 hover:text-foreground transition-colors"
+                  >
+                    Saiba mais sobre {area.linkLabel}
+                  </Link>
+                </div>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+);
 
 export default PracticeAreasSection;

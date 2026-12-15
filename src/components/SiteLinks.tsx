@@ -6,20 +6,19 @@ import { LOCAL_CITY_NAMES } from "@/data/local-page-keys";
  * Ajuda o Google a achar e dar peso às páginas principais a partir da página inicial.
  */
 const GUIDES = [
-  { href: "/guia/trabalhista", label: "Direitos trabalhistas" },
-  { href: "/guia/previdenciario", label: "INSS e aposentadoria" },
-  { href: "/guia/familia", label: "Família" },
-  { href: "/guia/consumidor", label: "Consumidor" },
-  { href: "/guia/criminal", label: "Criminal" },
+  { href: "/guia/trabalhista", label: "Guia dos direitos trabalhistas" },
+  { href: "/guia/previdenciario", label: "Guia do INSS e da aposentadoria" },
+  { href: "/calculadoras", label: "Calculadoras" },
+  { href: "/artigos", label: "Artigos" },
 ];
 
 const AREAS = [
-  { href: "/advogado-trabalhista", label: "Advogado trabalhista" },
-  { href: "/advogado-previdenciario", label: "Advogado previdenciário" },
-  { href: "/advogado-familia", label: "Advogado de família" },
-  { href: "/advogado-consumidor", label: "Advogado do consumidor" },
-  { href: "/advogado-civil", label: "Advogado cível" },
-  { href: "/advogado-criminal", label: "Advogado criminal" },
+  { href: "/advogado-trabalhista-online", label: "Advogado trabalhista" },
+  { href: "/trabalhista/demissao-verbas-rescisorias", label: "Demissão e verbas rescisórias" },
+  { href: "/trabalhista/sem-carteira-assinada", label: "Trabalho sem carteira" },
+  { href: "/prev", label: "Advogado do INSS" },
+  { href: "/prev/auxilio-doenca", label: "Auxílio-doença" },
+  { href: "/prev/bpc-loas", label: "BPC/LOAS" },
 ];
 
 const CITIES = Object.entries(LOCAL_CITY_NAMES).map(([slug, name]) => ({ href: `/advogado/${slug}`, label: name }));
@@ -41,8 +40,8 @@ const Column = ({ title, links }: { title: string; links: { href: string; label:
 
 const SiteLinks = () => (
   <nav aria-label="Links do site" className="grid grid-cols-2 md:grid-cols-4 gap-8 text-sm text-muted-foreground text-left">
-    <Column title="Guias" links={GUIDES} />
-    <Column title="Áreas" links={AREAS} />
+    <Column title="Conteúdo" links={GUIDES} />
+    <Column title="Atuação" links={AREAS} />
     <div className="col-span-2">
       <p className="font-semibold text-foreground mb-3">Cidades na Bahia</p>
       <ul className="grid grid-cols-2 gap-x-6 gap-y-2">

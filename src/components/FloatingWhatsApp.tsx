@@ -40,7 +40,17 @@ export const FloatingWhatsApp = () => {
     return null;
   }
 
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(DEFAULT_MESSAGE)}`;
+  // Nas páginas das duas áreas a mensagem já diz o assunto.
+  const rota = location.pathname;
+  const ehOutraMateria = /contrato|distrato|aluguel|pensao-alimenticia|calculadora-pensao$/.test(rota);
+  const mensagem = ehOutraMateria
+    ? DEFAULT_MESSAGE
+    : /trabalhista|verbas-rescis|rescisao-indireta|fgts|horas-extras|insalubridade|seguro-desemprego|demiss/.test(rota)
+      ? "Olá! Preciso de orientação sobre um problema trabalhista."
+      : /previdenci|inss|bpc|loas|aposentadoria|auxilio-doenca|auxilio-acidente|pensao-morte|pensao-por-morte/.test(rota)
+        ? "Olá! Preciso de orientação sobre um benefício do INSS."
+        : DEFAULT_MESSAGE;
+  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(mensagem)}`;
 
   const handleClick = () => {
     // Páginas onde o GTM existente não cobre o trigger — disparar gtag explicitamente

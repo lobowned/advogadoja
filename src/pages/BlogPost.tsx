@@ -82,7 +82,7 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
     { id: "introducao", title: "Introdução" },
     { id: "o-que-e", title: "O que é?" },
     ...extraSections.map((s, i) => ({ id: `secao-${i + 1}`, title: s.title })),
-    { id: "quando-tem-direito", title: "Quando você tem direito?" },
+    { id: "quando-tem-direito", title: "Quando esse direito existe" },
     { id: "documentos", title: "Documentos Necessários" },
     { id: "prazos", title: "Prazos Importantes" },
     { id: "faq", title: "Perguntas Frequentes" },
@@ -299,7 +299,7 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
               <section id="quando-tem-direito" className="mb-8">
                 <h2 className="text-2xl font-bold mb-4 flex items-center gap-2">
                   <CheckCircle className="w-6 h-6 text-green-600" />
-                  Quando você tem direito?
+                  Quando esse direito existe
                 </h2>
                 <Card>
                   <CardContent className="pt-6">

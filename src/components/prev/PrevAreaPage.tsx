@@ -8,6 +8,7 @@ import PrevTeam from "./PrevTeam";
 import PrevCredibility from "./PrevCredibility";
 import PrevWhatsappButton from "./PrevWhatsappButton";
 import PrevHeroSplit from "./PrevHeroSplit";
+import { AREAS, PrevAreaProvider, type AreaKey } from "./PrevAreaContext";
 
 
 interface FaqItem {
@@ -73,6 +74,13 @@ interface PrevAreaPageProps {
   hideTrustCard?: boolean;
   /** Slug do advogado em lawyers.ts pra exibir no card de autoridade do hero */
   lawyerId?: string;
+
+  /** Área da página: troca cabeçalho, rodapé e textos fixos. Padrão: previdenciário. */
+  area?: AreaKey;
+  /** Título do bloco de erros comuns (o padrão fala do INSS). */
+  mistakesTitle?: React.ReactNode;
+  /** Frase do bloco final, acima do botão. */
+  finalText?: string;
 }
 
 
@@ -106,10 +114,13 @@ export default function PrevAreaPage({
   trustRows = DEFAULT_TRUST_ROWS,
   hideTrustCard = false,
   lawyerId,
+  area = "prev",
+  mistakesTitle,
+  finalText,
 }: PrevAreaPageProps) {
 
   return (
-    <>
+    <PrevAreaProvider value={AREAS[area]}>
       <Helmet>
         <title>{metaTitle}</title>
         <meta name="description" content={metaDescription} />
@@ -259,9 +270,13 @@ export default function PrevAreaPage({
               <div className="max-w-2xl mb-14">
                 <span className="prev-eyebrow mb-4">Erros que custam caro</span>
                 <h2 className="font-serif text-4xl sm:text-5xl leading-[1.05] mt-3">
-                  O que faz o INSS{" "}
-                  <span className="italic text-prev-gold">negar</span> (e como
-                  evitar)
+                  {mistakesTitle ?? (
+                    <>
+                      O que faz o INSS{" "}
+                      <span className="italic text-prev-gold">negar</span> (e como
+                      evitar)
+                    </>
+                  )}
                 </h2>
               </div>
               <ul className="grid sm:grid-cols-2 gap-2 sm:gap-px bg-prev-beige/10">
@@ -313,8 +328,8 @@ export default function PrevAreaPage({
               Não deixe pra <span className="italic text-prev-gold">depois</span>.
             </h2>
             <p className="text-prev-navy/72 text-lg mb-10 leading-[1.7] max-w-lg mx-auto">
-              Conta sua situação — se já pediu, se pretende pedir, se foi
-              negado. Te indico o caminho concreto.
+              {finalText ??
+                "Conta sua situação — se já pediu, se pretende pedir, se foi negado. Te indico o caminho concreto."}
             </p>
             <PrevWhatsappButton
               quizKey={quizKey || ""}
@@ -330,6 +345,6 @@ export default function PrevAreaPage({
           </div>
         </section>
       </PrevLayout>
-    </>
+    </PrevAreaProvider>
   );
 }

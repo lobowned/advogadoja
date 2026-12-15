@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { useArea } from "./PrevAreaContext";
 import drGilbertoPhoto from "@/assets/dr-gilberto-riccio.jpg";
 
 /**
@@ -9,6 +10,7 @@ import drGilbertoPhoto from "@/assets/dr-gilberto-riccio.jpg";
  * advogado: agora mostra só o advogado responsável e diz com clareza o papel do chat.
  */
 export default function PrevTeam() {
+  const area = useArea();
   return (
     <section className="py-24 md:py-32 bg-prev-beige">
       <div className="max-w-4xl mx-auto px-5">
@@ -19,8 +21,7 @@ export default function PrevTeam() {
             <span className="italic text-prev-gold">do começo ao fim</span>.
           </h2>
           <p className="text-prev-navy/70 text-lg leading-[1.75]">
-            A análise do seu caso, os pedidos ao INSS e as ações na Justiça são conduzidos
-            pelo Dr. Gilberto Riccio.
+            {area.teamIntro}
           </p>
         </div>
 
@@ -45,8 +46,7 @@ export default function PrevTeam() {
               Dr. Gilberto Riccio
             </h3>
             <p className="text-prev-navy/72 leading-[1.7] text-[15px]">
-              Atua em aposentadorias, auxílio-doença, BPC/LOAS, pensão por morte, revisões e
-              benefícios negados pelo INSS, com atendimento online em todo o Brasil.
+              {area.teamBio}
             </p>
           </div>
         </motion.article>

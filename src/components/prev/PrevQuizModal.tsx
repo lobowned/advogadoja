@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { X, ArrowRight, MessageCircle, CheckCircle2 } from "lucide-react";
 
 import { whatsappLink } from "@/lib/prev-config";
+import { useArea } from "./PrevAreaContext";
 import {
   QUIZZES,
   buildWhatsappMessage,
@@ -50,6 +51,7 @@ export default function PrevQuizModal({
   onClose,
   palette = "default",
 }: PrevQuizModalProps) {
+  const area = useArea();
   const quiz: QuizConfig | undefined = QUIZZES[quizKey];
   const [step, setStep] = useState(0); // 0 = intro, 1-3 = perguntas, 4 = resultado
   const [answers, setAnswers] = useState<[string?, string?, string?]>([
@@ -115,7 +117,7 @@ export default function PrevQuizModal({
       const w = window as any;
       w.dataLayer = w.dataLayer || [];
       w.dataLayer.push({
-        event: "whatsapp_click_prev",
+        event: area.conversionEvent,
         prev_context: quizKey,
         prev_answers_count: answers.filter(Boolean).length,
         prev_quiz_completed: answers.filter(Boolean).length === 3,

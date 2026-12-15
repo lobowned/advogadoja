@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { useArea } from "./PrevAreaContext";
 import { Lock, FileSignature, Scale, MessagesSquare } from "lucide-react";
 
 /**
@@ -29,14 +30,15 @@ const GUARANTEES = [
 ];
 
 // Só dados verificáveis: sem número de clientes nem tempo de resposta (Provimento OAB 205/2021).
-const STATS = [
+const BASE_STATS = [
   { num: "OAB", label: "Inscrição ativa · BA 46.638" },
   { num: "100%", label: "Atendimento online" },
   { num: "BR", label: "Atendimento Brasil todo" },
-  { num: "CNIS", label: "Análise do histórico no INSS" },
 ];
 
 export default function PrevCredibility() {
+  const area = useArea();
+  const STATS = [...BASE_STATS, area.lastStat];
   return (
     <section className="relative py-24 md:py-32 bg-prev-navy text-prev-beige overflow-hidden">
       {/* Textura sutil de pontos */}

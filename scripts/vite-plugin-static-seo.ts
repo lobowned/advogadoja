@@ -64,6 +64,8 @@ const COMPONENT_PAGES: { route: string; file: string; area: "consumidor" | "prev
   { route: "/riccioadvocacia", file: "src/pages/RiccioAdvocacia.tsx", area: "inss-trabalho" },
   { route: "/criminal", file: "src/pages/criminal/CriminalLanding.tsx", area: "criminal" },
   { route: "/advogado-trabalhista-online", file: "src/pages/trabalhista/TrabalhistaLanding.tsx", area: "trabalhista" },
+  { route: "/trabalhista/demissao-verbas-rescisorias", file: "src/pages/trabalhista/TrabVerbasRescisorias.tsx", area: "trabalhista" },
+  { route: "/trabalhista/sem-carteira-assinada", file: "src/pages/trabalhista/TrabSemCarteira.tsx", area: "trabalhista" },
   { route: "/prev", file: "src/pages/prev/PrevHome.tsx", area: "previdenciario" },
   { route: "/prev/aposentadorias", file: "src/pages/prev/PrevAposentadorias.tsx", area: "previdenciario" },
   { route: "/prev/aposentadoria-por-idade", file: "src/pages/prev/PrevAposentadoriaIdade.tsx", area: "previdenciario" },

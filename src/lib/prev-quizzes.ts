@@ -237,6 +237,78 @@ export const QUIZZES: Record<string, QuizConfig> = {
       },
     ],
   },
+  "trab-verbas": {
+    introTitle: "Antes de conversarmos sobre a sua saída",
+    introText:
+      "3 perguntas rápidas pra eu chegar na conversa entendendo seu caso. Leva menos de 30 segundos.",
+    whatsappIntro: "Olá! Saí da empresa e quero conferir se recebi tudo o que era devido.",
+    questions: [
+      {
+        question: "Como foi a sua saída da empresa?",
+        options: [
+          { label: "Fui demitido sem justa causa", value: "Demitido sem justa causa" },
+          { label: "Fui demitido por justa causa", value: "Justa causa" },
+          { label: "Pedi demissão", value: "Pedi demissão" },
+          { label: "Ainda estou trabalhando", value: "Ainda trabalhando" },
+        ],
+      },
+      {
+        question: "Há quanto tempo você saiu?",
+        options: [
+          { label: "Menos de 1 mês", value: "Menos de 1 mês" },
+          { label: "Entre 1 mês e 1 ano", value: "1 mês a 1 ano" },
+          { label: "Entre 1 e 2 anos", value: "1 a 2 anos" },
+          { label: "Mais de 2 anos", value: "Mais de 2 anos" },
+        ],
+      },
+      {
+        question: "O que ficou faltando?",
+        options: [
+          { label: "A rescisão não foi paga", value: "Rescisão não paga" },
+          { label: "Pagaram menos do que devia", value: "Pagamento a menor" },
+          { label: "FGTS não depositado ou sem a multa", value: "FGTS" },
+          { label: "Horas extras ou outra verba", value: "Horas extras / outras" },
+          { label: "Não sei, quero conferir", value: "Quer conferir" },
+        ],
+      },
+    ],
+  },
+
+  "trab-sem-carteira": {
+    introTitle: "Antes de conversarmos sobre o seu trabalho",
+    introText:
+      "3 perguntas rápidas pra eu chegar na conversa entendendo seu caso. Leva menos de 30 segundos.",
+    whatsappIntro: "Olá! Trabalhei sem carteira assinada e quero saber como cobrar meus direitos.",
+    questions: [
+      {
+        question: "Você ainda trabalha nesse lugar?",
+        options: [
+          { label: "Sim, ainda trabalho", value: "Ainda trabalha" },
+          { label: "Saí há menos de 1 ano", value: "Saiu há menos de 1 ano" },
+          { label: "Saí entre 1 e 2 anos atrás", value: "Saiu há 1 a 2 anos" },
+          { label: "Saí há mais de 2 anos", value: "Saiu há mais de 2 anos" },
+        ],
+      },
+      {
+        question: "Por quanto tempo trabalhou sem registro?",
+        options: [
+          { label: "Menos de 6 meses", value: "Menos de 6 meses" },
+          { label: "De 6 meses a 2 anos", value: "6 meses a 2 anos" },
+          { label: "Mais de 2 anos", value: "Mais de 2 anos" },
+        ],
+      },
+      {
+        question: "O que você tem para provar o trabalho?",
+        options: [
+          { label: "Conversas no WhatsApp", value: "Conversas" },
+          { label: "Pix ou comprovantes de pagamento", value: "Comprovantes de pagamento" },
+          { label: "Colegas que podem ser testemunhas", value: "Testemunhas" },
+          { label: "Mais de uma dessas coisas", value: "Várias provas" },
+          { label: "Ainda não tenho nada", value: "Sem provas ainda" },
+        ],
+      },
+    ],
+  },
 };
 
 /**

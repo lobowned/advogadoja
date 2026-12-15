@@ -39,6 +39,8 @@ const DEFAULTS = {
   whatsappButtonText: "Conversar agora pelo WhatsApp",
 };
 
+import { useArea } from "./PrevAreaContext";
+
 export default function PrevHeroSplit({
   breadcrumb,
   heroTitle,
@@ -55,6 +57,7 @@ export default function PrevHeroSplit({
   onlineLabel = DEFAULTS.onlineLabel,
   sectionClassName = "pt-8 pb-14 lg:pt-24 lg:pb-28",
 }: PrevHeroSplitProps) {
+  const area = useArea();
   const name = lawyerName ?? DEFAULT_LAWYER.name;
   const photo = lawyerPhoto ?? DEFAULT_LAWYER.photo;
   const oab = lawyerOAB ?? DEFAULT_LAWYER.oab;
@@ -188,7 +191,7 @@ export default function PrevHeroSplit({
                     {name}
                   </h3>
                   <p className="text-prev-gold text-[10px] sm:text-xs font-bold uppercase tracking-[0.2em] mb-6 sm:mb-7">
-                    Atuação em INSS
+                    {area.heroBadge}
                   </p>
 
                   <div className="w-full space-y-3 sm:space-y-4 text-left">

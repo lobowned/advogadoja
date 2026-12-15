@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { LAWYER, WHATSAPP_MESSAGES } from "@/lib/prev-config";
 import PrevWhatsappButton from "./PrevWhatsappButton";
+import { useArea } from "./PrevAreaContext";
 
 /**
  * Layout exclusivo da área /prev — header e footer próprios,
@@ -18,13 +19,6 @@ interface PrevLayoutProps {
   ctaMessage?: string;
 }
 
-const NAV_ITEMS = [
-  { label: "Aposentadorias", to: "/prev/aposentadorias" },
-  { label: "Auxílio-Doença", to: "/prev/auxilio-doenca" },
-  { label: "BPC/LOAS", to: "/prev/bpc-loas" },
-  { label: "Maternidade", to: "/prev/salario-maternidade" },
-  { label: "Contato", to: "/prev/contato" },
-];
 
 interface PrevLayoutPropsExt extends PrevLayoutProps {
   quizKey?: string;
@@ -34,11 +28,14 @@ interface PrevLayoutPropsExt extends PrevLayoutProps {
 export default function PrevLayout({
   children,
   ctaMessage = WHATSAPP_MESSAGES.home,
-  quizKey = "home",
+  quizKey: quizKeyProp,
   palette = "default",
 }: PrevLayoutPropsExt) {
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
+  const area = useArea();
+  const NAV_ITEMS = area.nav;
+  const quizKey = quizKeyProp ?? area.homeQuizKey;
 
   return (
     <div className={`prev-scope min-h-screen bg-prev-beige text-prev-navy antialiased${palette === "rose" ? " prev-rose-theme" : ""}`}>
@@ -46,7 +43,7 @@ export default function PrevLayout({
       <header className="sticky top-0 z-40 backdrop-blur-md bg-prev-beige/80 border-b border-prev-navy/10">
         <div className="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between">
           <Link
-            to="/prev"
+            to={area.homeTo}
             className="flex items-center gap-2 group"
             aria-label="Voltar para a página inicial"
           >
@@ -58,10 +55,10 @@ export default function PrevLayout({
             </div>
             <div className="leading-tight">
               <div className="font-serif text-lg text-prev-navy">
-                Previdenciário
+                {area.brand}
               </div>
               <div className="text-[10px] uppercase tracking-[0.18em] text-prev-navy/60">
-                Atuante em INSS
+                {area.brandSub}
               </div>
             </div>
           </Link>
@@ -152,16 +149,14 @@ export default function PrevLayout({
                   </span>
                 </div>
                 <div className="leading-tight">
-                  <div className="font-serif text-lg">Previdenciário</div>
+                  <div className="font-serif text-lg">{area.brand}</div>
                   <div className="text-[10px] uppercase tracking-[0.18em] text-prev-beige/60">
-                    Atuante em INSS
+                    {area.brandSub}
                   </div>
                 </div>
               </div>
               <p className="text-sm text-prev-beige/75 leading-relaxed">
-                Assessoria jurídica em direito previdenciário.
-                Análise técnica do seu CNIS e estratégia personalizada para
-                cada caso.
+                {area.footerText}
               </p>
             </div>
 
@@ -171,26 +166,13 @@ export default function PrevLayout({
                 Áreas de atuação
               </h4>
               <ul className="space-y-2 text-sm text-prev-beige/75">
-                <li>
-                  <Link to="/prev/aposentadorias" className="hover:text-prev-beige transition-colors">
-                    Aposentadorias
-                  </Link>
-                </li>
-                <li>
-                  <Link to="/prev/auxilio-doenca" className="hover:text-prev-beige transition-colors">
-                    Auxílio-Doença
-                  </Link>
-                </li>
-                <li>
-                  <Link to="/prev/invalidez" className="hover:text-prev-beige transition-colors">
-                    Aposentadoria por Invalidez
-                  </Link>
-                </li>
-                <li>
-                  <Link to="/prev/bpc-loas" className="hover:text-prev-beige transition-colors">
-                    BPC / LOAS
-                  </Link>
-                </li>
+                {area.footerLinks.map((l) => (
+                  <li key={l.to}>
+                    <Link to={l.to} className="hover:text-prev-beige transition-colors">
+                      {l.label}
+                    </Link>
+                  </li>
+                ))}
               </ul>
             </div>
 

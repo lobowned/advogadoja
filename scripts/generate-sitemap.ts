@@ -53,6 +53,8 @@ const staticPages: SitemapURL[] = [
   { loc: '/', lastmod: UNKNOWN, changefreq: 'weekly', priority: 1.0 },
   { loc: '/criminal', lastmod: UNKNOWN, changefreq: 'weekly', priority: 0.95 },
   { loc: '/advogado-trabalhista-online', lastmod: UNKNOWN, changefreq: 'weekly', priority: 0.95 },
+  { loc: '/trabalhista/demissao-verbas-rescisorias', lastmod: '2026-12-14', changefreq: 'monthly', priority: 0.9 },
+  { loc: '/trabalhista/sem-carteira-assinada', lastmod: '2026-12-14', changefreq: 'monthly', priority: 0.9 },
   { loc: '/prev', lastmod: UNKNOWN, changefreq: 'weekly', priority: 0.95 },
   { loc: '/prev/aposentadorias', lastmod: UNKNOWN, changefreq: 'monthly', priority: 0.85 },
   { loc: '/prev/aposentadoria-por-idade', lastmod: UNKNOWN, changefreq: 'monthly', priority: 0.85 },

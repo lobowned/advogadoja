@@ -55,6 +55,8 @@ export const LocalSEOArticle = lazyPage(() => import("@/pages/LocalSEOArticle"))
 export const AdvogadoBahia = lazyPage(() => import("@/pages/AdvogadoBahia"));
 export const AdvogadoGilbertoRiccio = lazyPage(() => import("@/pages/AdvogadoGilbertoRiccio"));
 export const TrabalhistaLanding = lazyPage(() => import("@/pages/trabalhista/TrabalhistaLanding"));
+export const TrabVerbasRescisorias = lazyPage(() => import("@/pages/trabalhista/TrabVerbasRescisorias"));
+export const TrabSemCarteira = lazyPage(() => import("@/pages/trabalhista/TrabSemCarteira"));
 export const CriminalLanding = lazyPage(() => import("@/pages/criminal/CriminalLanding"));
 
 // Calculadoras
@@ -150,6 +152,8 @@ const ROUTE_PRELOADS: Array<[RegExp, Preloadable[]]> = [
   [/^\/liminar-cirurgia-olhos$/, [LiminarOftalmologicaLanding]],
   [/^\/advogado-cartao-consignado$/, [CartaoConsignadoLanding]],
   [/^\/advogado-trabalhista-online$/, [TrabalhistaLanding]],
+  [/^\/trabalhista\/demissao-verbas-rescisorias$/, [TrabVerbasRescisorias]],
+  [/^\/trabalhista\/sem-carteira-assinada$/, [TrabSemCarteira]],
   [/^\/criminal$/, [CriminalLanding]],
   [/^\/(advogado-problemas-voo|advogado-voo-cancelado-atrasado|voo-cancelado)$/, [ProblemasVooLanding]],
   [/^\/advogado-(consumidor|trabalhista|familia|civil|previdenciario|criminal)$/, [NicheLanding]],

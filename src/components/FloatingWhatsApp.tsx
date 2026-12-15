@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { trackWhatsAppConversion } from '@/lib/trackWhatsApp';
+import { trackWhatsappClick } from '@/lib/whatsapp-track';
 
 const WHATSAPP_NUMBER = '5571997036269';
 const DEFAULT_MESSAGE = 'Olá! Vi o site de vocês e preciso de orientação jurídica.';
@@ -46,6 +47,10 @@ export const FloatingWhatsApp = () => {
     if (location.pathname === '/criminal') {
       trackWhatsAppConversion();
     }
+    // Páginas das duas áreas de campanha contam a conversão da área.
+    const p = location.pathname;
+    if (/trabalhista|rescis|fgts|horas-extras|insalubridade|demiss/.test(p)) trackWhatsappClick('whatsapp_click_trab', 'flutuante');
+    else if (/previdenci|inss|bpc|loas|aposentadoria|auxilio-doenca/.test(p)) trackWhatsappClick('whatsapp_click_prev', 'flutuante');
   };
 
   return (

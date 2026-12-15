@@ -5,7 +5,15 @@
  */
 export type WhatsappEvent = "whatsapp_click_prev" | "whatsapp_click_trab";
 
+// Dois cliques seguidos no mesmo botão contam uma conversão só.
+let lastEvent = "";
+let lastAt = 0;
+
 export function trackWhatsappClick(event: WhatsappEvent, context: string): void {
+  const now = Date.now();
+  if (event === lastEvent && now - lastAt < 2000) return;
+  lastEvent = event;
+  lastAt = now;
   try {
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const w = window as any;

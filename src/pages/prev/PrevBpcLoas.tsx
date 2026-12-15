@@ -16,8 +16,8 @@ export default function PrevBpcLoas() {
         { number: "1/4", label: "Salário mín. de renda per capita máxima" },
       ]}
       commonMistakes={[
-        "Não atualizar o CadÚnico nos últimos 24 meses — INSS nega de cara.",
-        "Esquecer pessoas que moram na casa (ou incluir quem não mora) — composição familiar errada zera o pedido.",
+        "Não atualizar o CadÚnico nos últimos 24 meses: cadastro desatualizado é motivo de negativa.",
+        "Esquecer pessoas que moram na casa (ou incluir quem não mora) — composição familiar errada muda a conta da renda e pode levar à negativa.",
         "Não juntar comprovantes de gastos com saúde, fraldas, remédios — esses gastos diminuem a renda efetiva e podem viabilizar o benefício mesmo acima de 1/4 do salário.",
         "Ir na perícia/avaliação social sem preparo — explicar bem o impacto da deficiência no dia a dia é decisivo.",
         "Pedir BPC enquanto recebe outro benefício do INSS — não acumula com aposentadoria.",
@@ -27,10 +27,10 @@ export default function PrevBpcLoas() {
           O INSS <span className="italic text-prev-gold">negou</span> o BPC/LOAS?
         </>
       }
-      heroSubtitle="O BPC/LOAS é um direito de quem mais precisa: idoso de 65 anos ou mais, ou pessoa com deficiência, em família com renda baixa. Não precisa ter trabalhado nem ter pago INSS um dia sequer. Mas tem regra, tem prova, e o INSS nega bastante. Eu te ajudo do começo ao fim."
+      heroSubtitle="O BPC/LOAS é um direito de quem mais precisa: idoso de 65 anos ou mais, ou pessoa com deficiência, em família com renda baixa. Não precisa ter trabalhado nem ter pago INSS um dia sequer. Mas tem regra e tem prova. Conte o seu caso e eu explico o caminho."
       whoSectionTitle="Quem pode receber"
       whoItems={[
-        "Idoso a partir de 65 anos, brasileiro ou português morando no Brasil.",
+        "Idoso a partir de 65 anos que mora no Brasil.",
         "Pessoa com deficiência de qualquer idade — com impedimento de pelo menos 2 anos que dificulta vida em sociedade.",
         "Renda da família dividida pelo número de pessoas tem que dar menos de 1/4 do salário mínimo (em alguns casos é possível chegar até 1/2).",
         "Não pode estar recebendo outro benefício do INSS ou aposentadoria. Bolsa Família pode acumular.",
@@ -46,11 +46,11 @@ export default function PrevBpcLoas() {
         "Comprovantes de gastos com saúde, fraldas, remédios, cuidador (importante pra ampliar o critério de renda).",
       ]}
       strategyTitle="Como funciona com a gente"
-      strategyText={`A primeira coisa que a gente confere é o CadÚnico atualizado e a composição familiar correta — sem isso o INSS nega de cara. Depois orientamos como dar entrada no pedido e qual documentação reunir.
+      strategyText={`A primeira coisa que a gente confere é o CadÚnico atualizado e a composição familiar correta — sem isso o pedido costuma ser negado. Depois orientamos como dar entrada no pedido e qual documentação reunir.
 
-No caso de pessoa com deficiência, o INSS faz 2 avaliações: uma com médico, outra com assistente social. Preparamos você e a família pra ambas — porque é nisso que a maioria das pessoas perde o benefício (avaliação superficial, sem mostrar o impacto real no dia a dia).
+No caso de pessoa com deficiência, o INSS faz 2 avaliações: uma com médico, outra com assistente social. Preparamos você e a família pra ambas — porque é nelas que se mostra o impacto real da deficiência no dia a dia.
 
-Se o INSS negar por renda, a gente prova judicialmente que mesmo com a renda formal acima do limite, os gastos com saúde, medicamentos e cuidado fazem a família ser considerada vulnerável (chamada "renda ampliada"). A Justiça reconhece esse argumento há anos.
+Se o INSS negar por renda, dá para discutir na Justiça: mesmo com a renda formal acima do limite, os gastos com saúde, medicamentos e cuidado podem mostrar que a família é vulnerável. Cada caso depende da prova que se consegue reunir.
 
 Casos urgentes (idoso sem condições, PCD sem atendimento) podem ter tutela de urgência — pagamento durante o processo, quando o juiz vê que tem risco grave.`}
       faq={[
@@ -68,7 +68,7 @@ Casos urgentes (idoso sem condições, PCD sem atendimento) podem ter tutela de 
         },
         {
           q: "Quanto demora pra sair o BPC pelo INSS?",
-          a: "Pelo acordo homologado no STF (Tema 1.066), o INSS tem até 90 dias para analisar. Na prática varia, especialmente em pedido de pessoa com deficiência (são 2 avaliações). Quando passa muito do prazo ou nega injusto, a gente entra na Justiça com pedido de tutela de urgência — se o juiz conceder, o pagamento pode começar antes do fim do processo. Quem decide o prazo é o juiz.",
+          a: "O tempo varia bastante, especialmente em pedido de pessoa com deficiência (são 2 avaliações). Quando a análise demora demais ou a negativa não se sustenta, dá para ir à Justiça com pedido de tutela de urgência — se o juiz conceder, o pagamento pode começar antes do fim do processo. Quem decide o prazo é o juiz.",
         },
         {
           q: "Pessoa com deficiência pode trabalhar e continuar com BPC?",

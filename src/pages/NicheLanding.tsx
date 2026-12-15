@@ -14,6 +14,7 @@ import BlogCard from "@/components/BlogCard";
 import { niches, getArticlesByNiche, getArticleBySlug, getNicheInfo } from "@/data/blog-articles";
 import { LOCAL_PAGE_ROUTES, LOCAL_CITY_NAMES } from "@/data/local-page-keys";
 import { nicheData } from "@/data/niche-pages";
+import { trackWhatsappClick } from "@/lib/whatsapp-track";
 
 const nicheIcons: Record<string, React.ReactNode> = {
   consumidor: <ShoppingBag className="w-8 h-8" />,
@@ -60,6 +61,10 @@ const NicheLanding = () => {
   }
 
   const whatsappUrl = `https://wa.me/5571997036269?text=${encodeURIComponent(data.whatsappText)}`;
+  // Trabalhista e previdenciário: sem chat; triagem própria e conversão da campanha da área.
+  const triagem = nicheId === "trabalhista" ? { evento: "whatsapp_click_trab" as const, href: "/trabalhista/demissao-verbas-rescisorias" }
+    : nicheId === "previdenciario" ? { evento: "whatsapp_click_prev" as const, href: "/prev" } : null;
+  const contarClique = () => { if (triagem) trackWhatsappClick(triagem.evento, `nicho_${nicheId}`); };
   const localLinks = data.localNiche
     ? LOCAL_PAGE_ROUTES.filter((r) => r.nicheSlug === data.localNiche).map((r) => ({
         href: `/advogado-${r.key}`,
@@ -109,7 +114,7 @@ const NicheLanding = () => {
                   <Link to="/artigos">Artigos</Link>
                 </Button>
                 <Button asChild size="sm">
-                  <Link to="/">Falar Agora</Link>
+                  <Link to={triagem ? triagem.href : "/"}>Falar Agora</Link>
                 </Button>
               </div>
             </div>
@@ -141,7 +146,7 @@ const NicheLanding = () => {
               
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <Button asChild size="lg" className="w-full sm:w-auto">
-                  <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+                  <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" onClick={contarClique}>
                     <MessageCircle className="w-5 h-5 mr-2" />
                     Falar com Advogado
                   </a>
@@ -239,18 +244,18 @@ const NicheLanding = () => {
               Quer entender o seu caso?
             </h2>
             <p className="text-primary-foreground/80 mb-8 max-w-xl mx-auto">
-              Conte o que aconteceu pelo WhatsApp ou pelo chat. A primeira resposta indica quais
+              {triagem ? "Conte o que aconteceu pelo WhatsApp." : "Conte o que aconteceu pelo WhatsApp ou pelo chat."} A primeira resposta indica quais
               documentos reunir e quais prazos observar em {nicheInfo.name}.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Button asChild size="lg" variant="secondary">
-                <Link to="/">
+                <Link to={triagem ? triagem.href : "/"}>
                   <MessageCircle className="w-5 h-5 mr-2" />
-                  Iniciar Conversa
+                  {triagem ? "Contar o meu caso" : "Iniciar Conversa"}
                 </Link>
               </Button>
               <Button asChild size="lg" variant="outline" className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10">
-                <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+                <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" onClick={contarClique}>
                   <Phone className="w-5 h-5 mr-2" />
                   WhatsApp
                 </a>

@@ -64,7 +64,7 @@ Só aí montamos o pedido, com toda documentação certa, pra não dar problema 
         },
         {
           q: "INSS demora quanto pra liberar?",
-          a: "A lei fala em 45 dias para o primeiro pagamento depois de entregue a documentação (Lei 8.213/1991, art. 41-A, § 5º), e o acordo homologado no STF (Tema 1.066) dá ao INSS até 90 dias para analisar pedidos de aposentadoria. Na prática varia. Se passar do prazo, dá pra entrar com mandado de segurança pra obrigar o INSS a decidir.",
+          a: "A lei fala em 45 dias para o primeiro pagamento depois de entregue a documentação (Lei 8.213/1991, art. 41-A, § 5º). Na prática o tempo de análise varia. Se passar do prazo, dá pra entrar com mandado de segurança pra obrigar o INSS a decidir.",
         },
         {
           q: "Trabalhei na roça quando era novo, conta como INSS?",

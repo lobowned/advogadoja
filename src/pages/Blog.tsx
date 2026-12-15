@@ -219,7 +219,7 @@ const Blog = () => {
               ) : (
                 <div className="text-center py-8 bg-muted/30 rounded-lg">
                   <p className="text-muted-foreground">
-                    Nenhuma notícia disponível. <Link to="/noticias" className="text-primary hover:underline">Clique aqui</Link> para atualizar.
+                    Sem notícias para mostrar no momento. Os artigos do blog estão logo abaixo.
                   </p>
                 </div>
               )}

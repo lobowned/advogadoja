@@ -21,6 +21,7 @@ const DynamicQuestionnaire = () => {
   const [currentStep, setCurrentStep] = useState(0);
   const [answers, setAnswers] = useState<CaseAnswers>({});
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [falhaEnvio, setFalhaEnvio] = useState(false);
 
   const niche = legalNiches.find((n) => n.id === nicheId);
   const action = niche?.actions.find((a) => a.id === actionId);
@@ -97,9 +98,10 @@ const DynamicQuestionnaire = () => {
       navigate(`/concluido?protocol=${result.protocolId}`);
     } catch (error) {
       console.error("Erro ao submeter caso:", error);
+      setFalhaEnvio(true);
       toast({
-        title: "Erro",
-        description: "Erro ao enviar o formulário. Tente novamente.",
+        title: "Não foi possível enviar",
+        description: "Suas respostas não chegaram ao escritório. Fale pelo WhatsApp, no botão abaixo.",
         variant: "destructive",
       });
     } finally {
@@ -173,6 +175,20 @@ const DynamicQuestionnaire = () => {
                 )}
               </Button>
             </div>
+            {falhaEnvio && (
+              <div role="alert" data-testid="falha-envio" className="mt-6 rounded-md border border-destructive/40 bg-destructive/5 p-4 text-sm">
+                <p className="font-medium text-foreground">Suas respostas não chegaram ao escritório.</p>
+                <p className="mt-1 text-muted-foreground">O envio pelo site falhou. Para não perder tempo, fale com a equipe pelo WhatsApp.</p>
+                <a
+                  href={`https://wa.me/5571997036269?text=${encodeURIComponent("Olá, tentei enviar o questionário do site riccioadvocacia.online e não consegui.")}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 inline-flex min-h-[44px] items-center rounded-md bg-primary px-4 py-2 font-medium text-primary-foreground hover:bg-primary/90"
+                >
+                  Falar pelo WhatsApp
+                </a>
+              </div>
+            )}
           </Card>
         </div>
       </section>

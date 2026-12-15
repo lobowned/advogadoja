@@ -9,7 +9,6 @@ import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
 import { NewsCard } from "@/components/NewsCard";
 import { useNews } from "@/hooks/useNews";
-import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
 
 const nicheInfo: Record<string, { label: string; icon: React.ElementType; description: string }> = {
@@ -54,15 +53,12 @@ export default function News() {
   const handleRefresh = async () => {
     setIsRefreshing(true);
     try {
-      const { data, error } = await supabase.functions.invoke('fetch-legal-news');
-      
+      // O visitante só relê a lista; a busca de notícias novas não é disparada pelo site.
+      const { error } = await refetch();
       if (error) throw error;
-      
-      toast.success(`Notícias atualizadas! ${data.stats?.inserted || 0} novas notícias.`);
-      refetch();
     } catch (error) {
       console.error('Error refreshing news:', error);
-      toast.error('Erro ao atualizar notícias. Tente novamente.');
+      toast.error('Não foi possível carregar as notícias agora. Os artigos do blog continuam disponíveis.');
     } finally {
       setIsRefreshing(false);
     }
@@ -201,15 +197,15 @@ export default function News() {
           ) : (
             <div className="text-center py-16">
               <Newspaper className="h-16 w-16 mx-auto text-muted-foreground mb-4" />
-              <h2 className="text-xl font-semibold mb-2">Nenhuma notícia encontrada</h2>
+              <h2 className="text-xl font-semibold mb-2">Sem notícias no momento</h2>
               <p className="text-muted-foreground mb-6">
                 {nicheId 
-                  ? `Ainda não temos notícias de ${currentNiche?.label}. Clique em "Atualizar" para buscar as últimas notícias.`
-                  : 'Clique em "Atualizar" para buscar as últimas notícias jurídicas.'}
+                  ? `Não há notícias de ${currentNiche?.label} para mostrar agora. Os artigos do blog continuam disponíveis.`
+                  : 'Não há notícias para mostrar agora. Os artigos do blog continuam disponíveis.'}
               </p>
               <Button onClick={handleRefresh} disabled={isRefreshing}>
                 <RefreshCw className={`h-4 w-4 mr-2 ${isRefreshing ? 'animate-spin' : ''}`} />
-                Buscar Notícias
+                Tentar de novo
               </Button>
             </div>
           )}

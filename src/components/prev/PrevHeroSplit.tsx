@@ -32,8 +32,8 @@ interface PrevHeroSplitProps {
 // Sem tempo de experiência, prazo de resposta ou estrelas de avaliação que não dá para
 // comprovar (Provimento OAB 205/2021).
 const DEFAULTS = {
-  experienceLabel: "Conduz pessoalmente cada caso",
-  clientsCount: "Atendimento online em todo o Brasil",
+  experienceLabel: "Advogado responsável pelos casos",
+  clientsCount: "Atendimento online na Bahia",
   urgencyText: "WhatsApp (71) 99703-6269",
   onlineLabel: "Atendimento online",
   whatsappButtonText: "Conversar agora pelo WhatsApp",

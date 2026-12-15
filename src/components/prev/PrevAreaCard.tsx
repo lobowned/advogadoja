@@ -48,7 +48,7 @@ export default function PrevAreaCard({
         <div className="w-8 h-px bg-prev-accent/40 mb-5" />
 
         {/* Descrição */}
-        <p className="text-[14.5px] text-prev-ink/65 leading-relaxed mb-8 line-clamp-2">
+        <p className="text-[14.5px] text-prev-ink/65 leading-relaxed mb-8">
           {description}
         </p>
 

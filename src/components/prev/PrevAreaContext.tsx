@@ -50,7 +50,7 @@ export const AREAS: Record<AreaKey, AreaConfig> = {
     teamIntro:
       "A análise do seu caso, os pedidos ao INSS e as ações na Justiça são conduzidos pelo Dr. Gilberto Riccio.",
     teamBio:
-      "Atua em aposentadorias, auxílio-doença, BPC/LOAS, pensão por morte, revisões e benefícios negados pelo INSS, com atendimento online em todo o Brasil.",
+      "Atua em aposentadorias, auxílio-doença, BPC/LOAS, pensão por morte, revisões e benefícios negados pelo INSS, com atendimento online na Bahia.",
     lastStat: { num: "CNIS", label: "Análise do histórico no INSS" },
     conversionEvent: "whatsapp_click_prev",
   },
@@ -76,7 +76,7 @@ export const AREAS: Record<AreaKey, AreaConfig> = {
     teamIntro:
       "A análise do seu caso, a conferência dos valores e a ação na Justiça do Trabalho são conduzidas pelo Dr. Gilberto Riccio.",
     teamBio:
-      "Atua na defesa do trabalhador em demissão, verbas rescisórias, vínculo sem carteira assinada, FGTS e horas extras, com atendimento online em todo o Brasil.",
+      "Atua na defesa do trabalhador em demissão, verbas rescisórias, vínculo sem carteira assinada, FGTS e horas extras, com atendimento online na Bahia.",
     lastStat: { num: "TRCT", label: "Conferência da rescisão e do FGTS" },
     conversionEvent: "whatsapp_click_trab",
   },

@@ -61,13 +61,12 @@ export default function PrevHome() {
                 <span className="italic text-prev-gold">caminho diferente</span>.
               </h2>
               <p className="text-prev-navy/70 text-lg leading-[1.75]">
-                Pedir a aposentadoria errada pode te fazer perder dinheiro
-                todo mês — pelo resto da vida. Por isso a primeira coisa que
-                a gente faz é olhar seu histórico do INSS com calma.
+                Cada benefício tem regras e documentos próprios. Por isso a primeira coisa que a equipe faz
+                é olhar o seu histórico no INSS com calma.
               </p>
             </div>
 
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5">
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {PREV_AREAS.map((area, idx) => (
                 <PrevAreaCard
                   key={area.slug}

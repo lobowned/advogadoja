@@ -23,7 +23,7 @@ import {
 } from "lucide-react";
 import { m, useReducedMotion } from "framer-motion";
 import PageTransition from "@/components/motion/PageTransition";
-import BackButton from "@/components/BackButton";
+import Navbar from "@/components/Navbar";
 
 const WHATSAPP_NUMBER = "5571997036269";
 
@@ -141,106 +141,48 @@ const TrabalhistaLanding = () => {
 
       <div className="min-h-screen bg-black safe-bottom">
         {/* Header Minimalista - Preto com borda dourada - Mobile Optimized */}
-        <header className="sticky top-0 z-50 bg-black/95 backdrop-blur-sm border-b border-[#D4AF37]/30 safe-top">
-          <div className="container mx-auto px-3 sm:px-4 py-2.5 sm:py-3 flex items-center justify-between">
-            <div className="flex items-center gap-2 sm:gap-4">
-              <BackButton to="/" className="text-zinc-400 hover:text-[#D4AF37] active:scale-95 transition-transform p-1" />
-              <Link to="/" className="flex items-center gap-2" aria-label="Ir para página inicial">
-                <span className="font-semibold text-white text-lg sm:text-xl tracking-tight">Riccio Advocacia</span>
-              </Link>
-            </div>
-              <Button 
-                asChild 
-                size="sm"
-                className="bg-[#25D366] hover:bg-[#20BD5A] text-white gap-1.5 sm:gap-2 px-3 sm:px-4 text-xs sm:text-sm active:scale-95 transition-transform"
-              >
-                <a 
-                  onClick={() => trackWhatsappClick("whatsapp_click_trab", "landing_trabalhista")} href={createWhatsAppLink("Olá! Preciso falar com um advogado trabalhista.")} 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  aria-label="Falar pelo WhatsApp"
-                >
-                  <MessageCircle className="h-4 w-4" />
-                  <span className="hidden xs:inline sm:inline">WhatsApp</span>
-                </a>
-              </Button>
-          </div>
-        </header>
+        <Navbar />
 
-        {/* HERO - Mobile-First Responsive with Video Background */}
-        <MotionSection 
-          className="relative bg-black py-12 sm:py-16 md:py-20 lg:py-28 overflow-hidden min-h-[80vh] sm:min-h-[85vh] flex items-center"
-          {...(!prefersReducedMotion && { initial: "hidden", animate: "visible", variants: sectionVariants })}
-        >
-          {/* Video Background */}
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="metadata"
-            className="absolute inset-0 w-full h-full object-cover"
-            poster="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=2070&auto=format&fit=crop"
-            // @ts-expect-error fetchpriority is a valid attribute
-            fetchpriority="low"
-          >
+        {/* Topo no padrão da página inicial: chamada direta e botão para o WhatsApp */}
+        <section className="relative overflow-hidden bg-[#0f0d0c] text-[#f5efe0]">
+          <video autoPlay muted loop playsInline preload="metadata" poster="/videos/hero-poster.jpg" aria-hidden="true" className="absolute inset-0 w-full h-full object-cover opacity-30">
+            <source media="(max-width: 767px)" src="/videos/hero-background-mobile.mp4" type="video/mp4" />
             <source src="/videos/hero-background.mp4" type="video/mp4" />
           </video>
-          
-          {/* Fallback Image */}
-          <div 
-            className="absolute inset-0 w-full h-full bg-cover bg-center -z-10"
-            style={{
-              backgroundImage: "url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=2070&auto=format&fit=crop')",
-            }}
-          />
-
-          {/* Dark overlay with gold accent for brand consistency */}
-          <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/70 to-black/90" />
-          <div className="absolute inset-0 bg-gradient-to-tr from-[#D4AF37]/5 via-transparent to-[#D4AF37]/5" />
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[400px] sm:w-[600px] h-[400px] sm:h-[600px] bg-[#D4AF37]/5 rounded-full blur-3xl" />
-          
-          <div className="container mx-auto px-4 relative z-10">
-            <div className="max-w-4xl mx-auto text-center">
-              {/* Badge estático elegante */}
-              <MotionDiv 
-                className="flex justify-center mb-4 sm:mb-6 md:mb-8"
-                {...(!prefersReducedMotion && { initial: { opacity: 0, scale: 0.9 }, animate: { opacity: 1, scale: 1 }, transition: { duration: 0.4 } })}
-              >
-                <Badge className="bg-[#D4AF37]/10 text-[#D4AF37] border border-[#D4AF37]/30 px-3 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm font-medium">
-                  <AlertTriangle className="w-3.5 h-3.5 sm:w-4 sm:h-4 mr-1.5 sm:mr-2" />
-                  Prazo de 2 anos para entrar com ação
-                </Badge>
-              </MotionDiv>
-
-              
-              {/* Título responsivo */}
-              <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight">
-                Demitido?{" "}
-                <span className="text-[#D4AF37]">Entenda os seus direitos</span>
-              </h1>
-              
-              <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-zinc-400 mb-6 sm:mb-8 md:mb-10 max-w-2xl mx-auto px-2">
-                Advogado trabalhista online: <span className="text-white font-semibold">Dr. Gilberto Riccio, OAB/BA 46.638</span>.
-                Atendimento para todo o Brasil.
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0f0d0c] via-[#0f0d0c]/85 to-[#0f0d0c]/40" aria-hidden="true" />
+          <div className="relative z-10 container mx-auto px-5 pt-20 pb-12 md:pt-40 md:pb-24">
+            <div className="max-w-3xl">
+              <p className="inline-flex items-center gap-3 text-[11px] sm:text-xs font-sans font-semibold tracking-[0.22em] uppercase text-[#e3bd55] mb-4 md:mb-6">
+                <span className="h-px w-8 bg-[#e3bd55]" />
+                Direito do trabalho · OAB/BA 46.638
               </p>
-
-              {/* CTAs responsivos */}
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center px-4 sm:px-0">
-                <Button 
-                  asChild 
-                  size="lg" 
-                  className="bg-[#D4AF37] hover:bg-[#B8860B] text-black text-base sm:text-lg px-6 sm:px-8 py-5 sm:py-6 gap-2 shadow-lg font-semibold active:scale-95 transition-transform w-full sm:w-auto"
+              <h1 className="font-display font-medium text-[2.15rem] leading-[1.08] sm:text-6xl lg:text-7xl tracking-[-0.01em]">
+                Demitido?{" "}
+                <span className="block text-[#e3bd55]">Entenda os seus direitos</span>
+              </h1>
+              <p className="mt-4 md:mt-6 text-base sm:text-xl leading-relaxed text-[#e9e1cf] max-w-2xl font-sans">
+                Rescisão que não fechou, trabalho sem carteira, horas extras, FGTS. Conte o que aconteceu pelo
+                WhatsApp e a equipe do escritório explica os caminhos possíveis.
+              </p>
+              <div className="mt-6 md:mt-9">
+                <a
+                  onClick={() => trackWhatsappClick("whatsapp_click_trab", "landing_trabalhista")}
+                  href={createWhatsAppLink("Olá! Preciso de orientação sobre meus direitos trabalhistas.")}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex w-full sm:w-auto items-center justify-center gap-3 min-h-[60px] px-8 rounded-md bg-[#1faa59] hover:bg-[#1b9750] text-white text-base font-sans font-semibold shadow-[0_10px_30px_-10px_rgba(31,170,89,0.7)] transition-colors"
                 >
-                  <a onClick={() => trackWhatsappClick("whatsapp_click_trab", "landing_trabalhista")} href={createWhatsAppLink("Olá! Preciso de orientação sobre meus direitos trabalhistas.")} target="_blank" rel="noopener noreferrer">
-                    <MessageCircle className="h-5 w-5" />
-                    Falar pelo WhatsApp
-                  </a>
-                </Button>
+                  <MessageCircle className="h-5 w-5" />
+                  Falar pelo WhatsApp
+                </a>
               </div>
+              <p className="mt-6 text-sm font-sans text-[#cfc6b3]">
+                A ação trabalhista tem prazo de 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX).
+                Atendimento online na Bahia, de segunda a sexta, das 8h às 18h.
+              </p>
             </div>
           </div>
-        </MotionSection>
+        </section>
 
         {/* Entrada para as duas páginas de atendimento (molde do /prev) */}
         <section className="py-10 sm:py-14 bg-black">

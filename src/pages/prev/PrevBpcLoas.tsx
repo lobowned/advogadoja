@@ -47,7 +47,7 @@ export default function PrevBpcLoas() {
         "Comprovantes de gastos com saúde, fraldas, remédios, cuidador (importante pra ampliar o critério de renda).",
       ]}
       strategyTitle="Como funciona com a gente"
-      strategyText={`Primeira coisa que a gente garante é o CadÚnico atualizado e a composição familiar correta — sem isso o INSS nega de cara. Depois orientamos como dar entrada no pedido e qual documentação reunir.
+      strategyText={`A primeira coisa que a gente confere é o CadÚnico atualizado e a composição familiar correta — sem isso o INSS nega de cara. Depois orientamos como dar entrada no pedido e qual documentação reunir.
 
 No caso de pessoa com deficiência, o INSS faz 2 avaliações: uma com médico, outra com assistente social. Preparamos você e a família pra ambas — porque é nisso que a maioria das pessoas perde o benefício (avaliação superficial, sem mostrar o impacto real no dia a dia).
 

@@ -308,7 +308,7 @@ export default function PrevQuizModal({
                       className="text-sm leading-relaxed mb-6 text-center"
                       style={{ color: p.textMuted }}
                     >
-                      Suas respostas vão direto pro WhatsApp do Dr. Gilberto Riccio, que responde por lá.
+                      Suas respostas vão direto pro WhatsApp do escritório do Dr. Gilberto Riccio. A equipe responde por lá.
                     </p>
 
                     {/* Recap das respostas */}

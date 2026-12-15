@@ -49,8 +49,9 @@ export const FloatingWhatsApp = () => {
     }
     // Páginas das duas áreas de campanha contam a conversão da área.
     const p = location.pathname;
-    if (/trabalhista|rescis|fgts|horas-extras|insalubridade|demiss/.test(p)) trackWhatsappClick('whatsapp_click_trab', 'flutuante');
-    else if (/previdenci|inss|bpc|loas|aposentadoria|auxilio-doenca/.test(p)) trackWhatsappClick('whatsapp_click_prev', 'flutuante');
+    if (/contrato|distrato|aluguel|pensao-alimenticia|calculadora-pensao$/.test(p)) return;
+    if (/trabalhista|verbas-rescis|rescisao-indireta|fgts|horas-extras|insalubridade|seguro-desemprego|demiss/.test(p)) trackWhatsappClick('whatsapp_click_trab', 'flutuante');
+    else if (/previdenci|inss|bpc|loas|aposentadoria|auxilio-doenca|auxilio-acidente|pensao-morte|pensao-por-morte/.test(p)) trackWhatsappClick('whatsapp_click_prev', 'flutuante');
   };
 
   return (

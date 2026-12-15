@@ -131,7 +131,7 @@ const RentArrearsCalculator = () => {
             <CalculatorResult
               total={result.total}
               items={result.items}
-              specialty="trabalhista"
+              specialty="civil"
               calculatorType="aluguel-atrasado"
             />
           </div>

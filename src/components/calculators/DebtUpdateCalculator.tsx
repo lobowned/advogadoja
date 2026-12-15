@@ -149,7 +149,7 @@ const DebtUpdateCalculator = () => {
             <CalculatorResult
               total={result.total}
               items={result.items}
-              specialty="trabalhista"
+              specialty="civil"
               calculatorType="atualizacao-divida"
             />
           </div>

@@ -215,7 +215,7 @@ const MoralDamagesCalculator = () => {
             <CalculatorResult
               total={result.total}
               items={result.items}
-              specialty="trabalhista"
+              specialty="civil"
               calculatorType="danos-morais"
             />
           </div>

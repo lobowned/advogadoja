@@ -64,11 +64,7 @@ const CalculatorResult = ({ total, items, specialty, calculatorType }: Calculato
       );
       return;
     }
-    const specialtyMap = {
-      trabalhista: "trabalhista",
-      familia: "familia"
-    };
-    navigate(`/?specialty=${specialtyMap[specialty]}&estimatedValue=${total}&source=${calculatorType}`);
+    navigate(`/?specialty=${specialty}&estimatedValue=${total}&source=${calculatorType}`);
   };
 
   const handleShare = async () => {

@@ -111,7 +111,7 @@ export const PREV_AREAS = [
   {
     slug: "bpc-loas",
     title: "BPC / LOAS",
-    short: "1 salário pra idoso ou pessoa com deficiência",
+    short: "Para idoso ou pessoa com deficiência de baixa renda",
     description:
       "Idoso a partir de 65 anos ou pessoa com deficiência em família de baixa renda tem direito a 1 salário mínimo do governo todo mês. Não precisa nem ter contribuído ao INSS.",
     icon: "HandHeart",

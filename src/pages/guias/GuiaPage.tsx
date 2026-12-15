@@ -8,6 +8,8 @@ import NotFound from "@/pages/NotFound";
 import { getGuia, ancora, contarPalavras } from "@/data/guias";
 import { blogArticles } from "@/data/blog-articles";
 import { trackWhatsAppConversion } from "@/lib/trackWhatsApp";
+import { trackWhatsappClick } from "@/lib/whatsapp-track";
+import { triagemDoArtigo } from "@/lib/triagem-por-artigo";
 import GuiaFooter, { waLink } from "./GuiaFooter";
 
 const SITE = "https://riccioadvocacia.online";
@@ -83,6 +85,13 @@ const GuiaPage = () => {
   };
 
   const whatsapp = waLink(guia.whatsappText);
+  // Trabalhista e previdenciário: sem chat; o leitor vai à triagem do assunto ou direto ao WhatsApp, com a conversão da área.
+  const areaTriagem = guia.chatArea === "trabalhista" ? "trabalhista" : guia.chatArea === "previdenciario" ? "previdenciario" : null;
+  const triagem = areaTriagem ? triagemDoArtigo(areaTriagem, "") : null;
+  const contarWhatsapp = () => {
+    if (areaTriagem) trackWhatsappClick(areaTriagem === "trabalhista" ? "whatsapp_click_trab" : "whatsapp_click_prev", `guia_${areaTriagem}`);
+    else trackWhatsAppConversion();
+  };
 
   return (
     <PageTransition>
@@ -157,13 +166,19 @@ const GuiaPage = () => {
                     <div className="my-8 border-l-4 border-accent bg-card p-5 rounded-r">
                       <p className="font-display text-xl mb-2">Quer que alguém olhe o seu caso?</p>
                       <p className="text-base text-muted-foreground mb-4">
-                        Conte o que aconteceu no chat ou pelo WhatsApp. A primeira análise indica quais direitos se aplicam e quais documentos faltam.
+                        {triagem ? "Três perguntas rápidas e a conversa segue pelo WhatsApp com o escritório. Não precisa mandar documento agora." : "Conte o que aconteceu no chat ou pelo WhatsApp. A primeira análise indica quais direitos se aplicam e quais documentos faltam."}
                       </p>
                       <div className="flex flex-wrap gap-3">
-                        <a href="#chat" className="inline-flex items-center min-h-[44px] px-5 rounded bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90">
-                          Conversar no chat
-                        </a>
-                        <a href={whatsapp} target="_blank" rel="noopener noreferrer" onClick={trackWhatsAppConversion}
+                        {triagem ? (
+                          <Link to={triagem.href} className="inline-flex items-center min-h-[44px] px-5 rounded bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90">
+                            Contar o meu caso
+                          </Link>
+                        ) : (
+                          <a href="#chat" className="inline-flex items-center min-h-[44px] px-5 rounded bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90">
+                            Conversar no chat
+                          </a>
+                        )}
+                        <a href={whatsapp} target="_blank" rel="noopener noreferrer" onClick={contarWhatsapp}
                           className="inline-flex items-center min-h-[44px] px-5 rounded border border-foreground text-foreground text-sm font-semibold hover:bg-foreground hover:text-background">
                           Falar no WhatsApp
                         </a>
@@ -219,9 +234,11 @@ const GuiaPage = () => {
           </main>
         </div>
 
-        <section id="chat" className="scroll-mt-20">
-          <LawyerChatSection area={guia.chatArea} />
-        </section>
+        {!triagem && (
+          <section id="chat" className="scroll-mt-20">
+            <LawyerChatSection area={guia.chatArea} />
+          </section>
+        )}
 
         <GuiaFooter />
       </div>

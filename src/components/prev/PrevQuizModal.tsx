@@ -113,7 +113,11 @@ export default function PrevQuizModal({
       answers[1] || "—",
       answers[2] || "—",
     ];
-    const msg = buildWhatsappMessage(quizKey, finalAnswers);
+    // Quem pula o quiz não respondeu nada: a mensagem leva só a frase de abertura,
+    // sem "Respondi o questionário" (o atendimento trata o quiz como fato já informado).
+    const msg = answers.some(Boolean)
+      ? buildWhatsappMessage(quizKey, finalAnswers)
+      : quiz.whatsappIntro;
 
     // ===== Conversão GTM/Google Ads =====
     // Dispara evento "whatsapp_click_prev" no dataLayer pra GTM capturar

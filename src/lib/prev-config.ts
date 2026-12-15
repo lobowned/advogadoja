@@ -104,7 +104,7 @@ export const PREV_AREAS = [
     title: "Aposentadoria por Invalidez",
     short: "Quando não pode mais trabalhar",
     description:
-      "Quando a doença ou acidente impede de trabalhar pra sempre. Te explico como pedir a aposentadoria por invalidez e os 25% a mais pra quem precisa de cuidador.",
+      "Quando a doença ou acidente impede de trabalhar pra sempre. Explicamos como pedir a aposentadoria por invalidez e os 25% a mais pra quem precisa de cuidador.",
     icon: "ShieldAlert",
     imageKey: "invalidez",
   },

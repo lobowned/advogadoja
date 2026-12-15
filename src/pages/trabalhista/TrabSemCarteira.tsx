@@ -36,7 +36,7 @@ export default function TrabSemCarteira() {
           <span className="italic text-prev-gold">sem carteira</span> assinada?
         </>
       }
-      heroSubtitle="Quem trabalha todo dia, recebe salário e cumpre ordem é empregado, com ou sem registro. Conta como era o seu trabalho que eu analiso se dá para reconhecer o vínculo e o que pode ser cobrado."
+      heroSubtitle="Quem trabalha todo dia, recebe salário e cumpre ordem é empregado, com ou sem registro. Conte como era o seu trabalho: o advogado analisa se dá para reconhecer o vínculo e o que pode ser cobrado."
       whoSectionTitle="Quando existe vínculo de emprego"
       whoItems={[
         "Você trabalhava pessoalmente: não podia mandar outra pessoa no seu lugar.",
@@ -88,7 +88,7 @@ Se você era contratado como pessoa jurídica ou como autônomo, o caso pede uma
           a: "Os honorários dependem do tipo de caso e são combinados por escrito antes de qualquer ação, depois que eu entendo a sua situação.",
         },
       ]}
-      finalText="Conta como era o trabalho e quando você saiu. Eu analiso com você e digo qual é o caminho."
+      finalText="Conte como era o trabalho e quando você saiu. O advogado analisa o caso e o escritório explica qual é o caminho."
       leiaTambem={[{"href":"/artigos/trabalhista/trabalhei-sem-carteira-assinada-como-provar","label":"Trabalhei sem carteira assinada: como provar e o que cobrar"}]}
       whatsappMessage={WHATSAPP_MESSAGE}
     />

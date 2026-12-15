@@ -37,7 +37,7 @@ export default function TrabVerbasRescisorias() {
           <span className="italic text-prev-gold">não pagou</span> o que devia?
         </>
       }
-      heroSubtitle="Rescisão atrasada, valor menor que o esperado, FGTS que não foi depositado. Conta o que aconteceu que eu confiro os valores com você e explico o caminho. Sem juridiquês e sem promessa."
+      heroSubtitle="Rescisão atrasada, valor menor que o esperado, FGTS que não foi depositado. Conte o que aconteceu: o escritório confere os valores e explica o caminho. Sem juridiquês e sem promessa."
       whoSectionTitle="O que a empresa tem que pagar na demissão sem justa causa"
       whoItems={[
         "Saldo de salário dos dias trabalhados no mês da saída.",
@@ -63,7 +63,7 @@ Se faltou, o primeiro passo costuma ser cobrar a empresa por escrito. Muita cois
 
 Se a empresa não paga, a gente entra com a reclamação na Justiça do Trabalho. A lei dá à empresa 10 dias, contados do fim do contrato, para pagar a rescisão; quando esse prazo é descumprido, o trabalhador pode pedir uma multa no valor de um salário (CLT, art. 477, § 8º).
 
-Na Justiça do Trabalho existe uma audiência em que as partes podem fazer acordo. Eu explico antes o que está em jogo, para você decidir com calma se aceita ou não. A decisão é sempre sua.`}
+Na Justiça do Trabalho existe uma audiência em que as partes podem fazer acordo. O advogado explica antes o que está em jogo, para você decidir com calma se aceita ou não. A decisão é sempre sua.`}
       faq={[
         {
           q: "Qual o prazo para a empresa pagar a rescisão?",
@@ -90,7 +90,7 @@ Na Justiça do Trabalho existe uma audiência em que as partes podem fazer acord
           a: "Os honorários dependem do tipo de caso e são combinados por escrito antes de qualquer ação, depois que eu entendo a sua situação.",
         },
       ]}
-      finalText="Conta como foi a saída e o que a empresa pagou. Eu confiro com você e digo qual é o caminho."
+      finalText="Conte como foi a saída e o que a empresa pagou. O escritório confere os valores e explica qual é o caminho."
       leiaTambem={[{"href":"/artigos/trabalhista/empresa-nao-depositou-fgts-o-que-fazer","label":"Empresa não depositou o FGTS: como conferir e o que fazer"}]}
       whatsappMessage={WHATSAPP_MESSAGE}
     />

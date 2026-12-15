@@ -27,7 +27,7 @@ export default function PrevAuxilioDoenca() {
           o seu auxílio-doença?
         </>
       }
-      heroSubtitle="Você ficou doente e ainda não pediu, já pediu e foi negado, ou está em curso — conta sua situação que eu analiso e te indico o caminho. Sem juridiquês, sem promessa furada."
+      heroSubtitle="Você ficou doente e ainda não pediu, já pediu e foi negado, ou está em curso — conte sua situação: a equipe organiza as informações e o advogado analisa o seu caso. Sem juridiquês e sem promessa."
       whoSectionTitle="Quem tem direito ao auxílio-doença?"
       whoItems={[
         "Quem paga INSS (carteira assinada, MEI, autônomo, doméstica, contribuinte facultativo).",
@@ -45,7 +45,7 @@ export default function PrevAuxilioDoenca() {
         "Em caso de acidente de trabalho: CAT (a empresa que tem que emitir).",
       ]}
       strategyTitle="Como eu trabalho seu caso"
-      strategyText={`Primeiro a gente olha junto sua situação: tempo de INSS, qual a doença, se já fez perícia, se já foi negado. Se ainda não pediu, eu te ajudo a montar o pedido e te preparo pra perícia — porque o resultado da perícia pesa muito na resposta do INSS.
+      strategyText={`Primeiro a gente olha junto sua situação: tempo de INSS, qual a doença, se já fez perícia, se já foi negado. Se ainda não pediu, o escritório ajuda a montar o pedido e orienta você para a perícia — porque o resultado da perícia pesa muito na resposta do INSS.
 
 Se o INSS já negou ou cortou, a gente vê se vale a pena recorrer pelo próprio INSS (mais lento) ou ir direto pra Justiça (mais rápido em muitos casos). Na Justiça, o juiz costuma nomear um perito novo, o que ajuda muito quando a perícia do INSS foi superficial.
 

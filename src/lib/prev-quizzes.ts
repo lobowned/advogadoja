@@ -28,7 +28,7 @@ export const QUIZZES: Record<string, QuizConfig> = {
   home: {
     introTitle: "Antes de te direcionar pro WhatsApp",
     introText:
-      "3 perguntas rápidas pra eu já chegar na conversa entendendo seu caso. Leva menos de 30 segundos.",
+      "3 perguntas rápidas para o escritório já chegar na conversa entendendo o seu caso. Leva menos de 30 segundos.",
     whatsappIntro: "Olá! Vi o site e quero uma orientação previdenciária.",
     questions: [
       {
@@ -65,7 +65,7 @@ export const QUIZZES: Record<string, QuizConfig> = {
   aposentadorias: {
     introTitle: "Antes de conversarmos sobre sua aposentadoria",
     introText:
-      "3 perguntas rápidas pra eu chegar na conversa entendendo seu caso. Leva menos de 30 segundos.",
+      "3 perguntas rápidas para o escritório já chegar na conversa entendendo o seu caso. Leva menos de 30 segundos.",
     whatsappIntro: "Olá! Quero uma análise sobre qual aposentadoria posso pedir.",
     questions: [
       {
@@ -101,7 +101,7 @@ export const QUIZZES: Record<string, QuizConfig> = {
   "auxilio-doenca": {
     introTitle: "Antes de conversarmos sobre seu auxílio-doença",
     introText:
-      "3 perguntas rápidas pra eu já chegar entendendo seu caso. Menos de 30 segundos.",
+      "3 perguntas rápidas para o escritório já chegar na conversa entendendo o seu caso. Leva menos de 30 segundos.",
     whatsappIntro: "Olá! Preciso de orientação sobre auxílio-doença.",
     questions: [
       {
@@ -136,7 +136,7 @@ export const QUIZZES: Record<string, QuizConfig> = {
   "aposentadoria-por-invalidez": {
     introTitle: "Antes de conversarmos sobre invalidez",
     introText:
-      "3 perguntas rápidas pra eu já entender seu caso.",
+      "3 perguntas rápidas para o escritório já entender o seu caso.",
     whatsappIntro: "Olá! Preciso de orientação sobre aposentadoria por invalidez.",
     questions: [
       {
@@ -169,15 +169,15 @@ export const QUIZZES: Record<string, QuizConfig> = {
 
   "bpc-loas": {
     introTitle: "Antes de conversarmos sobre BPC/LOAS",
-    introText: "3 perguntas rápidas pra eu já entender sua situação.",
+    introText: "3 perguntas rápidas para o escritório já entender a sua situação.",
     whatsappIntro: "Olá! Preciso de orientação sobre BPC/LOAS.",
     questions: [
       {
         question: "O BPC é para quem?",
         options: [
           { label: "Idoso (65 anos ou mais)", value: "Idoso" },
-          { label: "Pessoa com deficiência (qualquer idade)", value: "PCD" },
-          { label: "Criança com deficiência", value: "Criança PCD" },
+          { label: "Adulto com deficiência", value: "Adulto com deficiência" },
+          { label: "Criança ou adolescente com deficiência", value: "Criança ou adolescente com deficiência" },
         ],
       },
       {
@@ -185,7 +185,7 @@ export const QUIZZES: Record<string, QuizConfig> = {
         options: [
           { label: "Sim, atualizado nos últimos 2 anos", value: "Atualizado" },
           { label: "Sim, mas antigo", value: "Desatualizado" },
-          { label: "Não / Não sei", value: "Sem CadÚnico" },
+          { label: "Não / Não sei", value: "Não tem ou não sabe" },
         ],
       },
       {
@@ -203,7 +203,7 @@ export const QUIZZES: Record<string, QuizConfig> = {
   "salario-maternidade": {
     introTitle: "Antes de conversarmos sobre o salário-maternidade",
     introText:
-      "3 perguntas rápidas pra eu já chegar entendendo seu caso. Menos de 30 segundos.",
+      "3 perguntas rápidas para o escritório já chegar na conversa entendendo o seu caso. Leva menos de 30 segundos.",
     whatsappIntro: "Olá! Preciso de orientação sobre Salário-Maternidade.",
     questions: [
       {
@@ -240,7 +240,7 @@ export const QUIZZES: Record<string, QuizConfig> = {
   "trab-verbas": {
     introTitle: "Antes de conversarmos sobre a sua saída",
     introText:
-      "3 perguntas rápidas pra eu chegar na conversa entendendo seu caso. Leva menos de 30 segundos.",
+      "3 perguntas rápidas para o escritório já chegar na conversa entendendo o seu caso. Leva menos de 30 segundos.",
     whatsappIntro: "Olá! Saí da empresa e quero conferir se recebi tudo o que era devido.",
     questions: [
       {
@@ -249,6 +249,7 @@ export const QUIZZES: Record<string, QuizConfig> = {
           { label: "Fui demitido sem justa causa", value: "Demitido sem justa causa" },
           { label: "Fui demitido por justa causa", value: "Justa causa" },
           { label: "Pedi demissão", value: "Pedi demissão" },
+          { label: "Outro jeito (acordo, fim de contrato)", value: "Acordo ou fim de contrato" },
           { label: "Ainda estou trabalhando", value: "Ainda trabalhando" },
         ],
       },
@@ -259,6 +260,7 @@ export const QUIZZES: Record<string, QuizConfig> = {
           { label: "Entre 1 mês e 1 ano", value: "1 mês a 1 ano" },
           { label: "Entre 1 e 2 anos", value: "1 a 2 anos" },
           { label: "Mais de 2 anos", value: "Mais de 2 anos" },
+          { label: "Ainda não saí", value: "Ainda não saiu" },
         ],
       },
       {
@@ -277,7 +279,7 @@ export const QUIZZES: Record<string, QuizConfig> = {
   "trab-sem-carteira": {
     introTitle: "Antes de conversarmos sobre o seu trabalho",
     introText:
-      "3 perguntas rápidas pra eu chegar na conversa entendendo seu caso. Leva menos de 30 segundos.",
+      "3 perguntas rápidas para o escritório já chegar na conversa entendendo o seu caso. Leva menos de 30 segundos.",
     whatsappIntro: "Olá! Trabalhei sem carteira assinada e quero saber como cobrar meus direitos.",
     questions: [
       {

@@ -272,7 +272,7 @@ const LaborCalculator = () => {
           size="lg"
         >
           <Calculator className="w-4 h-4" />
-          {isCalculating ? "Calculando..." : "Calcular Meus Direitos"}
+          {isCalculating ? "Calculando..." : "Calcular"}
         </Button>
 
         <CalculatorDisclaimer />

@@ -6,11 +6,14 @@ import { Card } from "@/components/ui/card";
 import Navbar from "@/components/Navbar";
 import LaborCalculator from "@/components/calculators/LaborCalculator";
 import { getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
+import { whatsappLink } from "@/lib/prev-config";
+import { trackWhatsappClick } from "@/lib/whatsapp-track";
 import RelatedContent from "@/components/RelatedContent";
 
 const CalculadoraTrabalhista = () => {
   const scrollToChat = () => {
-    window.location.href = "/?specialty=trabalhista#lawyer-chat";
+    trackWhatsappClick("whatsapp_click_trab", "calculadora_trabalhista_rodape");
+    window.open(whatsappLink("Olá! Usei a calculadora de rescisão do site e quero conversar sobre o meu caso."), "_blank", "noopener");
   };
 
   const webAppSchema = getWebApplicationSchema("trabalhista");
@@ -20,10 +23,10 @@ const CalculadoraTrabalhista = () => {
   return (
     <>
       <Helmet>
-        <title>Calculadora de Rescisão Trabalhista | Calcule suas Verbas Grátis</title>
+        <title>Calculadora de Rescisão Trabalhista | Simule as verbas rescisórias</title>
         <meta 
           name="description" 
-          content="Calcule grátis suas verbas rescisórias: aviso prévio, FGTS com multa 40%, 13º salário, férias proporcionais. Descubra quanto você tem a receber na demissão." 
+          content="Simule as verbas rescisórias: aviso prévio, FGTS com multa de 40%, 13º salário e férias proporcionais. Estimativa para conferir com o que a empresa pagou." 
         />
         <meta name="keywords" content="calculadora rescisão trabalhista, calcular verbas rescisórias, FGTS multa 40%, aviso prévio, demissão sem justa causa, 13º salário, férias proporcionais" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-trabalhista" />
@@ -69,8 +72,8 @@ const CalculadoraTrabalhista = () => {
                   Calculadora de <span className="text-amber-600">Rescisão Trabalhista</span>
                 </h1>
                 <p className="text-lg text-muted-foreground mb-6">
-                  Descubra quanto você tem direito a receber. Cálculo instantâneo e gratuito 
-                  de todas as verbas rescisórias.
+                  Faça uma estimativa das verbas da rescisão e compare com o que a empresa pagou.
+                  O resultado é uma simulação, não um valor garantido.
                 </p>
 
                 <div className="flex flex-wrap gap-3 mb-6">
@@ -164,7 +167,7 @@ const CalculadoraTrabalhista = () => {
               </p>
               <Button onClick={scrollToChat} size="lg" className="gap-2 bg-amber-600 hover:bg-amber-700">
                 <MessageCircle className="w-5 h-5" />
-                Falar com Advogado Trabalhista
+                Conversar pelo WhatsApp
               </Button>
             </Card>
           </div>

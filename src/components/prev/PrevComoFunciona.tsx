@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { ShieldCheck } from "lucide-react";
+import { ShieldCheck, Calculator } from "lucide-react";
+import { Link } from "react-router-dom";
 import { useArea } from "./PrevAreaContext";
 
 /**
@@ -87,6 +88,26 @@ export default function PrevComoFunciona() {
             </p>
           </div>
         </div>
+
+        {area.key === "trab" && (
+          <div className="mt-6 flex flex-col sm:flex-row sm:items-center gap-3 bg-prev-navy text-prev-beige p-6">
+            <Calculator className="w-6 h-6 text-prev-gold flex-shrink-0" strokeWidth={1.4} />
+            <p className="text-[15px] leading-relaxed flex-1">
+              Quer ter uma noção antes de conversar? Simule as verbas da rescisão, o FGTS ou as horas extras.
+            </p>
+            <div className="flex flex-wrap gap-x-5 gap-y-2 text-[14px] font-medium">
+              <Link to="/calculadora-trabalhista" className="underline underline-offset-4 decoration-prev-gold hover:text-prev-gold">
+                Rescisão
+              </Link>
+              <Link to="/calculadora-fgts" className="underline underline-offset-4 decoration-prev-gold hover:text-prev-gold">
+                FGTS
+              </Link>
+              <Link to="/calculadora-horas-extras" className="underline underline-offset-4 decoration-prev-gold hover:text-prev-gold">
+                Horas extras
+              </Link>
+            </div>
+          </div>
+        )}
       </div>
     </section>
   );

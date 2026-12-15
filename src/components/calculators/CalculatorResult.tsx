@@ -4,6 +4,8 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { MessageCircle, Share2, AlertTriangle } from "lucide-react";
 import { useNavigate } from "react-router-dom";
+import { whatsappLink } from "@/lib/prev-config";
+import { trackWhatsappClick } from "@/lib/whatsapp-track";
 
 interface ResultItem {
   label: string;
@@ -48,6 +50,20 @@ const CalculatorResult = ({ total, items, specialty, calculatorType }: Calculato
   }, [total]);
 
   const handleContactLawyer = () => {
+    // Trabalhista e previdenciário vão direto ao WhatsApp do escritório, contando conversão.
+    if (specialty === "trabalhista" || specialty === "previdenciario") {
+      const assunto = specialty === "trabalhista" ? "trabalhista" : "do INSS";
+      trackWhatsappClick(
+        specialty === "trabalhista" ? "whatsapp_click_trab" : "whatsapp_click_prev",
+        `calculadora_${calculatorType}`,
+      );
+      window.open(
+        whatsappLink(`Olá! Fiz uma simulação na calculadora ${assunto} do site e quero conversar sobre o meu caso.`),
+        "_blank",
+        "noopener",
+      );
+      return;
+    }
     const specialtyMap = {
       trabalhista: "trabalhista",
       familia: "familia"
@@ -56,7 +72,7 @@ const CalculatorResult = ({ total, items, specialty, calculatorType }: Calculato
   };
 
   const handleShare = async () => {
-    const text = `Calculei meus direitos e descobri que posso ter até R$ ${total.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}! Faça o seu cálculo também:`;
+    const text = `Fiz uma simulação nesta calculadora. Faça a sua também:`;
     const url = window.location.href;
     
     if (navigator.share) {
@@ -98,7 +114,7 @@ const CalculatorResult = ({ total, items, specialty, calculatorType }: Calculato
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2, duration: 0.5 }}
         >
-          <p className="text-sm text-muted-foreground mb-2">Valor estimado dos seus direitos:</p>
+          <p className="text-sm text-muted-foreground mb-2">Estimativa do cálculo:</p>
           <m.p 
             className={`text-4xl md:text-5xl font-bold ${accentColor}`}
             animate={isAnimating && !shouldReduceMotion ? { scale: [1, 1.02, 1] } : {}}
@@ -182,7 +198,7 @@ const CalculatorResult = ({ total, items, specialty, calculatorType }: Calculato
               size="lg"
             >
               <MessageCircle className="w-4 h-4" />
-              Falar com Advogado
+              Conversar pelo WhatsApp
             </Button>
           </m.div>
           <m.div

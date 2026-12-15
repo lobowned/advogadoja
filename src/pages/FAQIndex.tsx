@@ -29,24 +29,33 @@ const areaIcons: Record<string, React.ReactNode> = {
 const FAQIndex = () => {
   const [searchParams, setSearchParams] = useSearchParams();
   const [searchQuery, setSearchQuery] = useState('');
-  const selectedArea = searchParams.get('area');
+  // Sem filtro na URL, a página abre nas duas áreas do escritório; ?area=todas mostra tudo.
+  const areaParam = searchParams.get('area');
+  const verTodas = areaParam === 'todas';
+  const selectedArea = verTodas ? null : areaParam;
+  const soDuasAreas = !areaParam;
+  const ehDasDuas = (a: string) => a === 'trabalhista' || a === 'previdenciario';
 
   const filteredFAQs = useMemo(() => {
     let faqs = programmaticFAQs;
     
     if (selectedArea) {
       faqs = getFAQsByArea(selectedArea);
+    } else if (soDuasAreas) {
+      faqs = faqs.filter(f => ehDasDuas(f.area));
     }
     
     if (searchQuery.trim()) {
       faqs = searchFAQs(searchQuery);
       if (selectedArea) {
         faqs = faqs.filter(f => f.area === selectedArea);
+      } else if (soDuasAreas) {
+        faqs = faqs.filter(f => ehDasDuas(f.area));
       }
     }
     
     return faqs;
-  }, [searchQuery, selectedArea]);
+  }, [searchQuery, selectedArea, soDuasAreas]);
 
   const areas = useMemo(() => {
     const counts: Record<string, number> = {};
@@ -171,11 +180,11 @@ const FAQIndex = () => {
           {/* Area filters */}
           <div className="flex flex-wrap justify-center gap-2 mb-10">
             <Button
-              variant={!selectedArea ? 'default' : 'outline'}
+              variant={soDuasAreas ? 'default' : 'outline'}
               size="sm"
               onClick={() => handleAreaClick(null)}
             >
-              Todas ({programmaticFAQs.length})
+              Trabalho e INSS ({programmaticFAQs.filter(f => ehDasDuas(f.area)).length})
             </Button>
             {areas.map((area) => (
               <Button
@@ -189,6 +198,13 @@ const FAQIndex = () => {
                 {area.label} ({area.count})
               </Button>
             ))}
+            <Button
+              variant={verTodas ? 'default' : 'outline'}
+              size="sm"
+              onClick={() => handleAreaClick('todas')}
+            >
+              Todas ({programmaticFAQs.length})
+            </Button>
           </div>
 
           {/* Results count */}

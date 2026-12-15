@@ -35,9 +35,9 @@ const nicheColors: Record<string, string> = {
 const Blog = () => {
   const { nicheId } = useParams();
   const selectedNiche = nicheId ? getNicheInfo(nicheId) : null;
-  // Sem filtro, os artigos de trabalhista e INSS vêm primeiro: são as áreas do escritório.
-  const fora = (n: string) => Number(!/trabalhista|previdenciario/.test(n));
-  const articles = nicheId ? getArticlesByNiche(nicheId) : [...blogArticles].sort((x, y) => fora(x.nicheId) - fora(y.nicheId));
+  // Sem filtro, a página lista só trabalhista e INSS, as áreas do escritório.
+  // As outras áreas continuam nas próprias páginas, pelos filtros do topo.
+  const articles = nicheId ? getArticlesByNiche(nicheId) : blogArticles.filter((a) => /trabalhista|previdenciario/.test(a.nicheId));
   
   const { data: recentNews, isLoading: isLoadingNews } = useRecentNews(6);
   
@@ -197,7 +197,7 @@ const Blog = () => {
           {/* All Articles */}
           {remainingArticles.length > 0 && (
             <section className="mb-12">
-              <h2 className="text-xl font-semibold mb-6">Todos os Artigos</h2>
+              <h2 className="text-xl font-semibold mb-6">{selectedNiche ? "Todos os Artigos" : "Mais artigos de trabalho e INSS"}</h2>
               <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
                 {remainingArticles.map((article) => (
                   <BlogCard key={article.id} article={article} />

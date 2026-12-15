@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { CheckCircle2, MessageCircle } from "lucide-react";
 
 import PrevLayout from "./PrevLayout";
+import PrevComoFunciona from "./PrevComoFunciona";
 import PrevFaq from "./PrevFaq";
 import PrevTeam from "./PrevTeam";
 import PrevCredibility from "./PrevCredibility";
@@ -83,6 +84,31 @@ interface PrevAreaPageProps {
   finalText?: string;
 }
 
+
+// Dúvidas de quem ainda não chamou — entram no fim do FAQ de toda página,
+// sem repetir pergunta que a página já responde.
+const FAQ_ANTES_DE_CHAMAR = [
+  {
+    q: "Quanto custa?",
+    a: "Os honorários dependem do tipo de caso e são combinados por escrito antes de qualquer ação, depois que o Dr. Gilberto entende a sua situação.",
+  },
+  {
+    q: "Preciso ir ao escritório?",
+    a: "Não. O atendimento é feito por WhatsApp, ligação ou vídeo, para toda a Bahia. Os documentos são enviados por foto e assinados pelo celular.",
+  },
+  {
+    q: "Preciso mandar documentos para começar?",
+    a: "Não. Na primeira conversa basta contar o que aconteceu. Os documentos são pedidos depois, um a um, e a equipe ajuda a localizar o que faltar.",
+  },
+  {
+    q: "Quem vai me atender?",
+    a: "A primeira conversa é com a equipe do escritório, que organiza as informações do seu caso. A análise e a orientação jurídica são do Dr. Gilberto Riccio, OAB/BA 46.638.",
+  },
+  {
+    q: "Como sei que estou falando com o escritório de verdade?",
+    a: "O único WhatsApp do escritório é o (71) 99703-6269. O escritório nunca pede Pix para liberar benefício ou processo, nem a senha do gov.br.",
+  },
+];
 
 const DEFAULT_TRUST_ROWS: TrustRow[] = [
   { label: "Atendimento Nacional", value: "100% Online" },
@@ -167,6 +193,9 @@ export default function PrevAreaPage({
             </div>
           </section>
         )}
+
+        {/* COMO FUNCIONA + sem documentos + contra golpe */}
+        <PrevComoFunciona />
 
         {/* QUEM PODE PEDIR */}
         <section className="py-24 md:py-32 bg-white">
@@ -309,7 +338,7 @@ export default function PrevAreaPage({
         <PrevCredibility />
 
         {/* FAQ */}
-        <PrevFaq items={faq} />
+        <PrevFaq items={[...faq, ...FAQ_ANTES_DE_CHAMAR.filter((x) => !faq.some((f) => f.q === x.q))]} />
 
         {/* CTA FINAL editorial */}
         <section className="py-24 md:py-32 bg-prev-beige relative overflow-hidden">
@@ -325,7 +354,7 @@ export default function PrevAreaPage({
           <div className="max-w-2xl mx-auto px-5 text-center relative">
             <span className="prev-eyebrow mb-4 justify-center">Próximo passo</span>
             <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-prev-navy leading-[1.02] mb-6 mt-3">
-              Não deixe pra <span className="italic text-prev-gold">depois</span>.
+              Conte o <span className="italic text-prev-gold">seu caso</span>.
             </h2>
             <p className="text-prev-navy/72 text-lg mb-10 leading-[1.7] max-w-lg mx-auto">
               {finalText ??

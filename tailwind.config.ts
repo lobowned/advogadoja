@@ -35,6 +35,9 @@ export default {
         'roman': ['Cinzel', 'Georgia', 'serif'],
       },
       colors: {
+        // Laranja do desenho antigo remapeado para o dourado da marca (calculadoras e selos).
+        orange: { 50: '#fbf6e9', 100: '#f5ead0', 200: '#ecd9a3', 300: '#e0c476', 400: '#c79a2e', 500: '#9f781d', 600: '#86631a', 700: '#6b4f17', 800: '#57411b', 900: '#3f2f14', 950: '#2a1f0d' },
+        amber: { 50: '#fbf6e9', 100: '#f5ead0', 200: '#ecd9a3', 300: '#e0c476', 400: '#c79a2e', 500: '#9f781d', 600: '#86631a', 700: '#6b4f17', 800: '#57411b', 900: '#3f2f14', 950: '#2a1f0d' },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",

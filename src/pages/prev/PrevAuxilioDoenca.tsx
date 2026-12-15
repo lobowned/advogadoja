@@ -74,6 +74,7 @@ Se sua incapacidade vira permanente, a gente converte em aposentadoria por inval
           a: "Você pode pedir prorrogação do benefício até 15 dias antes da data de alta — pelo Meu INSS ou ligando 135. Se negarem, cabe recurso ou ação na Justiça (com pedido de tutela de urgência se for grave). Voltar a trabalhar doente pode piorar tudo. Não deixa pra última hora.",
         },
       ]}
+      leiaTambem={[{"href":"/artigos/previdenciario/inss-negou-auxilio-doenca-o-que-fazer","label":"INSS negou ou cortou o auxílio-doença: o que fazer"}]}
       whatsappMessage={WHATSAPP_MESSAGES.auxilioDoenca}
     />
   );

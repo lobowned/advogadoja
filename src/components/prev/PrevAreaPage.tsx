@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { motion } from "framer-motion";
 import { CheckCircle2, MessageCircle } from "lucide-react";
@@ -82,6 +83,8 @@ interface PrevAreaPageProps {
   mistakesTitle?: React.ReactNode;
   /** Frase do bloco final, acima do botão. */
   finalText?: string;
+  /** Artigos do site sobre o mesmo assunto, para quem ainda quer ler antes de conversar. */
+  leiaTambem?: { href: string; label: string }[];
 }
 
 
@@ -143,6 +146,7 @@ export default function PrevAreaPage({
   area = "prev",
   mistakesTitle,
   finalText,
+  leiaTambem,
 }: PrevAreaPageProps) {
 
   return (
@@ -339,6 +343,23 @@ export default function PrevAreaPage({
 
         {/* FAQ */}
         <PrevFaq items={[...faq, ...FAQ_ANTES_DE_CHAMAR.filter((x) => !faq.some((f) => f.q === x.q))]} />
+
+        {leiaTambem && leiaTambem.length > 0 && (
+          <section className="bg-white py-10 border-t border-prev-navy/10">
+            <div className="max-w-3xl mx-auto px-5">
+              <p className="text-[11px] uppercase tracking-[0.22em] text-prev-gold font-semibold mb-4">Leia também</p>
+              <ul className="space-y-3">
+                {leiaTambem.map((l) => (
+                  <li key={l.href}>
+                    <Link to={l.href} className="text-prev-navy underline underline-offset-4 decoration-prev-gold/60 hover:decoration-prev-gold text-base leading-relaxed">
+                      {l.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
 
         {/* CTA FINAL editorial */}
         <section className="py-24 md:py-32 bg-prev-beige relative overflow-hidden">

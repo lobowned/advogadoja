@@ -74,6 +74,7 @@ Casos urgentes (idoso sem condições, PCD sem atendimento) podem ter tutela de 
           a: "Existe regra específica. Como aprendiz, a pessoa com deficiência pode receber o salário e o BPC juntos por até 2 anos (Lei 8.742/1993, art. 21-A, § 2º). Em emprego comum, o BPC é suspenso e pode voltar a ser pago quando o trabalho acabar; quem começa a trabalhar pode ter direito ao auxílio-inclusão. É um ponto delicado: vale conversar antes.",
         },
       ]}
+      leiaTambem={[{"href":"/artigos/previdenciario/bpc-loas-negado-o-que-fazer","label":"BPC/LOAS negado: motivos mais comuns e o que fazer"}]}
       whatsappMessage={WHATSAPP_MESSAGES.bpcLoas}
     />
   );

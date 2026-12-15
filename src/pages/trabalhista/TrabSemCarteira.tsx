@@ -89,6 +89,7 @@ Se você era contratado como pessoa jurídica ou como autônomo, o caso pede uma
         },
       ]}
       finalText="Conta como era o trabalho e quando você saiu. Eu analiso com você e digo qual é o caminho."
+      leiaTambem={[{"href":"/artigos/trabalhista/trabalhei-sem-carteira-assinada-como-provar","label":"Trabalhei sem carteira assinada: como provar e o que cobrar"}]}
       whatsappMessage={WHATSAPP_MESSAGE}
     />
   );

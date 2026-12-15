@@ -41,7 +41,7 @@ const OvertimeCalculator = () => {
     const horasFeriadoNum = parseNumber(horasFeriado);
 
     // Cálculo do valor da hora
-    const jornadaMensal = 220; // Horas mensais padrão
+    const jornadaMensal = 220; // Jornada de 44 h semanais, limite até 15/12/2026 (EC 141/2026)
     const valorHora = salarioBase / jornadaMensal;
 
     // Horas extras normais (50% adicional)
@@ -216,6 +216,8 @@ const OvertimeCalculator = () => {
         <Card className="mt-6 p-4 bg-muted/30 border-dashed">
           <h3 className="font-semibold mb-2 text-sm">⏰ Sobre Horas Extras</h3>
           <ul className="text-xs text-muted-foreground space-y-1">
+            <li>• Suposição da conta: jornada de 44 horas semanais (salário dividido por 220), o limite até 15/12/2026</li>
+            <li>• Desde 16/12/2026 o limite é de 42 horas semanais, sem redução de salário (Emenda Constitucional 141/2026). Para esse período, a hora vale mais do que a conta mostra</li>
             <li>• Hora extra normal: adicional de 50%</li>
             <li>• Hora extra em feriado: adicional de 100%</li>
             <li>• Máximo: 2 horas extras por dia (CLT)</li>

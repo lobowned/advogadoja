@@ -578,7 +578,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       },
       {
         q: "Doméstica tem direito a hora extra?",
-        a: "Sim. Desde a Lei Complementar 150/2015, a jornada da doméstica é de 8 horas diárias e 44 semanais, com horas extras e FGTS.",
+        a: "Sim. A jornada da doméstica tem limite de 8 horas por dia e, desde 16/12/2026, de 42 horas por semana, com 2 dias de descanso (Emenda Constitucional 141/2026). Antes disso eram 44 horas. A partir de 16/12/2027, serão 40. O que passa do limite é hora extra.",
       },
       {
         q: "Quanto custa?",
@@ -1538,7 +1538,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Doméstica e trabalhador rural",
         body:
-          "Desde a Lei Complementar 150/2015, a doméstica tem jornada de 8 horas diárias e 44 semanais, horas extras, FGTS, férias com 1/3 e 13º. O trabalhador rural, pela Lei 5.889/1973, tem direito a carteira assinada, FGTS, adicionais e verbas rescisórias corretas. Diarista e trabalhador por tarefa precisam ter a relação analisada caso a caso para saber se há vínculo.",
+          "A doméstica tem jornada limitada a 8 horas por dia e, desde 16/12/2026, a 42 por semana, com 2 dias de descanso (Emenda Constitucional 141/2026; antes eram 44 horas), além de horas extras, FGTS, férias com 1/3 e 13º. O trabalhador rural, pela Lei 5.889/1973, tem direito a carteira assinada, FGTS, adicionais e verbas rescisórias corretas. Diarista e trabalhador por tarefa precisam ter a relação analisada caso a caso para saber se há vínculo.",
       },
       {
         h2: "Atendimento e prazos",

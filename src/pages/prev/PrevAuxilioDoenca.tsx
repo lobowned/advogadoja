@@ -74,7 +74,7 @@ Se a incapacidade se mostrar permanente, o advogado avalia o pedido de aposentad
           a: "Você pode pedir a prorrogação nos últimos 15 dias antes da data marcada para o fim do benefício, pelo Meu INSS ou ligando 135. Se o benefício saiu só com o envio do atestado (Atestmed), as regras são outras: confira no 135. Se a prorrogação for negada, cabe recurso em 30 dias ou ação na Justiça (com pedido de tutela de urgência se for grave). Voltar a trabalhar doente pode piorar tudo. Não deixa pra última hora.",
         },
       ]}
-      leiaTambem={[{"href":"/artigos/previdenciario/inss-negou-auxilio-doenca-o-que-fazer","label":"INSS negou ou cortou o auxílio-doença: o que fazer"}]}
+      leiaTambem={[{"href":"/artigos/previdenciario/inss-negou-auxilio-doenca-o-que-fazer","label":"INSS negou ou cortou o auxílio-doença: o que fazer"},{"href":"/artigos/trabalhista/alta-do-inss-empresa-nao-aceita-de-volta","label":"INSS deu alta e a empresa não aceita de volta"}]}
       whatsappMessage={WHATSAPP_MESSAGES.auxilioDoenca}
     />
   );

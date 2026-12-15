@@ -91,7 +91,7 @@ Na Justiça do Trabalho existe uma audiência em que as partes podem fazer acord
         },
       ]}
       finalText="Conte como foi a saída e o que a empresa pagou. O escritório confere os valores e explica qual é o caminho."
-      leiaTambem={[{"href":"/artigos/trabalhista/empresa-nao-depositou-fgts-o-que-fazer","label":"Empresa não depositou o FGTS: como conferir e o que fazer"}]}
+      leiaTambem={[{"href":"/artigos/trabalhista/empresa-nao-depositou-fgts-o-que-fazer","label":"Empresa não depositou o FGTS: como conferir e o que fazer"},{"href":"/artigos/trabalhista/empresa-nao-deu-baixa-na-carteira-o-que-fazer","label":"Empresa não deu baixa na carteira: o que fazer"}]}
       whatsappMessage={WHATSAPP_MESSAGE}
     />
   );

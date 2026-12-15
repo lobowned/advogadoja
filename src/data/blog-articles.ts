@@ -4,6 +4,7 @@ import { newArticles2026 } from "./blog-articles-new";
 import { consorcioArticles } from "./blog-articles-consorcio";
 import { pautaArticles } from "./blog-articles-pauta";
 import { pauta2Articles } from "./blog-articles-pauta2";
+import { pauta3Articles } from "./blog-articles-pauta3";
 import { precatorioArticles } from "./blog-articles-precatorio";
 export interface BlogArticle {
   id: string;
@@ -4638,6 +4639,8 @@ blogArticles.push(...consorcioArticles);
 blogArticles.push(...pautaArticles);
 // Pauta 2 de 08/11/2026 (_planos/SEO-PAUTA.md)
 blogArticles.push(...pauta2Articles);
+// Pauta 3 de 15/12/2026: baixa na carteira, alta do INSS sem retorno, BPC suspenso
+blogArticles.push(...pauta3Articles);
 blogArticles.push(...precatorioArticles);
 
 // Helper function to get articles by niche

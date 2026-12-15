@@ -296,8 +296,8 @@ export function getCalculatorListSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Calculadoras Jurídicas Gratuitas",
-    "description": "Lista completa de calculadoras jurídicas gratuitas para cálculos trabalhistas, previdenciários, familiares e cíveis.",
+    "name": "Calculadoras Jurídicas",
+    "description": "Lista completa de calculadoras jurídicas para cálculos trabalhistas, previdenciários, familiares e cíveis.",
     "numberOfItems": items.length,
     "itemListElement": items
   };

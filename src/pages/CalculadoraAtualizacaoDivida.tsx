@@ -23,7 +23,7 @@ const CalculadoraAtualizacaoDivida = () => {
         <title>Calculadora de Atualização de Dívida | Correção Monetária</title>
         <meta 
           name="description" 
-          content="Calculadora gratuita para atualizar dívidas. Correção monetária por INPC, IPCA, IGP-M ou SELIC + juros de mora. Calcule o valor atualizado." 
+          content="Calculadora para atualizar dívidas. Correção monetária por INPC, IPCA, IGP-M ou SELIC + juros de mora. Calcule o valor atualizado." 
         />
         <meta name="keywords" content="calculadora atualização dívida, correção monetária, INPC, IPCA, IGP-M, SELIC, juros mora" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-atualizacao-divida" />
@@ -75,7 +75,7 @@ const CalculadoraAtualizacaoDivida = () => {
               {[
                 { icon: CheckCircle, text: "Múltiplos índices" },
                 { icon: TrendingUp, text: "Juros + Multa" },
-                { icon: Calculator, text: "100% gratuito" },
+                { icon: Calculator, text: "Sem cadastro" },
               ].map((item, i) => (
                 <div key={i} className="flex items-center justify-center gap-2 text-sm text-muted-foreground">
                   <item.icon className="w-4 h-4 text-red-500" />

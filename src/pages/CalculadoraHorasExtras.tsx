@@ -23,7 +23,7 @@ const CalculadoraHorasExtras = () => {
         <title>Calculadora de Horas Extras | Calcule seus Direitos Trabalhistas</title>
         <meta 
           name="description" 
-          content="Calculadora gratuita de horas extras. Calcule o valor com adicional de 50%, 100% em feriados, reflexos em férias, 13º e DSR. Banco de horas irregular." 
+          content="Calculadora de horas extras. Calcule o valor com adicional de 50%, 100% em feriados, reflexos em férias, 13º e DSR. Banco de horas irregular." 
         />
         <meta name="keywords" content="calculadora horas extras, direitos trabalhistas, adicional noturno, banco de horas, reflexos CLT" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-horas-extras" />
@@ -75,7 +75,7 @@ const CalculadoraHorasExtras = () => {
               {[
                 { icon: CheckCircle, text: "50% + 100% feriados" },
                 { icon: Clock, text: "Reflexos incluídos" },
-                { icon: Calculator, text: "100% gratuito" },
+                { icon: Calculator, text: "Sem cadastro" },
               ].map((item, i) => (
                 <div key={i} className="flex items-center justify-center gap-2 text-sm text-muted-foreground">
                   <item.icon className="w-4 h-4 text-amber-500" />

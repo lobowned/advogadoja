@@ -241,7 +241,7 @@ const AlimonyCalculator = () => {
       <Card className="p-6 bg-muted/30">
         <h3 className="font-semibold mb-3">Como a pensão alimentícia é calculada?</h3>
         <ul className="space-y-2 text-sm text-muted-foreground">
-          <li>• O percentual padrão varia entre 30% a 50% da renda líquida</li>
+          <li>• Não há percentual fixo na lei; esta calculadora parte de 30% da renda líquida, por suposição</li>
           <li>• Considera-se as necessidades do alimentando e possibilidades do alimentante</li>
           <li>• Custos de educação e saúde podem ser cobrados separadamente</li>
           <li>• O valor pode ser revisto quando há mudança na situação financeira</li>

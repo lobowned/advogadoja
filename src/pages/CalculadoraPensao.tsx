@@ -23,7 +23,7 @@ const CalculadoraPensao = () => {
         <title>Calculadora de Pensão Alimentícia | Quanto Devo Receber?</title>
         <meta 
           name="description" 
-          content="Calcule grátis o valor estimado de pensão alimentícia. Saiba quanto você ou seus filhos têm direito a receber baseado na renda do alimentante." 
+          content="Calcule o valor estimado de pensão alimentícia, com base na renda de quem paga e nas necessidades dos filhos." 
         />
         <meta name="keywords" content="calculadora pensão alimentícia, calcular pensão filhos, valor pensão, direito família, alimentos" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-pensao" />
@@ -127,7 +127,7 @@ const CalculadoraPensao = () => {
                   <h3 className="font-semibold mb-2">Como é Calculado?</h3>
                   <p className="text-sm text-muted-foreground">
                     O juiz considera as necessidades do alimentando e as possibilidades 
-                    do alimentante. Em geral, varia de 30% a 50% da renda líquida.
+                    do alimentante. Não há percentual fixo na lei; o valor é definido caso a caso.
                   </p>
                 </Card>
                 

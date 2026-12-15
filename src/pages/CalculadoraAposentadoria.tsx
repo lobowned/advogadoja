@@ -23,7 +23,7 @@ const CalculadoraAposentadoria = () => {
         <title>Calculadora de Aposentadoria INSS | Verifique Sua Elegibilidade</title>
         <meta 
           name="description" 
-          content="Calculadora gratuita de aposentadoria INSS. Verifique se você atende aos requisitos e estime o valor do seu benefício. Regras atualizadas pós-reforma." 
+          content="Calculadora de aposentadoria INSS. Verifique se você atende aos requisitos e estime o valor do seu benefício. Regras atualizadas pós-reforma." 
         />
         <meta name="keywords" content="calculadora aposentadoria, INSS, reforma previdência, tempo contribuição, idade mínima, benefício INSS" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-aposentadoria" />
@@ -75,7 +75,7 @@ const CalculadoraAposentadoria = () => {
               {[
                 { icon: CheckCircle, text: "Regras pós-reforma 2019" },
                 { icon: Clock, text: "Resultado instantâneo" },
-                { icon: Calculator, text: "100% gratuito" },
+                { icon: Calculator, text: "Sem cadastro" },
               ].map((item, i) => (
                 <div key={i} className="flex items-center justify-center gap-2 text-sm text-muted-foreground">
                   <item.icon className="w-4 h-4 text-emerald-500" />

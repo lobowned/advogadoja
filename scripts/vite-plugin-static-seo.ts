@@ -929,9 +929,9 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
   if (calcRoutes.length) {
     pages.push({
       route: "/calculadoras",
-      title: "Calculadoras de Direitos | Calcule Grátis suas Verbas",
+      title: "Calculadoras de Direitos | Rescisão, FGTS, INSS e outras",
       description:
-        "Calculadoras gratuitas de rescisão, horas extras, FGTS, seguro-desemprego, pensão, aposentadoria e outras, com os valores do ano e a regra da lei.",
+        "Calculadoras de rescisão, horas extras, FGTS, seguro-desemprego, pensão, aposentadoria e outras, com os valores do ano e a regra da lei.",
       h1: "Calculadoras de direitos",
       linkGroups: [
         {

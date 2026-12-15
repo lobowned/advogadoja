@@ -62,9 +62,9 @@ const DebtUpdateCalculator = () => {
         total: total,
         items: [
           { label: "Valor Original", value: valor, description: "Dívida na data de vencimento" },
-          { label: "Correção Monetária", value: correcaoMonetaria, description: `Atualização pelo ${indice.toUpperCase()}` },
-          { label: "Juros de Mora (1% a.m.)", value: juros, description: `${meses} meses de juros` },
-          { label: "Multa de Mora (2%)", value: multa, description: "Multa única por atraso" },
+          { label: "Correção Monetária", value: correcaoMonetaria, description: `Suposição: ${(taxaCorrecao * 100).toFixed(2).replace(".", ",")}% ao mês como aproximação do ${indice.toUpperCase()}; o índice real muda a cada mês` },
+          { label: "Juros de Mora (1% a.m.)", value: juros, description: `Suposição: 1% ao mês por ${meses} meses; o contrato ou a sentença podem fixar outra taxa` },
+          { label: "Multa de Mora (2%)", value: multa, description: "Suposição: multa de 2%; vale a que estiver no contrato" },
         ],
       });
       setIsCalculating(false);

@@ -18,7 +18,7 @@ const CalculadoraDevolucaoEmDobro = () => {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "Calculadora de Devolução em Dobro",
-    "description": "Calcule online e grátis quanto você pode receber de volta por cobrança indevida. Art. 42 do CDC garante devolução em dobro.",
+    "description": "Estime online a devolução em dobro por cobrança indevida, prevista no art. 42 do CDC.",
     "url": "https://riccioadvocacia.online/calculadora-devolucao-dobro",
     "applicationCategory": "FinanceApplication",
     "operatingSystem": "Web",
@@ -38,7 +38,7 @@ const CalculadoraDevolucaoEmDobro = () => {
         "name": "O que é a devolução em dobro?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A devolução em dobro é um direito previsto no Art. 42 do Código de Defesa do Consumidor. Quando o consumidor paga um valor cobrado indevidamente, tem direito a receber de volta o valor pago em dobro, com correção monetária e juros."
+          "text": "A devolução em dobro é um direito previsto no Art. 42 do Código de Defesa do Consumidor. Quando o consumidor paga um valor cobrado indevidamente, pode pedir de volta o dobro do que pagou em excesso, salvo engano justificável da empresa, com correção monetária e juros."
         }
       },
       {
@@ -76,7 +76,7 @@ const CalculadoraDevolucaoEmDobro = () => {
         <meta name="keywords" content="devolução em dobro, cobrança indevida, art 42 cdc, restituição em dobro, direito do consumidor, calculadora" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-devolucao-dobro" />
         <meta property="og:title" content="Calculadora de Devolução em Dobro | Cobrança Indevida" />
-        <meta property="og:description" content="Calcule grátis quanto você pode receber de volta por cobrança indevida. Art. 42 CDC garante devolução em dobro." />
+        <meta property="og:description" content="Estime a devolução em dobro por cobrança indevida, prevista no art. 42 do CDC." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://riccioadvocacia.online/calculadora-devolucao-dobro" />
         <script type="application/ld+json">{JSON.stringify(schema)}</script>
@@ -107,7 +107,7 @@ const CalculadoraDevolucaoEmDobro = () => {
             <div className="flex flex-wrap justify-center gap-4 mb-8">
               <div className="flex items-center gap-2 text-sm">
                 <CheckCircle className="w-4 h-4 text-green-500" />
-                <span>100% Gratuito</span>
+                <span>Sem cadastro</span>
               </div>
               <div className="flex items-center gap-2 text-sm">
                 <CheckCircle className="w-4 h-4 text-green-500" />
@@ -180,7 +180,7 @@ const CalculadoraDevolucaoEmDobro = () => {
                 <h3 className="font-semibold mb-2">O que é a devolução em dobro?</h3>
                 <p className="text-sm text-muted-foreground">
                   É um direito previsto no Art. 42 do CDC. Quando você paga um valor cobrado indevidamente, 
-                  tem direito a receber de volta o valor pago em dobro, com correção monetária e juros.
+                  pode pedir de volta o dobro do que pagou em excesso, salvo engano justificável da empresa, com correção monetária e juros.
                 </p>
               </Card>
 

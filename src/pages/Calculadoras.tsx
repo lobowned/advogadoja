@@ -56,8 +56,8 @@ const Calculadoras = () => {
   return (
     <PageTransition variant="fade">
       <Helmet>
-        <title>Calculadoras de Direitos | Calcule Grátis suas Verbas</title>
-        <meta name="description" content="Calculadoras jurídicas gratuitas: calcule rescisão trabalhista, pensão alimentícia e mais. Descubra quanto você tem direito a receber." />
+        <title>Calculadoras de Direitos | Rescisão, FGTS, INSS e outras</title>
+        <meta name="description" content="Calculadoras jurídicas: estime rescisão trabalhista, FGTS, benefícios do INSS, pensão alimentícia e mais." />
         <meta name="keywords" content="calculadora trabalhista, calculadora pensão alimentícia, calcular rescisão, verbas rescisórias, direitos trabalhistas" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadoras" />
         {itemListSchema && <script type="application/ld+json">{JSON.stringify(itemListSchema)}</script>}
@@ -80,14 +80,13 @@ const Calculadoras = () => {
             <div className="text-center max-w-3xl mx-auto">
               <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium mb-6">
                 <Calculator className="w-4 h-4" />
-                Ferramentas Gratuitas
+                Ferramentas de cálculo
               </div>
               <h1 className="text-3xl md:text-5xl font-bold mb-4">
                 Calculadoras de <span className="text-primary">Direitos</span>
               </h1>
               <p className="text-lg text-muted-foreground mb-8">
-                Descubra quanto você pode ter direito a receber. Cálculos instantâneos e gratuitos 
-                baseados na legislação brasileira.
+                Faça uma estimativa com base na legislação brasileira. O resultado sai na hora, sem cadastro.
               </p>
             </div>
           </div>
@@ -168,8 +167,7 @@ const Calculadoras = () => {
                 <div className="bg-card rounded-lg p-6 border">
                   <h3 className="font-semibold mb-2">Preciso pagar para usar?</h3>
                   <p className="text-sm text-muted-foreground">
-                    Não! Todas as nossas calculadoras são 100% gratuitas. Você pode calcular quantas 
-                    vezes quiser sem nenhum custo.
+                    Não. As calculadoras são de uso aberto e não pedem cadastro. O resultado é uma estimativa.
                   </p>
                 </div>
                 

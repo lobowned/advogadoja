@@ -23,7 +23,7 @@ const CalculadoraPartilhaBens = () => {
         <title>Calculadora de Partilha de Bens | Divórcio e Separação</title>
         <meta 
           name="description" 
-          content="Calculadora gratuita de partilha de bens para divórcio. Estime a divisão conforme seu regime de casamento: comunhão parcial, universal ou separação total." 
+          content="Calculadora de partilha de bens para divórcio. Estime a divisão conforme seu regime de casamento: comunhão parcial, universal ou separação total." 
         />
         <meta name="keywords" content="calculadora partilha bens, divórcio, separação, comunhão parcial, comunhão universal, regime de bens" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-partilha-bens" />
@@ -75,7 +75,7 @@ const CalculadoraPartilhaBens = () => {
               {[
                 { icon: CheckCircle, text: "Todos os regimes" },
                 { icon: Home, text: "Bens e dívidas" },
-                { icon: Calculator, text: "100% gratuito" },
+                { icon: Calculator, text: "Sem cadastro" },
               ].map((item, i) => (
                 <div key={i} className="flex items-center justify-center gap-2 text-sm text-muted-foreground">
                   <item.icon className="w-4 h-4 text-blue-500" />

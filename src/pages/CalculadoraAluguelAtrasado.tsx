@@ -23,7 +23,7 @@ const CalculadoraAluguelAtrasado = () => {
         <title>Calculadora de Aluguel Atrasado | Calcule o Débito Total</title>
         <meta 
           name="description" 
-          content="Calculadora gratuita de aluguel atrasado. Calcule multa, juros, correção e encargos. Ideal para locadores que precisam cobrar inquilinos inadimplentes." 
+          content="Calculadora de aluguel atrasado. Calcule multa, juros, correção e encargos. Ideal para locadores que precisam cobrar inquilinos inadimplentes." 
         />
         <meta name="keywords" content="calculadora aluguel atrasado, inquilino devedor, despejo, multa aluguel, cobrança aluguel" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-aluguel-atrasado" />
@@ -75,7 +75,7 @@ const CalculadoraAluguelAtrasado = () => {
               {[
                 { icon: CheckCircle, text: "Multa + Juros" },
                 { icon: Building2, text: "IPTU e Condomínio" },
-                { icon: Calculator, text: "100% gratuito" },
+                { icon: Calculator, text: "Sem cadastro" },
               ].map((item, i) => (
                 <div key={i} className="flex items-center justify-center gap-2 text-sm text-muted-foreground">
                   <item.icon className="w-4 h-4 text-yellow-500" />

@@ -41,34 +41,34 @@ const AssetDivisionCalculator = () => {
     switch (regime) {
       case "comunhao_parcial":
         // Comunhão Parcial: divide apenas os bens adquiridos na constância
-        patrimonioPartilhavel = bens - anteriores - debit;
+        patrimonioPartilhavel = Math.max(0, bens - anteriores - debit);
         suaParte = anteriores + (patrimonioPartilhavel / 2);
         parteConjuge = patrimonioPartilhavel / 2;
         break;
       
       case "comunhao_universal":
         // Comunhão Universal: divide tudo (exceto bens incomunicáveis)
-        patrimonioPartilhavel = bens - debit;
+        patrimonioPartilhavel = Math.max(0, bens - debit);
         suaParte = patrimonioPartilhavel / 2;
         parteConjuge = patrimonioPartilhavel / 2;
         break;
       
       case "separacao_total":
         // Separação Total: cada um fica com o que é seu
-        suaParte = bens - debit; // Assumindo que informou seus bens
+        suaParte = Math.max(0, bens - debit); // Assumindo que informou seus bens
         parteConjuge = 0;
         patrimonioPartilhavel = 0;
         break;
       
       case "participacao_final":
         // Participação Final nos Aquestos: similar à comunhão parcial na dissolução
-        patrimonioPartilhavel = bens - anteriores - debit;
+        patrimonioPartilhavel = Math.max(0, bens - anteriores - debit);
         suaParte = anteriores + (patrimonioPartilhavel / 2);
         parteConjuge = patrimonioPartilhavel / 2;
         break;
       
       default:
-        patrimonioPartilhavel = bens - debit;
+        patrimonioPartilhavel = Math.max(0, bens - debit);
         suaParte = patrimonioPartilhavel / 2;
         parteConjuge = patrimonioPartilhavel / 2;
     }

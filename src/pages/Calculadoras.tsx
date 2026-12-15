@@ -96,7 +96,7 @@ const Calculadoras = () => {
         <section className="py-12 md:py-16">
           <div className="container mx-auto px-4">
             <div className="grid gap-8 md:grid-cols-2 max-w-5xl mx-auto">
-              {calculadoras.map((calc) => (
+              {[...calculadoras].sort((a, b) => Number(/^(pensao|partilha|atualizacao-divida|aluguel|devolucao-dobro)$/.test(a.id)) - Number(/^(pensao|partilha|atualizacao-divida|aluguel|devolucao-dobro)$/.test(b.id))).map((calc) => (
                 <Card 
                   key={calc.id} 
                   className={`p-6 md:p-8 ${calc.bgLight} border-2 hover:shadow-lg transition-all group`}

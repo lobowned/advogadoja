@@ -35,7 +35,7 @@ const SelectNiche = () => {
             Qual área jurídica você precisa?
           </h1>
           <p className="mt-2 text-sm sm:text-base text-muted-foreground">
-            Selecione o nicho jurídico que melhor se aplica ao seu caso
+            O escritório atende duas áreas: trabalho e INSS. Escolha a do seu caso.
           </p>
         </div>
       </header>
@@ -43,7 +43,7 @@ const SelectNiche = () => {
       {/* Niche Cards */}
       <section className="container mx-auto px-4 py-8 sm:py-12">
         <div className="grid gap-4 sm:gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
-          {legalNiches.map((niche) => {
+          {legalNiches.filter((n) => n.id === "trabalhista" || n.id === "previdenciario").map((niche) => {
             const Icon = niche.icon;
             return (
               <Card

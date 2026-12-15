@@ -10,9 +10,9 @@ export default function PrevAuxilioDoenca() {
       breadcrumb="Previdenciário / Auxílio-Doença"
       quizKey="auxilio-doenca"
       stats={[
-        { number: "91%", label: "Do salário-de-benefício (regra geral)" },
-        { number: "12 meses", label: "Carência mínima exigida (com exceções)" },
-        { number: "30 dias", label: "Prazo para recorrer ao próprio INSS" },
+        { number: "WhatsApp", label: "Atendimento do começo ao fim pelo celular" },
+        { number: "Seg a sex", label: "Das 8h às 18h, com resposta da equipe" },
+        { number: "Bahia", label: "Atendimento online em todo o estado" },
       ]}
       commonMistakes={[
         "Ir na perícia sem laudos médicos completos e atualizados: sem documento, o perito não tem como confirmar a incapacidade.",

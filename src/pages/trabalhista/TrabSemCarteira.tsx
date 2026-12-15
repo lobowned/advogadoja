@@ -13,9 +13,9 @@ export default function TrabSemCarteira() {
       breadcrumb="Trabalhista / Sem carteira assinada"
       quizKey="trab-sem-carteira"
       stats={[
-        { number: "5 dias", label: "Prazo da empresa para anotar a carteira" },
-        { number: "2 anos", label: "Prazo para entrar com a ação após a saída" },
-        { number: "5 anos", label: "Período que pode ser cobrado para trás" },
+        { number: "WhatsApp", label: "Atendimento do começo ao fim pelo celular" },
+        { number: "Seg a sex", label: "Das 8h às 18h, com resposta da equipe" },
+        { number: "Bahia", label: "Atendimento online em todo o estado" },
       ]}
       mistakesTitle={
         <>

@@ -18,12 +18,12 @@ const PASSOS = [
   {
     titulo: "O escritório entende o seu caso",
     texto:
-      "A equipe faz as perguntas que faltam e o Dr. Gilberto Riccio analisa a sua situação pessoalmente, por ligação ou por vídeo.",
+      "A equipe faz as perguntas que faltam, pede os documentos e o advogado responsável analisa a sua situação.",
   },
   {
     titulo: "Você decide com tudo explicado",
     texto:
-      "Antes de qualquer compromisso, ele explica o caminho, os documentos e as condições. Só depois você escolhe se quer seguir.",
+      "Antes de qualquer compromisso, o escritório explica o caminho, os documentos e as condições. Só depois você escolhe se quer seguir.",
   },
 ];
 

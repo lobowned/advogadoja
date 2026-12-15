@@ -10,9 +10,9 @@ export default function PrevInvalidez() {
       breadcrumb="Previdenciário / Aposentadoria por Invalidez"
       quizKey="aposentadoria-por-invalidez"
       stats={[
-        { number: "60% + 2%", label: "Coeficiente (com bônus por anos extras)" },
-        { number: "+25%", label: "Adicional pra quem precisa de cuidador" },
-        { number: "2 anos", label: "Periodicidade da perícia de revisão" },
+        { number: "WhatsApp", label: "Atendimento do começo ao fim pelo celular" },
+        { number: "Seg a sex", label: "Das 8h às 18h, com resposta da equipe" },
+        { number: "Bahia", label: "Atendimento online em todo o estado" },
       ]}
       commonMistakes={[
         "Pedir invalidez sem laudo de especialista detalhado (CID, prognóstico, impossibilidade de reabilitação).",

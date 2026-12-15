@@ -11,9 +11,9 @@ export default function PrevSalarioMaternidade() {
       quizKey="salario-maternidade"
       palette="rose"
       stats={[
-        { number: "120 dias", label: "Período de licença remunerada" },
-        { number: "10 meses", label: "Carência (MEI, autônoma, facultativa)" },
-        { number: "Até 180 dias", label: "Prazo para pedir após o parto" },
+        { number: "WhatsApp", label: "Atendimento do começo ao fim pelo celular" },
+        { number: "Seg a sex", label: "Das 8h às 18h, com resposta da equipe" },
+        { number: "Bahia", label: "Atendimento online em todo o estado" },
       ]}
       commonMistakes={[
         "Não contar tempo de período de graça quando desempregada — você pode ainda ter qualidade de segurada.",

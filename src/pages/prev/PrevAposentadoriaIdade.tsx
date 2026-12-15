@@ -10,9 +10,9 @@ export default function PrevAposentadoriaIdade() {
       breadcrumb="Aposentadorias / Por idade"
       quizKey="aposentadorias"
       stats={[
-        { number: "65/62", label: "Idade mínima (homem/mulher)" },
-        { number: "20/15", label: "Anos mínimos de INSS (h/m)" },
-        { number: "60%", label: "Da média, + 2% por ano a mais de INSS (regra nova)" },
+        { number: "WhatsApp", label: "Atendimento do começo ao fim pelo celular" },
+        { number: "Seg a sex", label: "Das 8h às 18h, com resposta da equipe" },
+        { number: "Bahia", label: "Atendimento online em todo o estado" },
       ]}
       commonMistakes={[
         "Pedir pela regra nova sem simular as regras de transição (há casos em que a transição é mais vantajosa).",

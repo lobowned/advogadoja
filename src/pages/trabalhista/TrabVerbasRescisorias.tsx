@@ -13,9 +13,9 @@ export default function TrabVerbasRescisorias() {
       breadcrumb="Trabalhista / Demissão e verbas rescisórias"
       quizKey="trab-verbas"
       stats={[
-        { number: "10 dias", label: "Prazo da empresa para pagar a rescisão" },
-        { number: "2 anos", label: "Prazo para entrar com a ação após a saída" },
-        { number: "5 anos", label: "Período que pode ser cobrado para trás" },
+        { number: "WhatsApp", label: "Atendimento do começo ao fim pelo celular" },
+        { number: "Seg a sex", label: "Das 8h às 18h, com resposta da equipe" },
+        { number: "Bahia", label: "Atendimento online em todo o estado" },
       ]}
       mistakesTitle={
         <>

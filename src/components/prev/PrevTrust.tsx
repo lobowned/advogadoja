@@ -5,7 +5,7 @@ const PILLARS = [
   {
     icon: Heart,
     title: "Análise pelo advogado",
-    text: "A equipe do escritório organiza as informações pelo WhatsApp e o advogado analisa o seu caso pessoalmente, por ligação ou por vídeo.",
+    text: "A equipe do escritório organiza as informações pelo WhatsApp e o advogado responsável analisa o seu caso.",
   },
   {
     icon: MessagesSquare,

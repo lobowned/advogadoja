@@ -43,14 +43,14 @@ export default function PrevLayout({
       <header className="sticky top-0 z-40 backdrop-blur-md bg-prev-beige/80 border-b border-prev-navy/10">
         <div className="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between">
           <Link
-            to={area.homeTo}
+            to="/"
             className="flex items-center gap-2 group"
             aria-label="Voltar para a página inicial"
           >
             {/* Logo discreto: monograma + nome em serifa */}
             <div className="w-10 h-10 rounded-full bg-prev-navy flex items-center justify-center transition-transform group-hover:scale-105">
               <span className="font-serif text-prev-gold text-lg leading-none">
-                {LAWYER.shortName.charAt(0) === "{" ? "P" : LAWYER.shortName.charAt(0)}
+                R
               </span>
             </div>
             <div className="leading-tight">
@@ -145,7 +145,7 @@ export default function PrevLayout({
               <div className="flex items-center gap-2 mb-4">
                 <div className="w-10 h-10 rounded-full bg-prev-gold flex items-center justify-center">
                   <span className="font-serif text-prev-navy text-lg leading-none">
-                    {LAWYER.shortName.charAt(0) === "{" ? "P" : LAWYER.shortName.charAt(0)}
+                    R
                   </span>
                 </div>
                 <div className="leading-tight">

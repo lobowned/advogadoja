@@ -27,8 +27,8 @@ export interface AreaConfig {
 export const AREAS: Record<AreaKey, AreaConfig> = {
   prev: {
     key: "prev",
-    brand: "Previdenciário",
-    brandSub: "Atuante em INSS",
+    brand: "Riccio Advocacia",
+    brandSub: "INSS · OAB/BA 46.638",
     homeTo: "/prev",
     homeQuizKey: "home",
     nav: [
@@ -36,6 +36,7 @@ export const AREAS: Record<AreaKey, AreaConfig> = {
       { label: "Auxílio-Doença", to: "/prev/auxilio-doenca" },
       { label: "BPC/LOAS", to: "/prev/bpc-loas" },
       { label: "Maternidade", to: "/prev/salario-maternidade" },
+      { label: "Trabalhista", to: "/advogado-trabalhista-online" },
       { label: "Contato", to: "/prev/contato" },
     ],
     footerText:
@@ -56,14 +57,15 @@ export const AREAS: Record<AreaKey, AreaConfig> = {
   },
   trab: {
     key: "trab",
-    brand: "Trabalhista",
-    brandSub: "Direitos do trabalhador",
+    brand: "Riccio Advocacia",
+    brandSub: "Trabalhista · OAB/BA 46.638",
     homeTo: "/trabalhista/demissao-verbas-rescisorias",
     homeQuizKey: "trab-verbas",
     nav: [
       { label: "Demissão e verbas", to: "/trabalhista/demissao-verbas-rescisorias" },
       { label: "Sem carteira assinada", to: "/trabalhista/sem-carteira-assinada" },
       { label: "Guia trabalhista", to: "/guia/trabalhista" },
+      { label: "INSS", to: "/prev" },
     ],
     footerText:
       "Assessoria jurídica para o trabalhador. Conferência da rescisão, do FGTS e dos documentos antes de qualquer decisão.",

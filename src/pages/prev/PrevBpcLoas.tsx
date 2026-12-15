@@ -10,9 +10,9 @@ export default function PrevBpcLoas() {
       breadcrumb="Previdenciário / BPC / LOAS"
       quizKey="bpc-loas"
       stats={[
-        { number: "1 salário", label: "Mínimo todo mês (revisto a cada 2 anos)" },
-        { number: "65 anos", label: "Idade mínima (PCD não tem idade)" },
-        { number: "1/4", label: "Salário mín. de renda per capita máxima" },
+        { number: "WhatsApp", label: "Atendimento do começo ao fim pelo celular" },
+        { number: "Seg a sex", label: "Das 8h às 18h, com resposta da equipe" },
+        { number: "Bahia", label: "Atendimento online em todo o estado" },
       ]}
       commonMistakes={[
         "Não atualizar o CadÚnico nos últimos 24 meses: cadastro desatualizado é motivo de negativa.",

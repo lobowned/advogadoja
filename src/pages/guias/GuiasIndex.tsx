@@ -48,7 +48,7 @@ const GuiasIndex = () => {
 
         <main className="container mx-auto px-4 py-12 max-w-5xl">
           <ul className="grid sm:grid-cols-2 gap-6">
-            {guias.map((g) => (
+            {[...guias].sort((a, b) => Number(!/trabalhista|previdenciario/.test(a.slug)) - Number(!/trabalhista|previdenciario/.test(b.slug))).map((g) => (
               <li key={g.slug}>
                 <Link
                   to={`/guia/${g.slug}`}

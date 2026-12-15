@@ -170,7 +170,7 @@ const Blog = () => {
           <div className="border-b bg-muted/30">
             <div className="container mx-auto px-4 py-4">
               <div className="flex flex-wrap gap-2">
-                {niches.map((niche) => (
+                {[...niches].sort((a, b) => Number(!/trabalhista|previdenciario/.test(a.id)) - Number(!/trabalhista|previdenciario/.test(b.id))).map((niche) => (
                   <Link key={niche.id} to={`/artigos/${niche.slug}`}>
                     <Badge 
                       variant="outline" 

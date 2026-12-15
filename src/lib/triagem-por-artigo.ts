@@ -11,6 +11,7 @@ export interface DestinoTriagem {
 
 export function triagemDoArtigo(nicheId: string, slug: string): DestinoTriagem | null {
   if (nicheId === "previdenciario") {
+    if (!slug) return { href: "/prev", titulo: "Problema com o INSS?", botao: "Contar o meu caso" };
     if (/bpc|loas/.test(slug))
       return { href: "/prev/bpc-loas", titulo: "O INSS negou o BPC/LOAS?", botao: "Contar o meu caso" };
     if (/auxilio-doenca|inss-negou|pericia|incapacidade/.test(slug))

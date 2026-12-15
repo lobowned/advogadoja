@@ -12,7 +12,7 @@ import CalculatorDisclaimer from "./CalculatorDisclaimer";
 
 interface CalculationResult {
   total: number;
-  items: { label: string; value: number; description?: string }[];
+  items: { label: string; value: number; description?: string; format?: "currency" | "count" | "percent" | "text" }[];
 }
 
 const OvertimeCalculator = () => {
@@ -66,13 +66,7 @@ const OvertimeCalculator = () => {
     const reflexoFerias = (mediaHorasExtras * periodoMeses) / 12 * 4 / 3; // 1/12 + 1/3
     const reflexo13 = (mediaHorasExtras * periodoMeses) / 12;
 
-    // Se tinha banco de horas irregular, considerar 100%
-    let ajusteBanco = 0;
-    if (bancodeHoras === "irregular") {
-      ajusteBanco = totalHorasExtrasValor * 0.5; // Diferença para 100%
-    }
-
-    const total = totalHorasExtrasValor + totalFeriados + adicionalNoturnoValor + reflexoDSR + reflexoFerias + reflexo13 + ajusteBanco;
+    const total = totalHorasExtrasValor + totalFeriados + adicionalNoturnoValor + reflexoDSR + reflexoFerias + reflexo13;
 
     setTimeout(() => {
       setResult({
@@ -84,7 +78,7 @@ const OvertimeCalculator = () => {
           { label: "Reflexo no DSR", value: reflexoDSR, description: "Descanso semanal remunerado" },
           { label: "Reflexo nas Férias + 1/3", value: reflexoFerias, description: "Proporcional ao período" },
           { label: "Reflexo no 13º", value: reflexo13, description: "Proporcional ao período" },
-          ...(bancodeHoras === "irregular" ? [{ label: "Ajuste Banco de Horas Irregular", value: ajusteBanco, description: "Suposição da calculadora para banco de horas sem acordo válido" }] : []),
+          ...(bancodeHoras === "irregular" ? [{ label: "Banco de horas sem acordo", value: 0, format: "text" as const, description: "Não muda a soma acima. Se a jornada não passou do limite semanal, a lei prevê só o adicional, e não a hora inteira (CLT, art. 59-B): a conta pode ser menor" }] : []),
         ],
       });
       setIsCalculating(false);
@@ -180,7 +174,7 @@ const OvertimeCalculator = () => {
                   <Info className="w-4 h-4 text-muted-foreground" />
                 </TooltipTrigger>
                 <TooltipContent>
-                  <p className="max-w-xs">Banco de horas irregular pode gerar direito a hora extra</p>
+                  <p className="max-w-xs">Banco de horas sem acordo válido pode mudar o cálculo das horas extras</p>
                 </TooltipContent>
               </Tooltip>
             </div>

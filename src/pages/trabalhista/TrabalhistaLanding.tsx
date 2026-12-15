@@ -234,7 +234,7 @@ const TrabalhistaLanding = () => {
                 >
                   <a onClick={() => trackWhatsappClick("whatsapp_click_trab", "landing_trabalhista")} href={createWhatsAppLink("Olá! Preciso de orientação sobre meus direitos trabalhistas.")} target="_blank" rel="noopener noreferrer">
                     <MessageCircle className="h-5 w-5" />
-                    Falar com Advogado
+                    Falar pelo WhatsApp
                   </a>
                 </Button>
               </div>

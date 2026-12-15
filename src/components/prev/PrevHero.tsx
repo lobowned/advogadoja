@@ -12,7 +12,7 @@ export default function PrevHero() {
           INSS <span className="italic text-prev-gold">sem mistério</span>.
         </>
       }
-      heroSubtitle="Conte sua situação pelo WhatsApp e eu te digo o caminho — sem juridiquês."
+      heroSubtitle="Conte sua situação pelo WhatsApp: a equipe organiza as informações e o advogado analisa o seu caso — sem juridiquês."
       quizKey="home"
       whatsappButtonText="Falar pelo WhatsApp agora"
       sectionClassName="pt-10 pb-14 lg:pt-24 lg:pb-28"

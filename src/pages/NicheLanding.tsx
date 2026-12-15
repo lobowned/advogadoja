@@ -114,7 +114,7 @@ const NicheLanding = () => {
                   <Link to="/artigos">Artigos</Link>
                 </Button>
                 <Button asChild size="sm">
-                  <Link to={triagem ? triagem.href : "/"}>Falar Agora</Link>
+                  <Link to={triagem ? triagem.href : "/"}>{triagem ? "Contar o meu caso" : "Falar Agora"}</Link>
                 </Button>
               </div>
             </div>
@@ -148,7 +148,7 @@ const NicheLanding = () => {
                 <Button asChild size="lg" className="w-full sm:w-auto">
                   <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" onClick={contarClique}>
                     <MessageCircle className="w-5 h-5 mr-2" />
-                    Falar com Advogado
+                    {triagem ? "Falar pelo WhatsApp" : "Falar com Advogado"}
                   </a>
                 </Button>
                 <Button asChild variant="outline" size="lg" className="w-full sm:w-auto">

@@ -205,7 +205,7 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
                 <span className="font-bold text-lg">Riccio Advocacia</span>
               </Link>
               <Button asChild variant="outline" size="sm">
-                <Link to="/">Falar com Advogado</Link>
+                <Link to={triagem ? triagem.href : "/"}>{triagem ? triagem.botao : "Falar com Advogado"}</Link>
               </Button>
             </div>
           </div>

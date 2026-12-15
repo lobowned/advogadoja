@@ -101,7 +101,7 @@ const FGTSCalculator = () => {
         {
           label: "Saldo FGTS Estimado",
           value: saldoFGTS,
-          description: `Suposição: 8% do último salário × ${meses} meses, sem juros e correção; o valor certo está no extrato`
+          description: `Suposição: 8% do último salário × ${meses} meses, sem juros e correção; confira no extrato do FGTS`
         },
         {
           label: "Multa Rescisória",

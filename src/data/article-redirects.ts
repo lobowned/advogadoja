@@ -10,6 +10,7 @@ export interface ArticleRedirect {
 export const articleRedirects: ArticleRedirect[] = [
   // endereço antigo da página de invalidez; o canônico é /prev/invalidez
   { from: "/prev/aposentadoria-por-invalidez", to: "/prev/invalidez" },
+  { from: "/trabalhista", to: "/advogado-trabalhista-online" },
   { from: "/artigos/familia/guarda", to: "/artigos/familia/guarda-filhos-compartilhada-unilateral" },
   { from: "/artigos/trabalhista/rescisao-indireta-quando-empregado-demite-empresa", to: "/artigos/trabalhista/rescisao-indireta" },
   { from: "/artigos/trabalhista/desvio-de-funcao", to: "/artigos/trabalhista/desvio-funcao-acumulo-funcoes" },

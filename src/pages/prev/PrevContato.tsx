@@ -80,7 +80,7 @@ export default function PrevContato() {
               <span className="italic text-prev-gold">o seu caso</span>.
             </>
           }
-          heroSubtitle="O caminho mais direto é o WhatsApp. Mas se preferir, deixe sua mensagem pelo formulário ou e-mail."
+          heroSubtitle="O caminho mais direto é o WhatsApp. Se preferir, preencha o formulário abaixo: a mensagem também segue para o WhatsApp do escritório."
           quizKey="contato"
           whatsappButtonText="Falar pelo WhatsApp agora"
         />

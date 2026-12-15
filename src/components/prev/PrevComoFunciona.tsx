@@ -89,6 +89,11 @@ export default function PrevComoFunciona() {
           </div>
         </div>
 
+        <p className="mt-6 text-prev-navy/72 text-[15px] leading-[1.7] max-w-3xl">
+          Atendimento de segunda a sexta, das 8h às 18h. Mensagem enviada fora desse horário é respondida no
+          próximo dia útil. Está falando por um parente? Pode contar o caso por ele: a equipe explica o que é preciso.
+        </p>
+
         {area.key === "trab" && (
           <div className="mt-6 flex flex-col sm:flex-row sm:items-center gap-3 bg-prev-navy text-prev-beige p-6">
             <Calculator className="w-6 h-6 text-prev-gold flex-shrink-0" strokeWidth={1.4} />

@@ -118,19 +118,18 @@ export default function PrevContato() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: 0.08 }}
-                href={whatsappLink(WHATSAPP_MESSAGES.contato)}
-                onClick={() => trackWhatsappClick("whatsapp_click_prev", "contato_link")}
+                href={whatsappLink("Olá! Já sou cliente do escritório e quero saber do meu processo.")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group bg-prev-beige p-8 hover:bg-white transition-colors duration-500"
               >
                 <Mail className="w-7 h-7 text-prev-gold mb-6 group-hover:scale-110 transition-transform duration-500" strokeWidth={1.2} />
-                <h3 className="font-serif text-[1.35rem] text-prev-navy mb-2 leading-tight">Documentos</h3>
+                <h3 className="font-serif text-[1.35rem] text-prev-navy mb-2 leading-tight">Já sou cliente</h3>
                 <p className="text-[10px] uppercase tracking-[0.22em] text-prev-navy/55 mb-4 font-semibold">
-                  Pelo WhatsApp
+                  Processo e documentos
                 </p>
                 <p className="text-prev-navy/72 text-[14.5px] leading-[1.7]">
-                  Envie fotos ou PDFs dos documentos na mesma conversa.
+                  Quer saber do seu processo ou enviar um documento? Fale por aqui, na mesma conversa.
                 </p>
               </motion.a>
 

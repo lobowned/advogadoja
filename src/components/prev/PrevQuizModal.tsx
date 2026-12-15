@@ -308,7 +308,10 @@ export default function PrevQuizModal({
                       className="text-sm leading-relaxed mb-6 text-center"
                       style={{ color: p.textMuted }}
                     >
-                      Suas respostas vão direto pro WhatsApp do escritório do Dr. Gilberto Riccio. A equipe responde por lá.
+                      Suas respostas vão direto pro WhatsApp do escritório do Dr. Gilberto Riccio. A equipe responde por lá,
+                      de segunda a sexta, das 8h às 18h; mensagem fora desse horário é respondida no próximo dia útil.
+                      Usamos o que você escreveu só para responder ao seu contato (
+                      <a href="/privacidade" target="_blank" rel="noopener" className="underline">política de privacidade</a>).
                     </p>
 
                     {/* Recap das respostas */}

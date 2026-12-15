@@ -177,6 +177,10 @@ const CalculatorResult = ({ total, items, specialty, calculatorType }: Calculato
             <p className="text-xs text-amber-800 dark:text-amber-200">
               <strong>Atenção:</strong> Este é um cálculo estimativo baseado nas informações fornecidas. 
               O valor final pode variar conforme análise detalhada do seu caso por um advogado.
+              {specialty === "trabalhista" && (
+                <> Os valores são brutos, sem os descontos de INSS e imposto de renda, e não incluem horas extras,
+                comissões ou adicionais que não foram informados.</>
+              )}
             </p>
           </div>
         </m.div>

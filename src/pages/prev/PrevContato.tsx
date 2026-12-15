@@ -104,7 +104,7 @@ export default function PrevContato() {
               >
                 <MessageCircle className="w-7 h-7 text-prev-gold mb-6 group-hover:scale-110 transition-transform duration-500" strokeWidth={1.2} />
                 <h3 className="font-serif text-[1.35rem] text-prev-navy mb-2 leading-tight">WhatsApp</h3>
-                <p className="text-[10px] uppercase tracking-[0.22em] text-prev-navy/55 mb-4 font-semibold">
+                <p className="text-[10px] uppercase tracking-[0.22em] text-prev-navy/70 mb-4 font-semibold">
                   Canal principal
                 </p>
                 <p className="text-prev-navy/72 text-[14.5px] leading-[1.7]">
@@ -125,7 +125,7 @@ export default function PrevContato() {
               >
                 <Mail className="w-7 h-7 text-prev-gold mb-6 group-hover:scale-110 transition-transform duration-500" strokeWidth={1.2} />
                 <h3 className="font-serif text-[1.35rem] text-prev-navy mb-2 leading-tight">Já sou cliente</h3>
-                <p className="text-[10px] uppercase tracking-[0.22em] text-prev-navy/55 mb-4 font-semibold">
+                <p className="text-[10px] uppercase tracking-[0.22em] text-prev-navy/70 mb-4 font-semibold">
                   Processo e documentos
                 </p>
                 <p className="text-prev-navy/72 text-[14.5px] leading-[1.7]">
@@ -143,13 +143,13 @@ export default function PrevContato() {
               >
                 <Clock className="w-7 h-7 text-prev-gold mb-6" strokeWidth={1.2} />
                 <h3 className="font-serif text-[1.35rem] text-prev-navy mb-2 leading-tight">Atendimento</h3>
-                <p className="text-[10px] uppercase tracking-[0.22em] text-prev-navy/55 mb-4 font-semibold">
+                <p className="text-[10px] uppercase tracking-[0.22em] text-prev-navy/70 mb-4 font-semibold">
                   Horário comercial
                 </p>
                 <p className="text-prev-navy/72 text-[14.5px] leading-[1.7]">
                   {LAWYER.businessHours}
                   {cityKnown && (
-                    <span className="block mt-3 text-prev-navy/55 text-xs">
+                    <span className="block mt-3 text-prev-navy/70 text-xs">
                       <MapPin className="inline-block w-3.5 h-3.5 mr-1" strokeWidth={1.5} />
                       {addressKnown ? LAWYER.addressLine : "Online em toda a Bahia"}
                     </span>
@@ -253,7 +253,7 @@ export default function PrevContato() {
                       />
                     </div>
 
-                    <p className="text-xs text-prev-navy/50 leading-relaxed">
+                    <p className="text-xs text-prev-navy/70 leading-relaxed">
                       Ao enviar, você concorda com nossa{" "}
                       <a href="/privacidade" className="underline">
                         Política de Privacidade

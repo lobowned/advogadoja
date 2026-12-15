@@ -63,7 +63,7 @@ export default function PrevComoFunciona() {
 
         <div className="grid md:grid-cols-2 gap-6 mt-8">
           <div className="bg-prev-beige p-7">
-            <h3 className="text-[11px] uppercase tracking-[0.22em] text-prev-navy/60 font-semibold mb-4">
+            <h3 className="text-[11px] uppercase tracking-[0.22em] text-prev-navy/70 font-semibold mb-4">
               Para começar, você não precisa
             </h3>
             <ul className="space-y-2.5">
@@ -77,7 +77,7 @@ export default function PrevComoFunciona() {
           </div>
 
           <div className="border border-prev-navy/12 p-7">
-            <h3 className="text-[11px] uppercase tracking-[0.22em] text-prev-navy/60 font-semibold mb-4 flex items-center gap-2">
+            <h3 className="text-[11px] uppercase tracking-[0.22em] text-prev-navy/70 font-semibold mb-4 flex items-center gap-2">
               <ShieldCheck className="w-4 h-4 text-prev-gold" strokeWidth={1.6} />
               Cuidado com golpes
             </h3>

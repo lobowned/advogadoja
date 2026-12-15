@@ -307,15 +307,15 @@ const TrabalhistaLanding = () => {
             <div className="flex flex-col items-center gap-4 text-center md:flex-row md:justify-between md:text-left">
               <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
                 <span className="font-semibold text-white/70 text-base sm:text-lg tracking-tight">Riccio Advocacia</span>
-                <span className="text-zinc-500 text-xs sm:text-sm">Advocacia Trabalhista Online</span>
+                <span className="text-zinc-400 text-xs sm:text-sm">Advocacia Trabalhista Online</span>
               </div>
-              <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-xs sm:text-sm text-zinc-500">
+              <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-xs sm:text-sm text-zinc-400">
                 <Link to="/privacidade" className="hover:text-[#D4AF37] transition-colors active:scale-95">Privacidade</Link>
                 <Link to="/termos-de-uso" className="hover:text-[#D4AF37] transition-colors active:scale-95">Termos</Link>
                 <Link to="/calculadoras" className="hover:text-[#D4AF37] transition-colors active:scale-95">Calculadoras</Link>
               </div>
             </div>
-            <div className="mt-4 sm:mt-6 pt-4 sm:pt-6 border-t border-zinc-900 text-center text-xs sm:text-sm text-zinc-600">
+            <div className="mt-4 sm:mt-6 pt-4 sm:pt-6 border-t border-zinc-900 text-center text-xs sm:text-sm text-zinc-400">
               © {new Date().getFullYear()} Riccio Advocacia · Dr. Gilberto Riccio, OAB/BA 46.638. Todos os direitos reservados.
             </div>
           </div>

@@ -96,7 +96,7 @@ export default function PrevAposentadorias() {
                         <h3 className="font-serif text-2xl sm:text-[1.7rem] text-prev-navy leading-tight group-hover:text-prev-gold transition-colors">
                           {type.title}
                         </h3>
-                        <span className="text-[10px] uppercase tracking-[0.22em] text-prev-navy/55">
+                        <span className="text-[10px] uppercase tracking-[0.22em] text-prev-navy/70">
                           {type.short}
                         </span>
                       </div>

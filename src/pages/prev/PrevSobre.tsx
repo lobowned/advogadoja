@@ -41,7 +41,7 @@ export default function PrevSobre() {
               <span className="italic text-prev-gold">de perto</span>.
             </>
           }
-          heroSubtitle="Cada caso é único — e merece atenção individual. Aqui você não é número de processo. É história, contexto, e o objetivo concreto de conquistar (ou recuperar) o seu direito previdenciário."
+          heroSubtitle="Cada caso é único — e merece atenção individual. Aqui você não é número de processo. A equipe ouve a sua história, reúne os documentos e o advogado analisa a sua situação no INSS."
           quizKey="sobre"
           whatsappButtonText="Falar pelo WhatsApp"
         />
@@ -73,7 +73,7 @@ export default function PrevSobre() {
                   <h2 className="font-serif text-4xl lg:text-5xl text-prev-navy leading-[1.05] mb-3 mt-3">
                     {nameSet ? LAWYER.fullName : "Dr(a). [Seu Nome Completo]"}
                   </h2>
-                  <p className="text-prev-navy/55 text-xs uppercase tracking-[0.22em] font-semibold">
+                  <p className="text-prev-navy/70 text-xs uppercase tracking-[0.22em] font-semibold">
                     {oabSet
                       ? `OAB/${LAWYER.oabState} ${LAWYER.oabNumber}`
                       : "OAB/UF [seu número]"}{" "}
@@ -131,7 +131,7 @@ export default function PrevSobre() {
                         strokeWidth={1.2}
                       />
                       <div>
-                        <p className="text-[10px] uppercase tracking-[0.22em] text-prev-navy/55 mb-1 font-semibold">
+                        <p className="text-[10px] uppercase tracking-[0.22em] text-prev-navy/70 mb-1 font-semibold">
                           {item.label}
                         </p>
                         <p className="text-sm text-prev-navy">{item.value}</p>

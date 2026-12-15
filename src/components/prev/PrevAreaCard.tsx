@@ -53,7 +53,7 @@ export default function PrevAreaCard({
         </p>
 
         {/* Link rodapé */}
-        <span className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] font-semibold text-prev-ink/50 group-hover:text-prev-accent transition-colors duration-500">
+        <span className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] font-semibold text-prev-ink/70 group-hover:text-prev-accent transition-colors duration-500">
           <span className="w-5 h-px bg-current transition-all duration-500 group-hover:w-9" />
           Saber mais
           <ArrowUpRight

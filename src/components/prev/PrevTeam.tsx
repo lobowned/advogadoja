@@ -51,7 +51,7 @@ export default function PrevTeam() {
           </div>
         </motion.article>
 
-        <p className="text-center text-xs text-prev-navy/55 mt-8 max-w-2xl mx-auto leading-relaxed">
+        <p className="text-center text-xs text-prev-navy/70 mt-8 max-w-2xl mx-auto leading-relaxed">
           No WhatsApp, o primeiro atendimento pode ser feito por um assistente virtual da equipe, que
           organiza as informações do seu caso. Assistente virtual não é advogado: a análise jurídica é
           sempre feita pelo advogado responsável.

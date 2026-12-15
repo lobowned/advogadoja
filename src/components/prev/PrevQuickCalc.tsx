@@ -55,7 +55,7 @@ export default function PrevQuickCalc() {
     <div className="bg-white/95 backdrop-blur-sm rounded-2xl shadow-2xl shadow-prev-navy/10 p-7 sm:p-8 max-w-md w-full">
       <div className="flex items-center gap-2 mb-5">
         <Calculator className="w-5 h-5 text-prev-gold" />
-        <span className="text-xs uppercase tracking-wider text-prev-navy/60 font-medium">
+        <span className="text-xs uppercase tracking-wider text-prev-navy/70 font-medium">
           Análise rápida
         </span>
       </div>
@@ -63,7 +63,7 @@ export default function PrevQuickCalc() {
       <h3 className="font-serif text-xl text-prev-navy mb-1 leading-tight">
         Quanto falta para você se aposentar?
       </h3>
-      <p className="text-sm text-prev-navy/60 mb-6">
+      <p className="text-sm text-prev-navy/70 mb-6">
         Estimativa pela regra permanente da Reforma. Apenas indicativo.
       </p>
 
@@ -147,7 +147,7 @@ export default function PrevQuickCalc() {
                 <p className="text-prev-navy font-medium text-sm mb-1">
                   Você já cumpre os requisitos mínimos da regra permanente.
                 </p>
-                <p className="text-xs text-prev-navy/60">
+                <p className="text-xs text-prev-navy/70">
                   Mas talvez você tenha direito a uma aposentadoria com valor
                   maior por uma regra de transição. Vale uma análise completa do
                   seu CNIS.
@@ -161,7 +161,7 @@ export default function PrevQuickCalc() {
                     {result.blocking} {result.blocking === 1 ? "ano" : "anos"}
                   </strong>
                 </p>
-                <p className="text-xs text-prev-navy/60">
+                <p className="text-xs text-prev-navy/70">
                   Mas pode haver uma regra de transição em que você se aposente
                   antes. Veja com a análise do seu CNIS.
                 </p>

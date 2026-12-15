@@ -80,7 +80,7 @@ export const FloatingWhatsApp = () => {
       </span>
 
       {/* Botão */}
-      <div className="relative w-14 h-14 md:w-16 md:h-16 rounded-full bg-[#25D366] flex items-center justify-center shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110 whatsapp-float-pulse">
+      <div className="relative w-14 h-14 md:w-16 md:h-16 rounded-full bg-[#1faa59] flex items-center justify-center shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110 whatsapp-float-pulse">
         {/* Ícone WhatsApp SVG Oficial */}
         <svg 
           viewBox="0 0 24 24" 

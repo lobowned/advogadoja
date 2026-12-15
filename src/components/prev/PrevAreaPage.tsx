@@ -187,7 +187,7 @@ export default function PrevAreaPage({
                     <div className="font-serif text-3xl sm:text-5xl lg:text-6xl text-prev-navy leading-none tnum sm:mb-3">
                       {s.number}
                     </div>
-                    <div className="text-[10px] sm:text-[11px] uppercase tracking-[0.18em] sm:tracking-[0.22em] text-prev-navy/60 leading-tight text-right sm:text-center max-w-[55%] sm:max-w-none">
+                    <div className="text-[10px] sm:text-[11px] uppercase tracking-[0.18em] sm:tracking-[0.22em] text-prev-navy/70 leading-tight text-right sm:text-center max-w-[55%] sm:max-w-none">
                       {s.label}
                     </div>
                   </motion.div>

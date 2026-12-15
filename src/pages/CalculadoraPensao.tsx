@@ -116,10 +116,10 @@ const CalculadoraPensao = () => {
               
               <div className="grid gap-4 md:grid-cols-2">
                 <Card className="p-5">
-                  <h3 className="font-semibold mb-2">Quem tem Direito?</h3>
+                  <h3 className="font-semibold mb-2">Como é definida?</h3>
                   <p className="text-sm text-muted-foreground">
-                    Filhos menores de 18 anos têm direito automático. Maiores podem receber 
-                    se estiverem estudando ou se tiverem necessidade comprovada.
+                    A pensão é fixada conforme a necessidade de quem recebe e a possibilidade de quem 
+                    paga. A situação de filhos maiores é analisada caso a caso.
                   </p>
                 </Card>
                 
@@ -142,8 +142,8 @@ const CalculadoraPensao = () => {
                 <Card className="p-5">
                   <h3 className="font-semibold mb-2">E se Não Pagar?</h3>
                   <p className="text-sm text-muted-foreground">
-                    O devedor pode ter bens penhorados, nome negativado e até ser preso 
-                    por até 3 meses por dívida alimentar.
+                    A lei prevê meios de cobrança da dívida alimentar, como penhora de bens e, em certos 
+                    casos, prisão civil. O caminho depende do caso.
                   </p>
                 </Card>
               </div>

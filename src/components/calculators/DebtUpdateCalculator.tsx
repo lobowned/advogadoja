@@ -126,10 +126,10 @@ const DebtUpdateCalculator = () => {
                 <SelectValue placeholder="Selecione o índice" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="inpc">INPC (mais comum em ações)</SelectItem>
-                <SelectItem value="ipca">IPCA (inflação oficial)</SelectItem>
-                <SelectItem value="igpm">IGP-M (contratos antigos)</SelectItem>
-                <SelectItem value="selic">SELIC (dívidas fiscais)</SelectItem>
+                <SelectItem value="inpc">INPC</SelectItem>
+                <SelectItem value="ipca">IPCA</SelectItem>
+                <SelectItem value="igpm">IGP-M</SelectItem>
+                <SelectItem value="selic">SELIC</SelectItem>
               </SelectContent>
             </Select>
           </div>
@@ -160,10 +160,9 @@ const DebtUpdateCalculator = () => {
         <Card className="mt-6 p-4 bg-muted/30 border-dashed">
           <h3 className="font-semibold mb-2 text-sm">📊 Índices de Correção</h3>
           <ul className="text-xs text-muted-foreground space-y-1">
-            <li>• <strong>INPC:</strong> Usado na Justiça do Trabalho</li>
-            <li>• <strong>IPCA:</strong> Índice oficial de inflação</li>
-            <li>• <strong>IGP-M:</strong> Comum em aluguéis antigos</li>
-            <li>• <strong>SELIC:</strong> Para dívidas com o governo</li>
+            <li>• O índice que vale é o do contrato ou o que a sentença fixar</li>
+                        <li>• As taxas mensais desta calculadora são aproximações, não o índice real de cada mês</li>
+            <li>• Para o valor exato, use a tabela oficial do índice no período da dívida</li>
           </ul>
         </Card>
       </Card>

@@ -100,7 +100,7 @@ const CalculadoraDevolucaoEmDobro = () => {
                 Calculadora de <span className="text-orange-500">Devolução em Dobro</span>
               </h1>
               <p className="text-lg text-muted-foreground">
-                Pagou algo que não devia? Calcule quanto você pode receber de volta. 
+                Pagou algo que não devia? Faça uma estimativa da devolução. 
                 O Código de Defesa do Consumidor garante a <strong>devolução em dobro</strong> do valor pago indevidamente.
               </p>
             </div>

@@ -19,7 +19,7 @@ const CalculadoraVooCancelado = () => {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "Calculadora de Indenização por Voo Cancelado",
-    "description": "Calcule gratuitamente quanto você pode receber de indenização por voo cancelado, atrasado ou overbooking. Valores de R$ 3.000 a R$ 15.000.",
+    "description": "Faça uma simulação de indenização por voo cancelado, atrasado ou overbooking.",
     "url": "https://riccioadvocacia.online/calculadora-voo-cancelado",
     "applicationCategory": "LegalService",
     "operatingSystem": "Web",
@@ -44,7 +44,7 @@ const CalculadoraVooCancelado = () => {
         "name": "Quanto posso ganhar de indenização por voo cancelado?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A indenização por voo cancelado varia de R$ 3.000 a R$ 15.000, dependendo do tempo de atraso, distância do voo e prejuízos sofridos. Cancelamentos com menos de 72h de aviso geralmente resultam em valores maiores."
+          "text": "A indenização por voo cancelado não tem valor fixo: depende do tempo de atraso, distância do voo e prejuízos sofridos. Cancelamentos com menos de 72h de aviso geralmente resultam em valores maiores."
         }
       },
       {
@@ -69,12 +69,12 @@ const CalculadoraVooCancelado = () => {
   return (
     <PageTransition variant="fade">
       <Helmet>
-        <title>Calculadora de Indenização por Voo Cancelado 2025 | Calcule Grátis</title>
-        <meta name="description" content="Calcule sua indenização por voo cancelado, atrasado ou overbooking. Valores de R$ 3.000 a R$ 15.000. Resultado instantâneo e gratuito. Fale com advogado." />
+        <title>Calculadora de Indenização por Voo Cancelado 2025</title>
+        <meta name="description" content="Calcule sua indenização por voo cancelado, atrasado ou overbooking. Resultado na hora. Fale com advogado." />
         <meta name="keywords" content="calculadora voo cancelado, indenização voo cancelado, voo atrasado indenização, overbooking indenização, quanto ganho voo cancelado, advogado voo cancelado" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-voo-cancelado" />
         <meta property="og:title" content="Calculadora de Indenização por Voo Cancelado 2025" />
-        <meta property="og:description" content="Calcule gratuitamente quanto você pode receber de indenização por voo cancelado. Valores atualizados 2025." />
+        <meta property="og:description" content="Faça uma simulação de indenização por voo cancelado. O resultado é só uma estimativa." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://riccioadvocacia.online/calculadora-voo-cancelado" />
         <script type="application/ld+json">{JSON.stringify(schema)}</script>
@@ -91,13 +91,13 @@ const CalculadoraVooCancelado = () => {
             <div className="text-center max-w-3xl mx-auto">
               <div className="inline-flex items-center gap-2 bg-orange-500/10 text-orange-600 px-4 py-2 rounded-full text-sm font-medium mb-6">
                 <Plane className="w-4 h-4" />
-                Calculadora Gratuita
+                Simulação online
               </div>
               <h1 className="text-3xl md:text-5xl font-bold mb-4">
                 Calculadora de Indenização por <span className="text-orange-500">Voo Cancelado</span>
               </h1>
               <p className="text-lg text-muted-foreground mb-8">
-                Descubra quanto você pode receber de indenização por voo cancelado, atrasado ou overbooking. 
+                Faça uma simulação de indenização por voo cancelado, atrasado ou overbooking. 
                 Cálculo instantâneo baseado em jurisprudência atualizada.
               </p>
               
@@ -105,7 +105,7 @@ const CalculadoraVooCancelado = () => {
               <div className="flex flex-wrap justify-center gap-4 mb-8">
                 <div className="flex items-center gap-2 bg-card px-4 py-2 rounded-full border">
                   <Check className="w-4 h-4 text-green-500" />
-                  <span className="text-sm">100% Gratuito</span>
+                  <span className="text-sm">Simulação online</span>
                 </div>
                 <div className="flex items-center gap-2 bg-card px-4 py-2 rounded-full border">
                   <Clock className="w-4 h-4 text-blue-500" />
@@ -147,7 +147,7 @@ const CalculadoraVooCancelado = () => {
                   Se seu voo foi cancelado sem aviso prévio de 72h, você tem direito a indenização por danos morais além de reembolso integral ou reacomodação.
                 </p>
                 <p className="text-sm font-medium text-orange-600">
-                  Indenização: R$ 5.000 a R$ 15.000
+                  O valor depende do caso concreto
                 </p>
               </Card>
               
@@ -162,7 +162,7 @@ const CalculadoraVooCancelado = () => {
                   Atrasos acima de 4 horas geram direito a indenização. Quanto maior o atraso e os prejuízos causados, maior o valor da indenização.
                 </p>
                 <p className="text-sm font-medium text-orange-600">
-                  Indenização: R$ 3.000 a R$ 10.000
+                  O valor depende do caso concreto
                 </p>
               </Card>
               
@@ -177,7 +177,7 @@ const CalculadoraVooCancelado = () => {
                   Impedido de embarcar por excesso de passageiros? Você tem direito a indenização imediata além de reacomodação ou reembolso.
                 </p>
                 <p className="text-sm font-medium text-orange-600">
-                  Indenização: R$ 5.000 a R$ 15.000
+                  O valor depende do caso concreto
                 </p>
               </Card>
             </div>
@@ -194,7 +194,7 @@ const CalculadoraVooCancelado = () => {
                 <div className="bg-card rounded-lg p-6 border">
                   <h3 className="font-semibold mb-2">Quanto posso ganhar de indenização por voo cancelado?</h3>
                   <p className="text-sm text-muted-foreground">
-                    A indenização por voo cancelado varia de R$ 3.000 a R$ 15.000, dependendo do tempo de atraso, 
+                    A indenização por voo cancelado não tem valor fixo: depende do tempo de atraso, 
                     distância do voo e prejuízos sofridos. Cancelamentos com menos de 72h de aviso geralmente 
                     resultam em valores maiores.
                   </p>
@@ -237,7 +237,7 @@ const CalculadoraVooCancelado = () => {
               </h2>
               <p className="text-muted-foreground mb-6">
                 Nossos advogados que atuam em direito do consumidor estão prontos para analisar 
-                seu caso gratuitamente e garantir sua indenização.
+                seu caso e explicar os caminhos possíveis.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button onClick={scrollToChat} size="lg" className="gap-2 bg-[#1faa59] hover:bg-[#1b9750] text-white">

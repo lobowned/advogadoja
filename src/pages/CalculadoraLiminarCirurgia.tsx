@@ -19,7 +19,7 @@ const CalculadoraLiminarCirurgia = () => {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "Calculadora de Liminar para Cirurgia Negada",
-    "description": "Calcule online e grátis a probabilidade de conseguir liminar para cirurgia negada pelo plano de saúde. Estimativa de tempo e indenização por danos morais.",
+    "description": "Simule online as chances de um pedido de liminar para cirurgia negada pelo plano de saúde. Estimativa de tempo e indenização por danos morais.",
     "url": "https://riccioadvocacia.online/calculadora-liminar-cirurgia",
     "applicationCategory": "FinanceApplication",
     "operatingSystem": "Web",
@@ -55,7 +55,7 @@ const CalculadoraLiminarCirurgia = () => {
         "name": "Posso pedir indenização além da liminar?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sim! Além de obrigar o plano a cobrir a cirurgia, você pode pedir danos morais pela negativa abusiva. Os valores variam de R$ 8.000 a R$ 50.000 dependendo da gravidade do caso."
+          "text": "Sim! Além de obrigar o plano a cobrir a cirurgia, você pode pedir danos morais pela negativa abusiva. O valor depende da gravidade do caso."
         }
       },
       {
@@ -63,7 +63,7 @@ const CalculadoraLiminarCirurgia = () => {
         "name": "O que acontece se o plano não cumprir a liminar?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "O juiz pode fixar multa diária (astreintes) de R$ 1.000 a R$ 50.000 por dia de descumprimento. Além disso, pode haver crime de desobediência para os responsáveis."
+          "text": "O juiz pode fixar multa diária (astreintes) por dia de descumprimento. Além disso, pode haver crime de desobediência para os responsáveis."
         }
       }
     ]
@@ -82,11 +82,11 @@ const CalculadoraLiminarCirurgia = () => {
     <PageTransition variant="fade">
       <Helmet>
         <title>Calculadora Liminar Cirurgia Negada | Probabilidade e Indenização 2025</title>
-        <meta name="description" content="Cirurgia negada pelo plano? Calcule grátis a probabilidade de conseguir liminar em 24-48h. Estimativa de danos morais. Advogado que atua em plano de saúde." />
+        <meta name="description" content="Cirurgia negada pelo plano? Simule as chances de um pedido de liminar. Estimativa de danos morais. Advogado que atua em plano de saúde." />
         <meta name="keywords" content="calculadora liminar cirurgia, cirurgia negada plano saúde, probabilidade liminar, indenização cirurgia negada, tutela urgência saúde, advogado plano saúde" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-liminar-cirurgia" />
         <meta property="og:title" content="Calculadora Liminar Cirurgia Negada | Probabilidade e Tempo" />
-        <meta property="og:description" content="Cirurgia negada? Calcule a probabilidade de conseguir liminar em 24-48h e estimativa de indenização." />
+        <meta property="og:description" content="Cirurgia negada? Simule as chances de um pedido de liminar e uma estimativa de indenização." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://riccioadvocacia.online/calculadora-liminar-cirurgia" />
         <script type="application/ld+json">{JSON.stringify(schema)}</script>
@@ -117,7 +117,7 @@ const CalculadoraLiminarCirurgia = () => {
             <div className="flex flex-wrap justify-center gap-4 mb-8">
               <div className="flex items-center gap-2 text-sm">
                 <CheckCircle className="w-4 h-4 text-green-500" />
-                <span>100% Gratuito</span>
+                <span>Simulação online</span>
               </div>
               <div className="flex items-center gap-2 text-sm">
                 <CheckCircle className="w-4 h-4 text-green-500" />
@@ -228,7 +228,7 @@ const CalculadoraLiminarCirurgia = () => {
                 <h3 className="font-semibold mb-2">Posso pedir indenização além da cirurgia?</h3>
                 <p className="text-sm text-muted-foreground">
                   Sim! Além da liminar, você pode pedir danos morais pela negativa abusiva. 
-                  Valores variam de R$ 8.000 a R$ 50.000 dependendo da gravidade.
+                  O valor depende da gravidade do caso.
                 </p>
               </Card>
 

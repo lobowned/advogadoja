@@ -19,7 +19,7 @@ const CalculadoraFraudeBancaria = () => {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "Calculadora de Indenização Fraude Bancária",
-    "description": "Calcule online e grátis quanto você pode receber de indenização por fraude bancária, golpe do PIX, cartão clonado ou empréstimo não autorizado.",
+    "description": "Faça online uma simulação de indenização por fraude bancária, golpe do PIX, cartão clonado ou empréstimo não autorizado.",
     "url": "https://riccioadvocacia.online/calculadora-fraude-bancaria",
     "applicationCategory": "FinanceApplication",
     "operatingSystem": "Web",
@@ -73,11 +73,11 @@ const CalculadoraFraudeBancaria = () => {
     <PageTransition variant="fade">
       <Helmet>
         <title>Calculadora de Indenização Fraude Bancária | PIX, Cartão Clonado 2025</title>
-        <meta name="description" content="Sofreu golpe do PIX ou teve cartão clonado? Calcule grátis quanto você pode receber de indenização. Banco tem responsabilidade. Advogado." />
+        <meta name="description" content="Sofreu golpe do PIX ou teve cartão clonado? Faça uma simulação de indenização. Banco tem responsabilidade. Advogado." />
         <meta name="keywords" content="golpe pix, cartão clonado, fraude bancária, empréstimo fraude, banco devolver dinheiro, indenização banco" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-fraude-bancaria" />
         <meta property="og:title" content="Calculadora de Indenização Fraude Bancária | PIX, Cartão Clonado" />
-        <meta property="og:description" content="Sofreu golpe do PIX ou teve cartão clonado? Calcule grátis quanto você pode receber de indenização." />
+        <meta property="og:description" content="Sofreu golpe do PIX ou teve cartão clonado? Faça uma simulação de indenização." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://riccioadvocacia.online/calculadora-fraude-bancaria" />
         <script type="application/ld+json">{JSON.stringify(schema)}</script>
@@ -101,14 +101,14 @@ const CalculadoraFraudeBancaria = () => {
               </h1>
               <p className="text-lg text-muted-foreground">
                 Sofreu golpe do PIX, teve cartão clonado ou empréstimo não autorizado? 
-                Calcule quanto você pode receber de indenização. <strong>O banco pode ser responsabilizado!</strong>
+                Faça uma simulação de indenização. <strong>O banco pode ser responsabilizado!</strong>
               </p>
             </div>
 
             <div className="flex flex-wrap justify-center gap-4 mb-8">
               <div className="flex items-center gap-2 text-sm">
                 <CheckCircle className="w-4 h-4 text-green-500" />
-                <span>100% Gratuito</span>
+                <span>Simulação online</span>
               </div>
               <div className="flex items-center gap-2 text-sm">
                 <CheckCircle className="w-4 h-4 text-green-500" />
@@ -169,7 +169,7 @@ const CalculadoraFraudeBancaria = () => {
                   Descobriu um empréstimo que não contratou? O banco deve cancelar a dívida e 
                   indenizá-lo, especialmente se houve negativação.
                 </p>
-                <p className="text-xs text-red-500 mt-2 font-medium">Indenização: R$ 8.000 a R$ 20.000+</p>
+                <p className="text-xs text-red-500 mt-2 font-medium">O valor depende do caso concreto</p>
               </Card>
             </div>
           </div>

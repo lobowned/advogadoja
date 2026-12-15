@@ -24,7 +24,7 @@ const CalculadoraDanosMorais = () => {
         <title>Calculadora de Danos Morais | Estime sua Indenização</title>
         <meta 
           name="description" 
-          content="Calculadora gratuita de danos morais. Estime o valor da indenização baseado em jurisprudência. Negativação indevida, ofensa à honra, discriminação e mais." 
+          content="Calculadora de danos morais. Estime o valor da indenização baseado em jurisprudência. Negativação indevida, ofensa à honra, discriminação e mais." 
         />
         <meta name="keywords" content="calculadora danos morais, indenização, negativação indevida, Serasa, SPC, ofensa honra, discriminação" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-danos-morais" />
@@ -76,7 +76,7 @@ const CalculadoraDanosMorais = () => {
               {[
                 { icon: CheckCircle, text: "Baseado em jurisprudência" },
                 { icon: Scale, text: "Valores atualizados" },
-                { icon: Calculator, text: "100% gratuito" },
+                { icon: Calculator, text: "Simulação online" },
               ].map((item, i) => (
                 <div key={i} className="flex items-center justify-center gap-2 text-sm text-muted-foreground">
                   <item.icon className="w-4 h-4 text-purple-500" />
@@ -102,7 +102,7 @@ const CalculadoraDanosMorais = () => {
                 Sofreu um dano e quer buscar indenização?
               </h2>
               <p className="text-muted-foreground mb-6">
-                Nossos advogados podem avaliar seu caso gratuitamente e indicar o melhor caminho.
+                Nossos advogados podem avaliar seu caso e indicar o melhor caminho.
               </p>
               <Button onClick={scrollToChat} size="lg" className="gap-2 bg-[#1faa59] hover:bg-[#1b9750] text-white">
                 <MessageCircle className="w-5 h-5" />

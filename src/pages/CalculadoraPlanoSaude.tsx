@@ -19,7 +19,7 @@ const CalculadoraPlanoSaude = () => {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "Calculadora de Indenização Plano de Saúde",
-    "description": "Calcule online e grátis quanto você pode receber de indenização quando o plano de saúde nega cobertura de procedimento, cirurgia ou internação.",
+    "description": "Faça online uma simulação de indenização quando o plano de saúde nega cobertura de procedimento, cirurgia ou internação.",
     "url": "https://riccioadvocacia.online/calculadora-plano-saude",
     "applicationCategory": "FinanceApplication",
     "operatingSystem": "Web",
@@ -73,11 +73,11 @@ const CalculadoraPlanoSaude = () => {
     <PageTransition variant="fade">
       <Helmet>
         <title>Calculadora de Indenização Plano de Saúde | Negativa de Cobertura 2025</title>
-        <meta name="description" content="Plano de saúde negou seu procedimento? Calcule grátis sua indenização por negativa de cobertura. Saiba sobre liminar em 48h. Advogado." />
+        <meta name="description" content="Plano de saúde negou seu procedimento? Faça uma simulação de indenização por negativa de cobertura. Saiba como funciona o pedido de liminar. Advogado." />
         <meta name="keywords" content="plano saúde negou, negativa cobertura, liminar plano saúde, indenização plano saúde, calculadora, processo plano saúde" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-plano-saude" />
         <meta property="og:title" content="Calculadora de Indenização Plano de Saúde | Negativa de Cobertura" />
-        <meta property="og:description" content="Plano de saúde negou seu procedimento? Calcule grátis sua indenização. Saiba sobre liminar em 48h." />
+        <meta property="og:description" content="Plano de saúde negou seu procedimento? Faça uma simulação de indenização. Saiba como funciona o pedido de liminar." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://riccioadvocacia.online/calculadora-plano-saude" />
         <script type="application/ld+json">{JSON.stringify(schema)}</script>
@@ -101,14 +101,14 @@ const CalculadoraPlanoSaude = () => {
               </h1>
               <p className="text-lg text-muted-foreground">
                 Seu plano de saúde negou um procedimento, cirurgia ou internação? 
-                Calcule quanto você pode receber de indenização e saiba como conseguir uma <strong>liminar em até 48h</strong>.
+                Faça uma simulação de indenização e saiba como funciona o <strong>pedido de liminar</strong>.
               </p>
             </div>
 
             <div className="flex flex-wrap justify-center gap-4 mb-8">
               <div className="flex items-center gap-2 text-sm">
                 <CheckCircle className="w-4 h-4 text-green-500" />
-                <span>100% Gratuito</span>
+                <span>Simulação online</span>
               </div>
               <div className="flex items-center gap-2 text-sm">
                 <CheckCircle className="w-4 h-4 text-green-500" />
@@ -145,7 +145,7 @@ const CalculadoraPlanoSaude = () => {
                   Negaram sua cirurgia alegando que não está no rol da ANS? O STJ já decidiu que 
                   o rol é exemplificativo, não taxativo. Você pode ter direito!
                 </p>
-                <p className="text-xs text-rose-500 mt-2 font-medium">Indenização média: R$ 10.000 a R$ 30.000</p>
+                <p className="text-xs text-rose-500 mt-2 font-medium">O valor depende do caso concreto</p>
               </Card>
 
               <Card className="p-6">
@@ -157,7 +157,7 @@ const CalculadoraPlanoSaude = () => {
                   Plano alegou carência para atendimento de emergência? Por lei, emergência e urgência 
                   devem ser atendidas após apenas 24 horas de contrato.
                 </p>
-                <p className="text-xs text-amber-500 mt-2 font-medium">Indenização média: R$ 8.000 a R$ 20.000</p>
+                <p className="text-xs text-amber-500 mt-2 font-medium">O valor depende do caso concreto</p>
               </Card>
 
               <Card className="p-6">
@@ -169,7 +169,7 @@ const CalculadoraPlanoSaude = () => {
                   Negaram medicamento ou home care necessário ao tratamento? 
                   Se prescrito pelo médico, a negativa pode ser considerada abusiva.
                 </p>
-                <p className="text-xs text-red-500 mt-2 font-medium">Indenização média: R$ 10.000 a R$ 25.000</p>
+                <p className="text-xs text-red-500 mt-2 font-medium">O valor depende do caso concreto</p>
               </Card>
             </div>
           </div>

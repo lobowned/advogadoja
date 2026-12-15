@@ -178,7 +178,7 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     category: "civil",
     features: ["Negativação Indevida", "Ofensa à Honra", "Discriminação", "Acidentes"],
     faqs: [
-      { question: "Quanto vale uma indenização por danos morais?", answer: "O valor varia muito conforme o caso. Negativação indevida costuma gerar de R$ 3.000 a R$ 15.000. Ofensas graves ou discriminação podem chegar a R$ 50.000 ou mais. Acidentes com sequelas podem superar R$ 100.000." },
+      { question: "Quanto vale uma indenização por danos morais?", answer: "Não existe tabela: o valor é fixado pelo juiz em cada caso, conforme a gravidade do fato, as provas e as consequências para a pessoa. A calculadora dá só uma estimativa." },
       { question: "Como comprovar danos morais?", answer: "Você pode comprovar com documentos (print de mensagens, carta de cobrança indevida), testemunhas, laudos médicos (para abalo psicológico) e qualquer prova do fato e suas consequências." },
       { question: "Qual o prazo para entrar com ação de danos morais?", answer: "O prazo prescricional é geralmente de 3 anos a partir do conhecimento do dano. Para relações de consumo, são 5 anos." }
     ]

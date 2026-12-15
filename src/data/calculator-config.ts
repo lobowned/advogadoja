@@ -38,7 +38,7 @@ export const calculatorInfo: Record<Exclude<CalculatorType, null>, CalculatorInf
   },
   'horas-extras': {
     title: 'Calcule suas Horas Extras',
-    description: 'Descubra quanto você tem a receber de horas extras não pagas.',
+    description: 'Faça uma estimativa das horas extras não pagas.',
     url: '/calculadora-horas-extras',
     emoji: '⏰',
     area: 'trabalhista'
@@ -59,7 +59,7 @@ export const calculatorInfo: Record<Exclude<CalculatorType, null>, CalculatorInf
   },
   'insalubridade': {
     title: 'Calcule Insalubridade/Periculosidade',
-    description: 'Veja quanto você pode receber de adicional.',
+    description: 'Faça uma estimativa do adicional.',
     url: '/calculadora-insalubridade',
     emoji: '⚠️',
     area: 'trabalhista'
@@ -130,7 +130,7 @@ export const calculatorInfo: Record<Exclude<CalculatorType, null>, CalculatorInf
   // Consumidor
   'devolucao-dobro': {
     title: 'Calcule Devolução em Dobro',
-    description: 'Veja quanto você pode receber por cobrança indevida.',
+    description: 'Faça uma estimativa da devolução por cobrança indevida.',
     url: '/calculadora-devolucao-dobro',
     emoji: '💸',
     area: 'consumidor'

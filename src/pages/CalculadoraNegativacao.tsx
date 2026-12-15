@@ -19,7 +19,7 @@ const CalculadoraNegativacao = () => {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "Calculadora de Indenização por Negativação Indevida",
-    "description": "Calcule gratuitamente quanto você pode receber de indenização por nome sujo indevido no SPC/Serasa. Valores de R$ 5.000 a R$ 30.000.",
+    "description": "Faça uma simulação de indenização por nome sujo indevido no SPC/Serasa.",
     "url": "https://riccioadvocacia.online/calculadora-negativacao",
     "applicationCategory": "LegalService",
     "operatingSystem": "Web",
@@ -44,7 +44,7 @@ const CalculadoraNegativacao = () => {
         "name": "Quanto posso ganhar de indenização por negativação indevida?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A indenização por negativação indevida varia de R$ 5.000 a R$ 30.000, dependendo do tempo que seu nome ficou sujo, os prejuízos sofridos e se houve recusa de crédito ou constrangimento."
+          "text": "A indenização por negativação indevida não tem valor fixo: depende do tempo que seu nome ficou sujo, os prejuízos sofridos e se houve recusa de crédito ou constrangimento."
         }
       },
       {
@@ -70,11 +70,11 @@ const CalculadoraNegativacao = () => {
     <PageTransition variant="fade">
       <Helmet>
         <title>Calculadora de Indenização por Negativação Indevida 2025 | Nome Sujo SPC Serasa</title>
-        <meta name="description" content="Calcule sua indenização por negativação indevida no SPC/Serasa. Nome sujo sem dever? Valores de R$ 5.000 a R$ 30.000. Cálculo gratuito e instantâneo." />
+        <meta name="description" content="Calcule sua indenização por negativação indevida no SPC/Serasa. Nome sujo sem dever? Resultado na hora." />
         <meta name="keywords" content="calculadora negativação indevida, indenização nome sujo, SPC Serasa indevido, danos morais negativação, quanto ganho nome sujo, advogado negativação" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-negativacao" />
         <meta property="og:title" content="Calculadora de Indenização por Negativação Indevida 2025" />
-        <meta property="og:description" content="Calcule gratuitamente quanto você pode receber de indenização por nome sujo indevido. Valores atualizados 2025." />
+        <meta property="og:description" content="Faça uma simulação de indenização por nome sujo indevido. O resultado é só uma estimativa." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://riccioadvocacia.online/calculadora-negativacao" />
         <script type="application/ld+json">{JSON.stringify(schema)}</script>
@@ -91,7 +91,7 @@ const CalculadoraNegativacao = () => {
             <div className="text-center max-w-3xl mx-auto">
               <div className="inline-flex items-center gap-2 bg-red-500/10 text-red-600 px-4 py-2 rounded-full text-sm font-medium mb-6">
                 <AlertCircle className="w-4 h-4" />
-                Calculadora Gratuita
+                Simulação online
               </div>
               <h1 className="text-3xl md:text-5xl font-bold mb-4">
                 Calculadora de Indenização por <span className="text-red-500">Negativação Indevida</span>
@@ -105,7 +105,7 @@ const CalculadoraNegativacao = () => {
               <div className="flex flex-wrap justify-center gap-4 mb-8">
                 <div className="flex items-center gap-2 bg-card px-4 py-2 rounded-full border">
                   <Check className="w-4 h-4 text-green-500" />
-                  <span className="text-sm">100% Gratuito</span>
+                  <span className="text-sm">Simulação online</span>
                 </div>
                 <div className="flex items-center gap-2 bg-card px-4 py-2 rounded-full border">
                   <Clock className="w-4 h-4 text-blue-500" />
@@ -148,7 +148,7 @@ const CalculadoraNegativacao = () => {
                   Comum em casos de fraude ou erro cadastral.
                 </p>
                 <p className="text-sm font-medium text-red-600">
-                  Indenização: R$ 8.000 a R$ 20.000
+                  O valor depende do caso concreto
                 </p>
               </Card>
               
@@ -164,7 +164,7 @@ const CalculadoraNegativacao = () => {
                   O prazo para exclusão é de até 5 dias úteis após o pagamento.
                 </p>
                 <p className="text-sm font-medium text-red-600">
-                  Indenização: R$ 5.000 a R$ 15.000
+                  O valor depende do caso concreto
                 </p>
               </Card>
               
@@ -180,7 +180,7 @@ const CalculadoraNegativacao = () => {
                   aviso prévio, a negativação pode ser considerada abusiva.
                 </p>
                 <p className="text-sm font-medium text-red-600">
-                  Indenização: R$ 5.000 a R$ 12.000
+                  O valor depende do caso concreto
                 </p>
               </Card>
             </div>
@@ -197,7 +197,7 @@ const CalculadoraNegativacao = () => {
                 <div className="bg-card rounded-lg p-6 border">
                   <h3 className="font-semibold mb-2">Quanto posso ganhar de indenização por nome sujo indevido?</h3>
                   <p className="text-sm text-muted-foreground">
-                    A indenização por negativação indevida varia de R$ 5.000 a R$ 30.000, dependendo 
+                    A indenização por negativação indevida não tem valor fixo: depende 
                     do tempo que seu nome ficou sujo, os prejuízos sofridos e se houve recusa de crédito.
                   </p>
                 </div>
@@ -238,8 +238,8 @@ const CalculadoraNegativacao = () => {
                 Nome Sujo Indevidamente?
               </h2>
               <p className="text-muted-foreground mb-6">
-                Nossos advogados que atuam em direito do consumidor podem conseguir a exclusão 
-                do seu nome e garantir sua indenização. Análise gratuita!
+                Nossos advogados que atuam em direito do consumidor podem analisar o seu caso 
+                e explicar os caminhos possíveis.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button onClick={scrollToChat} size="lg" className="gap-2 bg-[#1faa59] hover:bg-[#1b9750] text-white">

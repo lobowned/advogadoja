@@ -57,7 +57,7 @@ export default function TrabVerbasRescisorias() {
         "Conversas, e-mails, escalas e fotos que mostrem horário e função.",
       ]}
       strategyTitle="Como o escritório conduz o seu caso"
-      strategyText={`Primeiro eu confiro os números com você: data de entrada e de saída, salário, o que foi pago e o que está no extrato do FGTS. Com isso dá para saber se a rescisão veio certa ou quanto ficou faltando.
+      strategyText={`Primeiro o escritório confere os números com você: data de entrada e de saída, salário, o que foi pago e o que está no extrato do FGTS. Com isso dá para saber se a rescisão veio certa ou quanto ficou faltando.
 
 Se faltou, o primeiro passo costuma ser cobrar a empresa por escrito. Muita coisa se resolve aí, e fica a prova de que você tentou.
 
@@ -87,7 +87,7 @@ Na Justiça do Trabalho existe uma audiência em que as partes podem fazer acord
         },
         {
           q: "Quanto custa?",
-          a: "Os honorários dependem do tipo de caso e são combinados por escrito antes de qualquer ação, depois que eu entendo a sua situação.",
+          a: "Os honorários dependem do tipo de caso e são combinados por escrito antes de qualquer ação, depois que o escritório entende a sua situação.",
         },
       ]}
       finalText="Conte como foi a saída e o que a empresa pagou. O escritório confere os valores e explica qual é o caminho."

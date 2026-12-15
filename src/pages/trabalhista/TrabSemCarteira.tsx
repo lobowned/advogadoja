@@ -85,7 +85,7 @@ Se você era contratado como pessoa jurídica ou como autônomo, o caso pede uma
         },
         {
           q: "Quanto custa?",
-          a: "Os honorários dependem do tipo de caso e são combinados por escrito antes de qualquer ação, depois que eu entendo a sua situação.",
+          a: "Os honorários dependem do tipo de caso e são combinados por escrito antes de qualquer ação, depois que o escritório entende a sua situação.",
         },
       ]}
       finalText="Conte como era o trabalho e quando você saiu. O advogado analisa o caso e o escritório explica qual é o caminho."

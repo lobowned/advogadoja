@@ -4,18 +4,18 @@ import { MessagesSquare, FileSearch, Lock, Heart } from "lucide-react";
 const PILLARS = [
   {
     icon: Heart,
-    title: "Atendimento humano",
-    text: "Quem te atende sou eu — não call center. Você fala direto com advogado, no WhatsApp ou pessoalmente.",
+    title: "Análise pelo advogado",
+    text: "A equipe do escritório organiza as informações pelo WhatsApp e o advogado analisa o seu caso pessoalmente, por ligação ou por vídeo.",
   },
   {
     icon: MessagesSquare,
     title: "Sem juridiquês",
-    text: "Cada etapa do seu processo eu explico de um jeito que dá pra entender. Você sabe sempre o que tá acontecendo.",
+    text: "Cada etapa do seu processo é explicada de um jeito que dá pra entender. Você sabe sempre o que tá acontecendo.",
   },
   {
     icon: FileSearch,
     title: "Análise honesta",
-    text: "Se seu caso não tem chance, eu falo. Não vendo ilusão. Se tem chance, mostro o caminho mais curto e seguro.",
+    text: "Se o seu caso não tem fundamento, o escritório diz. Sem ilusão e sem promessa: você fica sabendo quais são os caminhos e os riscos de cada um.",
   },
   {
     icon: Lock,

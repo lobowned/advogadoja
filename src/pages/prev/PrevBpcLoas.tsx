@@ -26,7 +26,7 @@ export default function PrevBpcLoas() {
           O INSS <span className="italic text-prev-gold">negou</span> o BPC/LOAS?
         </>
       }
-      heroSubtitle="O BPC/LOAS é um direito de quem mais precisa: idoso de 65 anos ou mais, ou pessoa com deficiência, em família com renda baixa. Não precisa ter trabalhado nem ter pago INSS um dia sequer. Mas tem regra e tem prova. Conte o seu caso e eu explico o caminho."
+      heroSubtitle="O BPC/LOAS é um direito de quem mais precisa: idoso de 65 anos ou mais, ou pessoa com deficiência, em família com renda baixa. Não precisa ter trabalhado nem ter pago INSS um dia sequer. Mas tem regra e tem prova. Conte o seu caso e o escritório explica o caminho."
       whoSectionTitle="Quem pode receber"
       whoItems={[
         "Idoso a partir de 65 anos que mora no Brasil.",

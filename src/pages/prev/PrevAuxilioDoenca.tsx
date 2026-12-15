@@ -24,8 +24,8 @@ export default function PrevAuxilioDoenca() {
       ]}
       heroTitle={
         <>
-          Auxílio-doença, do{" "}
-          <span className="italic text-prev-gold">pedido</span> à concessão.
+          O INSS <span className="italic text-prev-gold">negou ou cortou</span>{" "}
+          o seu auxílio-doença?
         </>
       }
       heroSubtitle="Você ficou doente e ainda não pediu, já pediu e foi negado, ou está em curso — conta sua situação que eu analiso e te indico o caminho. Sem juridiquês, sem promessa furada."

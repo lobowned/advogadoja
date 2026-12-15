@@ -24,8 +24,7 @@ export default function PrevBpcLoas() {
       ]}
       heroTitle={
         <>
-          1 salário do governo,{" "}
-          <span className="italic text-prev-gold">todo mês</span>.
+          O INSS <span className="italic text-prev-gold">negou</span> o BPC/LOAS?
         </>
       }
       heroSubtitle="O BPC/LOAS é um direito de quem mais precisa: idoso de 65 anos ou mais, ou pessoa com deficiência, em família com renda baixa. Não precisa ter trabalhado nem ter pago INSS um dia sequer. Mas tem regra, tem prova, e o INSS nega bastante. Eu te ajudo do começo ao fim."

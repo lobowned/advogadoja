@@ -22,6 +22,8 @@ const EXCLUDED_ROUTES: RegExp[] = [
   /^\/privacidade/,
   /^\/termos-de-uso/,
   /^\/riccioadvocacia/,
+  // Páginas de anúncio do trabalhista: o caminho é o quiz + WhatsApp; o robô cobria a barra do botão.
+  /^\/trabalhista\//,
 ];
 
 function detectArea(pathname: string): { area: Area; defaultLawyerId?: string } {

@@ -130,6 +130,7 @@ export const newArticles2026: BlogArticle[] = [
       ],
     },
     relatedActions: ["verbas-rescisorias", "demissao-sem-justa-causa", "horas-extras"],
+    relacionadosFixos: ["trabalhista/audiencia-trabalhista-o-que-esperar"],
     updatedAt: "2026-11-08",
   },
 
@@ -260,6 +261,7 @@ export const newArticles2026: BlogArticle[] = [
       ],
     },
     relatedActions: ["verbas-rescisorias", "horas-extras", "rescisao-indireta"],
+    relacionadosFixos: ["trabalhista/quanto-cobra-advogado-trabalhista"],
     updatedAt: U,
   },
 
@@ -390,6 +392,7 @@ export const newArticles2026: BlogArticle[] = [
       ],
     },
     relatedActions: ["verbas-rescisorias", "horas-extras", "assedio-moral"],
+    relacionadosFixos: ["trabalhista/quanto-cobra-advogado-trabalhista"],
     updatedAt: U,
   },
 

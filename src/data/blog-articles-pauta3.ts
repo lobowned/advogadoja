@@ -321,6 +321,7 @@ export const pauta3Articles: BlogArticle[] = [
       ],
     },
     relatedActions: ["bpc-loas", "auxilio-doenca"],
+    relacionadosFixos: ["previdenciario/bpc-loas-negado-o-que-fazer"],
     updatedAt: "2026-12-15",
   },
   // ============================================================

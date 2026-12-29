@@ -89,6 +89,7 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['verbas-rescissorias', 'horas-extras'],
+    relacionadosFixos: ['trabalhista/pedido-demissao-vs-rescisao-acordo'],
     updatedAt: '2025-01-01',
   },
   {
@@ -354,6 +355,7 @@ export const blogArticles: BlogArticle[] = [
       "demissao-sem-justa-causa",
       "verbas-rescisorias"
     ],
+    "relacionadosFixos": ["trabalhista/desvio-funcao-acumulo-funcoes", "trabalhista/pedido-demissao-vs-rescisao-acordo"],
     "updatedAt": "2026-11-05"
   },
   {
@@ -1340,7 +1342,7 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['auxilio-doenca', 'pensao-morte'],
-    relacionadosFixos: ["previdenciario/o-que-muda-em-2027-inss-e-trabalho", "previdenciario/calendario-inss-2027"],
+    relacionadosFixos: ["previdenciario/o-que-muda-em-2027-inss-e-trabalho", "previdenciario/calendario-inss-2027", "previdenciario/bpc-loas-negado-o-que-fazer"],
     updatedAt: '2026-12-28',
   },
 
@@ -1931,6 +1933,7 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['verbas-rescissorias', 'demissao-sem-justa-causa', 'multa-477-atraso-rescisao'],
+    relacionadosFixos: ['trabalhista/revisao-fgts-correcao-ipca'],
     updatedAt: '2026-12-14',
   },
 

@@ -78,6 +78,7 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
     relatedQuestions: ['trab-2', 'trab-3', 'trab-4'],
     metaDescription: 'Prazo para processo trabalhista: até 2 anos após o fim do contrato, contando o aviso prévio, e cobrança dos últimos 5 anos. Regras para FGTS e menores de 18.',
     updatedAt: '2026-12-29',
+    artigosFixos: ['trabalhista/quanto-cobra-advogado-trabalhista', 'trabalhista/audiencia-trabalhista-o-que-esperar'],
   },
   // Reescrita em 29/12/2026. Conferidos no Planalto: CLT, arts. 146, 147, 477 (§§ 6º, 8º e 10), 483, 484-A e 487;
   // Lei 12.506/2011, art. 1º; Lei 8.036/1990, arts. 18 e 20; Lei 4.090/1962, arts. 1º e 3º; Decreto 10.854/2021,
@@ -134,6 +135,7 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
     relatedQuestions: ['trab-1', 'trab-5', 'trab-6'],
     metaDescription: 'Verbas rescisórias em cada tipo de saída: sem justa causa, pedido de demissão, acordo, justa causa e rescisão indireta. Prazo de 10 dias e multa do art. 477.',
     updatedAt: '2026-12-29',
+    artigosFixos: ['trabalhista/pedido-demissao-vs-rescisao-acordo'],
   },
   // Reescrita em 29/12/2026. Conferidos no Planalto: Constituição, art. 5º, XXXV, e art. 7º, XXIX; ADCT, art. 10, II;
   // CLT, arts. 459, § 1º, 482 e 483; Lei 8.213/1991, art. 118. No site do TST: Súmulas 308 e 357.
@@ -169,6 +171,7 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
     relatedQuestions: ['trab-1', 'trab-2', 'trab-4'],
     metaDescription: 'Pode processar a empresa ainda trabalhando: o prazo de 5 anos corre durante o contrato. Ação de cobrança, rescisão indireta, estabilidade e provas.',
     updatedAt: '2026-12-29',
+    artigosFixos: ['trabalhista/desvio-funcao-acumulo-funcoes'],
   },
   // Reescrita em 29/12/2026. Conferidos no Planalto: CLT, arts. 59 (caput, §§ 1º, 2º, 3º e 5º), 73 e 74, § 2º
   // (redação da Lei 13.874/2019); Constituição, art. 7º, XXIX. No site do TST: Súmulas 146, 172, 308, 338 e 376.
@@ -4038,7 +4041,7 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
 **Importante:** Procure um advogado previdenciário se tiver tempo especial ou rural não reconhecido.`,
     area: 'previdenciario',
     keywords: ['aposentadoria vitória conquista', 'inss conquista endereço', 'dar entrada aposentadoria bahia', 'agência inss conquista'],
-    relatedQuestions: ['prev-1', 'prev-2', 'bahia-6'],
+    relatedQuestions: ['prev-1', 'prev-2', 'bahia-6', 'bahia-23'],
     metaDescription: 'Aposentadoria em Vitória da Conquista: agência do INSS na Av. Rosa Cruz, 6, pedido pelo Meu INSS ou 135, documentos e, se negar, Justiça Federal e DPU.',
     updatedAt: '2026-12-29',
   },

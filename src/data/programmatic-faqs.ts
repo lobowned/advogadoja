@@ -493,6 +493,9 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
     relatedQuestions: ['prev-2', 'prev-3', 'prev-4'],
     metaDescription: 'Quanto tempo demora a aposentadoria do INSS? Veja o que a lei prevê (45 dias para o primeiro pagamento), os prazos de análise e o que fazer se houver demora.'
   },
+  // Revisto em 29/12/2026: Decreto 3.048/1999, art. 305, § 1º; Lei 8.213/1991, arts. 49, 54, 103, parágrafo único,
+  // e 126, § 3º; Lei 10.259/2001, arts. 3º e 10, conferidos no Planalto. STF, Tema 350 (RE 631.240): tese lida no
+  // portal do STF (pedido prévio não é esgotar a via administrativa; prazo legal excedido também abre a via judicial).
   {
     id: 'prev-2',
     slug: 'inss-negou-beneficio-o-que-fazer',
@@ -500,23 +503,29 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
     answer: `Se o INSS negou seu benefício, você tem opções para reverter a decisão:
 
 **Opção 1 - Recurso administrativo:**
-- Prazo: 30 dias contados da ciência da decisão (Decreto 3.048/1999, art. 305, §1º)
+- Prazo: 30 dias contados da ciência da decisão (Decreto 3.048/1999, art. 305, § 1º, II)
 - Gratuito, feito pelo Meu INSS ou pela Central 135, sem obrigação de advogado
 - Julgado pelo CRPS (Conselho de Recursos da Previdência Social)
 - Não há prazo curto garantido para o julgamento; acompanhe pelo Meu INSS
 
 **Opção 2 - Ação judicial:**
-- Não é preciso esgotar o recurso administrativo: basta ter feito o pedido ao INSS (STF, RE 631.240)
-- Causas de até 60 salários mínimos vão ao Juizado Especial Federal, onde não é obrigatório advogado no 1º grau (Lei 10.259/2001)
+- Não é preciso esgotar o recurso administrativo: basta ter feito o pedido ao INSS (STF, Tema 350, RE 631.240)
+- Se o INSS passar do prazo legal sem decidir o pedido, também já é possível ir à Justiça (mesma tese do STF)
+- Entrar na Justiça com o mesmo pedido encerra o recurso no INSS: a ação vale como desistência dele (Lei 8.213/1991, art. 126, § 3º)
+- Causas de até 60 salários mínimos vão ao Juizado Especial Federal, onde não é obrigatório advogado no 1º grau (Lei 10.259/2001, arts. 3º e 10)
 - Quem não pode pagar advogado pode procurar a Defensoria Pública da União (dpu.def.br)
 - Os atrasados são pagos com correção e juros
+
+**Opção 3 - Pedido novo:**
+- Dá para fazer um pedido novo pelo Meu INSS, já com o documento que faltou
+- Atenção à data: em regra, o benefício conta da data do pedido (para as aposentadorias, Lei 8.213/1991, arts. 49 e 54). O pedido novo começa na data nova; o recurso e a ação discutem o pedido antigo. Compare os caminhos antes de escolher
 
 **Prazo para agir:** O direito ao benefício em si não se perde com o tempo, mas as parcelas atrasadas há mais de 5 anos prescrevem (Lei 8.213/1991, art. 103, parágrafo único). Por isso, não deixe para depois.
 
 **Passo a passo:**
 1. Leia atentamente o motivo da negativa (na carta de indeferimento, no Meu INSS)
 2. Reúna documentos que comprovem seu direito
-3. Avalie se vale recurso ou ação judicial
+3. Avalie qual caminho serve: recurso, pedido novo ou ação judicial
 4. Procure orientação de um advogado previdenciário ou da Defensoria
 
 **Motivos comuns de negativa:**
@@ -525,11 +534,12 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
 - Perícia médica desfavorável
 - Erros no CNIS
 
-**Importante:** Não desista! Muitos benefícios negados são concedidos após recurso ou ação, quando a prova é completada.`,
+**Importante:** a carta de indeferimento diz o motivo da negativa, e é por ele que se escolhe o caminho: completar a prova no recurso, fazer pedido novo ou ir à Justiça.`,
     area: 'previdenciario',
-    keywords: ['INSS negou benefício', 'recurso INSS', 'benefício negado', 'o que fazer INSS negou'],
+    keywords: ['INSS negou benefício', 'recurso INSS', 'benefício negado', 'o que fazer INSS negou', 'prazo recurso INSS 30 dias', 'pedido novo INSS', 'ação contra o INSS'],
     relatedQuestions: ['prev-1', 'prev-3', 'prev-5'],
-    metaDescription: 'Saiba o que fazer quando o INSS nega seu benefício: recurso administrativo, ação judicial e passo a passo para reverter a decisão.'
+    metaDescription: 'INSS negou o benefício? Há 30 dias para recorrer (Decreto 3.048/1999, art. 305), dá para fazer pedido novo ou ir à Justiça. Veja o que muda em cada caminho.',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'prev-3',

@@ -2416,6 +2416,29 @@ export const articlesMeta: ArticleMeta[] = [
   "documentsCount": 4
  },
  {
+  "id": "aviso-previo",
+  "nicheId": "trabalhista",
+  "slug": "aviso-previo",
+  "title": "Aviso Prévio: Trabalhado, Indenizado e Tabela do Proporcional",
+  "excerpt": "Quantos dias de aviso prévio você tem, quando ele é trabalhado ou indenizado, como funciona a redução de 2 horas e o que muda no pedido de demissão e no acordo.",
+  "metaDescription": "Aviso prévio: 30 dias mais 3 por ano de empresa, até 90. Veja a tabela, a diferença entre trabalhado e indenizado, a redução de 2 horas e o pedido de demissão.",
+  "keywords": [
+   "aviso prévio",
+   "aviso prévio proporcional",
+   "tabela aviso prévio proporcional",
+   "aviso prévio trabalhado",
+   "aviso prévio indenizado",
+   "aviso prévio pedido de demissão",
+   "redução de 2 horas aviso prévio",
+   "aviso prévio 90 dias",
+   "aviso prévio gestante",
+   "quantos dias de aviso prévio"
+  ],
+  "updatedAt": "2026-12-29",
+  "readingTime": 8,
+  "documentsCount": 6
+ },
+ {
   "id": "rpv-precatorio-inss-falecido-quem-recebe",
   "nicheId": "previdenciario",
   "slug": "rpv-precatorio-inss-falecido-quem-recebe",

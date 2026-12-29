@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:24:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:52:49 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -128,6 +128,15 @@
       <category>previdenciario</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Tabela oficial do INSS para 2027: até um salário mínimo, o benefício de janeiro cai de 25/1 a 5/2; acima do piso, de 1º a 5/2. Veja as datas de todos os meses.</description>
+    </item>
+    <item>
+      <title>Aviso prévio: trabalhado, indenizado e tabela de dias</title>
+      <link>https://riccioadvocacia.online/artigos/trabalhista/aviso-previo</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/trabalhista/aviso-previo</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>trabalhista</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Aviso prévio: 30 dias mais 3 por ano de empresa, até 90. Veja a tabela, a diferença entre trabalhado e indenizado, a redução de 2 horas e o pedido de demissão.</description>
     </item>
     <item>
       <title>Horas Extras Não Pagas | Como Cobrar na Justiça</title>
@@ -452,15 +461,6 @@
       <category>blog</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Seu carro foi convocado para recall? Conheça seus direitos, como funciona o processo e quando você pode pedir indenização por danos.</description>
-    </item>
-    <item>
-      <title>Como Sair do Consórcio: Seus Direitos de Desistência</title>
-      <link>https://riccioadvocacia.online/blog/consorcio-desistencia-direitos-consumidor</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/blog/consorcio-desistencia-direitos-consumidor</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-      <category>blog</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Quer desistir do consórcio? Conheça seus direitos de cancelamento, como receber seu dinheiro de volta e os prazos envolvidos.</description>
     </item>
   </channel>
 </rss>

@@ -987,4 +987,166 @@ export const pauta3Articles: BlogArticle[] = [
     perguntasFixas: ["o-que-e-bpc-loas-quem-tem-direito", "posso-trabalhar-recebendo-aposentadoria"],
     updatedAt: "2026-12-29",
   },
+
+  // ============================================================
+  // AVISO PRÉVIO (29/12/2026, item 126 do SEO-LOOP): trabalhado, indenizado, proporcional e pedido de demissão.
+  // Conferido em 29/12/2026 no Planalto: Constituição, art. 7º, XXI e XXIX; CLT, arts. 391-A, 477 (§§ 6º e 8º),
+  // 484-A e 487 a 491; Lei 12.506/2011, art. 1º; Lei Complementar 150/2015, arts. 23 e 24.
+  // "Só do empregado": TST, ementas de 2023 a 2025 de várias Turmas (TribuJus, 29/12/2026), sem citar processo no texto.
+  // A tabela soma 3 dias por ano completo (Lei 12.506/2011, parágrafo único), até 90.
+  // ============================================================
+  {
+    id: "aviso-previo",
+    nicheId: "trabalhista",
+    slug: "aviso-previo",
+    title: "Aviso Prévio: Trabalhado, Indenizado e Tabela do Proporcional",
+    metaTitle: "Aviso prévio: trabalhado, indenizado e tabela de dias",
+    metaDescription:
+      "Aviso prévio: 30 dias mais 3 por ano de empresa, até 90. Veja a tabela, a diferença entre trabalhado e indenizado, a redução de 2 horas e o pedido de demissão.",
+    keywords: [
+      "aviso prévio",
+      "aviso prévio proporcional",
+      "tabela aviso prévio proporcional",
+      "aviso prévio trabalhado",
+      "aviso prévio indenizado",
+      "aviso prévio pedido de demissão",
+      "redução de 2 horas aviso prévio",
+      "aviso prévio 90 dias",
+      "aviso prévio gestante",
+      "quantos dias de aviso prévio",
+    ],
+    excerpt:
+      "Quantos dias de aviso prévio você tem, quando ele é trabalhado ou indenizado, como funciona a redução de 2 horas e o que muda no pedido de demissão e no acordo.",
+    content: {
+      intro:
+        "Em resumo: o aviso prévio é o tempo de antecedência que a empresa e o empregado precisam dar antes de encerrar um contrato sem data para terminar. Quem é dispensado sem justa causa tem 30 dias de aviso, mais 3 dias por ano completo na mesma empresa, até o limite de 90 dias (Lei 12.506/2011). A empresa escolhe se a pessoa trabalha nesse período, com 2 horas a menos por dia ou 7 dias corridos de folga, ou se paga os dias sem exigir trabalho, o chamado aviso indenizado. Quem pede demissão também deve avisar, com 30 dias de antecedência.",
+      whatIs:
+        "O aviso prévio está garantido na Constituição, que prevê no mínimo 30 dias, proporcionais ao tempo de serviço (art. 7º, XXI), e é regulado pela CLT nos artigos 487 a 491. Ele existe para que nenhum dos lados seja pego de surpresa: quem sai ganha tempo para procurar outro emprego, e a empresa ganha tempo para organizar a substituição. Vale nos contratos sem prazo certo, que são a grande maioria. O período do aviso conta como tempo de serviço mesmo quando não é trabalhado (CLT, art. 487, § 1º), e por isso entra na conta do 13º e das férias proporcionais da rescisão.",
+      whenYouHaveRight: [
+        "Na dispensa sem justa causa, a empresa deve 30 dias de aviso, mais 3 dias por ano completo de casa, até 90",
+        "Na rescisão indireta, quando a falta grave é da empresa, o aviso também é devido (CLT, art. 487, § 4º)",
+        "No acordo para sair (CLT, art. 484-A), o aviso indenizado é pago pela metade",
+        "No pedido de demissão, é o empregado quem deve avisar a empresa com 30 dias de antecedência",
+        "Na dispensa por justa causa não há aviso prévio, e no contrato de experiência que termina na data combinada também não, porque o fim já estava marcado",
+        "Empregadas e empregados domésticos seguem as mesmas regras de 30 dias mais 3 por ano, até 90 (Lei Complementar 150/2015, art. 23)",
+      ],
+      documents: [
+        "Comunicado do aviso prévio, com a data em que foi entregue e se ele será trabalhado ou indenizado",
+        "Carteira de trabalho digital, para conferir a data de admissão e a data de saída",
+        "Termo de rescisão (TRCT), que mostra quantos dias de aviso foram pagos",
+        "Contracheques dos últimos meses, principalmente se havia horas extras todo mês, porque elas entram no aviso indenizado (CLT, art. 487, § 5º)",
+        "Mensagens, e-mails ou registros de ponto que mostrem se a jornada foi reduzida durante o aviso",
+        "Extrato do FGTS e comprovante de pagamento das verbas rescisórias",
+      ],
+      deadlines:
+        "A empresa tem até 10 dias, contados do fim do contrato, para pagar as verbas rescisórias e entregar os documentos da rescisão (CLT, art. 477, § 6º). Se atrasar, deve ao empregado uma multa no valor de um salário, a não ser que o atraso tenha sido causado pelo próprio trabalhador (art. 477, § 8º). Para cobrar na Justiça do Trabalho, o prazo é de 2 anos depois do fim do contrato, com direito a pedir os valores dos últimos 5 anos (Constituição, art. 7º, XXIX).",
+      faq: [
+        {
+          question: "Quantos dias de aviso prévio eu tenho?",
+          answer:
+            "Quem tem até 1 ano na empresa tem 30 dias. A cada ano completo de serviço somam-se 3 dias, até o máximo de 90 dias no total, alcançado com 20 anos de casa (Lei 12.506/2011). Com 5 anos completos, por exemplo, o aviso é de 45 dias.",
+        },
+        {
+          question: "Quem pede demissão precisa cumprir aviso prévio?",
+          answer:
+            "Precisa. O aviso de quem pede demissão é de 30 dias (CLT, art. 487, II). Se a pessoa sair antes sem acordo, a empresa pode descontar os dias que faltaram (art. 487, § 2º). Os dias a mais por tempo de casa não entram nessa conta, porque o Tribunal Superior do Trabalho entende que eles são um direito só do empregado.",
+        },
+        {
+          question: "Como funciona a redução de 2 horas no aviso trabalhado?",
+          answer:
+            "Quando a empresa dispensa e pede que o aviso seja trabalhado, a jornada diminui 2 horas por dia, sem desconto no salário. O empregado pode trocar essa redução por 7 dias corridos de folga, também sem desconto (CLT, art. 488). A redução não existe quando é o empregado quem pede demissão.",
+        },
+        {
+          question: "Fiquei grávida durante o aviso prévio. Tenho estabilidade?",
+          answer:
+            "Tem. A CLT garante a estabilidade da gestante quando a gravidez é confirmada durante o contrato, inclusive no período do aviso prévio, trabalhado ou indenizado (art. 391-A). A mesma regra vale para quem recebeu a guarda provisória de uma criança para adoção.",
+        },
+        {
+          question: "A empresa pode voltar atrás depois de dar o aviso?",
+          answer:
+            "Pode propor, mas o empregado decide se aceita. Quem deu o aviso pode reconsiderar antes do fim do prazo, e a outra parte é livre para aceitar ou não. Se aceitar, ou se o trabalho continuar depois do fim do prazo, o contrato segue normalmente, como se o aviso não tivesse existido (CLT, art. 489).",
+        },
+        {
+          question: "O que acontece se houver falta grave durante o aviso?",
+          answer:
+            "Se o empregado comete, durante o aviso, uma falta que a lei considera justa causa, ele perde o restante do prazo (CLT, art. 491). Se a falta grave é da empresa, ela deve pagar a remuneração do período do aviso, sem prejuízo de outras indenizações devidas (art. 490).",
+        },
+        {
+          question: "O aviso prévio indenizado conta para o 13º e as férias?",
+          answer:
+            "Conta. Os dias do aviso, mesmo sem trabalho, são somados ao tempo de serviço (CLT, art. 487, § 1º), o que pode aumentar o 13º e as férias proporcionais pagos na rescisão. As horas extras feitas com frequência também entram no valor do aviso indenizado (art. 487, § 5º).",
+        },
+      ],
+      sections: [
+        {
+          title: "Tabela do aviso prévio proporcional",
+          paragraphs: [
+            "A conta usa os anos completos na mesma empresa: 30 dias de base e mais 3 dias a cada ano, até chegar a 90 dias, o que acontece com 20 anos de casa (Lei 12.506/2011, art. 1º). Ano incompleto não soma: quem tem 4 anos e 10 meses conta 4 anos e tem 42 dias de aviso.",
+            "Os dias a mais valem para o aviso que a empresa deve. Quando é o empregado quem pede demissão, o aviso dele continua sendo de 30 dias.",
+          ],
+          tabela: {
+            colunas: ["Tempo na empresa", "Dias de aviso prévio"],
+            linhas: [
+              ["Menos de 1 ano", "30 dias"],
+              ["1 ano", "33 dias"],
+              ["2 anos", "36 dias"],
+              ["3 anos", "39 dias"],
+              ["4 anos", "42 dias"],
+              ["5 anos", "45 dias"],
+              ["6 anos", "48 dias"],
+              ["7 anos", "51 dias"],
+              ["8 anos", "54 dias"],
+              ["9 anos", "57 dias"],
+              ["10 anos", "60 dias"],
+              ["11 anos", "63 dias"],
+              ["12 anos", "66 dias"],
+              ["13 anos", "69 dias"],
+              ["14 anos", "72 dias"],
+              ["15 anos", "75 dias"],
+              ["16 anos", "78 dias"],
+              ["17 anos", "81 dias"],
+              ["18 anos", "84 dias"],
+              ["19 anos", "87 dias"],
+              ["20 anos ou mais", "90 dias"],
+            ],
+          },
+        },
+        {
+          title: "Aviso trabalhado ou indenizado: o que muda",
+          paragraphs: [
+            "No aviso trabalhado, a pessoa continua indo ao trabalho até o fim do prazo. Quando a dispensa parte da empresa, ela trabalha 2 horas a menos por dia, sem desconto no salário, ou, se preferir, cumpre o horário normal e falta 7 dias corridos, também sem desconto (CLT, art. 488).",
+            "No aviso indenizado, o trabalho termina no mesmo dia e a empresa paga os dias de aviso na rescisão. Esses dias continuam contando como tempo de serviço (art. 487, § 1º). Nos dois casos, se sair um reajuste coletivo de salário durante o aviso, o empregado tem direito a ele, mesmo que já tenha recebido o valor do período (art. 487, § 6º).",
+          ],
+        },
+        {
+          title: "Pedido de demissão e acordo com a empresa",
+          paragraphs: [
+            "Quem pede demissão deve avisar com 30 dias de antecedência (CLT, art. 487, II). Se sair sem cumprir, a empresa pode descontar o salário desses dias (art. 487, § 2º), mas também pode dispensar o cumprimento. No Tribunal Superior do Trabalho, o entendimento firmado é que os 3 dias por ano da Lei 12.506/2011 são um direito só do empregado; por isso, quem pede demissão deve 30 dias, mesmo com muitos anos de casa.",
+            "No acordo previsto no artigo 484-A da CLT, empresa e empregado encerram o contrato juntos. O aviso prévio, se for indenizado, é pago pela metade, assim como a multa do FGTS; o trabalhador pode sacar até 80% do saldo do FGTS, mas não recebe o seguro-desemprego.",
+          ],
+        },
+        {
+          title: "Empregada e empregado doméstico",
+          paragraphs: [
+            "A Lei Complementar 150/2015 traz as mesmas regras para quem trabalha em casa de família: 30 dias para quem tem até 1 ano com o mesmo empregador, mais 3 dias por ano de serviço, até 90 dias (art. 23). Quando é o empregador quem dispensa, a jornada cai 2 horas por dia ou o empregado falta 7 dias corridos, sem desconto (art. 24). A lei do doméstico diz com todas as letras que o acréscimo de 3 dias por ano é devido ao empregado (art. 23, § 2º).",
+          ],
+        },
+        {
+          title: "Quando vale pedir uma análise",
+          paragraphs: [
+            "Vale conferir a rescisão quando a empresa contou menos dias de aviso do que o tempo de casa permite, não pagou o aviso, exigiu o horário cheio sem a redução, deixou de somar as horas extras habituais ou passou dos 10 dias para pagar. A equipe do escritório pode analisar os documentos pelo WhatsApp e explicar os caminhos possíveis.",
+          ],
+        },
+      ],
+      titulos: { quando: "Quando há aviso prévio", documentos: "Documentos para conferir o aviso", prazos: "Prazo para pagar e para cobrar" },
+    },
+    relatedActions: ["verbas-rescissorias", "demissao-sem-justa-causa"],
+    relacionadosFixos: [
+      "trabalhista/verbas-rescisorias-o-que-voce-tem-direito",
+      "trabalhista/pedido-demissao-vs-rescisao-acordo",
+      "trabalhista/demissao-sem-justa-causa",
+    ],
+    perguntasFixas: ["o-que-sao-verbas-rescisorias", "como-calcular-rescisao-trabalhista"],
+    updatedAt: "2026-12-29",
+  },
 ];

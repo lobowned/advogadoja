@@ -146,7 +146,7 @@ export const blogArticles: BlogArticle[] = [
     excerpt: 'Entenda como funcionam as horas extras, quanto você deve receber por elas e como cobrar na Justiça caso não tenha sido pago corretamente.',
     content: {
       intro: 'Muitos trabalhadores realizam horas extras sem receber o pagamento correto. A CLT garante que toda hora trabalhada além da jornada normal deve ser paga com adicional mínimo de 50%.',
-      whatIs: 'Hora extra é todo o tempo de trabalho que excede a jornada normal do empregado. A jornada padrão é de 8 horas diárias e 44 horas semanais; pela Emenda Constitucional 141/2026, o limite semanal cai para 42 horas a partir de 16/12/2026 e para 40 horas a partir de 16/12/2027, sem redução de salário. Tudo que ultrapassar o limite deve ser pago como hora extra.',
+      whatIs: 'Hora extra é todo o tempo de trabalho que excede a jornada normal do empregado. A jornada padrão é de 8 horas diárias e, desde 16/12/2026, de 42 horas semanais, pela Emenda Constitucional 141/2026; até 15/12/2026, o limite era de 44 horas, e a partir de 16/12/2027 será de 40 horas, sem redução de salário. Tudo que ultrapassar o limite deve ser pago como hora extra.',
       whenYouHaveRight: [
         'Quando trabalha além das 8 horas diárias',
         'Quando trabalha além do limite semanal: 44 horas até 15/12/2026, 42 horas a partir de 16/12/2026 e 40 horas a partir de 16/12/2027 (Emenda Constitucional 141/2026)',
@@ -183,7 +183,7 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['demissao-sem-justa-causa', 'verbas-rescissorias'],
-    updatedAt: '2026-11-08',
+    updatedAt: '2026-12-28',
   },
   {
     id: 'assedio-moral',

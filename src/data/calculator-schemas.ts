@@ -101,10 +101,12 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     url: `${BASE_URL}/calculadora-pensao`,
     category: "familia",
     features: ["Percentual sobre Renda", "Custos Especiais", "Múltiplos Filhos", "Valor Anual"],
+    // Respostas conferidas em 29/12/2026: Código Civil no Planalto (arts. 1.635, 1.694 e 1.699) e Tema Repetitivo 192
+    // no site do STJ (item 136 do SEO-LOOP).
     faqs: [
-      { question: "Qual o percentual da pensão alimentícia?", answer: "Não existe percentual fixo na lei. O mais comum é 30% da renda líquida para um filho, podendo variar de 15% a 33% dependendo das necessidades do filho e possibilidades do alimentante." },
-      { question: "Pensão alimentícia incide sobre 13º e férias?", answer: "Sim. A pensão alimentícia incide sobre todas as verbas salariais, incluindo 13º salário, férias, horas extras habituais e comissões." },
-      { question: "Até quando se paga pensão alimentícia?", answer: "Geralmente até os 18 anos, podendo se estender até 24 anos se o filho estiver cursando ensino superior. Em casos especiais (deficiência), pode ser por tempo indeterminado." }
+      { question: "Qual o percentual da pensão alimentícia?", answer: "Não existe percentual fixo na lei. A pensão é fixada na proporção das necessidades de quem recebe e dos recursos de quem paga (Código Civil, art. 1.694, § 1º), e pode ser revista se a situação financeira de um ou de outro mudar (art. 1.699). Esta calculadora parte de 30% da renda líquida estimada para um filho, e um pouco mais para cada filho a mais, só como suposição para a estimativa." },
+      { question: "Pensão alimentícia incide sobre 13º e férias?", answer: "Sobre o 13º salário e o terço de férias, sim: o Superior Tribunal de Justiça firmou no Tema Repetitivo 192 que a pensão alimentícia incide sobre essas duas verbas, a não ser que a decisão ou o acordo as exclua de forma expressa. Para outras verbas, como horas extras e comissões, vale o que estiver escrito na decisão ou no acordo. Esta calculadora soma uma parcela do 13º à estimativa." },
+      { question: "Até quando se paga pensão alimentícia?", answer: "Para parar de pagar, quem paga deve pedir a exoneração ao juiz (Código Civil, art. 1.699). A maioridade encerra o poder familiar (art. 1.635, III), mas o filho maior que ainda precisa, por exemplo porque estuda, pode continuar recebendo, já que parentes podem pedir alimentos uns aos outros na medida da necessidade (art. 1.694). Se o filho tem deficiência ou outra condição que o impede de se sustentar, a pensão pode seguir sem prazo." }
     ]
   },
   "partilha-bens": {
@@ -116,10 +118,12 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     url: `${BASE_URL}/calculadora-partilha-bens`,
     category: "familia",
     features: ["Comunhão Parcial", "Comunhão Universal", "Separação Total", "Dívidas"],
+    // Respostas conferidas no Planalto em 29/12/2026 (Código Civil, arts. 1.659, 1.660, 1.664, 1.666, 1.667 e 1.668;
+    // item 136 do SEO-LOOP).
     faqs: [
-      { question: "Como funciona a partilha na comunhão parcial?", answer: "Na comunhão parcial, dividem-se apenas os bens adquiridos durante o casamento (aquestos). Bens recebidos por herança ou doação são particulares e não entram na partilha." },
-      { question: "O que é comunhão universal de bens?", answer: "Na comunhão universal, todos os bens são comuns e devem ser divididos, inclusive os adquiridos antes do casamento e os recebidos por herança ou doação." },
-      { question: "Dívidas também são divididas no divórcio?", answer: "Sim. As dívidas contraídas durante o casamento em benefício da família são de responsabilidade de ambos e devem ser consideradas na partilha." }
+      { question: "Como funciona a partilha na comunhão parcial?", answer: "Na comunhão parcial, entram na partilha os bens comprados durante o casamento, mesmo que estejam só no nome de um dos dois (Código Civil, art. 1.660, I). Ficam de fora, entre outros, os bens que cada um já tinha antes de casar, os recebidos por doação ou herança e os comprados só com o dinheiro desses bens (art. 1.659, I e II)." },
+      { question: "O que é comunhão universal de bens?", answer: "Na comunhão universal, os bens de antes e de depois do casamento, inclusive os recebidos por herança ou doação, são dos dois, e as dívidas também (Código Civil, art. 1.667). Ficam de fora, entre outros, os bens doados ou herdados com cláusula de incomunicabilidade, as dívidas de antes do casamento (salvo as dos preparativos do casamento ou as que reverteram em proveito do casal) e os bens de uso pessoal e instrumentos de profissão (art. 1.668)." },
+      { question: "Dívidas também são divididas no divórcio?", answer: "Depende de para que a dívida foi feita. Na comunhão parcial, os bens comuns respondem pelas dívidas feitas por qualquer um dos dois para os encargos da família, a administração dos bens comuns e as que a lei impõe (Código Civil, art. 1.664). A dívida feita por um só para cuidar dos bens particulares dele não atinge os bens comuns (art. 1.666), e as dívidas de antes do casamento ficam com quem as fez (art. 1.659, III)." }
     ]
   },
   inventario: {

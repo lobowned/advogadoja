@@ -1735,6 +1735,9 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['demissao-sem-justa-causa', 'verbas-rescissorias', 'horas-extras'],
+    // Item 199 (29/12/2026): o artigo de salário atrasado em 1º; a página da aposta de 28/12 (verbas rescisórias) continua
+    // em 2º, como na lista automática de hoje (veredito em 04/01/2027); sai o 13º salário.
+    relacionadosFixos: ['trabalhista/salario-atrasado-o-que-fazer', 'trabalhista/verbas-rescisorias-o-que-voce-tem-direito', 'trabalhista/rescisao-indireta', 'trabalhista/demissao-sem-justa-causa'],
     updatedAt: '2025-01-01',
   },
 
@@ -1954,7 +1957,9 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['verbas-rescissorias', 'demissao-sem-justa-causa', 'multa-477-atraso-rescisao'],
-    relacionadosFixos: ['trabalhista/revisao-fgts-correcao-ipca', 'trabalhista/contrato-temporario-direitos'],
+    // Item 199 (29/12/2026): o artigo de salário atrasado em 3º (quem não recebe o FGTS muitas vezes também confere o salário);
+    // sai o 13º salário, que segue com links de muitas outras páginas.
+    relacionadosFixos: ['trabalhista/revisao-fgts-correcao-ipca', 'trabalhista/contrato-temporario-direitos', 'trabalhista/salario-atrasado-o-que-fazer', 'trabalhista/rescisao-indireta'],
     updatedAt: '2026-12-14',
   },
 
@@ -4270,7 +4275,9 @@ export const blogArticles: BlogArticle[] = [
     },
     relatedActions: ['demissao-sem-justa-causa', 'verbas-rescissorias'],
     // Item 189 (29/12/2026): a agência de trabalho temporário que fale deixa a empresa tomadora responsável junto.
-    relacionadosFixos: ['trabalhista/contrato-temporario-direitos'],
+    // Item 199 (29/12/2026): o artigo de salário atrasado em 2º; a página da baixa na carteira continua entre as 3 que o React
+    // mostra; sai demissão sem justa causa, que segue com links de muitas outras páginas.
+    relacionadosFixos: ['trabalhista/contrato-temporario-direitos', 'trabalhista/salario-atrasado-o-que-fazer', 'trabalhista/empresa-nao-deu-baixa-na-carteira-o-que-fazer', 'trabalhista/horas-extras'],
     updatedAt: '2025-01-01',
   },
   {

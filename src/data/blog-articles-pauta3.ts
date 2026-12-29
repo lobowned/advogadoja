@@ -525,7 +525,7 @@ export const pauta3Articles: BlogArticle[] = [
     title: "Abono Salarial PIS/Pasep 2027: Quem Tem Direito, Valor e Calendário de Pagamento",
     metaTitle: "Abono salarial PIS 2027: valor, calendário e quem recebe",
     metaDescription:
-      "Abono salarial 2027 (ano-base 2025): até R$ 1.743,00 para quem ganhou em média até R$ 2.874,00 por mês. Calendário de 15/2 a 16/8/2027 e o que fazer se não receber.",
+      "Abono salarial 2027 (ano-base 2025): até R$ 1.743 para quem ganhou em média até R$ 2.874 por mês. Calendário de 15/2 a 16/8/2027 e o que fazer se não receber.",
     keywords: [
       "abono salarial 2027",
       "PIS 2027",

@@ -1,5 +1,5 @@
 // Centralized JSON-LD Schema configuration for all calculator pages
-import { ANO_SALARIO_MINIMO, ANO_SEGURO_DESEMPREGO, SALARIO_MINIMO, SEGURO_DESEMPREGO, brl } from "./valores-vigentes";
+import { ANO_SALARIO_MINIMO, ANO_SEGURO_DESEMPREGO, ANO_TETO_INSS, SALARIO_MINIMO, SEGURO_DESEMPREGO, brl } from "./valores-vigentes";
 
 export interface CalculatorSchemaData {
   id: string;
@@ -56,7 +56,8 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
   fgts: {
     id: "fgts",
     name: "Calculadora de FGTS",
-    description: "Simule seu saldo de FGTS, multa rescisória de 40% e compare saque-aniversário vs saque-rescisão.",
+    // Mesma descrição na página React (item 122 do SEO-LOOP, 29/12/2026).
+    description: "Calcule o saldo do FGTS e a multa de 40% da demissão sem justa causa e compare o saque-rescisão com o saque-aniversário antes de escolher.",
     url: `${BASE_URL}/calculadora-fgts`,
     category: "trabalhista",
     features: ["Saldo FGTS", "Multa 40%", "Saque-Aniversário", "Saque-Rescisão"],
@@ -134,7 +135,8 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
   "pensao-morte": {
     id: "pensao-morte",
     name: "Calculadora de Pensão por Morte",
-    description: "Estime o valor da pensão por morte do INSS para cônjuges, filhos e outros dependentes.",
+    // Mesma descrição na página React (item 122 do SEO-LOOP, 29/12/2026).
+    description: "Calcule a pensão por morte do INSS pelas regras da reforma de 2019 (cota de 50% mais 10% por dependente) e veja quanto e por quanto tempo cada um recebe.",
     url: `${BASE_URL}/calculadora-pensao-morte`,
     category: "previdenciario",
     features: ["Valor Benefício", "Cota Dependentes", "Duração", "Pós-Reforma"],
@@ -147,7 +149,8 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
   "auxilio-doenca": {
     id: "auxilio-doenca",
     name: "Calculadora de Auxílio-Doença",
-    description: "Calcule o valor do auxílio por incapacidade temporária (auxílio-doença) comum ou acidentário do INSS.",
+    // Mesma descrição na página React (item 122 do SEO-LOOP, 29/12/2026).
+    description: `Calcule o auxílio-doença (benefício por incapacidade temporária) do INSS, comum ou acidentário, com o piso (salário mínimo de ${ANO_SALARIO_MINIMO}) e o teto de ${ANO_TETO_INSS}.`,
     url: `${BASE_URL}/calculadora-auxilio-doenca`,
     category: "previdenciario",
     features: ["Valor 91%", "Carência", "Comum", "Acidentário"],

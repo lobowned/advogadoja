@@ -4,7 +4,7 @@ import { Wallet } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import FGTSCalculator from "@/components/calculators/FGTSCalculator";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
-import { getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
+import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
 
 const CalculadoraFGTS = () => {
@@ -22,7 +22,7 @@ const CalculadoraFGTS = () => {
         <title>Calculadora de FGTS: saldo, multa de 40% e saque</title>
         <meta 
           name="description" 
-          content="Calcule seu saldo de FGTS, multa rescisória e compare saque-rescisão e saque-aniversário." 
+          content={calculatorSchemas.fgts.description}
         />
         <meta name="keywords" content="calculadora fgts, calcular saldo fgts, multa 40 fgts, saque aniversário, saque rescisão fgts" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-fgts" />

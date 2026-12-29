@@ -4,7 +4,7 @@ import { Heart } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import DeathPensionCalculator from "@/components/calculators/DeathPensionCalculator";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
-import { getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
+import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
 import { ANO_SALARIO_MINIMO } from "@/data/valores-vigentes";
 
@@ -21,7 +21,7 @@ const CalculadoraPensaoMorte = () => {
     <>
       <Helmet>
         <title>{`Calculadora de Pensão por Morte ${ANO_SALARIO_MINIMO}: valor do benefício`}</title>
-        <meta name="description" content="Calcule o valor da pensão por morte do INSS. Simulador com regras pós-reforma 2019. Descubra quanto os dependentes podem receber." />
+        <meta name="description" content={calculatorSchemas["pensao-morte"].description} />
         <meta name="keywords" content="calculadora pensão por morte, pensão por morte inss, valor pensão morte, benefício dependentes inss" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-pensao-morte" />
         {webAppSchema && <script type="application/ld+json">{JSON.stringify(webAppSchema)}</script>}

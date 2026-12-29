@@ -4,7 +4,7 @@ import { Stethoscope } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import SicknessAidCalculator from "@/components/calculators/SicknessAidCalculator";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
-import { getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
+import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
 import { ANO_SALARIO_MINIMO, ANO_TETO_INSS } from "@/data/valores-vigentes";
 
@@ -21,7 +21,7 @@ const CalculadoraAuxilioDoenca = () => {
     <>
       <Helmet>
         <title>{`Calculadora de Auxílio-Doença ${ANO_SALARIO_MINIMO}: valor do benefício`}</title>
-        <meta name="description" content={`Calcule o valor estimado do auxílio-doença (benefício por incapacidade temporária) do INSS, com o piso (salário mínimo de ${ANO_SALARIO_MINIMO}) e o teto de ${ANO_TETO_INSS}. Comum e acidentário.`} />
+        <meta name="description" content={calculatorSchemas["auxilio-doenca"].description} />
         <meta name="keywords" content="calculadora auxílio doença, auxílio doença inss, valor auxílio doença, benefício incapacidade inss" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-auxilio-doenca" />
         {webAppSchema && <script type="application/ld+json">{JSON.stringify(webAppSchema)}</script>}

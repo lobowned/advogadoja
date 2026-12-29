@@ -4291,7 +4291,7 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
     area: 'trabalhista',
     keywords: ['trabalhadores polo petroquímico camaçari', 'lei 5.811 petroleiros', 'turno de revezamento petroquímica', 'indenização saída do turno', 'sobreaviso petroleiro', 'hora noturna petroquímico', 'periculosidade camaçari', 'insalubridade polo petroquímico'],
     relatedQuestions: ['bahia-26', 'trab-7', 'trab-9'],
-    metaDescription: 'Polo de Camaçari: petroquímicos têm a Lei 5.811/1972 (turno de 8h, folga a cada 3 turnos, indenização ao sair do turno), periculosidade e aposentadoria especial.',
+    metaDescription: 'Polo de Camaçari: petroquímico tem a Lei 5.811/1972 (turno de 8h, folga a cada 3 turnos, indenização ao sair do turno), periculosidade e aposentadoria especial.',
     updatedAt: '2026-12-29',
   },
   {

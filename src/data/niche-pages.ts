@@ -74,7 +74,7 @@ export const nicheData: Record<string, NicheData> = {
     subtitle: "Atendimento online · OAB/BA 46.638",
     metaTitle: "Advogado Trabalhista na Bahia | Riccio Advocacia",
     metaDescription:
-      "Demissão, verbas rescisórias, horas extras, acidente de trabalho ou assédio moral: entenda seus direitos e fale com um advogado trabalhista na Bahia pelo WhatsApp.",
+      "Demissão, verbas rescisórias, horas extras, acidente de trabalho ou assédio moral: veja seus direitos e fale com um advogado trabalhista na Bahia pelo WhatsApp.",
     keywords: ["advogado trabalhista", "demissão sem justa causa", "horas extras", "verbas rescisórias", "direitos trabalhistas", "reclamação trabalhista"],
     heroDescription:
       "Atuação em demissão, verbas rescisórias, horas extras, acidente de trabalho, assédio moral e trabalho sem carteira assinada. Atendimento online, com conferência dos seus documentos e cálculos.",

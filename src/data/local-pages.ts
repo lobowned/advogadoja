@@ -1131,9 +1131,11 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
           "Quem trabalhou no município ajuíza na Justiça do Trabalho em Vitória da Conquista, que integra o TRT da 5ª Região. As Varas do Trabalho da cidade funcionam no Fórum Crésio Dantas Alves, Rua Hormindo Barros, 325, Candeias, CEP 45.029-900, telefone 0800 071 0428 (endereço conferido no site do TRT5 em 29/12/2026). Recursos são julgados pelo TRT5, em Salvador. O processo é eletrônico, pelo PJe.",
       },
       {
+        // CLT, arts. 59-A, 192 e 195, e Lei 7.498/1986 conferidos no Planalto em 29/12/2026 (item 178 do SEO-LOOP).
+        // O texto citava "as 30 horas da Lei 13.819/2019", mas essa lei é a da prevenção do suicídio.
         h2: "Enfermagem: jornada e insalubridade",
         body:
-          "A Lei 7.498/1986 e os regulamentos do COFEN disciplinam o exercício da enfermagem; as 30 horas da Lei 13.819/2019 foram vetadas, então a jornada segue a regra geral e as convenções coletivas. Escala 12×36, muito usada em hospital, precisa de previsão em acordo ou convenção (art. 59-A da CLT). Contato habitual com agentes biológicos pode gerar adicional de insalubridade de 20% do salário mínimo, apurado por perícia.",
+          "A Lei 7.498/1986 regula o exercício da enfermagem, mas não fixa uma jornada própria: vale o limite geral e o que a convenção coletiva da categoria prever. A escala 12×36, muito usada em hospital, precisa ser combinada por escrito, em acordo individual, acordo coletivo ou convenção coletiva (CLT, art. 59-A). Contato habitual com agentes biológicos pode gerar adicional de insalubridade de 10%, 20% ou 40% do salário mínimo, conforme o grau apurado por perícia (CLT, arts. 192 e 195).",
       },
       {
         h2: "Professor e técnico administrativo em universidade",
@@ -1153,7 +1155,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       },
       {
         q: "Escala 12×36 pode ser imposta pela empresa?",
-        a: "Não. A escala precisa de previsão em acordo ou convenção coletiva (art. 59-A da CLT) ou de acordo escrito, conforme o caso.",
+        a: "Não. Ela precisa ser combinada por escrito, em acordo individual, acordo coletivo ou convenção coletiva (CLT, art. 59-A). Sem esse acordo, a escala não vale, e as horas além da jornada normal podem ser cobradas como horas extras.",
       },
       {
         q: "Professor universitário tem direito a reajuste anual?",
@@ -1544,8 +1546,9 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       },
       {
         h2: "Comércio e saúde",
+        // 12×36: CLT, art. 59-A, conferido no Planalto em 29/12/2026 (item 178 do SEO-LOOP): vale também por acordo individual escrito.
         body:
-          "No comércio, aparecem com frequência horas extras em jornada de abertura e fechamento, trabalho em feriados, acúmulo de função e vínculo sem carteira assinada. Em hospitais e clínicas da região, escala 12×36 precisa de previsão em acordo ou convenção coletiva (art. 59-A da CLT), e o contato habitual com agentes biológicos pode gerar adicional de insalubridade, apurado por perícia.",
+          "No comércio, aparecem com frequência horas extras em jornada de abertura e fechamento, trabalho em feriados, acúmulo de função e vínculo sem carteira assinada. Em hospitais e clínicas da região, a escala 12×36 precisa ser combinada por escrito, em acordo individual, acordo coletivo ou convenção coletiva (CLT, art. 59-A), e o contato habitual com agentes biológicos pode gerar adicional de insalubridade, apurado por perícia.",
       },
       {
         h2: "Doméstica e trabalhador rural",
@@ -1565,7 +1568,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       },
       {
         q: "Enfermeiro em hospital pode ser pago sempre pela escala?",
-        a: "A escala 12×36 só vale com acordo ou convenção coletiva, ou nos termos previstos em lei. Fora disso, as horas excedentes são horas extras.",
+        a: "A escala 12×36 só vale se for combinada por escrito, em acordo individual, acordo coletivo ou convenção coletiva (CLT, art. 59-A). Sem esse acordo, as horas além da jornada normal podem ser cobradas como horas extras.",
       },
       {
         q: "Trabalhador rural tem FGTS?",
@@ -1955,9 +1958,10 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
           "Quem trabalhou no município ajuíza na Justiça do Trabalho em Porto Seguro, que integra o TRT da 5ª Região. A Vara do Trabalho de Porto Seguro funciona no Fórum Professor Gilberto Gomes, Praça Água de Coco, s/nº, Tabapiri, CEP 45.810-000, telefone 0800 071 0421 (endereço conferido no site do TRT5 em 29/12/2026). Recursos vão ao TRT5, em Salvador. O processo é eletrônico, pelo PJe.",
       },
       {
+        // 12×36: CLT, art. 59-A, conferido no Planalto em 29/12/2026 (item 178 do SEO-LOOP): vale também por acordo individual escrito.
         h2: "Gorjeta, 12×36 e trabalho em feriado",
         body:
-          "A Lei 13.419/2017 trata a gorjeta como receita do empregado, com rateio e integração ao salário conforme critérios da convenção coletiva. A escala 12×36, usada em muitos hotéis, precisa de previsão em acordo ou convenção (art. 59-A da CLT). Trabalho em domingo e feriado, sem folga compensatória, gera descanso semanal remunerado em dobro.",
+          "A Lei 13.419/2017 trata a gorjeta como receita do empregado, com rateio e integração ao salário conforme critérios da convenção coletiva. A escala 12×36, usada em muitos hotéis, precisa ser combinada por escrito, em acordo individual, acordo coletivo ou convenção coletiva (CLT, art. 59-A). Trabalho em domingo e feriado, sem folga compensatória, gera descanso semanal remunerado em dobro.",
       },
       {
         h2: "Contrato de temporada e vínculo sem carteira",

@@ -754,7 +754,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "estabilidade-provisoria-emprego",
   "title": "Estabilidade no Emprego: Gestante, CIPA, Acidente e Mais",
   "excerpt": "Conheça todas as situações que garantem estabilidade provisória no emprego e o que fazer se for demitido irregularmente.",
-  "metaDescription": "Saiba quem tem estabilidade no emprego: gestante, membro CIPA, acidentado, pré-aposentadoria. Não pode ser demitido!",
+  "metaDescription": "Quem tem estabilidade no emprego: gestante, acidentado, membro da CIPA e dirigente sindical. Veja os prazos, a reintegração e o contrato de experiência.",
   "keywords": [
    "estabilidade emprego",
    "estabilidade gestante",
@@ -763,8 +763,8 @@ export const articlesMeta: ArticleMeta[] = [
    "demissão ilegal",
    "reintegração"
   ],
-  "updatedAt": "2026-11-08",
-  "readingTime": 6,
+  "updatedAt": "2026-12-29",
+  "readingTime": 8,
   "documentsCount": 6
  },
  {

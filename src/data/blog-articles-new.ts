@@ -652,6 +652,10 @@ export const newArticles2026: BlogArticle[] = [
         },
       ],
     },
+    // Item 200 (29/12/2026): a data nova do artigo de estabilidade ganhava o desempate e tirava daqui o link para
+    // trabalhei-sem-carteira-assinada-como-provar, que está na aposta de 29/12 (veredito em 05/01/2027). Lista fixada igual
+    // à de antes; pode voltar a ser automática depois do veredito.
+    relacionadosFixos: ["trabalhista/decimo-terceiro-salario", "trabalhista/verbas-rescisorias-o-que-voce-tem-direito", "trabalhista/aviso-previo", "trabalhista/trabalhei-sem-carteira-assinada-como-provar"],
     relatedActions: ["verbas-rescisorias", "demissao-sem-justa-causa", "rescisao-indireta"],
     updatedAt: U,
   },

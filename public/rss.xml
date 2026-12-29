@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:05:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:26:35 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -20,6 +20,15 @@
       <category>previdenciario</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Entenda as regras de aposentadoria após a Reforma de 2019: idade mínima, regra dos pontos, idade progressiva, pedágios de 50% e 100% e como pedir.</description>
+    </item>
+    <item>
+      <title>Estabilidade provisória: gestante, acidentado e CIPA</title>
+      <link>https://riccioadvocacia.online/artigos/trabalhista/estabilidade-provisoria-emprego</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/trabalhista/estabilidade-provisoria-emprego</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>trabalhista</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Quem tem estabilidade no emprego: gestante, acidentado, membro da CIPA e dirigente sindical. Veja os prazos, a reintegração e o contrato de experiência.</description>
     </item>
     <item>
       <title>Home office em 2027: direitos, equipamentos e horas extras</title>
@@ -398,15 +407,6 @@
       <category>penal</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Familiar preso em flagrante? Entenda os direitos do preso, a audiência de custódia, a fiança, a liberdade provisória e o que fazer nas primeiras horas.</description>
-    </item>
-    <item>
-      <title>Estabilidade Provisória | Gestante, CIPA, Acidentado</title>
-      <link>https://riccioadvocacia.online/artigos/trabalhista/estabilidade-provisoria-emprego</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/trabalhista/estabilidade-provisoria-emprego</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-      <category>trabalhista</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Saiba quem tem estabilidade no emprego: gestante, membro CIPA, acidentado, pré-aposentadoria. Não pode ser demitido!</description>
     </item>
     <item>
       <title>Estelionato e Golpes | Como Denunciar Fraude</title>

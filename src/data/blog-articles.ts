@@ -2665,56 +2665,137 @@ export const blogArticles: BlogArticle[] = [
     relatedActions: ['horas-extras', 'demissao-sem-justa-causa'],
     updatedAt: '2025-01-01',
   },
+  // Reescrito em 29/12/2026 (item 200 do SEO-LOOP), juntando a expansão de novembro (que saiu de
+  // article-expansions/trabalhista.ts) e tirando o que prometia demais. Título e palavras-chave ficaram iguais de
+  // propósito: são eles que escolhem os relacionados automáticos das outras páginas.
+  // Conferidos em 29/12/2026 no Planalto: ADCT, art. 10, II, a e b; CLT, arts. 165, 391-A (o parágrafo único fala em
+  // guarda provisória para fins de adoção), 472, 500 e 543, §§ 3º e 5º; Lei Complementar 146/2014; Lei 8.213/1991,
+  // arts. 21, IV, d, e 118; Constituição, art. 7º, XXIX. No site do TST: Súmulas 244 (I a III), 339 (I e II), 378, 379
+  // e 396 (I); OJ 399 da SBDI-1; OJ 30 da SDC. No site do STF: teses dos Temas 497 (RE 629.053) e 542 (RE 842.844).
+  // Saiu a "exceção do trabalho temporário" da expansão: o Tema 542 do STF garante a estabilidade à gestante
+  // contratada por tempo determinado. O resumo (excerpt) ficou o antigo porque ele pontua os artigos das páginas de
+  // perguntas (faq-internal-links.ts), e duas delas estão na aposta do item 72.
   {
     id: 'estabilidade-provisoria',
     nicheId: 'trabalhista',
     slug: 'estabilidade-provisoria-emprego',
     title: 'Estabilidade no Emprego: Gestante, CIPA, Acidente e Mais',
-    metaTitle: 'Estabilidade Provisória | Gestante, CIPA, Acidentado',
-    metaDescription: 'Saiba quem tem estabilidade no emprego: gestante, membro CIPA, acidentado, pré-aposentadoria. Não pode ser demitido!',
+    metaTitle: "Estabilidade provisória: gestante, acidentado e CIPA",
+    metaDescription:
+      "Quem tem estabilidade no emprego: gestante, acidentado, membro da CIPA e dirigente sindical. Veja os prazos, a reintegração e o contrato de experiência.",
     keywords: ['estabilidade emprego', 'estabilidade gestante', 'estabilidade CIPA', 'estabilidade acidente trabalho', 'demissão ilegal', 'reintegração'],
     excerpt: 'Conheça todas as situações que garantem estabilidade provisória no emprego e o que fazer se for demitido irregularmente.',
     content: {
-      intro: 'A estabilidade provisória protege o trabalhador contra demissão sem justa causa em determinadas situações. Se você for demitido durante o período de estabilidade, pode pedir reintegração ou indenização.',
-      whatIs: 'Estabilidade provisória é a garantia temporária de emprego que impede a demissão sem justa causa durante determinado período. Quem tem estabilidade só pode ser demitido por falta grave.',
+      intro:
+        "Em resumo: estabilidade provisória é o período em que a empresa não pode dispensar o empregado sem justa causa. A gestante tem essa garantia da confirmação da gravidez até cinco meses após o parto, e o membro eleito da CIPA, do registro da candidatura até um ano após o fim do mandato (Ato das Disposições Constitucionais Transitórias, art. 10, II). Quem sofreu acidente do trabalho tem no mínimo 12 meses depois do fim do auxílio-doença acidentário (Lei 8.213/1991, art. 118), e o dirigente sindical, do registro da candidatura até um ano após o fim do mandato (CLT, art. 543, § 3º). Abaixo estão quem tem direito, o que vale no contrato de experiência e como funcionam a reintegração e a indenização.",
+      whatIs:
+        "A estabilidade provisória, também chamada de garantia provisória de emprego, impede a dispensa sem justa causa durante um período definido pela lei ou pela norma coletiva. Ela não impede a justa causa: se houver falta grave comprovada, o contrato pode ser encerrado, e, no caso do dirigente sindical, a falta grave precisa ser apurada em inquérito judicial (Súmula 379 do TST). Quem é dispensado sem justa causa durante a estabilidade pode pedir a volta ao emprego; terminado o período, são devidos os salários e demais direitos entre a dispensa e o fim da estabilidade (Súmula 396 do TST).",
       whenYouHaveRight: [
-        'Gestante: da confirmação da gravidez até 5 meses após o parto, mesmo que a empresa não soubesse (art. 10, II, b, do ADCT)',
-        'Acidente de trabalho: 12 meses após a alta, quando houve afastamento de mais de 15 dias com auxílio do INSS (art. 118 da Lei 8.213/1991)',
-        'Membro eleito da CIPA: do registro da candidatura até 1 ano depois do fim do mandato',
-        'Dirigente sindical: do registro da candidatura até 1 ano depois do fim do mandato',
-        'Pré-aposentadoria: conforme convenção coletiva',
-        'Serviço militar: o afastamento não pode levar à demissão, e o empregado tem até 30 dias da baixa para avisar que quer voltar (art. 472 da CLT)',
+        "Gestante: da confirmação da gravidez até cinco meses após o parto, mesmo que a empresa não soubesse da gravidez (Ato das Disposições Constitucionais Transitórias, art. 10, II, b; Súmula 244, I, do TST)",
+        "Gravidez confirmada durante o aviso prévio, trabalhado ou indenizado: a estabilidade também é garantida (CLT, art. 391-A)",
+        "Empregado adotante que recebeu a guarda provisória para fins de adoção (CLT, art. 391-A, parágrafo único) e, se a mãe falecer, quem tiver a guarda do filho (Lei Complementar 146/2014)",
+        "Acidente do trabalho ou doença do trabalho: no mínimo 12 meses depois do fim do auxílio-doença acidentário (Lei 8.213/1991, art. 118; Súmula 378 do TST)",
+        "Membro da CIPA eleito pelos empregados, titular ou suplente: do registro da candidatura até um ano após o fim do mandato (Ato das Disposições Constitucionais Transitórias, art. 10, II, a; Súmula 339 do TST)",
+        "Dirigente sindical, inclusive suplente: do registro da candidatura até um ano após o fim do mandato, salvo falta grave apurada (CLT, art. 543, § 3º)",
+        "Pré-aposentadoria e outras garantias: só quando previstas na convenção ou no acordo coletivo da categoria",
       ],
       documents: [
-        'Carteira de trabalho',
-        'Comprovante de gestação (exames)',
-        'CAT e documentos do INSS (acidente)',
-        'Ata de eleição CIPA',
-        'Convenção coletiva da categoria',
-        'Carta de demissão',
+        "Carteira de trabalho e contrato de trabalho",
+        "Exame ou laudo com a data provável da gestação (gestante)",
+        "Comunicação de Acidente de Trabalho (CAT) e decisão do INSS sobre o benefício (acidentado)",
+        "Ata da eleição ou comprovante do registro da candidatura (CIPA e sindicato)",
+        "Convenção ou acordo coletivo da categoria",
+        "Aviso de dispensa e termo de rescisão",
       ],
-      deadlines: 'Para gestante, a estabilidade vai até 5 meses após o parto. Acidentado tem 12 meses após alta. CIPA durante mandato + 1 ano.',
+      deadlines:
+        "A gestante tem estabilidade até cinco meses após o parto; o acidentado, por no mínimo 12 meses depois do fim do auxílio-doença acidentário; o membro da CIPA e o dirigente sindical, até um ano após o fim do mandato. A ação na Justiça do Trabalho deve ser proposta em até 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX), e entrar com ela depois do fim da estabilidade não é abuso de direito (OJ 399 da SBDI-1 do TST).",
       faq: [
         {
-          question: 'Fui demitida grávida. O que fazer?',
-          answer: 'Você pode pedir reintegração ao emprego ou indenização correspondente ao período de estabilidade. Procure advogado urgente.',
+          question: "Fui demitida grávida. O que fazer?",
+          answer:
+            "A dispensa sem justa causa da gestante é proibida desde a confirmação da gravidez até cinco meses após o parto (Ato das Disposições Constitucionais Transitórias, art. 10, II, b). Durante esse período, é possível pedir a reintegração; terminado o período, a garantia se converte nos salários e demais direitos correspondentes (Súmula 244, II, do TST). Vale guardar o exame com a data da gestação e o aviso de dispensa.",
         },
         {
-          question: 'A estabilidade vale mesmo em contrato de experiência?',
-          answer: 'Sim! A gestante tem estabilidade mesmo em contrato de experiência, que não pode ser encerrado normalmente.',
+          question: "Descobri a gravidez depois de ser demitida. Ainda tenho estabilidade?",
+          answer:
+            "Sim, se a gravidez começou antes da dispensa. O STF fixou que a estabilidade só exige que a gravidez seja anterior à dispensa sem justa causa (Tema 497), o TST diz que o desconhecimento da gravidez pela empresa não afasta o direito (Súmula 244, I), e a confirmação da gravidez durante o aviso prévio, trabalhado ou indenizado, também garante a estabilidade (CLT, art. 391-A).",
         },
         {
-          question: 'Acidente de trajeto dá estabilidade?',
-          answer: 'O acidente no percurso entre a casa e o trabalho é equiparado ao acidente de trabalho (art. 21, IV, d, da Lei 8.213/1991). A estabilidade de 12 meses depois da alta vale quando houve afastamento de mais de 15 dias com auxílio do INSS (Súmula 378 do TST).',
+          question: "A estabilidade vale no contrato de experiência?",
+          answer:
+            "Para a gestante, sim: a Súmula 244, III, do TST garante a estabilidade mesmo no contrato por tempo determinado, e o STF decidiu que a gestante tem direito à estabilidade também quando é contratada por tempo determinado (Tema 542). Para o acidentado, a Súmula 378, III, do TST também garante a estabilidade no contrato por tempo determinado.",
         },
         {
-          question: 'Posso abrir mão da estabilidade?',
-          answer: 'O pedido de demissão de quem tem estabilidade só vale com a assistência do sindicato ou, se não houver, perante a autoridade do Ministério do Trabalho ou a Justiça do Trabalho (art. 500 da CLT), e a Justiça do Trabalho aplica essa regra à gestante. Acordo para encerrar o contrato também deve ser feito com orientação, porque a estabilidade protege o salário até 5 meses após o parto.',
+          question: "Acidente de trajeto dá estabilidade?",
+          answer:
+            "O acidente no percurso entre a casa e o trabalho é equiparado ao acidente do trabalho (Lei 8.213/1991, art. 21, IV, d). A estabilidade de 12 meses depois do fim do benefício vale quando houve afastamento de mais de 15 dias com auxílio-doença acidentário (Súmula 378, II, do TST).",
+        },
+        {
+          question: "Membro da CIPA pode ser demitido?",
+          answer:
+            "Só por motivo disciplinar, técnico, econômico ou financeiro; fora disso, a dispensa é arbitrária, e cabe à empresa provar o motivo na Justiça do Trabalho, sob pena de reintegrar o empregado (CLT, art. 165). A garantia vale do registro da candidatura até um ano após o fim do mandato, inclusive para o suplente (Súmula 339, I, do TST). Se o estabelecimento é extinto, não há reintegração nem indenização do período (Súmula 339, II).",
+        },
+        {
+          question: "Quem tem estabilidade pode ser demitido por justa causa?",
+          answer:
+            "Sim. A estabilidade protege contra a dispensa sem justa causa, não contra a justa causa comprovada. No caso do dirigente sindical, a falta grave precisa ser apurada em inquérito judicial (Súmula 379 do TST).",
+        },
+        {
+          question: "Posso abrir mão da estabilidade?",
+          answer:
+            "O pedido de demissão do empregado estável só vale com a assistência do sindicato ou, se não houver sindicato, perante a autoridade do Ministério do Trabalho ou da Justiça do Trabalho (CLT, art. 500). Para o TST, é nula a cláusula de norma coletiva que permita à gestante renunciar à garantia de emprego (OJ 30 da SDC). Acordo para encerrar o contrato deve ser feito com orientação, porque a estabilidade protege o emprego e os salários do período.",
+        },
+        {
+          question: "Quanto tempo tenho para pedir a reintegração?",
+          answer:
+            "A ação deve ser proposta em até 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX). A volta ao emprego só é garantida enquanto dura a estabilidade; depois disso, são devidos os salários do período entre a dispensa e o fim da estabilidade (Súmula 396, I, do TST), e entrar com a ação depois desse fim não é abuso de direito (OJ 399 da SBDI-1 do TST).",
+        },
+        {
+          question: "Se a mãe falecer, a estabilidade passa para alguém?",
+          answer:
+            "Sim. Se a mãe falecer, a garantia de emprego até cinco meses após o parto fica assegurada a quem tiver a guarda do filho (Lei Complementar 146/2014).",
         },
       ],
+      sections: [
+        {
+          title: "Gestante: os pontos que geram mais dúvida",
+          paragraphs: [
+            "A estabilidade existe mesmo que a empresa não soubesse da gravidez (Súmula 244, I, do TST); o que importa é a gravidez ser anterior à dispensa sem justa causa (STF, Tema 497). A confirmação da gravidez durante o aviso prévio, trabalhado ou indenizado, também garante a estabilidade (CLT, art. 391-A).",
+            "A mesma garantia vale para o empregado adotante que recebeu a guarda provisória para fins de adoção (CLT, art. 391-A, parágrafo único) e, se a mãe falecer, para quem tiver a guarda do filho (Lei Complementar 146/2014). No contrato por tempo determinado, como o de experiência, a gestante também tem a estabilidade (Súmula 244, III, do TST; STF, Tema 542).",
+          ],
+        },
+        {
+          title: "CIPA e dirigente sindical",
+          paragraphs: [
+            "Na CIPA, a garantia vale para os representantes eleitos pelos empregados, titulares e suplentes, do registro da candidatura até um ano após o fim do mandato (Ato das Disposições Constitucionais Transitórias, art. 10, II, a; Súmula 339, I, do TST). A dispensa só pode se fundar em motivo disciplinar, técnico, econômico ou financeiro, e cabe à empresa provar esse motivo (CLT, art. 165).",
+            "O dirigente sindical, inclusive o suplente, tem estabilidade do registro da candidatura até um ano após o fim do mandato, e o sindicato deve comunicar à empresa, por escrito e em 24 horas, o registro da candidatura e, depois, a eleição e a posse (CLT, art. 543, §§ 3º e 5º). A dispensa por falta grave depende de inquérito judicial (Súmula 379 do TST).",
+          ],
+        },
+        {
+          title: "Reintegração ou indenização",
+          paragraphs: [
+            "Durante a estabilidade, o pedido principal é a volta ao emprego. Terminado o período, não há mais reintegração, e são devidos os salários e demais direitos entre a dispensa e o fim da estabilidade (Súmula 396, I, do TST; Súmula 244, II, para a gestante).",
+            "Entrar com a ação depois do fim da estabilidade, dentro do prazo de 2 anos, não é abuso de direito (OJ 399 da SBDI-1 do TST). Ainda assim, quem quer voltar ao trabalho precisa agir enquanto a estabilidade está em curso.",
+          ],
+        },
+        {
+          title: "Pré-aposentadoria, serviço militar e normas coletivas",
+          paragraphs: [
+            "Não há lei geral que garanta estabilidade a quem está perto de se aposentar. Essa proteção, quando existe, vem da convenção ou do acordo coletivo da categoria, que define o tempo e as condições, como avisar a empresa por escrito.",
+            "O afastamento para o serviço militar ou outro encargo público não pode ser motivo para encerrar o contrato, e, para voltar ao cargo, o empregado deve avisar a empresa, por telegrama ou carta registrada, em até 30 dias da baixa ou do fim do encargo (CLT, art. 472).",
+          ],
+        },
+        {
+          title: "Quando vale pedir uma análise",
+          paragraphs: [
+            "Vale conferir logo depois da dispensa quando havia gravidez, acidente ou doença do trabalho, mandato na CIPA ou no sindicato, ou garantia prevista na norma coletiva, e antes de assinar pedido de demissão ou acordo para encerrar o contrato.",
+          ],
+        },
+      ],
+      titulos: { quando: "Quem tem estabilidade provisória", documentos: "Documentos que ajudam a provar", prazos: "Prazos da estabilidade e da ação" },
     },
     relatedActions: ['demissao-sem-justa-causa', 'acidente-trabalho'],
-    updatedAt: '2025-01-01',
+    updatedAt: '2026-12-29',
   },
   // Reescrito em 29/12/2026 (item 114 do SEO-LOOP). Conferidos no Planalto: CLT, arts. 62, III, e 75-A a 75-F (redação
   // da Lei 14.442/2022); Lei 14.457/2022, art. 7º; Lei 8.213/1991, arts. 19 e 21, § 1º. Jornada de 42 e 40 horas: os

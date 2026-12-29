@@ -39,21 +39,41 @@ export const areaColors: Record<string, string> = {
 
 export const programmaticFAQs: ProgrammaticFAQ[] = [
   // TRABALHISTA
+  // Reescrita em 29/12/2026. Conferidos no Planalto: Constituição, art. 7º, XXIX; CLT, arts. 11 (caput, §§ 1º e 3º),
+  // 440 e 487, § 1º. No site do TST: Súmulas 308 e 362 e OJ 83 da SDI-1. A Súmula 268 do TST foi cancelada em 2025
+  // (perdeu eficácia com a Lei 13.467/2017); a interrupção da prescrição hoje segue o art. 11, § 3º, da CLT.
   {
     id: 'trab-1',
     slug: 'quanto-tempo-para-entrar-com-processo-trabalhista',
     question: 'Quanto tempo tenho para entrar com processo trabalhista?',
-    answer: `Você tem até **2 anos** após o fim do contrato de trabalho para ajuizar uma reclamação trabalhista. Este é o chamado prazo prescricional.
+    answer: `Há **dois prazos** que correm juntos (Constituição, art. 7º, XXIX; CLT, art. 11):
 
-Quanto aos direitos que podem ser cobrados, a lei permite reivindicar verbas dos **últimos 5 anos** trabalhados, contados da data de ajuizamento da ação.
+- **2 anos** depois do fim do contrato para entrar com a ação. Passado esse prazo, perde-se o direito de cobrar
+- **5 anos** para trás, contados da data em que a ação é ajuizada, e não da data da saída: só os direitos desse período podem ser cobrados (Súmula 308, I, do TST)
 
-**Exemplo prático:** Se você foi demitido em janeiro de 2024, pode entrar com ação até janeiro de 2026. Se ajuizar em janeiro de 2025, poderá cobrar direitos desde janeiro de 2020.
+**O aviso prévio entra na conta**
+- O aviso prévio, mesmo indenizado, conta como tempo de serviço (CLT, art. 487, § 1º), e o prazo de 2 anos só começa a correr no fim dele (Orientação Jurisprudencial 83 da SDI-1 do TST)
+- Exemplo: quem foi dispensado em março de 2026, com 30 dias de aviso prévio indenizado, tem o contrato encerrado em abril de 2026 e pode ajuizar a ação até abril de 2028
 
-**Importante:** Alguns casos têm prazos especiais, como acidentes de trabalho. Por isso, é essencial consultar um advogado o quanto antes.`,
+**Cada mês de espera custa um mês de direitos**
+- Como os 5 anos são contados para trás a partir do ajuizamento, quem espera perde, mês a mês, as parcelas mais antigas
+- Exemplo: quem saiu em janeiro de 2026 e entra com a ação em janeiro de 2027 cobra direitos desde janeiro de 2022; se esperar até janeiro de 2028, só cobra desde janeiro de 2023
+
+**Situações com regra própria**
+- Contra menores de 18 anos não corre prescrição (CLT, art. 440)
+- A ação que pede apenas a anotação na carteira para provar tempo de serviço no INSS não tem esse prazo (CLT, art. 11, § 1º)
+- FGTS não depositado: o prazo também é de 5 anos, respeitados os 2 anos depois do fim do contrato (Súmula 362 do TST, que segue o julgamento do STF no ARE 709.212)
+- Só o ajuizamento de uma ação trabalhista interrompe a prescrição; vale mesmo que a ação tenha sido arquivada ou extinta sem julgamento do mérito, mas apenas para os pedidos idênticos (CLT, art. 11, § 3º)
+
+**Como não perder o prazo**
+- Anote a data do fim do contrato, incluído o aviso prévio, que aparece no termo de rescisão (TRCT) e na carteira de trabalho digital
+- Guarde contracheques, cartões de ponto, mensagens e o extrato do FGTS, que ajudam a provar o que não foi pago
+- Quanto antes a equipe analisar o caso, menos parcelas antigas se perdem pelo prazo de 5 anos`,
     area: 'trabalhista',
-    keywords: ['prazo processo trabalhista', 'prescrição trabalhista', 'tempo para processar empresa', 'prazo reclamação trabalhista'],
+    keywords: ['prazo processo trabalhista', 'prescrição trabalhista', 'prazo de 2 anos para processar empresa', 'prescrição quinquenal trabalhista', 'aviso prévio conta no prazo', 'prescrição fgts', 'prazo reclamação trabalhista'],
     relatedQuestions: ['trab-2', 'trab-3', 'trab-4'],
-    metaDescription: 'Saiba o prazo para entrar com processo trabalhista: 2 anos após o fim do contrato, podendo cobrar os últimos 5 anos de direitos. Consulte um advogado.'
+    metaDescription: 'Prazo para processo trabalhista: até 2 anos após o fim do contrato, contando o aviso prévio, e cobrança dos últimos 5 anos. Regras para FGTS e menores de 18.',
+    updatedAt: '2026-12-29',
   },
   // Reescrita em 29/12/2026. Conferidos no Planalto: CLT, arts. 146, 147, 477 (§§ 6º, 8º e 10), 483, 484-A e 487;
   // Lei 12.506/2011, art. 1º; Lei 8.036/1990, arts. 18 e 20; Lei 4.090/1962, arts. 1º e 3º; Decreto 10.854/2021,

@@ -564,7 +564,9 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
   },
   // Revisto em 29/12/2026: Lei 8.213/1991, arts. 11, § 3º, 18, § 2º, 46, 47, 57, § 8º, e 60, §§ 6º e 7º; Lei 8.742/1993,
   // arts. 21-A e 26-A, conferidos no Planalto. STF, Temas 709 (RE 791.961) e 503 (RE 661.256): teses lidas no portal do STF.
-  // O salário-maternidade da aposentada que volta a trabalhar (Decreto 3.048/1999, art. 103) não foi conferido e ficou de fora.
+  // Salário-maternidade e salário-paternidade de quem volta a trabalhar aposentado: Decreto 3.048/1999, arts. 103 e 173
+  // (texto do Planalto), e arts. 103-O e 173, III, incluídos pelo Decreto 13.213/2026 (em vigor em 1º/1/2027), conferidos
+  // no Planalto em 29/12/2026.
   {
     id: 'prev-3',
     slug: 'posso-trabalhar-recebendo-aposentadoria',
@@ -592,7 +594,8 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
 
 **Consequências de trabalhar aposentado:**
 - Continua contribuindo para o INSS: quem volta a trabalhar é segurado obrigatório (Lei 8.213/1991, art. 11, § 3º)
-- Por essa nova atividade, a lei só garante salário-família e reabilitação profissional, e apenas a quem é empregado (art. 18, § 2º)
+- Por essa nova atividade, a lei garante salário-família e reabilitação profissional a quem é empregado (art. 18, § 2º); o Regulamento da Previdência inclui o doméstico e o trabalhador avulso (Decreto 3.048/1999, art. 173, I)
+- A aposentada que volta a trabalhar também tem direito ao salário-maternidade (Decreto 3.048/1999, arts. 103 e 173, II), e, a partir de 1º/1/2027, o aposentado que volta a trabalhar tem direito ao salário-paternidade (arts. 103-O e 173, III, incluídos pelo Decreto 13.213/2026)
 - Não dá direito a nova aposentadoria nem a recalcular a atual: o STF decidiu que não existe "desaposentação" nem "reaposentação" sem lei (Tema 503, RE 661.256)
 
 **Se a capacidade de trabalho do aposentado por incapacidade voltar:**
@@ -601,7 +604,7 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
 
 **Dica:** Converse com um advogado antes de voltar ao trabalho se recebe benefício por incapacidade ou BPC.`,
     area: 'previdenciario',
-    keywords: ['trabalhar aposentado', 'aposentado pode trabalhar', 'aposentadoria e trabalho', 'continuar trabalhando aposentado', 'aposentado volta a trabalhar', 'BPC e trabalho', 'aposentadoria especial trabalhar', 'desaposentação'],
+    keywords: ['trabalhar aposentado', 'aposentado pode trabalhar', 'aposentadoria e trabalho', 'continuar trabalhando aposentado', 'aposentado volta a trabalhar', 'BPC e trabalho', 'aposentadoria especial trabalhar', 'desaposentação', 'aposentada salário-maternidade', 'aposentado salário-paternidade'],
     relatedQuestions: ['prev-1', 'prev-4', 'prev-5'],
     metaDescription: 'Aposentado pode trabalhar? Por idade e por tempo, sim, e segue contribuindo (Lei 8.213/1991, art. 11, § 3º). Por incapacidade, especial e BPC têm limites.',
     updatedAt: '2026-12-29',

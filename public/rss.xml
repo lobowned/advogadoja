@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:35:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:42:13 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -38,6 +38,15 @@
       <category>previdenciario</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Aposentadoria do INSS em 2027: 94 pontos (mulher) e 104 (homem), idade mínima de 60 e 65 anos, pedágios de 50% e 100% e o que muda em relação a 2026.</description>
+    </item>
+    <item>
+      <title>Perícia do INSS: Como Funciona, o Que Levar e Se Negarem</title>
+      <link>https://riccioadvocacia.online/artigos/previdenciario/pericia-inss</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/previdenciario/pericia-inss</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>previdenciario</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Perícia do INSS: como pedir, o que o atestado precisa ter, análise só por documentos (atestados de até 90 dias), o que levar, prorrogação e se negarem.</description>
     </item>
     <item>
       <title>Fim da Escala 6x1: 42 Horas desde 16/12/2026 e 40 em 2027</title>
@@ -218,15 +227,6 @@
       <category>consumidor</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Conta da Coelba alta ou ameaça de corte de energia? Como reclamar, prazos de resposta, verificação do medidor, devolução em dobro e regras do corte.</description>
-    </item>
-    <item>
-      <title>Perícia do INSS: Como Funciona, o Que Levar e Se Negarem</title>
-      <link>https://riccioadvocacia.online/artigos/previdenciario/pericia-inss</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/previdenciario/pericia-inss</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-      <category>previdenciario</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Perícia do INSS: como pedir, o que o atestado precisa ter, análise só por documentos (atestados de até 90 dias), o que levar, prorrogação e se negarem.</description>
     </item>
     <item>
       <title>Furto (Art. 155): Pena em 2026, Qualificado e de Celular</title>

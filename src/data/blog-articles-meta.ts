@@ -1898,8 +1898,8 @@ export const articlesMeta: ArticleMeta[] = [
    "prorrogação auxílio doença",
    "perícia médica inss"
   ],
-  "updatedAt": "2026-11-08",
-  "readingTime": 8,
+  "updatedAt": "2026-12-28",
+  "readingTime": 9,
   "documentsCount": 6
  },
  {

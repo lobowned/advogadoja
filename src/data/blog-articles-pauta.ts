@@ -929,6 +929,11 @@ export const pautaArticles: BlogArticle[] = [
             "Pode ser chamado para revisões periódicas (art. 101 da Lei 8.213/1991). Quem não voltou a trabalhar fica isento dessa revisão depois dos 60 anos, ou depois dos 55 anos se já tiverem passado 15 anos da concessão do benefício, com as exceções previstas na lei.",
         },
         {
+          question: "Qual o valor do auxílio por incapacidade temporária?",
+          answer:
+            "91% da média de todos os salários de contribuição desde julho de 1994 (art. 61 da Lei 8.213/1991 e art. 26 da Emenda 103/2019), sem passar da média dos últimos 12 salários de contribuição (art. 29, § 10, da Lei 8.213/1991). Nunca fica abaixo do salário mínimo: R$ 1.743,00 a partir de 1º de janeiro de 2027 (Decreto 13.219/2026).",
+        },
+        {
           question: "Doença que eu já tinha antes de contribuir dá direito?",
           answer:
             "Só se a incapacidade vier do agravamento ou da progressão dessa doença depois que você passou a contribuir (art. 59, § 1º, da Lei 8.213/1991). Relatórios médicos que mostrem quando a doença piorou são a prova mais importante nesse caso.",
@@ -967,13 +972,21 @@ export const pautaArticles: BlogArticle[] = [
           title: "Se o benefício for negado",
           paragraphs: [
             "Primeiro, leia o motivo. Atestado sem período de repouso, sem CID ou sem assinatura legível é causa frequente de negativa por documento, e um novo pedido com o atestado completo resolve. Se o perito concluiu que não há incapacidade, há dois caminhos: recurso à Junta de Recursos, em 30 dias, ou ação na Justiça.",
-            "Na Bahia, ações contra o INSS de até 60 salários mínimos vão ao Juizado Especial Federal, com unidades em Salvador e nas subseções do interior; se a incapacidade vier de acidente de trabalho, a ação é na Justiça Estadual. No processo, o juiz nomeia um perito próprio, e os laudos do seu médico assistente ajudam a orientar o exame.",
+            "No processo, o juiz nomeia um perito próprio, que não é do INSS, e os laudos do seu médico assistente ajudam a orientar o exame. Onde entrar com a ação na Bahia está na seção seguinte.",
+          ],
+        },
+        {
+          title: "Perícia negada na Bahia: onde entrar com a ação",
+          paragraphs: [
+            "Contra o INSS, a ação vai à Justiça Federal. Causas de até 60 salários mínimos são do Juizado Especial Federal (Lei 10.259/2001, art. 3º): R$ 97.260,00 em 2026 e R$ 104.580,00 a partir de 1º de janeiro de 2027, com o salário mínimo de R$ 1.743,00 (Decreto 13.219/2026). Na cidade onde há vara do Juizado, essas causas só podem ir para ele (art. 3º, § 3º).",
+            "Além de Salvador, a Justiça Federal na Bahia tem 15 subseções no interior: Alagoinhas, Barreiras, Bom Jesus da Lapa, Campo Formoso, Eunápolis, Feira de Santana, Guanambi, Ilhéus, Irecê, Itabuna, Jequié, Juazeiro, Paulo Afonso, Teixeira de Freitas e Vitória da Conquista. Cada uma atende os municípios da sua região; a lista de cidades de cada subseção está no site da Justiça Federal da Bahia (trf1.jus.br/sjba).",
+            "As subseções de Feira de Santana e de Alagoinhas têm central de perícias própria (Portarias DIREF 204/2025 e 73/2026 da Justiça Federal da Bahia). Se a incapacidade vier de acidente de trabalho ou de doença ligada ao trabalho, a ação contra o INSS não vai à Justiça Federal, e sim à Justiça Estadual (Constituição, art. 109, I).",
           ],
         },
       ],
     },
     relatedActions: ["auxilio-doenca", "aposentadoria"],
-    updatedAt: "2026-11-08",
+    updatedAt: "2026-12-28",
   },
 
   // ============================================================

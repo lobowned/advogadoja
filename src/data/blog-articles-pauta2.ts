@@ -436,12 +436,14 @@ export const pauta2Articles: BlogArticle[] = [
   // promulgadas após a derrubada do veto (DOU de 13/06/2024). STJ, HC 932.864/SC (Sexta Turma,
   // 2024, Informativo 827); STF, Tema 1.381 da repercussão geral (sem tese localizada em 08/11/2026).
   // ============================================================
+  // 29/12/2026 (item 119 do SEO-LOOP): arts. 112 e 122 a 125 da Lei 7.210/1984 conferidos no Planalto e Tema 1.381
+  // no portal do STF (sem mérito julgado); entraram os outros casos de 75% e o ano do metaTitle passou a 2027.
   {
     id: "saida-temporaria-saidinha",
     nicheId: "penal",
     slug: "saida-temporaria-saidinha",
     title: "Saída Temporária (Saidinha): Quem Ainda Tem Direito Depois da Lei de 2024",
-    metaTitle: "Saidinha (Saída Temporária): Quem Tem Direito em 2026",
+    metaTitle: "Saidinha (Saída Temporária): Quem Tem Direito em 2027",
     metaDescription:
       "Saída temporária depois da Lei 14.843/2024: só para estudo, requisitos de 1/6 ou 1/4 da pena, quem não tem direito, crimes anteriores e o que decidiu o STJ.",
     keywords: [
@@ -452,6 +454,7 @@ export const pauta2Articles: BlogArticle[] = [
       "saída temporária requisitos",
       "lei 14.843/2024",
       "saidinha acabou",
+      "saidinha 2027",
     ],
     excerpt:
       "Desde a Lei 14.843/2024, a saída temporária do preso no semiaberto vale só para estudar. Quem cumpre pena por crime hediondo ou com violência ou grave ameaça não tem direito, mas o STJ decidiu que a restrição não alcança crimes anteriores à lei.",
@@ -538,13 +541,13 @@ export const pauta2Articles: BlogArticle[] = [
           title: "Crimes anteriores à lei",
           paragraphs: [
             "A Constituição só permite que a lei penal volte no tempo para beneficiar o réu (art. 5º, XL). Com base nisso, o Superior Tribunal de Justiça decidiu que as restrições da Lei 14.843/2024 têm natureza material e mais grave e, por isso, não se aplicam a quem cometeu o crime antes dela (HC 932.864, Sexta Turma, 2024). O mesmo raciocínio foi aplicado pelo STJ ao exame criminológico obrigatório: para crimes anteriores, o exame só pode ser exigido por decisão fundamentada do juiz (Súmula 439).",
-            "O Supremo Tribunal Federal reconheceu repercussão geral sobre a aplicação da lei a crimes anteriores (Tema 1.381). Como a decisão do STF vale para todos os processos, quem tem pedido em andamento deve conferir se o tema já foi julgado e qual tese foi fixada.",
+            "O Supremo Tribunal Federal reconheceu repercussão geral sobre a aplicação da lei a crimes anteriores (Tema 1.381), em março de 2025, e até 29 de dezembro de 2026 o mérito ainda não tinha sido julgado. Como a decisão do STF vale para todos os processos, quem tem pedido em andamento deve conferir se o tema já foi julgado e qual tese foi fixada.",
           ],
         },
         {
           title: "Progressão de regime também ficou mais rígida",
           paragraphs: [
-            "Para crimes cometidos a partir de 11 de abril de 2024, a progressão de regime depende de boa conduta e do resultado do exame criminológico (art. 112, § 1º). Em 2026, os percentuais de pena para progredir também mudaram: nos crimes hediondos, a Lei 15.358/2026 elevou o mínimo para 70% da pena no caso do primário, 75% quando há morte e 80% ou 85% para reincidentes em hediondo, valendo para crimes a partir de 25 de março de 2026.",
+            "Para crimes cometidos a partir de 11 de abril de 2024, a progressão de regime depende de boa conduta e do resultado do exame criminológico (art. 112, § 1º). Em 2026, os percentuais de pena para progredir também mudaram: nos crimes hediondos, a Lei 15.358/2026 elevou o mínimo para 70% da pena no caso do primário, 75% quando há morte, no feminicídio e no comando de organização criminosa ultraviolenta, e 80% ou 85% para reincidentes em hediondo, valendo para crimes a partir de 25 de março de 2026.",
             "Para os demais crimes, a Lei 15.402/2026 reorganizou a regra: 1/6 da pena como base; 25% para o primário e 30% para o reincidente em crime com violência ou grave ameaça; e 20% para o reincidente nos demais crimes. O cálculo correto depende da data de cada crime e do histórico do preso.",
           ],
         },
@@ -558,7 +561,7 @@ export const pauta2Articles: BlogArticle[] = [
       ],
     },
     relatedActions: ["habeas-corpus"],
-    updatedAt: "2026-11-08",
+    updatedAt: "2026-12-29",
   },
 
   // ============================================================

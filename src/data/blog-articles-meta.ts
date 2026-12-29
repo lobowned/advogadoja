@@ -2031,9 +2031,10 @@ export const articlesMeta: ArticleMeta[] = [
    "lei da saidinha",
    "saída temporária requisitos",
    "lei 14.843/2024",
-   "saidinha acabou"
+   "saidinha acabou",
+   "saidinha 2027"
   ],
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-12-29",
   "readingTime": 8,
   "documentsCount": 5
  },

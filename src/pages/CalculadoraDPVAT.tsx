@@ -6,6 +6,7 @@ import DPVATCalculator from "@/components/calculators/DPVATCalculator";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
 import { getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
+import CalculatorFaq from "@/components/CalculatorFaq";
 
 const CalculadoraDPVAT = () => {
   const scrollToChat = () => {
@@ -78,6 +79,8 @@ const CalculadoraDPVAT = () => {
             <DPVATCalculator />
           </div>
         </section>
+
+        <CalculatorFaq id="dpvat" />
 
         {/* Related Content */}
         <RelatedContent currentType="calculator" nicheId="civil" />

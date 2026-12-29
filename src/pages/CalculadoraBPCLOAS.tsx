@@ -6,6 +6,7 @@ import BPCLOASCalculator from "@/components/calculators/BPCLOASCalculator";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
 import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema, tituloDaCalculadora } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
+import CalculatorFaq from "@/components/CalculatorFaq";
 
 const CalculadoraBPCLOAS = () => {
   const scrollToChat = () => {
@@ -63,6 +64,8 @@ const CalculadoraBPCLOAS = () => {
             <BPCLOASCalculator />
           </div>
         </section>
+
+        <CalculatorFaq id="bpc-loas" />
 
         {/* Related Content */}
         <RelatedContent currentType="calculator" nicheId="previdenciario" />

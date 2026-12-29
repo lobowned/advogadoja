@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
 import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema, tituloDaCalculadora } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
+import CalculatorFaq from "@/components/CalculatorFaq";
 
 const CalculadoraHorasExtras = () => {
   const scrollToChat = () => {
@@ -111,6 +112,8 @@ const CalculadoraHorasExtras = () => {
             </Card>
           </div>
         </section>
+
+        <CalculatorFaq id="horas-extras" />
 
         {/* Related Content */}
         <RelatedContent currentType="calculator" nicheId="trabalhista" />

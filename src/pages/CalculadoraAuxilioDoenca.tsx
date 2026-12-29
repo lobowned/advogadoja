@@ -6,6 +6,7 @@ import SicknessAidCalculator from "@/components/calculators/SicknessAidCalculato
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
 import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema, tituloDaCalculadora } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
+import CalculatorFaq from "@/components/CalculatorFaq";
 
 const CalculadoraAuxilioDoenca = () => {
   const scrollToChat = () => {
@@ -63,6 +64,8 @@ const CalculadoraAuxilioDoenca = () => {
             <SicknessAidCalculator />
           </div>
         </section>
+
+        <CalculatorFaq id="auxilio-doenca" />
 
         {/* Related Content */}
         <RelatedContent currentType="calculator" nicheId="previdenciario" />

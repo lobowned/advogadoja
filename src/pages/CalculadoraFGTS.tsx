@@ -6,6 +6,7 @@ import FGTSCalculator from "@/components/calculators/FGTSCalculator";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
 import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema, tituloDaCalculadora } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
+import CalculatorFaq from "@/components/CalculatorFaq";
 
 const CalculadoraFGTS = () => {
   const scrollToChat = () => {
@@ -78,6 +79,8 @@ const CalculadoraFGTS = () => {
             <FGTSCalculator />
           </div>
         </section>
+
+        <CalculatorFaq id="fgts" />
 
         {/* Related Content */}
         <RelatedContent currentType="calculator" nicheId="trabalhista" />

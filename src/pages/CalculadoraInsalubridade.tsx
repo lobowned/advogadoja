@@ -6,6 +6,7 @@ import HazardPayCalculator from "@/components/calculators/HazardPayCalculator";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
 import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema, tituloDaCalculadora } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
+import CalculatorFaq from "@/components/CalculatorFaq";
 
 const CalculadoraInsalubridade = () => {
   const scrollToChat = () => {
@@ -63,6 +64,8 @@ const CalculadoraInsalubridade = () => {
             <HazardPayCalculator />
           </div>
         </section>
+
+        <CalculatorFaq id="insalubridade" />
 
         {/* Related Content */}
         <RelatedContent currentType="calculator" nicheId="trabalhista" />

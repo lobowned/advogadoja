@@ -9,6 +9,7 @@ import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadc
 import { whatsappLink } from "@/lib/prev-config";
 import { trackWhatsappClick } from "@/lib/whatsapp-track";
 import RelatedContent from "@/components/RelatedContent";
+import CalculatorFaq from "@/components/CalculatorFaq";
 
 const CalculadoraTrabalhista = () => {
   const scrollToChat = () => {
@@ -172,6 +173,8 @@ const CalculadoraTrabalhista = () => {
             </Card>
           </div>
         </section>
+
+        <CalculatorFaq id="trabalhista" />
 
         {/* Related Content */}
         <RelatedContent currentType="calculator" nicheId="trabalhista" />

@@ -267,8 +267,13 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
 1. Ter sido dispensado sem justa causa
 2. Estar desempregado ao solicitar
 3. Não ter renda própria suficiente
-4. Não estar recebendo benefício previdenciário (exceto pensão por morte e auxílio-acidente)
+4. Não estar recebendo benefício do INSS de pagamento mensal, salvo pensão por morte e auxílio-acidente (Lei 8.213/1991, art. 124, parágrafo único)
 5. Ter trabalhado o tempo mínimo exigido
+
+**Pedido de demissão, acordo e rescisão indireta:**
+- Quem pede demissão ou é dispensado por justa causa não recebe: a lei dá o benefício a quem é dispensado sem justa causa (Lei 7.998/1990, art. 3º).
+- A saída por acordo entre empregado e empresa também não dá direito ao seguro-desemprego (CLT, art. 484-A, § 2º).
+- A rescisão indireta, quando a falta grave é da empresa, conta como dispensa sem justa causa (Lei 7.998/1990, art. 2º, I).
 
 **Tempo mínimo de trabalho (Lei 7.998/1990, art. 3º, I):**
 - 1ª solicitação: salário em pelo menos 12 dos últimos 18 meses antes da demissão
@@ -283,13 +288,16 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
 
 **Prazo para solicitar:** 7 a 120 dias após a demissão
 
-**Onde solicitar:** App Carteira de Trabalho Digital, site Gov.br ou agências do SINE.`,
+**Onde solicitar:** na dispensa, a empresa entrega o documento com o número do requerimento. O pedido é feito pelo aplicativo Carteira de Trabalho Digital, pelo portal gov.br, pelo telefone 158 ou em atendimento presencial agendado.`,
     area: 'trabalhista',
     keywords: ['seguro desemprego requisitos', 'quem tem direito seguro desemprego', 'como pedir seguro desemprego'],
     relatedQuestions: ['trab-2', 'trab-5'],
+    artigosFixos: ['trabalhista/pedido-demissao-vs-rescisao-acordo', 'trabalhista/rescisao-indireta'],
     metaDescription: 'Quem tem direito ao seguro-desemprego: 12 meses na 1ª solicitação, 9 na 2ª e 6 nas demais; de 3 a 5 parcelas conforme o tempo de trabalho (Lei 7.998/1990).',
     // 29/12/2026: parcelas por solicitação conferidas na Lei 7.998/1990, arts. 3º e 4º (Planalto); antes a tabela
-    // de parcelas não dizia que 6 a 11 meses só valem da 3ª solicitação em diante.
+    // de parcelas não dizia que 6 a 11 meses só valem da 3ª solicitação em diante. Item 170 (29/12): pedido de demissão,
+    // justa causa, acordo (CLT art. 484-A, § 2º) e rescisão indireta (Lei 7.998, art. 2º, I), exceção da Lei 8.213, art. 124,
+    // parágrafo único (Planalto) e canais de pedido do gov.br. O prazo de 7 a 120 dias ainda não foi conferido (item 171).
     updatedAt: '2026-12-29',
   },
 

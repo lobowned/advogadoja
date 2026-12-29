@@ -7,36 +7,28 @@ import BreadcrumbNav from "@/components/BreadcrumbNav";
 import SiteLinks from "@/components/SiteLinks";
 import { Button } from "@/components/ui/button";
 import foto from "@/assets/dr-gilberto-riccio.jpg";
-import { AUTHOR_PATH, AUTHOR_URL, AUTHOR_OAB, OFFICE_CNPJ, authorSchema } from "@/data/author";
+import { AUTHOR_PATH, AUTHOR_URL, AUTHOR_OAB, authorSchema } from "@/data/author";
+import {
+  AUTOR_APRESENTACAO,
+  AUTOR_AREAS,
+  AUTOR_ATENDIMENTO,
+  AUTOR_CNA,
+  AUTOR_LINHA,
+  AUTOR_LINKS_DO_SITE,
+  AUTOR_PASSOS,
+  AUTOR_PERGUNTAS,
+  AUTOR_SOBRE_TEXTOS,
+} from "@/data/autor-pagina";
 
 /**
  * Página do advogado responsável (autoria e confiança para o Google).
  * Só fatos verificáveis: inscrição na OAB, CNPJ, forma de atendimento. Nada de número,
  * resultado, depoimento ou valor (Provimento OAB 205/2021).
+ * Os textos ficam em src/data/autor-pagina.ts, que também monta o HTML pronto (item 157 do SEO-LOOP);
+ * o título e a descrição ficam aqui no Helmet, de onde o plugin static-seo os lê.
  */
 
 const WHATSAPP_URL = `https://wa.me/5571997036269?text=${encodeURIComponent("Olá, vim pela página do Dr. Gilberto no site e quero falar sobre um caso.")}`;
-
-const AREAS = [
-  { href: "/advogado-trabalhista", nome: "Trabalhista", texto: "Rescisão, horas extras, FGTS, vínculo sem carteira e acidente de trabalho." },
-  { href: "/advogado-previdenciario", nome: "Previdenciário (INSS)", texto: "Aposentadoria, auxílio por incapacidade, BPC/LOAS, pensão por morte e revisão." },
-];
-
-const PASSOS = [
-  "Você conta o caso pelo WhatsApp (71) 99703-6269.",
-  "Envia os documentos por foto ou PDF, pelo próprio WhatsApp.",
-  "Recebe a explicação do caminho possível, dos prazos e do que ainda falta reunir.",
-  "Se decidir seguir, os honorários e a forma de pagamento são combinados por escrito, em contrato, antes de qualquer trabalho.",
-  "O processo corre nos sistemas eletrônicos dos tribunais, e as novidades importantes chegam a você pelo WhatsApp.",
-];
-
-const PERGUNTAS = [
-  { question: "Como confirmo que o Dr. Gilberto Riccio é advogado?", answer: "Pelo Cadastro Nacional dos Advogados (CNA), mantido pelo Conselho Federal da OAB, em cna.oab.org.br. Basta pesquisar pelo nome Gilberto Riccio ou pela inscrição 46.638 da seccional da Bahia." },
-  { question: "O escritório atende presencialmente?", answer: "Não. A Riccio Advocacia é um escritório digital: o atendimento é feito pelo WhatsApp, para pessoas de toda a Bahia." },
-  { question: "Quem cuida do meu caso?", answer: "O próprio Dr. Gilberto Riccio, que conduz pessoalmente os casos do escritório, do primeiro contato até o fim." },
-  { question: "Como são combinados os honorários?", answer: "Antes de qualquer trabalho, o valor e a forma de pagamento são apresentados por escrito, em contrato. O site não divulga valores." },
-  { question: "Os textos do site substituem uma consulta?", answer: "Não. Os guias e as respostas explicam direitos em linguagem simples, com base na lei e em fontes oficiais, mas cada caso depende dos documentos e dos fatos." },
-];
 
 const AdvogadoGilbertoRiccio = () => {
   const breadcrumbs = [
@@ -100,14 +92,8 @@ const AdvogadoGilbertoRiccio = () => {
               />
               <div className="text-center md:text-left">
                 <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-3">Dr. Gilberto Riccio</h1>
-                <p className="text-lg text-foreground/80 mb-4">
-                  Advogado, {AUTHOR_OAB} · Riccio Advocacia · escritório digital na Bahia
-                </p>
-                <p className="text-foreground/80 leading-relaxed">
-                  Gilberto Riccio é advogado inscrito na Ordem dos Advogados do Brasil, seccional da Bahia, sob o
-                  nº 46.638. É o responsável pela Riccio Advocacia (CNPJ {OFFICE_CNPJ}) e conduz pessoalmente os
-                  casos do escritório, do primeiro contato até o fim.
-                </p>
+                <p className="text-lg text-foreground/80 mb-4">{AUTOR_LINHA}</p>
+                <p className="text-foreground/80 leading-relaxed">{AUTOR_APRESENTACAO}</p>
                 <div className="mt-6 flex flex-col sm:flex-row gap-3 justify-center md:justify-start">
                   <Button asChild size="lg" className="bg-[#1faa59] hover:bg-[#1b9750] text-white">
                     <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
@@ -115,8 +101,8 @@ const AdvogadoGilbertoRiccio = () => {
                     </a>
                   </Button>
                   <Button asChild size="lg" variant="outline">
-                    <a href="https://cna.oab.org.br/" target="_blank" rel="noopener noreferrer">
-                      <BadgeCheck className="w-5 h-5 mr-2" /> Conferir inscrição na OAB
+                    <a href={AUTOR_CNA.href} target="_blank" rel="noopener noreferrer">
+                      <BadgeCheck className="w-5 h-5 mr-2" /> {AUTOR_CNA.label}
                     </a>
                   </Button>
                 </div>
@@ -131,12 +117,9 @@ const AdvogadoGilbertoRiccio = () => {
               <Laptop className="w-6 h-6 text-primary" aria-hidden="true" />
               <h2 className="text-2xl md:text-3xl font-bold text-foreground">Como funciona o atendimento</h2>
             </div>
-            <p className="text-foreground/80 mb-6">
-              A Riccio Advocacia não tem endereço para atendimento presencial: é um escritório digital. Tudo é feito
-              online, para pessoas de toda a Bahia.
-            </p>
+            <p className="text-foreground/80 mb-6">{AUTOR_ATENDIMENTO}</p>
             <ol className="space-y-3">
-              {PASSOS.map((passo, i) => (
+              {AUTOR_PASSOS.map((passo, i) => (
                 <li key={passo} className="flex gap-3">
                   <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground text-sm font-semibold">
                     {i + 1}
@@ -155,7 +138,7 @@ const AdvogadoGilbertoRiccio = () => {
               <h2 className="text-2xl md:text-3xl font-bold text-foreground">Áreas de atuação</h2>
             </div>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {AREAS.map((a) => (
+              {AUTOR_AREAS.map((a) => (
                 <Link
                   key={a.href}
                   to={a.href}
@@ -178,16 +161,11 @@ const AdvogadoGilbertoRiccio = () => {
               <FileText className="w-6 h-6 text-primary" aria-hidden="true" />
               <h2 className="text-2xl md:text-3xl font-bold text-foreground">Sobre os textos do site</h2>
             </div>
-            <p className="text-foreground/80 leading-relaxed">
-              Os guias, artigos e respostas publicados aqui são de responsabilidade do Dr. Gilberto Riccio. Explicam
-              direitos em linguagem simples, com base na lei e em fontes oficiais, trazem a data da última atualização e
-              não substituem a análise de um caso concreto.
-            </p>
+            <p className="text-foreground/80 leading-relaxed">{AUTOR_SOBRE_TEXTOS}</p>
             <p className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-primary">
-              <Link to="/artigos" className="hover:underline underline-offset-4">Artigos</Link>
-              <Link to="/perguntas" className="hover:underline underline-offset-4">Perguntas e respostas</Link>
-              <Link to="/calculadoras" className="hover:underline underline-offset-4">Calculadoras</Link>
-              <Link to="/advogado-bahia" className="hover:underline underline-offset-4">Atendimento na Bahia</Link>
+              {AUTOR_LINKS_DO_SITE.map((l) => (
+                <Link key={l.href} to={l.href} className="hover:underline underline-offset-4">{l.label}</Link>
+              ))}
             </p>
           </div>
         </section>
@@ -196,7 +174,7 @@ const AdvogadoGilbertoRiccio = () => {
           <div className="container mx-auto px-4 max-w-4xl">
             <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-6">Perguntas frequentes</h2>
             <div className="space-y-5">
-              {PERGUNTAS.map((p) => (
+              {AUTOR_PERGUNTAS.map((p) => (
                 <div key={p.question}>
                   <h3 className="font-semibold text-foreground">{p.question}</h3>
                   <p className="text-foreground/80 mt-1">{p.answer}</p>

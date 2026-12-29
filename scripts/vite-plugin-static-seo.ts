@@ -353,6 +353,7 @@ const PRERENDER_CSS =
   ".pre-render h3{font-size:1.125rem;line-height:1.35;font-weight:600;margin:1.25rem 0 .5rem}" +
   ".pre-render p{margin:0 0 1rem}" +
   ".pre-render ul{list-style:disc;padding-left:1.25rem;margin:0 0 1rem}" +
+  ".pre-render ol{list-style:decimal;padding-left:1.25rem;margin:0 0 1rem}" +
   ".pre-render li{margin:.25rem 0}" +
   ".pre-render a{text-decoration:underline;text-underline-offset:2px}";
 
@@ -467,6 +468,7 @@ async function loadData(root: string) {
       calcInfo: await load("src/data/calculator-config.ts"),
       calcSchemas: await load("src/data/calculator-schemas.ts"),
       calcIndice: await load("src/data/calculadoras-indice.ts"),
+      autorPagina: await load("src/data/autor-pagina.ts"),
       redirects: await load("src/data/article-redirects.ts"),
       routeRedirects: await load("src/data/route-redirects.ts"),
       noindex: await load("src/data/noindex-paths.ts"),
@@ -1146,6 +1148,54 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
     });
   }
 
+  // ProfilePage da página do advogado (a mesma com o texto completo e no caminho antigo, só com as perguntas).
+  const perfilDoAutorLd = (name: string, description: string) => ({
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "@id": abs(AUTHOR_ROUTE),
+    url: abs(AUTHOR_ROUTE),
+    name,
+    inLanguage: "pt-BR",
+    mainEntity: {
+      ...AUTHOR_PERSON,
+      description,
+      worksFor: { "@type": "LegalService", "@id": `${SITE}/#legalservice`, name: BRAND, url: `${SITE}/` },
+    },
+  });
+
+  // Página do advogado com tudo o que a página mostra, lido de src/data/autor-pagina.ts (item 157 do SEO-LOOP).
+  // Até 29/12/2026 o HTML pronto saía pelo caminho dos componentes abaixo: só a introdução e as perguntas (190
+  // palavras). Título, descrição e h1 continuam lidos do componente. Sem o arquivo de dados, volta ao caminho antigo.
+  {
+    const ap = d.autorPagina;
+    const info = extractComponentPage(d.componentSources?.[AUTHOR_ROUTE] || "");
+    if (ap?.AUTOR_APRESENTACAO && info) {
+      const faq: Faq[] = ((ap.AUTOR_PERGUNTAS || []) as { question: string; answer: string }[]).map((p) => ({ q: p.question, a: p.answer }));
+      const lista = (itens: string[], tag: "ul" | "ol" = "ul") => `<${tag}>${itens.map((i) => `<li>${i}</li>`).join("")}</${tag}>`;
+      pages.push({
+        route: AUTHOR_ROUTE,
+        title: info.title,
+        description: info.description,
+        h1: info.h1,
+        intro: ap.AUTOR_LINHA,
+        html: [
+          `<p>${esc(ap.AUTOR_APRESENTACAO)}</p>`,
+          `<p><a href="${esc(ap.AUTOR_CNA.href)}">${esc(ap.AUTOR_CNA.label)}</a></p>`,
+          `<h2>Como funciona o atendimento</h2>`,
+          `<p>${esc(ap.AUTOR_ATENDIMENTO)}</p>`,
+          lista((ap.AUTOR_PASSOS as string[]).map(esc), "ol"),
+          `<h2>Áreas de atuação</h2>`,
+          lista((ap.AUTOR_AREAS as { href: string; nome: string; texto: string }[]).map((a) => `<a href="${esc(a.href)}">${esc(a.nome)}</a>: ${esc(a.texto)}`)),
+          `<h2>Sobre os textos do site</h2>`,
+          `<p>${esc(ap.AUTOR_SOBRE_TEXTOS)}</p>`,
+          lista((ap.AUTOR_LINKS_DO_SITE as { href: string; label: string }[]).map((l) => `<a href="${esc(l.href)}">${esc(l.label)}</a>`)),
+        ].join("\n"),
+        faq,
+        jsonLd: [perfilDoAutorLd(info.title, info.description), ...(faq.length ? [faqLd(faq)] : []), breadcrumb([home, { name: info.h1, path: AUTHOR_ROUTE }])],
+      });
+    }
+  }
+
   // Páginas com o texto dentro do componente (lido do arquivo no build)
   const builtRoutes = new Set(pages.map((p) => p.route));
   for (const c of COMPONENT_PAGES) {
@@ -1169,21 +1219,7 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
         ...(isService
           ? [{ "@context": "https://schema.org", ...org, "@id": `${abs(c.route)}#legalservice`, description: info.description, areaServed: { "@type": "State", name: "Bahia" } }]
           : []),
-        ...(c.route === AUTHOR_ROUTE
-          ? [{
-              "@context": "https://schema.org",
-              "@type": "ProfilePage",
-              "@id": abs(c.route),
-              url: abs(c.route),
-              name: info.title,
-              inLanguage: "pt-BR",
-              mainEntity: {
-                ...AUTHOR_PERSON,
-                description: info.description,
-                worksFor: { "@type": "LegalService", "@id": `${SITE}/#legalservice`, name: BRAND, url: `${SITE}/` },
-              },
-            }]
-          : []),
+        ...(c.route === AUTHOR_ROUTE ? [perfilDoAutorLd(info.title, info.description)] : []),
         ...(info.faq.length ? [faqLd(info.faq)] : []),
         breadcrumb([home, { name: info.h1, path: c.route }]),
       ],

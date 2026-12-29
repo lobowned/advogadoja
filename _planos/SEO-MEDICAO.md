@@ -18,6 +18,8 @@ Preenchida pela rotina diária (`_planos/ROTINA-DIARIA.md`). Domínio novo desde
 | 08/11/2026 | 7 dias | 136 | 2 (Google 2, em 1 e 2/11) | 133 | 0 | 0 | / 1; /calculadora-bpc-loas 1 |
 | 09/11/2026 | 7 dias | 133 | 0 | 132 | 0 | 0 | — (1 visita de referência) |
 | 09/11/2026 | 30 dias | 190 | 10 (Google 10) | 178 | 1 | 0 | / 5; /blog/recall-veiculos-indenizacao-consumidor 2; /blog/problemas-pacotes-viagem-cancelamento 1; /calculadora-bpc-loas 1; /calculadora-inventario 1 |
+| 28/12/2026 | 7 dias | 158 | 0 | 158 | 0 | 0 | — (robôs: China 65, Singapura 28, EUA 22, Hong Kong 16) |
+| 28/12/2026 | 90 dias | 958 | 22 (Google 17 / Baidu 5) | 930 | 3 | 1 | Só 45 visitas do Brasil em 90 dias. Páginas mais vistas (todas as origens): / 176; /blog/recall-veiculos-indenizacao-consumidor 14; /perguntas/loja-pode-negar-troca-sem-nota-fiscal 13; /artigos/previdenciario/auxilio-reclusao 12. LCP no 75º percentil 2,64 s (56 carregamentos); CLS 0,001. |
 
 ## Títulos e descrições alterados (para medir depois)
 | Data | Página | Antes | Depois | Impressões e CTR antes |

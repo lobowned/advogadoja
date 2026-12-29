@@ -219,11 +219,12 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     url: `${BASE_URL}/calculadora-atualizacao-divida`,
     category: "civil",
     features: ["INPC/IPCA", "IGP-M/SELIC", "Juros de mora", "Multa 2%"],
-    // Respostas sobre índice e juros conferidas no Planalto em 29/12/2026 (Lei 14.905/2024; item 131 do SEO-LOOP).
+    // Respostas conferidas no Planalto em 29/12/2026: índice e juros pela Lei 14.905/2024 (item 131 do SEO-LOOP);
+    // multa pelo Código de Defesa do Consumidor, art. 52, § 1º, e Código Civil, arts. 412 e 413 (item 135).
     faqs: [
       { question: "Qual índice usar para corrigir uma dívida?", answer: "Vale o índice escrito no contrato. Se o contrato não fixar índice e não houver lei específica para aquele tipo de dívida, o Código Civil manda usar o IPCA (art. 389, parágrafo único, na redação da Lei 14.905/2024). Contratos de aluguel costumam trazer o índice de reajuste escrito, como o IGP-M ou o IPCA." },
       { question: "Quais juros de mora se aplicam a uma dívida?", answer: "Vale a taxa combinada no contrato. Se não houver taxa combinada, os juros seguem a taxa legal do Código Civil, que é a Selic menos o IPCA e fica em zero se der negativa (art. 406, na redação da Lei 14.905/2024); o Banco Central oferece um simulador público dessa taxa. A taxa combinada precisa respeitar a Lei de Usura (Decreto 22.626/1933), que não vale para bancos e outras instituições autorizadas pelo Banco Central, contratos entre empresas e títulos de crédito (Lei 14.905/2024, art. 3º)." },
-      { question: "A multa pode ser maior que 2%?", answer: "Em relações de consumo, a multa é limitada a 2%. Em contratos civis entre pessoas ou empresas, pode ser estipulado percentual maior, desde que não seja abusivo." }
+      { question: "A multa pode ser maior que 2%?", answer: "Nas compras e serviços a prazo ou financiados para o consumidor, a multa de mora não pode passar de 2% da prestação (Código de Defesa do Consumidor, art. 52, § 1º). Fora dessas situações, vale a multa combinada no contrato, que não pode passar do valor da própria obrigação e deve ser reduzida pelo juiz se for claramente excessiva (Código Civil, arts. 412 e 413)." }
     ]
   },
   "aluguel-atrasado": {
@@ -235,11 +236,12 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     url: `${BASE_URL}/calculadora-aluguel-atrasado`,
     category: "civil",
     features: ["Aluguéis", "Multa 10%", "IPTU/Condomínio", "Correção IGP-M"],
-    // Respostas sobre índice e juros conferidas no Planalto em 29/12/2026 (Lei 14.905/2024; item 131 do SEO-LOOP).
+    // Respostas conferidas no Planalto em 29/12/2026: juros pela Lei 14.905/2024 (item 131 do SEO-LOOP); multa pelo
+    // Código Civil, art. 413, e despejo pela Lei 8.245/1991, art. 62, II e parágrafo único (item 135).
     faqs: [
-      { question: "Qual a multa por atraso no aluguel?", answer: "A multa por atraso é geralmente 10% sobre o valor do aluguel, conforme estipulado no contrato. Alguns contratos podem prever percentual menor." },
+      { question: "Qual a multa por atraso no aluguel?", answer: "É a que estiver escrita no contrato de locação. Muitos contratos usam 10% do aluguel em atraso, e é isso que a calculadora supõe quando o campo da multa fica em branco. Multa claramente excessiva deve ser reduzida pelo juiz (Código Civil, art. 413)." },
       { question: "O proprietário pode cobrar juros sobre aluguel atrasado?", answer: "Sim. Vale a taxa de juros escrita no contrato de locação. Se o contrato não fixar a taxa, os juros de mora seguem a taxa legal do Código Civil, que é a Selic menos o IPCA (art. 406, na redação da Lei 14.905/2024). A taxa combinada precisa respeitar a Lei de Usura (Decreto 22.626/1933), salvo nos casos que a Lei 14.905/2024 exclui, como contratos entre empresas." },
-      { question: "Posso ser despejado por falta de pagamento?", answer: "Sim. O proprietário pode entrar com ação de despejo por falta de pagamento. O inquilino tem 15 dias para pagar o débito e evitar o despejo (purgar a mora), mas essa opção só pode ser usada uma vez a cada 24 meses." }
+      { question: "Posso ser despejado por falta de pagamento?", answer: "Sim. O proprietário pode entrar com ação de despejo por falta de pagamento. O inquilino ou o fiador pode evitar o despejo pagando, em 15 dias contados da citação, o débito atualizado, com os aluguéis que vencerem até o pagamento, a multa, os juros, as custas e os honorários do advogado do locador (Lei 8.245/1991, art. 62, II). Essa saída não vale se o inquilino já a usou nos 24 meses anteriores à ação (art. 62, parágrafo único)." }
     ]
   },
   dpvat: {

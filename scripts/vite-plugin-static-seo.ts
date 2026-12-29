@@ -146,6 +146,172 @@ function extractComponentPage(src: string) {
   return { title, description, h1, intro, faq, noindex };
 }
 
+/**
+ * Páginas de texto corrido em que o texto fixo do componente, do </h1> até a seção "Perguntas frequentes",
+ * vai inteiro para o HTML pronto, convertido do JSX no build (item 158, 29/12/2026). Antes saíam só a
+ * descrição e as perguntas (191 e 273 palavras, contra cerca de 935 e 624 na página). Páginas de anúncio
+ * ficam fora. Se a conversão achar qualquer coisa que não seja texto fixo, a página volta ao formato antigo.
+ */
+const TEXTO_DO_COMPONENTE = new Set([
+  "/como-conferir-precatorio-de-familiar-falecido",
+  "/vender-precatorio-o-que-saber-antes",
+]);
+
+const TAGS_DO_TEXTO = new Set(["h2", "h3", "p", "ul", "ol", "li", "strong", "em", "a", "br"]);
+
+/** Regra de espaços do JSX para um trecho de texto (a mesma do compilador): linhas sem as bordas, unidas por espaço. */
+function textoJsx(bruto: string): string {
+  const linhas = bruto.split(/\r?\n/);
+  const out: string[] = [];
+  linhas.forEach((l, i) => {
+    let t = l.replace(/\t/g, " ");
+    if (i > 0) t = t.replace(/^\s+/, "");
+    if (i < linhas.length - 1) t = t.replace(/\s+$/, "");
+    if (t) out.push(t);
+  });
+  return out.join(" ");
+}
+
+/** A partir de "{" em i, devolve o índice logo depois da chave que fecha (pula aspas e comentários); -1 se não fechar. */
+function fimDaChave(src: string, i: number): number {
+  let prof = 0;
+  let aspas: string | null = null;
+  for (let k = i; k < src.length; k++) {
+    const c = src[k];
+    if (aspas) {
+      if (c === "\\") k++;
+      else if (c === aspas) aspas = null;
+      continue;
+    }
+    if (c === "/" && src[k + 1] === "*") {
+      const f = src.indexOf("*/", k + 2);
+      if (f < 0) return -1;
+      k = f + 1;
+      continue;
+    }
+    if (c === "/" && src[k + 1] === "/") {
+      const f = src.indexOf("\n", k);
+      if (f < 0) return -1;
+      k = f;
+      continue;
+    }
+    if (c === '"' || c === "'" || c === "`") aspas = c;
+    else if (c === "{") prof++;
+    else if (c === "}" && --prof === 0) return k + 1;
+  }
+  return -1;
+}
+
+/** Lê a tag JSX que começa em i ("<"). */
+function lerTagJsx(src: string, i: number): { fim: number; nome: string; fecha: boolean; auto: boolean; attrs: string } | null {
+  let k = i + 1;
+  let aspas: string | null = null;
+  for (; k < src.length; k++) {
+    const c = src[k];
+    if (aspas) {
+      if (c === aspas) aspas = null;
+      continue;
+    }
+    if (c === '"' || c === "'") aspas = c;
+    else if (c === "{") {
+      const f = fimDaChave(src, k);
+      if (f < 0) return null;
+      k = f - 1;
+    } else if (c === ">") break;
+  }
+  if (k >= src.length) return null;
+  const attrs = src.slice(i + 1, k);
+  return { fim: k + 1, nome: (attrs.match(/^\/?\s*([A-Za-z][\w.]*)/) || [])[1] || "", fecha: attrs.startsWith("/"), auto: /\/\s*$/.test(attrs), attrs };
+}
+
+/**
+ * Converte JSX de texto fixo em HTML simples: títulos, parágrafos, listas, negrito, itálico e links.
+ * Outras tags (section, div, span, componentes) saem e o texto de dentro fica; componente sem texto some.
+ * Qualquer expressão que não seja texto entre aspas ou comentário entra em "problemas".
+ */
+function jsxParaHtml(trecho: string): { html: string; problemas: string[] } {
+  const out: string[] = [];
+  const problemas: string[] = [];
+  const linksAbertos: boolean[] = [];
+  let texto = "";
+  const soltarTexto = () => {
+    if (texto) out.push(esc(textoJsx(texto)));
+    texto = "";
+  };
+  let i = 0;
+  while (i < trecho.length) {
+    const c = trecho[i];
+    if (c === "{") {
+      const f = fimDaChave(trecho, i);
+      if (f < 0) {
+        problemas.push("chave sem fechar");
+        break;
+      }
+      const expr = trecho.slice(i + 1, f - 1).trim();
+      soltarTexto();
+      if (/^\/\*[\s\S]*\*\/$/.test(expr)) {
+        /* comentário */
+      } else if (/^"(?:[^"\\]|\\.)*"$/.test(expr) || /^'(?:[^'\\]|\\.)*'$/.test(expr)) {
+        out.push(esc(expr.slice(1, -1).replace(/\\(.)/g, "$1")));
+      } else if (/^`[^`$]*`$/.test(expr)) {
+        out.push(esc(expr.slice(1, -1)));
+      } else {
+        problemas.push(`expressão {${expr.slice(0, 40)}}`);
+      }
+      i = f;
+      continue;
+    }
+    if (c === "<" && /[A-Za-z/]/.test(trecho[i + 1] || "")) {
+      const tag = lerTagJsx(trecho, i);
+      if (!tag) {
+        problemas.push("tag sem fechar");
+        break;
+      }
+      soltarTexto();
+      if (tag.nome === "a" || tag.nome === "Link") {
+        if (tag.fecha) {
+          if (linksAbertos.pop()) out.push("</a>");
+        } else if (!tag.auto) {
+          const href = (tag.attrs.match(/\b(?:href|to)\s*=\s*"([^"]+)"/) || [])[1] || "";
+          const manter = !!href && !href.startsWith("#");
+          if (manter) out.push(`<a href="${esc(href)}">`);
+          linksAbertos.push(manter);
+        }
+      } else if (TAGS_DO_TEXTO.has(tag.nome)) {
+        if (tag.nome === "br") out.push("<br>");
+        else out.push(tag.fecha ? `</${tag.nome}>` : `<${tag.nome}>`);
+      }
+      i = tag.fim;
+      continue;
+    }
+    texto += c;
+    i++;
+  }
+  soltarTexto();
+  let html = out
+    .join("")
+    .replace(/\s+/g, " ")
+    .replace(/<(h2|h3|p|li|strong|em)>\s*<\/\1>/g, "")
+    .replace(/\s*(<\/?(?:h2|h3|p|ul|ol|li)>)\s*/g, "$1")
+    .replace(/(<\/(?:h2|h3|p|ul|ol)>)/g, "$1\n")
+    // título sem nada embaixo (o formulário de pedido só existe com JavaScript)
+    .replace(/<h2>[^<]*<\/h2>\n(?=<h2>)/g, "")
+    .replace(/(?:<h[23]>[^<]*<\/h[23]>\n)+$/, "")
+    .trim();
+  if (/[{}]|=>|className/.test(html)) problemas.push("sobrou código no HTML");
+  if (!html) problemas.push("nenhum texto");
+  return { html, problemas };
+}
+
+/** Texto fixo da página: do </h1> até a seção "Perguntas frequentes" (as perguntas saem pelo faq do extractComponentPage). */
+function textoDoComponente(src: string): { html: string; problemas: string[] } {
+  const h1 = src.indexOf("</h1>");
+  const faq = src.search(/<h2\b[^>]*>\s*Perguntas frequentes\s*<\/h2>/i);
+  if (h1 < 0 || faq < h1) return { html: "", problemas: ["sem </h1> ou sem a seção Perguntas frequentes"] };
+  const corte = src.lastIndexOf("<section", faq);
+  return jsxParaHtml(src.slice(h1 + 5, corte > h1 ? corte : faq));
+}
+
 const AREA_LINKS: Record<string, { href: string; label: string }[]> = {
   consumidor: [
     { href: "/advogado-consumidor", label: "Advogado do consumidor" },
@@ -1206,12 +1372,23 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       continue;
     }
     const isService = c.area !== "institucional" && c.area !== "calc";
+    let corpo: string | undefined;
+    if (TEXTO_DO_COMPONENTE.has(c.route)) {
+      const t = textoDoComponente(d.componentSources?.[c.route] || "");
+      if (t.problemas.length) {
+        console.warn(`[static-seo] aviso: ${c.route} não deu para converter o texto de ${c.file} (${t.problemas.slice(0, 3).join("; ")}); fica só a descrição.`);
+      } else {
+        corpo = t.html;
+      }
+    }
     pages.push({
       route: c.route,
       title: info.title,
       description: info.description,
       h1: info.h1,
-      intro: info.intro !== info.h1 ? info.intro : undefined,
+      // com o texto inteiro da página, a descrição não entra como parágrafo (não aparece assim na página)
+      intro: corpo ? undefined : info.intro !== info.h1 ? info.intro : undefined,
+      html: corpo,
       faq: info.faq,
       links: AREA_LINKS[c.area] || [],
       robots: info.noindex ? "noindex, follow" : undefined,

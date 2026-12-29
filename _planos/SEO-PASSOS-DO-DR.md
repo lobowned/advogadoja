@@ -10,7 +10,8 @@ O que espera você:
   - artigo da escala 6x1 atualizado para as 42 horas em vigor, com a decisão do STF de 15/12 e o Decreto 13.173/2026 (o texto no ar ainda fala da mudança no futuro).
   - sitemap e RSS novos: 9 páginas de trabalhista e INSS criadas em 14/12 estão no ar, mas o Google não as recebe pelo sitemap publicado.
   - calculadora de horas extras com a jornada de 42 horas (divisor 210, Decreto 13.173/2026) e textos de horas extras e adicional noturno com o divisor novo.
-  - 117 páginas fora do foco (perguntas de consumidor, família, cível e penal; áreas por cidade fora de Salvador; artigos de consumidor por cidade) saem do Google com noindex e do sitemap, para o Google gastar a visita com trabalhista e INSS. Continuam no ar. Volta atrás em minutos se quiser.
+  - 115 páginas fora do foco (perguntas de consumidor, família, cível e penal; áreas por cidade fora de Salvador; artigos de consumidor por cidade) saem do Google com noindex e do sitemap, para o Google gastar a visita com trabalhista e INSS. Continuam no ar. Volta atrás em minutos se quiser.
+  - os 12 posts do blog com o texto limpo para quem lê sem JavaScript (antes saíam as marcas do código no meio do texto).
 - **Links de fora** (é o que mais faz o Google visitar um domínio novo; só você pode criar):
   - Instagram @advoga_prev: pôr https://riccioadvocacia.online no link da bio. A bio aparece no Google com "Análise gratuita do seu caso"; no site evitamos a palavra "gratuita" pela regra da OAB que você pediu.
   - Perfis que já aparecem no Google quando se busca "Riccio Advocacia": Correspondentes na Web e Jurídico Certo. Pôr o endereço do site em cada um.

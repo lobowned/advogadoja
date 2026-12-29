@@ -190,6 +190,30 @@ function mdParagraphs(md: string, max = 12): { h2: string; paragraphs: string[] 
   return out.filter((s) => s.h2 || s.paragraphs.length).slice(0, max);
 }
 /**
+ * HTML dos posts do blog (src/data/blog-posts.ts) → HTML simples para o pré-render: só parágrafos,
+ * títulos, listas, negrito e links, sem classes. Até 28/12/2026 esse conteúdo passava pelo
+ * mdParagraphs e as marcas apareciam como texto ("<p class=...") para quem lê sem JavaScript.
+ */
+function postHtml(src: string): string {
+  const KEEP = new Set(["p", "h2", "h3", "h4", "ul", "ol", "li", "strong", "em", "b", "i", "br", "blockquote", "table", "thead", "tbody", "tr", "th", "td"]);
+  return String(src || "")
+    .replace(/<!--[\s\S]*?-->/g, "")
+    .replace(/<(script|style|iframe|svg)\b[\s\S]*?<\/\1>/gi, "")
+    .replace(/<(\/?)([a-zA-Z][a-zA-Z0-9]*)([^>]*)>/g, (_m, close: string, tag: string, attrs: string) => {
+      const t = tag.toLowerCase();
+      if (t === "a") {
+        if (close) return "</a>";
+        const href = attrs.match(/\bhref\s*=\s*"([^"]*)"/i)?.[1] ?? attrs.match(/\bhref\s*=\s*'([^']*)'/i)?.[1] ?? "";
+        return /^(\/(?!\/)|https?:\/\/)/.test(href) ? `<a href="${esc(href)}">` : "<a>";
+      }
+      if (t === "h1") return `<${close}h2>`; // a página já tem o h1
+      return KEEP.has(t) ? `<${close}${t}>` : "";
+    })
+    .replace(/[ \t]*\n\s*/g, "\n")
+    .trim();
+}
+
+/**
  * Markdown das respostas das perguntas → HTML, linha a linha (mesma regra de formatAnswer em
  * src/pages/FAQQuestion.tsx): "**Título:**" sozinho vira h2, "- " vira ul, "1. " vira ol,
  * linhas com "|" viram tabela e **negrito** no meio do texto vira <strong>.
@@ -657,7 +681,7 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       description: p.metaDescription || p.excerpt,
       h1: p.title,
       intro: p.excerpt,
-      sections: mdParagraphs(p.content),
+      ...(/^\s*</.test(p.content || "") ? { html: postHtml(p.content) } : { sections: mdParagraphs(p.content) }),
       links: [{ href: "/blog", label: "Blog" }, { href: "/guias", label: "Guias jurídicos por área" }],
       jsonLd: articleBundle(
         { route, title: p.title, description: p.metaDescription || p.excerpt, date: p.updatedAt, published: p.publishedAt },

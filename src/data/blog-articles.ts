@@ -23,8 +23,8 @@ export interface BlogArticle {
     documents: string[];
     deadlines: string;
     faq: { question: string; answer: string }[];
-    /** Seções extras (artigos consolidados): título + parágrafos. */
-    sections?: { title: string; paragraphs: string[] }[];
+    /** Seções extras (artigos consolidados): título + parágrafos e, se houver, uma tabela depois dos parágrafos. */
+    sections?: { title: string; paragraphs: string[]; tabela?: { colunas: string[]; linhas: string[][] } }[];
     /** Títulos próprios das três partes fixas, para artigos em que os padrões não combinam (ex.: o de 2027). */
     titulos?: { quando?: string; documentos?: string; prazos?: string };
   };

@@ -328,6 +328,43 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
                     {section.paragraphs.map((p, j) => (
                       <p key={j}>{linkifyInterno(p)}</p>
                     ))}
+                    {section.tabela && (
+                      // Tabela larga rola para o lado no celular; a primeira coluna fica parada.
+                      <div className="overflow-x-auto rounded-md border border-border">
+                        <table className="w-full min-w-max border-collapse text-sm text-foreground">
+                          <thead className="bg-muted">
+                            <tr>
+                              {section.tabela.colunas.map((coluna, m) => (
+                                <th
+                                  key={coluna}
+                                  scope="col"
+                                  className={`border-b border-border px-3 py-2 text-left font-semibold whitespace-nowrap${m === 0 ? " sticky left-0 bg-muted" : ""}`}
+                                >
+                                  {coluna}
+                                </th>
+                              ))}
+                            </tr>
+                          </thead>
+                          <tbody>
+                            {section.tabela.linhas.map((linha, k) => (
+                              <tr key={k} className="border-b border-border last:border-b-0">
+                                {linha.map((celula, m) =>
+                                  m === 0 ? (
+                                    <th key={m} scope="row" className="sticky left-0 bg-background px-3 py-2 text-left font-semibold whitespace-nowrap">
+                                      {celula}
+                                    </th>
+                                  ) : (
+                                    <td key={m} className="px-3 py-2 whitespace-nowrap">
+                                      {celula}
+                                    </td>
+                                  ),
+                                )}
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    )}
                   </div>
                 </section>
               ))}

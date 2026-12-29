@@ -41,7 +41,7 @@ type Page = {
   intro?: string;
   /** HTML já montado (resposta das perguntas, com listas e tabelas). Vai logo depois da introdução. */
   html?: string;
-  sections?: { h2: string; paragraphs: string[]; list?: string[] }[];
+  sections?: { h2: string; paragraphs: string[]; list?: string[]; table?: { head: string[]; rows: string[][] } }[];
   faq?: Faq[];
   /** Listas de links com título (índices: perguntas por área, artigos por área, cidades). */
   linkGroups?: { h2: string; links: { href: string; label: string }[] }[];
@@ -364,6 +364,12 @@ function renderBody(p: Page): string {
     if (s.h2) parts.push(`<h2>${esc(s.h2)}</h2>`);
     for (const para of s.paragraphs) parts.push(`<p>${esc(para)}</p>`);
     if (s.list?.length) parts.push(`<ul>${s.list.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>`);
+    if (s.table?.rows?.length)
+      parts.push(
+        `<table><thead><tr>${s.table.head.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>` +
+          s.table.rows.map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join("")}</tr>`).join("") +
+          `</tbody></table>`,
+      );
   }
   if (p.faq?.length) {
     parts.push(`<h2>Perguntas frequentes</h2>`);
@@ -721,9 +727,13 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       c.whatIs && { h2: "O que é", paragraphs: [c.whatIs] },
       // Seções de texto corrido (e as expansões juntadas em blog-articles.ts), na mesma ordem
       // da página React. Antes ficavam de fora e o HTML estático perdia a maior parte do texto.
-      ...((c.sections || []) as { title: string; paragraphs: string[] }[])
+      ...((c.sections || []) as { title: string; paragraphs: string[]; tabela?: { colunas: string[]; linhas: string[][] } }[])
         .filter((s) => s?.title && s.paragraphs?.length)
-        .map((s) => ({ h2: s.title, paragraphs: s.paragraphs })),
+        .map((s) => ({
+          h2: s.title,
+          paragraphs: s.paragraphs,
+          ...(s.tabela?.linhas?.length ? { table: { head: s.tabela.colunas, rows: s.tabela.linhas } } : {}),
+        })),
       c.whenYouHaveRight?.length && { h2: c.titulos?.quando || "Quando esse direito existe", paragraphs: [], list: c.whenYouHaveRight },
       c.documents?.length && { h2: c.titulos?.documentos || "Documentos necessários", paragraphs: [], list: c.documents },
       c.deadlines && { h2: c.titulos?.prazos || "Prazos", paragraphs: [c.deadlines] },

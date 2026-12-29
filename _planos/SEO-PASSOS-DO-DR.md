@@ -52,6 +52,7 @@ O que espera você:
   - prova do trabalho rural: saiu a "declaração do sindicato" (tirada da lei em 2019) do artigo da aposentadoria rural, do guia do INSS, das páginas de cidades e das páginas /prev; entrou a autodeclaração do segurado especial.
   - página inicial com links para as perguntas do perdão das dívidas do MEI e do aposentado que trabalha, que mudam em 1º/1/2027.
   - artigo novo "O que muda em 2027 no INSS, no trabalho e para o MEI", com a data de cada mudança e links para os artigos e perguntas de cada assunto: a busca por isso é na primeira semana de janeiro.
+  - página inicial com o artigo de 2027 e o do BPC com os valores de 2027 entre os artigos em destaque.
 - **Proposta (decisão sua): tirar este site do Lovable, como o do CT em 22/12.** Hoje cada melhoria só entra no ar quando você clica em Publicar; em 28/12 ficaram 27 envios esperando (o site no ar é o de 16/12). No Cloudflare grátis, ligado ao GitHub, cada envio já publica sozinho em cerca de 2 minutos, o selo "Edit with Lovable" sai e os redirecionamentos viram 301 de verdade (melhor para o Google). O domínio continua seu, no mesmo lugar. Precisa do seu OK e do seu login no Cloudflare e no Lovable; a troca é de madrugada, com até 1 hora de erro intermitente (lição do CT).
 - **Links de fora** (é o que mais faz o Google visitar um domínio novo; só você pode criar):
   - Instagram @advoga_prev: pôr https://riccioadvocacia.online no link da bio. A bio aparece no Google com "Análise gratuita do seu caso"; no site evitamos a palavra "gratuita" pela regra da OAB que você pediu.

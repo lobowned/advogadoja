@@ -41,6 +41,8 @@ const HeroSection = () => {
 
           <h1 className="font-display font-medium text-[2.15rem] leading-[1.08] sm:text-6xl lg:text-7xl tracking-[-0.01em]">
             {HOME_H1.replace(" na Bahia", "")}
+            {/* Espaço antes da segunda linha: sem ele, o texto do h1 lido por robôs vira "INSSna Bahia". */}
+            {" "}
             <span className="block text-[#e3bd55]">na Bahia</span>
           </h1>
 

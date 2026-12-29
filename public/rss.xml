@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:52:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:12:48 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -137,6 +137,15 @@
       <category>trabalhista</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Aviso prévio: 30 dias mais 3 por ano de empresa, até 90. Veja a tabela, a diferença entre trabalhado e indenizado, a redução de 2 horas e o pedido de demissão.</description>
+    </item>
+    <item>
+      <title>13º salário: parcelas, proporcional e quem tem direito</title>
+      <link>https://riccioadvocacia.online/artigos/trabalhista/decimo-terceiro-salario</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/trabalhista/decimo-terceiro-salario</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>trabalhista</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>13º salário: 1/12 do salário por mês trabalhado, 1ª parcela até 30/11 e 2ª até 20/12. Veja o proporcional na demissão, a justa causa e o 13º do INSS.</description>
     </item>
     <item>
       <title>Horas Extras Não Pagas | Como Cobrar na Justiça</title>
@@ -452,15 +461,6 @@
       <category>penal</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Como tirar antecedentes criminais na Bahia: atestado da Polícia Civil pelo ba.gov.br, certidão da Polícia Federal, certidão do TJBA e o que fazer se constar algo.</description>
-    </item>
-    <item>
-      <title>Recall de Veículo: Seus Direitos e Como Pedir Indenização</title>
-      <link>https://riccioadvocacia.online/blog/recall-veiculos-indenizacao-consumidor</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/blog/recall-veiculos-indenizacao-consumidor</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-      <category>blog</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Seu carro foi convocado para recall? Conheça seus direitos, como funciona o processo e quando você pode pedir indenização por danos.</description>
     </item>
   </channel>
 </rss>

@@ -2439,6 +2439,29 @@ export const articlesMeta: ArticleMeta[] = [
   "documentsCount": 6
  },
  {
+  "id": "decimo-terceiro-salario",
+  "nicheId": "trabalhista",
+  "slug": "decimo-terceiro-salario",
+  "title": "13º Salário: Quem Tem Direito, Parcelas, Proporcional e Justa Causa",
+  "excerpt": "Quem tem direito ao 13º, como se calcula por mês trabalhado, os prazos das duas parcelas, o que acontece na demissão e na justa causa e como funciona o 13º do INSS.",
+  "metaDescription": "13º salário: 1/12 do salário por mês trabalhado, 1ª parcela até 30/11 e 2ª até 20/12. Veja o proporcional na demissão, a justa causa e o 13º do INSS.",
+  "keywords": [
+   "13º salário",
+   "décimo terceiro salário",
+   "13º salário proporcional",
+   "13º salário na rescisão",
+   "13º salário justa causa",
+   "13º salário pedido de demissão",
+   "primeira parcela do 13º",
+   "segunda parcela do 13º",
+   "13º do INSS abono anual",
+   "como calcular 13º salário"
+  ],
+  "updatedAt": "2026-12-29",
+  "readingTime": 8,
+  "documentsCount": 6
+ },
+ {
   "id": "rpv-precatorio-inss-falecido-quem-recebe",
   "nicheId": "previdenciario",
   "slug": "rpv-precatorio-inss-falecido-quem-recebe",

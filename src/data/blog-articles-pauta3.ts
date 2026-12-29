@@ -1149,4 +1149,158 @@ export const pauta3Articles: BlogArticle[] = [
     perguntasFixas: ["o-que-sao-verbas-rescisorias", "como-calcular-rescisao-trabalhista"],
     updatedAt: "2026-12-29",
   },
+  // ============================================================
+  // 13º SALÁRIO (29/12/2026, item 127 do SEO-LOOP): quem tem direito, conta, parcelas, rescisão, justa causa e INSS.
+  // Conferido em 29/12/2026 no Planalto: Constituição, art. 7º, VIII, XXIX e § 1º (redação da EC 141/2026);
+  // Lei 4.090/1962, arts. 1º a 3º; Lei 4.749/1965, arts. 1º a 3º; Decreto 10.854/2021, arts. 76 a 82 (ele revogou o
+  // Decreto 57.155/1965); Lei 8.036/1990, arts. 15 e 18, § 1º; Lei 8.213/1991, art. 40; Decreto 3.048/1999, art. 120;
+  // Decreto 13.213/2026 (salário-paternidade no abono anual a partir de 1º/1/2027); Decreto 11.947/2024 (abono
+  // antecipado em 2024); CLT, arts. 476, 477, § 6º, 484-A e 487, § 1º.
+  // ============================================================
+  {
+    id: "decimo-terceiro-salario",
+    nicheId: "trabalhista",
+    slug: "decimo-terceiro-salario",
+    title: "13º Salário: Quem Tem Direito, Parcelas, Proporcional e Justa Causa",
+    metaTitle: "13º salário: parcelas, proporcional e quem tem direito",
+    metaDescription:
+      "13º salário: 1/12 do salário por mês trabalhado, 1ª parcela até 30/11 e 2ª até 20/12. Veja o proporcional na demissão, a justa causa e o 13º do INSS.",
+    keywords: [
+      "13º salário",
+      "décimo terceiro salário",
+      "13º salário proporcional",
+      "13º salário na rescisão",
+      "13º salário justa causa",
+      "13º salário pedido de demissão",
+      "primeira parcela do 13º",
+      "segunda parcela do 13º",
+      "13º do INSS abono anual",
+      "como calcular 13º salário",
+    ],
+    excerpt:
+      "Quem tem direito ao 13º, como se calcula por mês trabalhado, os prazos das duas parcelas, o que acontece na demissão e na justa causa e como funciona o 13º do INSS.",
+    content: {
+      intro:
+        "Em resumo: o 13º salário é pago a todo empregado e vale 1/12 da remuneração de dezembro por mês trabalhado no ano, contando como mês inteiro a fração de 15 dias ou mais (Lei 4.090/1962). A primeira parcela, de metade do salário, é paga entre fevereiro e novembro, e a segunda até 20 de dezembro (Lei 4.749/1965). Quem sai da empresa recebe o 13º proporcional na rescisão, salvo na dispensa por justa causa. Aposentados, pensionistas e quem recebeu no ano certos benefícios do INSS têm o abono anual, que funciona como um 13º.",
+      whatIs:
+        "O 13º salário, chamado na lei de gratificação de Natal, é um direito previsto na Constituição (art. 7º, VIII) e garantido também à empregada e ao empregado doméstico (art. 7º, § 1º). O valor é calculado sobre a remuneração de dezembro: cada mês trabalhado no ano vale 1/12, e a fração igual ou maior que 15 dias conta como mês inteiro (Lei 4.090/1962, art. 1º, §§ 1º e 2º). Faltas legais e justificadas não diminuem o valor (art. 2º). Sobre o 13º também incide o depósito de 8% do FGTS (Lei 8.036/1990, art. 15).",
+      whenYouHaveRight: [
+        "Todo empregado, urbano ou rural, e também a empregada e o empregado doméstico",
+        "Quem trabalha sem carteira assinada também tem direito, mas precisa provar o vínculo de emprego",
+        "Quem foi dispensado sem justa causa ou pediu demissão recebe o 13º proporcional na rescisão",
+        "No acordo do art. 484-A da CLT, o 13º proporcional é pago por inteiro",
+        "No fim de contrato com prazo certo, inclusive o de safra, e na saída por aposentadoria, o 13º também é pago proporcionalmente (Lei 4.090/1962, art. 1º, § 3º)",
+        "Quem é dispensado por justa causa não recebe o 13º proporcional daquele ano (Decreto 10.854/2021, art. 82)",
+        "Quem recebe do INSS aposentadoria, pensão por morte, auxílio-doença, auxílio-acidente, auxílio-reclusão ou salário-maternidade tem o abono anual (Lei 8.213/1991, art. 40; Decreto 3.048/1999, art. 120)",
+      ],
+      documents: [
+        "Contracheques do ano, para conferir a primeira parcela e os descontos",
+        "Carteira de trabalho digital, com a data de admissão e, se for o caso, a de saída",
+        "Termo de rescisão (TRCT), que mostra quantos avos de 13º foram pagos na saída",
+        "Extrato do FGTS, para ver se o depósito de 8% sobre o 13º foi feito",
+        "Comprovante do adiantamento, se ele foi pago junto com as férias",
+        "Para quem recebe do INSS: o extrato de pagamento do Meu INSS, onde aparece o abono anual",
+      ],
+      deadlines:
+        "A primeira parcela deve ser paga em algum mês entre fevereiro e novembro, e a segunda até 20 de dezembro (Lei 4.749/1965, arts. 1º e 2º). Quem quiser receber a primeira parcela junto com as férias precisa pedir no mês de janeiro (art. 2º, § 2º). Na rescisão, o 13º proporcional entra nas verbas que a empresa tem 10 dias para pagar (CLT, art. 477, § 6º). Para cobrar na Justiça do Trabalho, o prazo é de 2 anos depois do fim do contrato, e a ação alcança os valores dos 5 anos anteriores a ela (Constituição, art. 7º, XXIX).",
+      faq: [
+        {
+          question: "Como calcular o 13º salário?",
+          answer:
+            "Divida a remuneração de dezembro por 12 e multiplique pelo número de meses trabalhados no ano, contando como mês inteiro aquele em que a pessoa trabalhou 15 dias ou mais (Lei 4.090/1962, art. 1º). Quem trabalhou o ano todo recebe uma remuneração inteira, somadas as duas parcelas. Para quem ganha comissão ou outro valor variável, a parte variável é calculada pela média do ano, com acerto até 10 de janeiro (Decreto 10.854/2021, art. 77).",
+        },
+        {
+          question: "Quando cai a primeira e a segunda parcela?",
+          answer:
+            "A primeira, de metade do salário do mês anterior, pode ser paga em qualquer mês entre fevereiro e novembro, e a empresa não precisa pagar todos os empregados no mesmo mês. A segunda vence em 20 de dezembro, com o desconto do que já foi adiantado (Lei 4.749/1965, arts. 1º e 2º).",
+        },
+        {
+          question: "Quem pede demissão recebe 13º?",
+          answer:
+            "Recebe. O 13º proporcional é devido em qualquer saída, menos na dispensa por justa causa (Decreto 10.854/2021, art. 82). Ele é calculado sobre a remuneração do mês da rescisão, por mês trabalhado no ano.",
+        },
+        {
+          question: "Quem é demitido por justa causa perde o 13º?",
+          answer:
+            "Perde o 13º proporcional do ano em que saiu (Decreto 10.854/2021, art. 82). O 13º de um ano anterior que ficou sem pagamento continua sendo devido. Se a justa causa for revertida na Justiça do Trabalho, o 13º proporcional passa a ser devido.",
+        },
+        {
+          question: "Quem está afastado pelo INSS recebe 13º?",
+          answer:
+            "Em regra, recebe de duas fontes. A empresa paga o 13º pelos meses trabalhados no ano, porque durante o benefício o empregado fica em licença não remunerada (CLT, art. 476), e o INSS paga o abono anual pelo período do benefício, calculado da mesma forma que o 13º (Lei 8.213/1991, art. 40). Quando o afastamento vem de acidente do trabalho, a conta tem regras próprias e vale conferir os valores.",
+        },
+        {
+          question: "Aposentado recebe 13º? Quando o INSS paga?",
+          answer:
+            "Recebe o abono anual, que é o 13º do INSS, assim como quem recebeu no ano pensão por morte, auxílio-doença, auxílio-acidente, auxílio-reclusão ou salário-maternidade (Decreto 3.048/1999, art. 120). A partir de 1º de janeiro de 2027, o salário-paternidade também entra na lista (Decreto 13.213/2026). Pela regra do decreto, a primeira parcela sai com o benefício de agosto e a segunda com o de novembro. Em alguns anos, o governo antecipou o pagamento por decreto, como em 2024 (Decreto 11.947/2024).",
+        },
+        {
+          question: "O BPC/LOAS tem 13º?",
+          answer:
+            "Não. O BPC não está na lista de benefícios com abono anual (Lei 8.213/1991, art. 40, e Decreto 3.048/1999, art. 120). Por isso, quem recebe só o BPC não tem 13º.",
+        },
+        {
+          question: "O 13º tem FGTS?",
+          answer:
+            "Tem. A empresa deve depositar 8% do valor do 13º no FGTS, como faz com o salário (Lei 8.036/1990, art. 15). Na dispensa sem justa causa, esses depósitos também entram na base da multa de 40%, que é calculada sobre todos os depósitos do contrato (art. 18, § 1º).",
+        },
+      ],
+      sections: [
+        {
+          title: "Como calcular o 13º, com exemplo",
+          paragraphs: [
+            "A conta é a remuneração de dezembro dividida por 12, vezes o número de meses trabalhados no ano. Quem foi contratado em 10 de março, por exemplo, trabalhou 22 dias em março, que contam como mês inteiro, e tem direito a 10/12 em dezembro, de março a dezembro. Com remuneração de R$ 3.000, isso dá R$ 2.500 brutos.",
+            "A base é a remuneração, e não só o salário-base (Lei 4.090/1962, art. 1º, § 1º). Para quem tem parte variável, como comissões, o decreto manda somar os valores variáveis do ano e tirar a média, com revisão até 10 de janeiro (Decreto 10.854/2021, art. 77).",
+          ],
+        },
+        {
+          title: "As duas parcelas",
+          paragraphs: [
+            "A primeira parcela é um adiantamento de metade do salário recebido no mês anterior e pode ser paga de fevereiro a novembro. A empresa escolhe o mês e não precisa pagar todos ao mesmo tempo (Lei 4.749/1965, art. 2º). Quem prefere receber com as férias deve pedir em janeiro (art. 2º, § 2º).",
+            "A segunda parcela vence em 20 de dezembro e corresponde ao valor total menos o adiantamento (art. 1º).",
+          ],
+        },
+        {
+          title: "13º na demissão e na justa causa",
+          paragraphs: [
+            "Na saída, a empresa paga o 13º proporcional junto com as outras verbas, calculado sobre a remuneração do mês da rescisão (Lei 4.090/1962, art. 3º). Se a primeira parcela já foi adiantada, ela é descontada do valor devido (Lei 4.749/1965, art. 3º). Os dias de aviso prévio, mesmo indenizado, contam como tempo de serviço (CLT, art. 487, § 1º) e podem aumentar os avos do 13º.",
+            "A tabela resume o 13º proporcional em cada forma de saída. Só a dispensa por justa causa tira o 13º do ano (Decreto 10.854/2021, art. 82), e no acordo do art. 484-A da CLT ele é pago por inteiro, sem o corte pela metade que vale para o aviso indenizado e a multa do FGTS.",
+          ],
+          tabela: {
+            colunas: ["Como o contrato terminou", "13º proporcional"],
+            linhas: [
+              ["Dispensa sem justa causa", "Sim"],
+              ["Pedido de demissão", "Sim"],
+              ["Acordo (art. 484-A da CLT)", "Sim, por inteiro"],
+              ["Fim do contrato com prazo certo", "Sim"],
+              ["Saída por aposentadoria", "Sim"],
+              ["Dispensa por justa causa", "Não"],
+            ],
+          },
+        },
+        {
+          title: "13º de quem recebe do INSS",
+          paragraphs: [
+            "Quem recebe aposentadoria, pensão por morte, auxílio-doença, auxílio-acidente, auxílio-reclusão ou salário-maternidade tem direito ao abono anual, calculado como o 13º sobre o valor do benefício de dezembro (Lei 8.213/1991, art. 40; Decreto 3.048/1999, art. 120). A partir de 1º de janeiro de 2027, o salário-paternidade também entra nessa lista (Decreto 13.213/2026).",
+            "Pela regra do decreto, a primeira parcela, de até metade do benefício, é paga junto com o benefício de agosto, e a segunda, com o de novembro (Decreto 3.048/1999, art. 120, § 1º). O BPC/LOAS não tem abono anual.",
+          ],
+        },
+        {
+          title: "Quando vale pedir uma análise",
+          paragraphs: [
+            "Vale conferir quando a primeira parcela não veio até novembro, a segunda passou de 20 de dezembro, a rescisão pagou menos avos do que o tempo trabalhado, a justa causa tirou o 13º sem motivo claro ou o FGTS sobre o 13º não aparece no extrato. A equipe do escritório pode analisar os documentos pelo WhatsApp e explicar os caminhos possíveis.",
+          ],
+        },
+      ],
+      titulos: { quando: "Quem tem direito ao 13º", documentos: "Documentos para conferir o 13º", prazos: "Prazos de pagamento e para cobrar" },
+    },
+    relatedActions: ["verbas-rescissorias", "demissao-sem-justa-causa"],
+    relacionadosFixos: [
+      "trabalhista/verbas-rescisorias-o-que-voce-tem-direito",
+      "trabalhista/aviso-previo",
+      "trabalhista/ferias-nao-pagas-como-receber",
+    ],
+    perguntasFixas: ["o-que-sao-verbas-rescisorias", "como-calcular-rescisao-trabalhista"],
+    updatedAt: "2026-12-29",
+  },
 ];

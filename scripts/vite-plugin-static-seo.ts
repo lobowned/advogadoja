@@ -464,6 +464,7 @@ async function loadData(root: string) {
       noindex: await load("src/data/noindex-paths.ts"),
       articlesMeta: await load("src/data/blog-articles-meta.ts"),
       faqsMeta: await load("src/data/faqs-meta.ts"),
+      perguntasDoArtigo: await load("src/lib/perguntas-do-artigo.ts"),
       componentSources: Object.fromEntries(
         COMPONENT_PAGES.map((c) => {
           try {
@@ -693,6 +694,8 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
     const relacionados: any[] = d.articles?.getRelatedArticles?.(a, 4) || [];
     // A página React mostra 3 relacionados (getRelatedArticles com o limite padrão)
     const relacionadosReact: any[] = d.articles?.getRelatedArticles?.(a) || [];
+    // As mesmas perguntas que a página React mostra no fim do artigo (src/lib/perguntas-do-artigo.ts)
+    const perguntasRel: any[] = d.perguntasDoArtigo?.perguntasDoArtigo?.(a, d.faqsMeta?.faqsMeta || []) || [];
     pages.push({
       route,
       ogType: "article",
@@ -703,6 +706,9 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       intro: c.intro || a.excerpt,
       sections,
       faq,
+      linkGroups: [
+        { h2: "Perguntas relacionadas", links: perguntasRel.map((f) => ({ href: `/perguntas/${f.slug}`, label: f.question })) },
+      ],
       links: [
         ...relacionados.map((r) => ({ href: `/artigos/${r.nicheId}/${r.slug}`, label: r.title })),
         { href: `/artigos/${a.nicheId}`, label: niche?.name || "Artigos" },

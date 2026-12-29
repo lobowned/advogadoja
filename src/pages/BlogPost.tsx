@@ -58,6 +58,9 @@ interface BlogPostProps {
 }
 
 import { triagemDoArtigo } from "@/lib/triagem-por-artigo";
+import { perguntasDoArtigo } from "@/lib/perguntas-do-artigo";
+// Índice leve das perguntas (sem as respostas), para o bloco "Perguntas relacionadas".
+import { faqsMeta } from "@/data/faqs-meta";
 
 const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
   const params = useParams();
@@ -100,6 +103,8 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
   }
 
   const { article, related: relatedArticles } = dados;
+  // As mesmas do HTML pronto (vite-plugin-static-seo): da área do artigo, as de assunto mais parecido primeiro.
+  const perguntasRelacionadas = perguntasDoArtigo(article, faqsMeta);
   const area = AREA_BY_NICHE[nicheId] ?? AREA_BY_NICHE.consumidor;
   const extraSections = article.content.sections ?? [];
   const readingTime = getArticleReadingTime(article.content);
@@ -450,6 +455,26 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
                   </ul>
                 </div>
               </section>
+
+              {/* Perguntas relacionadas: até 29/12/2026 os artigos não levavam a nenhuma página de perguntas */}
+              {perguntasRelacionadas.length > 0 && (
+                <section className="mb-12">
+                  <h2 className="text-xl font-bold mb-4">Perguntas relacionadas</h2>
+                  <ul className="divide-y rounded-lg border bg-card">
+                    {perguntasRelacionadas.map((p) => (
+                      <li key={p.slug}>
+                        <Link
+                          to={`/perguntas/${p.slug}`}
+                          className="flex items-start justify-between gap-4 p-4 transition-colors hover:bg-muted/50"
+                        >
+                          <span className="text-foreground leading-snug">{p.question}</span>
+                          <span aria-hidden="true" className="text-primary shrink-0">→</span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )}
 
               {/* Related Articles */}
               {relatedArticles.length > 0 && (

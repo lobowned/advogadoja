@@ -1802,6 +1802,8 @@ Se o contrato tiver cláusula que permite encerrar antes do prazo, aplicam-se as
   // 10.854/2021 deu nova redação só ao § 1º. CLT, arts. 457, § 2º, e 462.
   {
     id: 'trab-8',
+    // Item 172 (29/12/2026): uso do vale (Lei 14.442/2022, art. 2º) e o limite do vale-transporte (Lei 7.418/1985,
+    // art. 4º, parágrafo único) lidos no Planalto; o limite de 20% do PAT foi conferido no item 74.
     slug: 'empresa-pode-descontar-vale-refeicao-salario',
     question: 'A empresa pode descontar vale-refeição do salário?',
     answer: `**Sim, mas com limites.** O desconto do vale-refeição (VR) ou do vale-alimentação é permitido quando previsto, mas deve respeitar regras:
@@ -1814,6 +1816,14 @@ Se o contrato tiver cláusula que permite encerrar antes do prazo, aplicam-se as
 **Se a empresa não participa do PAT:**
 - Valem o contrato e a convenção ou o acordo coletivo da categoria
 - O desconto precisa estar previsto e autorizado (CLT, art. 462)
+
+**Onde o vale pode ser usado:**
+- O vale-refeição e o vale-alimentação servem só para pagar refeições em restaurantes e lugares parecidos ou para comprar alimentos no comércio (Lei 14.442/2022, art. 2º)
+- Por isso o cartão não funciona como dinheiro livre: o valor fica preso à alimentação
+
+**Não confunda com o vale-transporte:**
+- No vale-transporte, o trabalhador paga no máximo 6% do salário básico e a empresa cobre o que passar disso (Lei 7.418/1985, art. 4º, parágrafo único)
+- Os limites não se misturam: 20% do custo da refeição no PAT e 6% do salário básico no transporte. Se aparecerem os dois descontos no contracheque, cada um é conferido pela sua regra
 
 **O que NÃO pode:**
 - Descontar mais que o limite aplicável

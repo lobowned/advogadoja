@@ -4,7 +4,9 @@ import Navbar from "@/components/Navbar";
 import PageTransition from "@/components/motion/PageTransition";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import NotFound from "@/pages/NotFound";
-import { getGuia, ancora, contarPalavras } from "@/data/guias";
+import { getGuia, ancora, contarPalavras, areaDasPerguntas } from "@/data/guias";
+// Índice leve das perguntas (sem as respostas), para a caixa "Perguntas sobre a área".
+import { faqsMeta } from "@/data/faqs-meta";
 // Índice leve dos artigos (sem o texto): a página não baixa o texto de todos os artigos.
 import { articlesMeta } from "@/data/blog-articles-meta";
 import { trackWhatsAppConversion } from "@/lib/trackWhatsApp";
@@ -29,6 +31,10 @@ const GuiaPage = () => {
   const artigos = [...new Set(guia.artigosRelacionados)]
     .map((href) => ({ href, titulo: tituloDoArtigo(href) }))
     .filter((a): a is { href: string; titulo: string } => Boolean(a.titulo));
+  // As perguntas indexáveis da área, também no HTML pronto (vite-plugin-static-seo). Até 29/12/2026 o guia,
+  // que tem link da página inicial, não levava a nenhuma página de perguntas.
+  const areaPerguntas = areaDasPerguntas(guia.slug);
+  const perguntas = faqsMeta.filter((f) => f.area === areaPerguntas && !f.noindex);
 
   const autor = {
     "@type": "Person",
@@ -223,6 +229,19 @@ const GuiaPage = () => {
                 </ul>
               </div>
             </section>
+
+            {perguntas.length > 0 && (
+              <section className="border border-border rounded p-6 bg-card mb-12">
+                <h2 className="font-display text-2xl mb-4">Perguntas sobre {guia.area.toLowerCase()}</h2>
+                <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-2 text-sm">
+                  {perguntas.map((p) => (
+                    <li key={p.slug}>
+                      <Link to={`/perguntas/${p.slug}`} className="text-foreground underline-offset-4 hover:underline">{p.question}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
 
             <p className="text-xs text-muted-foreground mb-4">
               Este guia tem caráter informativo e não constitui consulta jurídica. Cada situação depende de documentos e fatos próprios.

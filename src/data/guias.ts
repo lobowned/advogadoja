@@ -19,6 +19,9 @@ export const guias: Guia[] = [
 
 export const getGuia = (slug: string | undefined) => guias.find((g) => g.slug === slug);
 
+/** Área das perguntas (src/data/faqs-meta.ts) de cada guia: o guia criminal usa a área "penal". */
+export const areaDasPerguntas = (slug: string) => (slug === "criminal" ? "penal" : slug);
+
 /** Âncora estável para o sumário a partir do H2. */
 export const ancora = (texto: string) =>
   texto

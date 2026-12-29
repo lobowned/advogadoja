@@ -32,7 +32,9 @@ const RentArrearsCalculator = () => {
 
     const aluguel = parseValue(valorAluguel);
     const meses = parseNumber(mesesAtraso);
-    const multa = parseValue(multaContratual) || aluguel * 0.1; // 10% padrão se não informado
+    const multaInformada = parseValue(multaContratual);
+    // Em branco: 10% de cada aluguel atrasado (antes, 10% de um aluguel só; item 134 do SEO-LOOP, 29/12/2026).
+    const multa = multaInformada || aluguel * 0.1 * meses;
     const extrasValor = parseValue(extras);
 
     // Cálculos
@@ -51,7 +53,7 @@ const RentArrearsCalculator = () => {
         total: total,
         items: [
           { label: "Aluguéis em Atraso", value: totalAlugueis, description: `${meses} meses × R$ ${aluguel.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}` },
-          { label: "Multa Contratual", value: multa, description: "Multa por atraso prevista no contrato" },
+          { label: "Multa Contratual", value: multa, description: multaInformada ? "Multa informada, prevista no contrato" : "Suposição: 10% de cada aluguel atrasado; vale a multa do contrato" },
           { label: "Juros de Mora (1% a.m.)", value: jurosMora, description: `Suposição: 1% ao mês sobre cada aluguel, pelo atraso de cada um (${mesesDeAtrasoSomados} meses de atraso somados); vale a taxa do contrato e, sem ela, a taxa legal do Código Civil (Selic menos IPCA)` },
           { label: "Correção Monetária", value: correcaoMonetaria, description: "Suposição: 0,4% ao mês sobre cada aluguel, pelo atraso de cada um; vale o índice do contrato" },
           { label: "Encargos (IPTU, Cond.)", value: totalExtras, description: "Despesas acessórias em atraso" },
@@ -105,7 +107,7 @@ const RentArrearsCalculator = () => {
             value={multaContratual}
             onChange={setMultaContratual}
             placeholder="R$ 0,00"
-            tooltip="Multa prevista no contrato (padrão: 10% do aluguel)"
+            tooltip="Valor total da multa do contrato; em branco, a conta usa 10% de cada aluguel atrasado"
             type="currency"
           />
 

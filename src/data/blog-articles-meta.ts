@@ -2102,10 +2102,11 @@ export const articlesMeta: ArticleMeta[] = [
    "perda da qualidade de segurado",
    "qualidade de segurado inss",
    "carência auxílio-doença",
+   "carência salário-maternidade",
    "quantos meses de carência"
   ],
-  "updatedAt": "2026-11-08",
-  "readingTime": 9,
+  "updatedAt": "2026-12-29",
+  "readingTime": 10,
   "documentsCount": 5
  },
  {

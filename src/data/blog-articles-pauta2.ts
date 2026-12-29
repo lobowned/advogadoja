@@ -955,6 +955,9 @@ export const pauta2Articles: BlogArticle[] = [
   // Conferido em 08/11/2026 no Planalto: Lei 8.213/1991 arts. 15, 24 a 27-A e 151 (texto
   // compilado); Lei 10.666/2003 art. 3º. STF, ADIs 2.110 e 2.111 (2024), sobre a carência do
   // salário-maternidade da contribuinte individual e da facultativa.
+  // Atualizado em 29/12/2026: salário-maternidade sem carência para todas as seguradas, conforme a
+  // IN PRES/INSS 128/2022, arts. 195, VI, e 200, § 4º (incluídos pela IN 188/2025), conferida no
+  // Portal IN do INSS em 29/12/2026.
   // ============================================================
   {
     id: "qualidade-de-segurado-carencia",
@@ -971,13 +974,14 @@ export const pauta2Articles: BlogArticle[] = [
       "perda da qualidade de segurado",
       "qualidade de segurado inss",
       "carência auxílio-doença",
+      "carência salário-maternidade",
       "quantos meses de carência",
     ],
     excerpt:
       "Qualidade de segurado é estar protegido pelo INSS; carência é o número mínimo de contribuições de cada benefício. Quem para de contribuir mantém a proteção por 12 meses, que podem chegar a 36, e alguns benefícios não exigem carência.",
     content: {
       intro:
-        "Em resumo: para receber quase todo benefício do INSS é preciso ter qualidade de segurado, ou seja, estar coberto pela Previdência na data do fato (doença, parto, prisão, morte), e cumprir a carência, que é o número mínimo de contribuições mensais exigido para cada benefício. Quem para de contribuir não perde a proteção na hora: há o período de graça, em regra de 12 meses, que pode chegar a 24 para quem tem mais de 120 contribuições e a 36 para o desempregado (art. 15 da Lei 8.213/1991). A carência é de 12 contribuições no auxílio por incapacidade e na aposentadoria por invalidez, 24 no auxílio-reclusão e 180 nas aposentadorias; pensão por morte e auxílio-acidente não exigem carência (arts. 25 e 26).",
+        "Em resumo: para receber quase todo benefício do INSS é preciso ter qualidade de segurado, ou seja, estar coberto pela Previdência na data do fato (doença, parto, prisão, morte), e cumprir a carência, que é o número mínimo de contribuições mensais exigido para cada benefício. Quem para de contribuir não perde a proteção na hora: há o período de graça, em regra de 12 meses, que pode chegar a 24 para quem tem mais de 120 contribuições e a 36 para o desempregado (art. 15 da Lei 8.213/1991). A carência é de 12 contribuições no auxílio por incapacidade e na aposentadoria por invalidez, 24 no auxílio-reclusão e 180 nas aposentadorias (art. 25); pensão por morte, auxílio-acidente e salário-maternidade não exigem carência (art. 26 e, no salário-maternidade, decisão do STF de 2024).",
       whatIs:
         "Qualidade de segurado é a condição de quem está coberto pelo INSS: quem trabalha com carteira assinada, quem contribui como autônomo, MEI ou facultativo e quem está recebendo benefício. Carência é outra coisa: é o número mínimo de contribuições mensais que a lei exige para cada benefício (art. 24). Os dois requisitos são analisados juntos, e é possível ter um sem o outro: alguém pode ter muitos anos de contribuição e ter perdido a qualidade de segurado, ou estar coberto sem ter ainda a carência suficiente.",
       whenYouHaveRight: [
@@ -986,7 +990,7 @@ export const pauta2Articles: BlogArticle[] = [
         "Mais 12 meses, até 24, para quem tem mais de 120 contribuições sem perda da qualidade de segurado (art. 15, § 1º)",
         "Mais 12 meses para o desempregado, o que pode chegar a 36 meses (art. 15, § 2º); a Justiça aceita provar o desemprego por outros meios além do registro no órgão do Ministério do Trabalho",
         "Contribuinte facultativo: 6 meses depois da última contribuição (art. 15, VI)",
-        "Benefícios sem carência: pensão por morte, salário-família, auxílio-acidente e auxílio por incapacidade ou aposentadoria por invalidez decorrentes de acidente de qualquer natureza, doença do trabalho ou doença grave da lista legal (art. 26)",
+        "Benefícios sem carência: pensão por morte, salário-família, auxílio-acidente, salário-maternidade (desde a decisão do STF de 2024) e auxílio por incapacidade ou aposentadoria por invalidez decorrentes de acidente de qualquer natureza, doença do trabalho ou doença grave da lista legal (art. 26)",
       ],
       documents: [
         "Extrato do CNIS, no Meu INSS",
@@ -1011,12 +1015,12 @@ export const pauta2Articles: BlogArticle[] = [
         {
           question: "O que é carência e quantas contribuições preciso?",
           answer:
-            "É o número mínimo de contribuições mensais para cada benefício: 12 para o auxílio por incapacidade temporária (auxílio-doença) e a aposentadoria por invalidez, 24 para o auxílio-reclusão e 180 para as aposentadorias por idade, por tempo e especial (art. 25). Pensão por morte, salário-família e auxílio-acidente não exigem carência (art. 26).",
+            "É o número mínimo de contribuições mensais para cada benefício: 12 para o auxílio por incapacidade temporária (auxílio-doença) e a aposentadoria por invalidez, 24 para o auxílio-reclusão e 180 para as aposentadorias por idade, por tempo e especial (art. 25). Pensão por morte, salário-família e auxílio-acidente não exigem carência (art. 26), e o salário-maternidade também não, desde a decisão do STF de 2024 (ADI 2.110).",
         },
         {
           question: "Perdi a qualidade de segurado. E agora?",
           answer:
-            "Volte a contribuir: a proteção recomeça com a nova filiação. Para auxílio por incapacidade, aposentadoria por invalidez, salário-maternidade e auxílio-reclusão, é preciso cumprir, a partir da volta, metade da carência exigida, como 6 contribuições no auxílio por incapacidade (art. 27-A). Nas aposentadorias, as contribuições antigas continuam valendo: a perda da qualidade não é considerada na aposentadoria por tempo e especial, nem na por idade para quem já tem a carência (art. 3º da Lei 10.666/2003).",
+            "Volte a contribuir: a proteção recomeça com a nova filiação. Para auxílio por incapacidade, aposentadoria por invalidez e auxílio-reclusão, é preciso cumprir, a partir da volta, metade da carência exigida, como 6 contribuições no auxílio por incapacidade (art. 27-A). O salário-maternidade, que esse artigo também cita, não exige mais nenhuma contribuição mínima desde a decisão do STF de 2024: basta ter qualidade de segurada na data do parto (Instrução Normativa PRES/INSS 128/2022, art. 200). Nas aposentadorias, as contribuições antigas continuam valendo: a perda da qualidade não é considerada na aposentadoria por tempo e especial, nem na por idade para quem já tem a carência (art. 3º da Lei 10.666/2003).",
         },
         {
           question: "Doença grave dispensa carência?",
@@ -1031,7 +1035,7 @@ export const pauta2Articles: BlogArticle[] = [
         {
           question: "Autônoma precisa de carência para o salário-maternidade?",
           answer:
-            "A lei previa 10 contribuições para a contribuinte individual e a facultativa (art. 25, III), mas o STF considerou inconstitucional essa exigência ao julgar as ADIs 2.110 e 2.111, em 2024. Ela precisa ter qualidade de segurada na data do parto, da adoção ou do afastamento.",
+            "Não. A lei previa 10 contribuições para a contribuinte individual, a facultativa e a segurada especial (art. 25, III), mas o STF considerou inconstitucional essa exigência ao julgar as ADIs 2.110 e 2.111, em 2024. O INSS aplica a decisão aos pedidos feitos desde 5 de abril de 2024 e aos que estavam pendentes nessa data (Instrução Normativa PRES/INSS 128/2022, art. 200, § 4º). Ela precisa ter qualidade de segurada na data do parto, da adoção ou do afastamento.",
         },
         {
           question: "Como sei se ainda tenho qualidade de segurado?",
@@ -1057,14 +1061,14 @@ export const pauta2Articles: BlogArticle[] = [
         {
           title: "Carência de cada benefício",
           paragraphs: [
-            "A carência é contada em contribuições mensais (art. 24): 12 para o auxílio por incapacidade temporária e a aposentadoria por invalidez; 180 para as aposentadorias por idade, por tempo e especial; 24 para o auxílio-reclusão; e 10 para o salário-maternidade da contribuinte individual, da facultativa e da segurada especial, regra que o STF derrubou em 2024 para a contribuinte individual e a facultativa (art. 25).",
-            "Não exigem carência a pensão por morte, o salário-família, o auxílio-acidente, o salário-maternidade da empregada, da doméstica e da avulsa, e o auxílio por incapacidade ou a aposentadoria por invalidez quando vêm de acidente de qualquer natureza, de doença profissional ou do trabalho ou de doença grave da lista legal (art. 26).",
+            "A carência é contada em contribuições mensais (art. 24): 12 para o auxílio por incapacidade temporária e a aposentadoria por invalidez; 180 para as aposentadorias por idade, por tempo e especial; e 24 para o auxílio-reclusão (art. 25). A lei também previa 10 para o salário-maternidade da contribuinte individual, da facultativa e da segurada especial, mas o STF derrubou essa exigência em 2024, e o INSS passou a conceder o benefício sem carência a todas as seguradas (Instrução Normativa PRES/INSS 128/2022, art. 195, VI).",
+            "Não exigem carência a pensão por morte, o salário-família, o auxílio-acidente e o auxílio por incapacidade ou a aposentadoria por invalidez quando vêm de acidente de qualquer natureza, de doença profissional ou do trabalho ou de doença grave da lista legal (art. 26). O salário-maternidade também não exige: a lei já dispensava a empregada, a doméstica e a avulsa, e a decisão do STF estendeu a dispensa às demais seguradas.",
           ],
         },
         {
           title: "Perdi a qualidade de segurado: como recuperar",
           paragraphs: [
-            "Basta voltar a contribuir para recuperar a proteção. Para auxílio por incapacidade, aposentadoria por invalidez, salário-maternidade e auxílio-reclusão, a lei exige, a partir da nova filiação, metade da carência do benefício: 6 contribuições para o auxílio por incapacidade e 12 para o auxílio-reclusão (art. 27-A). Para o autônomo, conta a partir do primeiro pagamento feito em dia.",
+            "Basta voltar a contribuir para recuperar a proteção. Para auxílio por incapacidade, aposentadoria por invalidez e auxílio-reclusão, a lei exige, a partir da nova filiação, metade da carência do benefício: 6 contribuições para o auxílio por incapacidade e 12 para o auxílio-reclusão (art. 27-A). Para o autônomo, conta a partir do primeiro pagamento feito em dia. O artigo também cita o salário-maternidade, mas, desde a decisão do STF de 2024, o INSS não exige nenhuma contribuição mínima para esse benefício depois da volta (Instrução Normativa PRES/INSS 128/2022, art. 200).",
             "Nas aposentadorias, o tempo antigo não se perde. A perda da qualidade de segurado não é considerada na aposentadoria por tempo de contribuição e na especial, e na aposentadoria por idade também não, desde que a pessoa já tenha a carência exigida (art. 3º da Lei 10.666/2003).",
           ],
         },
@@ -1078,7 +1082,7 @@ export const pauta2Articles: BlogArticle[] = [
       ],
     },
     relatedActions: ["auxilio-doenca", "aposentadoria", "pensao-morte"],
-    updatedAt: "2026-11-08",
+    updatedAt: "2026-12-29",
   },
 
   // ============================================================

@@ -659,6 +659,8 @@ export const pauta3Articles: BlogArticle[] = [
   // e o calendário do abono do MTE de 09/12/2026 (artigo do abono).
   // Item 183 (29/12/2026): seção do MEI em 2027 conferida no Planalto no item 182: LC 238/2026, arts. 1º, 2º e 10;
   // LC 123/2006, arts. 18-A, § 11, e 18-C; LC 214/2025, arts. 517 e 544, III, e o Anexo VII dos valores fixos do MEI.
+  // Item 185 (29/12/2026): Portaria Conjunta RFB/PGFN 740/2026 lida no DOU (arts. 2º, 4º, 10 e 11); 20/2/2027 é sábado, e o DAS
+  // de janeiro vence em 22/2 (Resolução CGSN 140/2018, art. 40).
   // ============================================================
   {
     id: "o-que-muda-em-2027",
@@ -709,7 +711,7 @@ export const pauta3Articles: BlogArticle[] = [
         "Carteira de Trabalho Digital, para conferir os meses de 2025 que contam para o abono",
       ],
       deadlines:
-        "1º/1/2027: salário mínimo de R$ 1.743,00, licença-paternidade de 10 dias, perdão das dívidas do MEI, limite do MEI de R$ 110 mil e novas exigências das regras de transição. Até 10/1/2027: data que a PGFN indica para o extrato do MEI aparecer zerado no Regularize. Janeiro: portaria com o teto do INSS e as faixas de contribuição de 2027. De 25/1 a 5/2/2027: pagamento do benefício de janeiro do INSS, o primeiro com os valores de 2027 (de 1º a 5/2 para quem recebe acima do salário mínimo). 15/2/2027: começa o pagamento do abono PIS/Pasep, para os nascidos em janeiro. De 20/2 a 20/7/2027: vencem os DAS de janeiro a junho, que o MEI precisa pagar em dia para manter o perdão. 16/12/2027: a jornada máxima passa a 40 horas por semana.",
+        "1º/1/2027: salário mínimo de R$ 1.743,00, licença-paternidade de 10 dias, perdão das dívidas do MEI, limite do MEI de R$ 110 mil e novas exigências das regras de transição. Até 10/1/2027: data que a PGFN indica para o extrato do MEI aparecer zerado no Regularize. Janeiro: portaria com o teto do INSS e as faixas de contribuição de 2027. De 25/1 a 5/2/2027: pagamento do benefício de janeiro do INSS, o primeiro com os valores de 2027 (de 1º a 5/2 para quem recebe acima do salário mínimo). 15/2/2027: começa o pagamento do abono PIS/Pasep, para os nascidos em janeiro. De 22/2 a 20/7/2027: vencem os DAS de janeiro a junho, no dia 20 de cada mês ou no dia útil seguinte, que o MEI precisa pagar em dia para manter o perdão. 16/12/2027: a jornada máxima passa a 40 horas por semana.",
       faq: [
         {
           question: "Qual é o salário mínimo de 2027?",
@@ -765,8 +767,8 @@ export const pauta3Articles: BlogArticle[] = [
         {
           title: "1º de janeiro: perdão das dívidas do MEI com o INSS",
           paragraphs: [
-            "A Lei Complementar 238/2026 perdoa as contribuições do MEI ao INSS vencidas até 13 de outubro de 2026, com multa e juros (art. 5º). Segundo a Procuradoria-Geral da Fazenda Nacional (PGFN), a baixa é automática a partir de 1º de janeiro de 2027, sem pedido e sem taxa, e vale só para a parte do INSS do DAS: o ICMS e o ISS continuam devidos. Quem continua MEI precisa pagar em dia os DAS de janeiro a junho de 2027, que vencem de 20 de fevereiro a 20 de julho, ou perde o perdão (art. 5º, § 4º). Quem já pagou não recebe de volta (art. 5º, § 3º), e quem discute a dívida na Justiça precisa desistir da ação (art. 6º).",
-            "A lei não diz se os meses perdoados contam como contribuição para a aposentadoria. A PGFN informa que vai mandar ao INSS a lista dos meses perdoados e que esse efeito será definido pelo INSS. A PGFN também orienta esperar até 10 de janeiro de 2027 para ver o extrato zerado no Regularize. Não é preciso pagar taxa nem contratar ninguém para receber o perdão: desconfie de mensagem que cobre por isso.",
+            "A Lei Complementar 238/2026 perdoa as contribuições do MEI ao INSS vencidas até 13 de outubro de 2026, com multa e juros (art. 5º). A Receita Federal e a Procuradoria-Geral da Fazenda Nacional (PGFN) dão baixa nessas dívidas sem pedido a partir de 1º de janeiro de 2027, e o perdão vale só para a parte do INSS do DAS: o ICMS e o ISS continuam devidos (Portaria Conjunta RFB/PGFN 740/2026, arts. 2º e 4º). Quem continua MEI precisa pagar em dia os DAS de janeiro a junho de 2027 para não perder o perdão. Eles vencem no dia 20 de cada mês, de fevereiro a julho, ou no dia útil seguinte quando o dia 20 cai em fim de semana ou feriado: o de janeiro, por exemplo, vence em 22 de fevereiro (Lei Complementar 238/2026, art. 5º, § 4º, e art. 10 da portaria). Quem já pagou não recebe de volta (Lei Complementar 238/2026, art. 5º, § 3º), e quem discute a dívida na Justiça precisa desistir da ação (art. 6º).",
+            "A lei não diz se os meses perdoados contam como contribuição para a aposentadoria. A Receita e a PGFN vão mandar ao INSS a lista das dívidas perdoadas (art. 11 da portaria), e a PGFN informa que esse efeito será definido pelo INSS. A PGFN também orienta esperar até 10 de janeiro de 2027 para ver o extrato zerado no Regularize. Não é preciso pagar taxa nem contratar ninguém para receber o perdão: desconfie de mensagem que cobre por isso.",
           ],
         },
         {
@@ -1329,6 +1331,7 @@ export const pauta3Articles: BlogArticle[] = [
   // arts. 517 e 544, III, e o Anexo VII que ela dá à LC 123 (valores fixos do MEI em 2027 e 2028); Decreto 3.048/1999,
   // arts. 11 e 199-A. Na Receita Federal: Resolução CGSN 140/2018, arts. 40 e 104, § 2º (DAS até o dia 20).
   // Salário mínimo de 2027 (Decreto 13.219/2026) e teto de 2026 (Portaria Interministerial MPS/MF 13/2026): valores-vigentes.ts.
+  // Item 185: Portaria Conjunta RFB/PGFN 740/2026, art. 10, lida no DOU (perdão do MEI: DAS de janeiro a junho de 2027).
   // Só as perguntas fixas (perguntasSoFixas): as 27 perguntas da aposta do item 72 não ganham link novo até 15/01/2027.
   // ============================================================
   {
@@ -1450,7 +1453,7 @@ export const pauta3Articles: BlogArticle[] = [
           paragraphs: [
             "A parte do INSS no DAS sobe de R$ 81,05 para R$ 87,15 a partir da contribuição de janeiro de 2027, que vence em fevereiro, porque acompanha o salário mínimo (Lei Complementar 123/2006, art. 18-A, § 11). O limite de faturamento do MEI passa de R$ 81 mil para R$ 110 mil em 2027 e para R$ 140 mil a partir de 2028, e o MEI pode ter até 2 empregados, que recebam um salário mínimo ou o piso da categoria (Lei Complementar 238/2026, arts. 1º, 2º e 10).",
             "Com a reforma tributária, o DAS passa a ter também a CBS e o IBS, que somam R$ 1,00 por mês em 2027 e 2028; o ICMS (R$ 1,00) e o ISS (R$ 5,00) mantêm os valores (Lei Complementar 123/2006, art. 18-A, § 3º, V, e Anexo VII, na redação da Lei Complementar 214/2025).",
-            "A mesma Lei Complementar 238/2026 perdoou as contribuições do MEI ao INSS vencidas até 13 de outubro de 2026, desde que o MEI mantenha em dia os DAS dos 6 meses seguintes (art. 5º). Os detalhes estão na pergunta sobre o perdão das dívidas do MEI, nas perguntas relacionadas, logo abaixo.",
+            "A mesma Lei Complementar 238/2026 perdoou as contribuições do MEI ao INSS vencidas até 13 de outubro de 2026, desde que o MEI mantenha em dia os DAS de janeiro a junho de 2027 (art. 5º, § 4º, e Portaria Conjunta RFB/PGFN 740/2026, art. 10). Os detalhes estão na pergunta sobre o perdão das dívidas do MEI, nas perguntas relacionadas, logo abaixo.",
           ],
         },
         {

@@ -2085,6 +2085,7 @@ O CPC (art. 611) manda abrir o inventário em até 2 meses do óbito. O atraso p
   // 11 e 14, conferidos no Planalto. STF, ADI 2.110 (decisão de 21/03/2024), lida no portal do STF.
   // Perdão do DAS refeito em 29/12/2026 pela página de perguntas da PGFN e pela Secom: baixa automática a partir de
   // 1º/1/2027 (Portaria Conjunta RFB/PGFN 740/2026) e DAS de janeiro a junho de 2027 em dia. Detalhes na prev-10.
+  // Item 185 (29/12/2026): vencimentos "de fevereiro a julho", como na Portaria Conjunta 740/2026, art. 10, lida no DOU (20/2/2027 é sábado).
   {
     id: 'prev-6',
     slug: 'mei-tem-direito-aposentadoria',
@@ -2115,7 +2116,7 @@ Para contar o período de MEI como tempo de contribuição nas regras de transi�
 
 **Dívidas do DAS perdoadas em 2026:**
 - A Lei Complementar 238/2026 perdoou as dívidas da contribuição do MEI ao INSS vencidas até 13/10/2026, inscritas ou não em dívida ativa, com juros e multas, inclusive as que estavam parceladas (art. 5º, § 1º); o ICMS e o ISS do mesmo DAS ficam de fora
-- Em troca, quem continua MEI precisa pagar em dia os DAS de janeiro a junho de 2027, que vencem de 20 de fevereiro a 20 de julho, ou o perdão é cancelado (art. 5º, § 4º)
+- Em troca, quem continua MEI precisa pagar em dia os DAS de janeiro a junho de 2027, que vencem de fevereiro a julho, ou o perdão é cancelado (art. 5º, § 4º)
 - A baixa é automática a partir de 1º/1/2027, sem pedido e sem taxa (Portaria Conjunta RFB/PGFN 740/2026); só quem discute a dívida na Justiça precisa desistir da ação (art. 6º). Quem já pagou não recebe de volta (art. 5º, § 3º)
 - A lei não diz que os meses perdoados contam para o INSS, e a PGFN informa que isso será definido pelo próprio INSS: antes de pedir benefício, confira no extrato do CNIS (Meu INSS) quais meses aparecem pagos
 
@@ -2225,7 +2226,8 @@ Se você recebe auxílio-doença há muito tempo e sua doença é permanente, pe
 
   // Criada em 29/12/2026: Lei Complementar 238/2026, arts. 5º, 6º, 9º e 10, e Lei 8.213/1991, art. 27, II, conferidos no
   // Planalto. Regras práticas da Portaria Conjunta RFB/PGFN 740/2026 pela página oficial de perguntas da PGFN (atualizada em
-  // 06/11/2026) e pela notícia da Secom de 23/12/2026 (atualizada em 28/12/2026); o texto integral da portaria não foi lido.
+  // 06/11/2026) e pela notícia da Secom de 23/12/2026 (atualizada em 28/12/2026); texto integral da portaria lido no DOU em 29/12/2026 (item 185;
+  // Seção 1, Edição Extra A nº 204-A, de 28/10/2026, p. 34), e vencimentos pela Resolução CGSN 140/2018, art. 40 (20/2/2027 é sábado).
   {
     id: 'prev-10',
     slug: 'perdao-das-dividas-do-mei',
@@ -2234,16 +2236,18 @@ Se você recebe auxílio-doença há muito tempo e sua doença é permanente, pe
 
 **O que é perdoado:**
 - A parte do INSS que vem no DAS-MEI, vencida até 13/10/2026, com juros, multas e encargos, esteja ou não inscrita em dívida ativa (art. 5º, § 1º)
-- Vale para dívida parcelada, negociada, garantida ou em cobrança na Justiça; o parcelamento que só tem essa dívida é cancelado, e o que mistura outras dívidas é revisto pela própria PGFN
-- Quem deu baixa no CNPJ ou deixou de ser MEI depois do vencimento também tem a dívida perdoada, se ela é da época em que era MEI, salvo mudança com efeito retroativo
+- Vale para dívida parcelada, negociada, garantida ou em cobrança na Justiça. O parcelamento ou acordo que só tem essa dívida acaba em 1º/1/2027: o que já foi pago abate as dívidas dele, e o perdão alcança o que sobrar. O que mistura outras dívidas é revisto sem pedido (Portaria Conjunta RFB/PGFN 740/2026, arts. 7º e 8º)
+- Quem deu baixa no CNPJ ou deixou de ser MEI depois do vencimento também tem a dívida perdoada, se ela é da época em que era MEI, salvo mudança com efeito retroativo (art. 2º, § 1º, da portaria)
+- As dívidas perdoadas não servem para excluir o MEI do Simples Nacional ou do Simei a partir de 1º/1/2027: a exclusão que se baseava só nelas é cancelada sem pedido e, se havia outro motivo, revista (art. 12 da portaria)
 
 **O que não é perdoado:**
-- O ICMS e o ISS que vêm no mesmo DAS: são do estado e do município e continuam sendo cobrados
-- O que já foi pago não é devolvido (art. 5º, § 3º)
+- O ICMS e o ISS que vêm no mesmo DAS: são do estado e do município e continuam sendo cobrados (art. 2º, § 2º, da portaria)
+- O que já foi pago não é devolvido (Lei Complementar 238/2026, art. 5º, § 3º)
 
 **Para não perder o perdão:**
-- Quem continua MEI precisa pagar em dia os DAS de janeiro a junho de 2027, que vencem de 20 de fevereiro a 20 de julho; se atrasar, o perdão é cancelado e a dívida volta, descontado o que foi pago (art. 5º, § 4º)
-- Quem discute a dívida na Justiça precisa desistir da ação, sem pagar honorários por isso; o pedido que comprova a desistência é feito no Portal de Serviços da Receita Federal (dívida não inscrita) ou no Regularize (dívida ativa) (art. 6º)
+- Quem continua MEI precisa pagar em dia os DAS de janeiro a junho de 2027. Eles vencem no dia 20 de cada mês, de fevereiro a julho; quando o dia 20 cai em fim de semana ou feriado, vence no dia útil seguinte, como em 22/2, 22/3 e 21/6 de 2027 (Lei Complementar 238/2026, art. 5º, § 4º; Portaria Conjunta RFB/PGFN 740/2026, art. 10; Resolução CGSN 140/2018, art. 40)
+- A exigência vale só para os meses em que a pessoa ainda é MEI. A Receita confere os pagamentos quando apura as contribuições de 2027, pela declaração anual do MEI (DASN-Simei) e pelos registros de pagamento. Se faltar algum, o perdão é cancelado e a dívida volta, descontado o que foi pago, e o parcelamento que acabou não volta (art. 10, §§ 1º a 4º, da portaria)
+- Dívida com garantia, com cobrança suspensa por decisão judicial ou discutida em ação que já corria quando a lei entrou em vigor, em outubro de 2026, não tem baixa automática: é preciso desistir da ação, sem pagar honorários por isso, e comprovar a desistência no Portal de Serviços da Receita Federal (dívida não inscrita) ou no Regularize (dívida ativa); a PGFN também pode pedir a desistência no próprio processo (Lei Complementar 238/2026, art. 6º; arts. 4º, 5º e 9º da portaria)
 
 **Como conferir:**
 - No Regularize (regularize.pgfn.gov.br), em "Consulta Dívida Ativa", a contribuição do MEI aparece com o código de receita 1537
@@ -2251,14 +2255,14 @@ Se você recebe auxílio-doença há muito tempo e sua doença é permanente, pe
 - Não é preciso pagar taxa nem contratar advogado ou contador para receber o perdão; desconfie de mensagem que cobre por isso e use só os sites oficiais
 
 **Os meses perdoados contam para a aposentadoria?**
-- A lei não diz que contam. A PGFN informa que vai enviar ao INSS a lista dos meses perdoados e que os efeitos para tempo de contribuição e benefícios serão definidos pelo INSS
+- A lei não diz que contam. A Receita e a PGFN vão enviar ao INSS a lista das dívidas perdoadas e avisar se o perdão for cancelado (art. 11 da portaria); a PGFN informa que os efeitos para tempo de contribuição e benefícios serão definidos pelo INSS
 - Até o INSS decidir, não conte com esses meses: confira no extrato do CNIS (Meu INSS) quais meses aparecem como pagos antes de pedir aposentadoria ou outro benefício
 - Antes de pagar qualquer guia atrasada para completar tempo, confira as regras: para o contribuinte individual, a contribuição paga com atraso de mês anterior ao primeiro pagamento em dia não conta para a carência (Lei 8.213/1991, art. 27, II)
 
 **Importante:**
 - Mantenha o DAS em dia: além de segurar o perdão, mês pago é mês que conta no INSS`,
     area: 'previdenciario',
-    keywords: ['perdão dívida MEI', 'perdão das dívidas do MEI', 'remissão MEI', 'LC 238/2026', 'Portaria Conjunta 740/2026', 'dívida ativa MEI', 'DAS MEI atrasado', 'Regularize MEI', 'MEI meses perdoados aposentadoria'],
+    keywords: ['perdão dívida MEI', 'perdão das dívidas do MEI', 'remissão MEI', 'LC 238/2026', 'Portaria Conjunta 740/2026', 'dívida ativa MEI', 'DAS MEI atrasado', 'Regularize MEI', 'MEI meses perdoados aposentadoria', 'parcelamento MEI perdão', 'vencimento DAS MEI 2027'],
     relatedQuestions: ['prev-6', 'prev-1'],
     metaDescription: 'Perdão das dívidas do MEI: automático a partir de 1º/1/2027, sem pedido nem taxa. O que entra, os DAS de 2027 que precisam ficar em dia e o que muda no INSS.',
     updatedAt: '2026-12-29',

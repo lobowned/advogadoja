@@ -1332,6 +1332,8 @@ export const pauta3Articles: BlogArticle[] = [
   // arts. 11 e 199-A. Na Receita Federal: Resolução CGSN 140/2018, arts. 40 e 104, § 2º (DAS até o dia 20).
   // Salário mínimo de 2027 (Decreto 13.219/2026) e teto de 2026 (Portaria Interministerial MPS/MF 13/2026): valores-vigentes.ts.
   // Item 185: Portaria Conjunta RFB/PGFN 740/2026, art. 10, lida no DOU (perdão do MEI: DAS de janeiro a junho de 2027).
+  // Item 187: "carnê do INSS" é o nome popular da GPS, a guia do contribuinte individual e do facultativo (serviço "Emitir GPS" do gov.br,
+  // lido em 29/12/2026); 15/2/2027, vencimento da guia de janeiro, é segunda-feira.
   // Só as perguntas fixas (perguntasSoFixas): as 27 perguntas da aposta do item 72 não ganham link novo até 15/01/2027.
   // ============================================================
   {
@@ -1353,6 +1355,8 @@ export const pauta3Articles: BlogArticle[] = [
       "facultativo baixa renda 5%",
       "complementação INSS de 11% para 20%",
       "INSS atrasado conta para carência",
+      "valor do carnê do INSS 2027",
+      "GPS autônomo 2027",
     ],
     excerpt:
       "Quanto o autônomo, o MEI e quem contribui por conta própria pagam ao INSS em 2027, os prazos, o que acontece com a guia atrasada e o que os planos de 11% e de 5% não garantem.",
@@ -1376,12 +1380,17 @@ export const pauta3Articles: BlogArticle[] = [
         "Para o MEI: o certificado do MEI (CCMEI) e o extrato de pagamentos do DAS no PGMEI",
       ],
       deadlines:
-        "O autônomo e o facultativo pagam até o dia 15 do mês seguinte ao da contribuição (Lei 8.212/1991, art. 30, II). Quando o autônomo presta serviço a empresa, quem recolhe é a empresa, até o dia 20 do mês seguinte (Lei 10.666/2003, art. 4º). O DAS do MEI vence no dia 20 do mês seguinte e, se não houver expediente bancário nesse dia, no dia útil seguinte (Resolução CGSN 140/2018, arts. 40 e 104, § 2º). Quem para de contribuir não fica sem proteção na hora: o contribuinte individual que deixa de trabalhar mantém a qualidade de segurado por 12 meses, ou por 24 se já pagou mais de 120 contribuições sem perder essa qualidade, e o facultativo mantém por 6 meses (Lei 8.213/1991, art. 15, II, VI e § 1º).",
+        "O autônomo e o facultativo pagam a GPS, a guia que muita gente ainda chama de carnê do INSS, até o dia 15 do mês seguinte ao da contribuição (Lei 8.212/1991, art. 30, II). Quando o autônomo presta serviço a empresa, quem recolhe é a empresa, até o dia 20 do mês seguinte (Lei 10.666/2003, art. 4º). O DAS do MEI vence no dia 20 do mês seguinte e, se não houver expediente bancário nesse dia, no dia útil seguinte (Resolução CGSN 140/2018, arts. 40 e 104, § 2º). Quem para de contribuir não fica sem proteção na hora: o contribuinte individual que deixa de trabalhar mantém a qualidade de segurado por 12 meses, ou por 24 se já pagou mais de 120 contribuições sem perder essa qualidade, e o facultativo mantém por 6 meses (Lei 8.213/1991, art. 15, II, VI e § 1º).",
       faq: [
         {
           question: "Quanto o autônomo paga de INSS em 2027?",
           answer:
             "No plano comum, 20% do que recebeu no mês, a partir de R$ 348,60 (20% do salário mínimo de R$ 1.743,00) e até 20% do teto, que sai em janeiro. Quem trabalha por conta própria sem prestar serviço a empresa pode optar pelo plano simplificado, de 11% do salário mínimo (R$ 191,73), que não conta para a aposentadoria por tempo de contribuição sem complementação (Lei 8.212/1991, art. 21). Os valores novos começam na contribuição de janeiro de 2027.",
+        },
+        {
+          question: "Qual é o valor do carnê do INSS em 2027?",
+          answer:
+            "Depende do plano. A partir da contribuição de janeiro de 2027: R$ 348,60 no plano comum, de 20% sobre o salário mínimo (quem recebe ou declara mais paga 20% sobre o valor maior, até o teto); R$ 191,73 no plano simplificado, de 11%; e R$ 87,15 no plano de 5% do facultativo de baixa renda. A guia, a GPS, vence no dia 15 do mês seguinte: a de janeiro, em 15 de fevereiro de 2027. A de dezembro de 2026, paga em janeiro, ainda usa o salário mínimo de R$ 1.621,00 (Lei 8.212/1991, arts. 21 e 30, II). O MEI não usa a GPS: a parte do INSS, de R$ 87,15, vem no DAS.",
         },
         {
           question: "Quanto o MEI paga de INSS em 2027?",

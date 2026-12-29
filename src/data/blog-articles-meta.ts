@@ -2482,10 +2482,12 @@ export const articlesMeta: ArticleMeta[] = [
    "contribuição facultativa INSS",
    "facultativo baixa renda 5%",
    "complementação INSS de 11% para 20%",
-   "INSS atrasado conta para carência"
+   "INSS atrasado conta para carência",
+   "valor do carnê do INSS 2027",
+   "GPS autônomo 2027"
   ],
   "updatedAt": "2026-12-29",
-  "readingTime": 11,
+  "readingTime": 12,
   "documentsCount": 5,
   "foraDasSugestoes": true
  },

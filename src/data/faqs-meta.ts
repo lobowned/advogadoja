@@ -360,6 +360,12 @@ export const faqsMeta: FaqMeta[] = [
   "area": "previdenciario"
  },
  {
+  "id": "prev-10",
+  "slug": "perdao-das-dividas-do-mei",
+  "question": "Como funciona o perdão das dívidas do MEI?",
+  "area": "previdenciario"
+ },
+ {
   "id": "cons-30",
   "slug": "loja-pode-negar-troca-sem-nota-fiscal",
   "question": "A loja pode negar troca sem nota fiscal?",

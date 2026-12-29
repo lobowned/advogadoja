@@ -44,6 +44,7 @@ const FAQQuestion = () => {
   const relatedFAQs = getRelatedFAQs(faq.id);
   // Data da última revisão: a da própria pergunta, se houver; senão, a revisão geral das perguntas
   const revisadaEm = faq.updatedAt ?? FAQS_REVISADAS_EM;
+  const publicadaEm = faq.publishedAt ?? FAQS_PUBLICADAS_EM;
   const otherFAQs = programmaticFAQs
     .filter(f => f.area === faq.area && f.id !== faq.id)
     .slice(0, 4);
@@ -69,7 +70,7 @@ const FAQQuestion = () => {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "datePublished": FAQS_PUBLICADAS_EM,
+    "datePublished": publicadaEm,
     "dateModified": revisadaEm,
     "author": {
       "@type": "Organization",
@@ -83,7 +84,7 @@ const FAQQuestion = () => {
       "acceptedAnswer": {
         "@type": "Answer",
         "text": faq.answer.replace(/\*\*/g, '').replace(/\n/g, ' '),
-        "dateCreated": FAQS_PUBLICADAS_EM
+        "dateCreated": publicadaEm
       }
     }]
   };
@@ -94,7 +95,7 @@ const FAQQuestion = () => {
     "@type": "Article",
     "headline": faq.question,
     "description": description,
-    "datePublished": FAQS_PUBLICADAS_EM,
+    "datePublished": publicadaEm,
     "dateModified": revisadaEm,
     "author": authorSchema,
     "publisher": {

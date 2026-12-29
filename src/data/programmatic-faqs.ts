@@ -11,6 +11,8 @@ export interface ProgrammaticFAQ {
   metaDescription?: string;
   /** AAAA-MM-DD da última revisão desta pergunta; sem ela vale FAQS_REVISADAS_EM. */
   updatedAt?: string;
+  /** AAAA-MM-DD em que a pergunta entrou no site; sem ela vale FAQS_PUBLICADAS_EM. */
+  publishedAt?: string;
 }
 
 /** Primeira publicação das perguntas (criação deste arquivo no git) e última revisão completa do texto. */
@@ -2091,7 +2093,7 @@ Para contar o período de MEI como tempo de contribuição nas regras de transi�
 - Mantenha o DAS em dia: mês sem pagamento não conta como contribuição`,
     area: 'previdenciario',
     keywords: ['MEI aposentadoria', 'microempreendedor aposentadoria', 'MEI INSS benefícios', 'DAS MEI direitos', 'MEI salário-maternidade', 'complementação MEI 15%', 'perdão dívida MEI', 'LC 238/2026', 'salário-paternidade MEI'],
-    relatedQuestions: ['prev-1', 'prev-3'],
+    relatedQuestions: ['prev-1', 'prev-3', 'prev-10'],
     metaDescription: 'MEI tem direito a aposentadoria? Sim: por idade, de 1 salário mínimo, além de auxílio-doença, salário-maternidade e pensão. Veja carências e o perdão do DAS.',
     updatedAt: '2026-12-29',
   },
@@ -2186,6 +2188,48 @@ Se você recebe auxílio-doença há muito tempo e sua doença é permanente, pe
     relatedQuestions: ['prev-2', 'prev-4'],
     metaDescription: 'Auxílio-doença vira aposentadoria por invalidez quando a incapacidade fica permanente e sem reabilitação (Lei 8.213/1991, art. 42). Veja valor, 25% e revisões.',
     updatedAt: '2026-12-29',
+  },
+
+  // Criada em 29/12/2026: Lei Complementar 238/2026, arts. 5º, 6º, 9º e 10, e Lei 8.213/1991, art. 27, II, conferidos no
+  // Planalto. Regras práticas da Portaria Conjunta RFB/PGFN 740/2026 pela página oficial de perguntas da PGFN (atualizada em
+  // 06/11/2026) e pela notícia da Secom de 23/12/2026 (atualizada em 28/12/2026); o texto integral da portaria não foi lido.
+  {
+    id: 'prev-10',
+    slug: 'perdao-das-dividas-do-mei',
+    question: 'Como funciona o perdão das dívidas do MEI?',
+    answer: `**É automático.** A Lei Complementar 238/2026 perdoou as dívidas da contribuição do MEI ao INSS vencidas até 13/10/2026, com juros, multas e encargos. A Receita Federal e a Procuradoria-Geral da Fazenda Nacional (PGFN) cancelam essas dívidas nos próprios sistemas a partir de 1º/1/2027, sem pedido e sem taxa (Lei Complementar 238/2026, arts. 5º e 10; Portaria Conjunta RFB/PGFN 740/2026).
+
+**O que é perdoado:**
+- A parte do INSS que vem no DAS-MEI, vencida até 13/10/2026, com juros, multas e encargos, esteja ou não inscrita em dívida ativa (art. 5º, § 1º)
+- Vale para dívida parcelada, negociada, garantida ou em cobrança na Justiça; o parcelamento que só tem essa dívida é cancelado, e o que mistura outras dívidas é revisto pela própria PGFN
+- Quem deu baixa no CNPJ ou deixou de ser MEI depois do vencimento também tem a dívida perdoada, se ela é da época em que era MEI, salvo mudança com efeito retroativo
+
+**O que não é perdoado:**
+- O ICMS e o ISS que vêm no mesmo DAS: são do estado e do município e continuam sendo cobrados
+- O que já foi pago não é devolvido (art. 5º, § 3º)
+
+**Para não perder o perdão:**
+- Quem continua MEI precisa pagar em dia os DAS de janeiro a junho de 2027, que vencem de 20 de fevereiro a 20 de julho; se atrasar, o perdão é cancelado e a dívida volta, descontado o que foi pago (art. 5º, § 4º)
+- Quem discute a dívida na Justiça precisa desistir da ação, sem pagar honorários por isso; o pedido que comprova a desistência é feito no Portal de Serviços da Receita Federal (dívida não inscrita) ou no Regularize (dívida ativa) (art. 6º)
+
+**Como conferir:**
+- No Regularize (regularize.pgfn.gov.br), em "Consulta Dívida Ativa", a contribuição do MEI aparece com o código de receita 1537
+- A PGFN orienta esperar até 10/1/2027 para ver o extrato zerado
+- Não é preciso pagar taxa nem contratar advogado ou contador para receber o perdão; desconfie de mensagem que cobre por isso e use só os sites oficiais
+
+**Os meses perdoados contam para a aposentadoria?**
+- A lei não diz que contam. A PGFN informa que vai enviar ao INSS a lista dos meses perdoados e que os efeitos para tempo de contribuição e benefícios serão definidos pelo INSS
+- Até o INSS decidir, não conte com esses meses: confira no extrato do CNIS (Meu INSS) quais meses aparecem como pagos antes de pedir aposentadoria ou outro benefício
+- Antes de pagar qualquer guia atrasada para completar tempo, confira as regras: para o contribuinte individual, a contribuição paga com atraso de mês anterior ao primeiro pagamento em dia não conta para a carência (Lei 8.213/1991, art. 27, II)
+
+**Importante:**
+- Mantenha o DAS em dia: além de segurar o perdão, mês pago é mês que conta no INSS`,
+    area: 'previdenciario',
+    keywords: ['perdão dívida MEI', 'perdão das dívidas do MEI', 'remissão MEI', 'LC 238/2026', 'Portaria Conjunta 740/2026', 'dívida ativa MEI', 'DAS MEI atrasado', 'Regularize MEI', 'MEI meses perdoados aposentadoria'],
+    relatedQuestions: ['prev-6', 'prev-1'],
+    metaDescription: 'Perdão das dívidas do MEI: automático a partir de 1º/1/2027, sem pedido nem taxa. O que entra, os DAS de 2027 que precisam ficar em dia e o que muda no INSS.',
+    updatedAt: '2026-12-29',
+    publishedAt: '2026-12-29',
   },
 
   // CONSUMIDOR (4 novas)

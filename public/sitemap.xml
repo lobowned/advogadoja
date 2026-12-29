@@ -1314,7 +1314,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- ===== PERGUNTAS FREQUENTES (FAQs) (36 URLs) ===== -->
+  <!-- ===== PERGUNTAS FREQUENTES (FAQs) (37 URLs) ===== -->
   <url>
     <loc>https://riccioadvocacia.online/perguntas/quanto-tempo-para-entrar-com-processo-trabalhista</loc>
     <lastmod>2026-12-29</lastmod>
@@ -1439,6 +1439,12 @@
   </url>
   <url>
     <loc>https://riccioadvocacia.online/perguntas/auxilio-doenca-pode-virar-aposentadoria-invalidez</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://riccioadvocacia.online/perguntas/perdao-das-dividas-do-mei</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>

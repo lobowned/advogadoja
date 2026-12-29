@@ -724,9 +724,9 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       ...((c.sections || []) as { title: string; paragraphs: string[] }[])
         .filter((s) => s?.title && s.paragraphs?.length)
         .map((s) => ({ h2: s.title, paragraphs: s.paragraphs })),
-      c.whenYouHaveRight?.length && { h2: "Quando esse direito existe", paragraphs: [], list: c.whenYouHaveRight },
-      c.documents?.length && { h2: "Documentos necessários", paragraphs: [], list: c.documents },
-      c.deadlines && { h2: "Prazos", paragraphs: [c.deadlines] },
+      c.whenYouHaveRight?.length && { h2: c.titulos?.quando || "Quando esse direito existe", paragraphs: [], list: c.whenYouHaveRight },
+      c.documents?.length && { h2: c.titulos?.documentos || "Documentos necessários", paragraphs: [], list: c.documents },
+      c.deadlines && { h2: c.titulos?.prazos || "Prazos", paragraphs: [c.deadlines] },
     ].filter(Boolean) as Page["sections"];
     const niche = niches.find((n) => n.id === a.nicheId);
     // Mesmos relacionados da página React (por assunto em comum), também no HTML estático

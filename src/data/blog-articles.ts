@@ -25,6 +25,8 @@ export interface BlogArticle {
     faq: { question: string; answer: string }[];
     /** Seções extras (artigos consolidados): título + parágrafos. */
     sections?: { title: string; paragraphs: string[] }[];
+    /** Títulos próprios das três partes fixas, para artigos em que os padrões não combinam (ex.: o de 2027). */
+    titulos?: { quando?: string; documentos?: string; prazos?: string };
   };
   relatedActions: string[];
   /** Artigos mostrados primeiro em "Artigos relacionados", mesmo de outra área ("área/endereço", ex.: "trabalhista/licenca-paternidade"). */

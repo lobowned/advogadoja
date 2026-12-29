@@ -784,6 +784,7 @@ export const pauta3Articles: BlogArticle[] = [
           ],
         },
       ],
+      titulos: { quando: "Quem é atingido", documentos: "Documentos para conferir", prazos: "Calendário de 2027" },
     },
     relatedActions: ["bpc-loas", "auxilio-doenca"],
     relacionadosFixos: [

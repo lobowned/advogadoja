@@ -112,6 +112,10 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
   const readingTime = getArticleReadingTime(article.content);
   const articleUrl = `https://riccioadvocacia.online/artigos/${nicheId}/${slug}`;
   const triagem = triagemDoArtigo(nicheId, slug);
+  // Títulos das três partes fixas: os padrões, ou os próprios do artigo (content.titulos), iguais no HTML pronto.
+  const tituloQuando = article.content.titulos?.quando ?? "Quando esse direito existe";
+  const tituloDocumentos = article.content.titulos?.documentos ?? "Documentos Necessários";
+  const tituloPrazos = article.content.titulos?.prazos ?? "Prazos Importantes";
   // Artigo sem questionário do mesmo assunto: o botão abre o WhatsApp com a página na mensagem, como o botão verde.
   const whatsappDoArtigo = triagem?.whatsappDireto
     ? linkDoWhatsapp(
@@ -128,9 +132,9 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
     { id: "introducao", title: "Introdução" },
     { id: "o-que-e", title: "O que é?" },
     ...extraSections.map((s, i) => ({ id: `secao-${i + 1}`, title: s.title })),
-    { id: "quando-tem-direito", title: "Quando esse direito existe" },
-    { id: "documentos", title: "Documentos Necessários" },
-    { id: "prazos", title: "Prazos Importantes" },
+    { id: "quando-tem-direito", title: tituloQuando },
+    { id: "documentos", title: tituloDocumentos },
+    { id: "prazos", title: tituloPrazos },
     { id: "faq", title: "Perguntas Frequentes" },
   ];
 
@@ -332,7 +336,7 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
               <section id="quando-tem-direito" className="mb-8">
                 <h2 className="text-2xl font-bold mb-4 flex items-center gap-2">
                   <CheckCircle className="w-6 h-6 text-green-600" />
-                  Quando esse direito existe
+                  {tituloQuando}
                 </h2>
                 <Card>
                   <CardContent className="pt-6">
@@ -352,7 +356,7 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
               <section id="documentos" className="mb-8">
                 <h2 className="text-2xl font-bold mb-4 flex items-center gap-2">
                   <FileText className="w-6 h-6 text-blue-600" />
-                  Documentos Necessários
+                  {tituloDocumentos}
                 </h2>
                 <Card>
                   <CardContent className="pt-6">
@@ -372,7 +376,7 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
               <section id="prazos" className="mb-8">
                 <h2 className="text-2xl font-bold mb-4 flex items-center gap-2">
                   <AlertCircle className="w-6 h-6 text-amber-600" />
-                  Prazos Importantes
+                  {tituloPrazos}
                 </h2>
                 <Card className="border-amber-200 bg-amber-50/50 dark:bg-amber-900/10">
                   <CardContent className="pt-6">

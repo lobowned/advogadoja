@@ -3960,54 +3960,64 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
     relatedQuestions: ['bahia-25', 'bahia-27', 'bahia-2'],
     metaDescription: 'Procon em Camaçari: postos do Procon-BA no Shopping Boulevard Camaçari (BA-535) e no Shopping Busca Vida (Abrantes). Horários, agendamento e alternativas.'
   },
+  // Reescrita em 28/12/2026 com a Lei 5.811/1972 (arts. 1º a 10, lida inteira no Planalto) e as Súmulas 112 e 391
+  // do TST (site do tribunal). Corrige o texto anterior, que dava a hora noturna reduzida de 52min30s e o turno de
+  // 6 horas a todos: na petroquímica, a Súmula 112 afasta a hora reduzida e a Súmula 391 mantém o turno de 8 horas.
+  // CLT, arts. 73, 192 e 193, e Constituição, art. 7º, XIV e XXIX, conferidos no Planalto.
   {
     id: 'bahia-25',
     slug: 'direitos-trabalhadores-polo-petroquimico',
     question: 'Quais os direitos dos trabalhadores do Polo Petroquímico de Camaçari?',
-    answer: `Os trabalhadores do **Polo Industrial de Camaçari** (petroquímico e químico) têm os direitos da CLT e, conforme a atividade, adicionais e regras especiais pela exposição a riscos.
+    answer: `Os trabalhadores do **Polo Industrial de Camaçari** têm os direitos da CLT. Quem trabalha na indústria petroquímica, no refino de petróleo ou no transporte de petróleo e derivados por dutos tem ainda um regime próprio, o da **Lei 5.811/1972**, com regras de turno, folga e indenização que as outras categorias não têm (art. 1º).
 
-**Direitos específicos do setor:**
+**Turno de revezamento de 8 horas na petroquímica (Lei 5.811/1972)**
+- Quando a operação não pode parar, o empregado trabalha em revezamento, em turnos de 8 horas; o turno de 12 horas só é permitido no mar e em campos de petróleo distantes ou de difícil acesso (art. 2º, § 1º)
+- No turno de 8 horas, a lei garante: adicional noturno, intervalo de repouso e alimentação pago em dobro quando a empresa exige que o empregado fique à disposição nesse tempo, alimentação gratuita no posto, transporte gratuito e 24 horas seguidas de folga a cada 3 turnos trabalhados (art. 2º, § 2º, e art. 3º)
+- A folga de 24 horas a cada 3 turnos substitui o repouso semanal remunerado (art. 7º)
+- O TST considera que a Lei 5.811/1972 foi recepcionada pela Constituição de 1988 quanto à duração do turno de revezamento dos petroleiros (Súmula 391, I): o turno de 8 horas da lei é válido
 
-**1. Adicional de Periculosidade (30%):**
-- Exposição permanente a inflamáveis, explosivos ou energia elétrica, nas condições da norma do Ministério do Trabalho (NR-16)
-- Calculado sobre o salário, sem gratificações, prêmios ou participação nos lucros (CLT, art. 193, §1º)
+**Hora noturna na petroquímica**
+- O adicional noturno é de pelo menos 20% sobre a hora diurna (CLT, art. 73, aplicado pelo art. 3º, I, da Lei 5.811/1972)
+- Mas, nessas atividades, não vale a hora noturna reduzida de 52 minutos e 30 segundos da CLT: o trabalho noturno é regulado pela Lei 5.811/1972 (Súmula 112 do TST)
 
-**2. Adicional de Insalubridade:**
-- Grau mínimo: 10%
-- Grau médio: 20%
-- Grau máximo: 40%
-- Exposição a agentes nocivos acima dos limites (químicos, ruído), conforme a NR-15 e a perícia
-- Periculosidade e insalubridade não se somam: o trabalhador escolhe o adicional mais vantajoso (CLT, art. 193, §2º)
+**Turno de 12 horas e sobreaviso**
+- No turno de 12 horas, além dos direitos do turno de 8 horas, o empregado tem alojamento coletivo gratuito e 24 horas de folga para cada turno trabalhado (art. 4º)
+- No sobreaviso, usado para quem supervisiona as operações, para a geologia de poço e para o apoio às operações no mar e em áreas distantes, o empregado fica 24 horas à disposição, com no máximo 12 horas de trabalho efetivo, e tem 24 horas de folga para cada 24 horas de sobreaviso e adicional de pelo menos 20% do salário-básico (arts. 5º e 6º)
+- No turno de 12 horas e no sobreaviso, ninguém pode ficar mais de 15 dias seguidos em serviço (art. 8º)
 
-**3. Adicional Noturno (20%):**
-- Trabalho entre 22h e 5h
-- Hora noturna: 52 min 30 seg
-- Turnos ininterruptos de revezamento têm jornada de 6 horas, salvo negociação coletiva (Constituição, art. 7º, XIV)
+**Saída do turno: indenização**
+- A empresa pode tirar o empregado do revezamento e passar para horário fixo; o TST considera a mudança lícita (Lei 5.811/1972, art. 10, parágrafo único; Súmula 391, II)
+- Se a mudança reduzir ou cortar as vantagens do regime, o empregado tem direito a uma indenização: um pagamento igual à média das vantagens dos últimos 12 meses, multiplicada pelos anos de revezamento ou de sobreaviso, contando como ano inteiro a fração de 6 meses ou mais (art. 9º). Quem ficou 7 anos e 8 meses no turno, por exemplo, recebe 8 vezes essa média
 
-**4. Aposentadoria Especial:**
+**Adicionais de risco (todo o Polo)**
+- Periculosidade de 30% sobre o salário, sem gratificações, prêmios ou participação nos lucros, para quem trabalha exposto de forma permanente a inflamáveis, explosivos ou energia elétrica, conforme a norma do Ministério do Trabalho (NR-16) (CLT, art. 193, I e § 1º)
+- Insalubridade de 10%, 20% ou 40%, conforme o grau mínimo, médio ou máximo, para exposição a agentes químicos ou ruído acima dos limites da NR-15, apurada em perícia (CLT, art. 192)
+- Periculosidade e insalubridade não se somam: o trabalhador escolhe o adicional mais vantajoso (CLT, art. 193, § 2º)
+
+**Outras indústrias do Polo**
+- Quem não trabalha na petroquímica, no refino ou nos dutos segue a CLT comum: trabalho noturno entre 22h e 5h, com hora de 52 minutos e 30 segundos e adicional de pelo menos 20% (CLT, art. 73)
+- Em turnos ininterruptos de revezamento, a jornada é de 6 horas, salvo negociação coletiva (Constituição, art. 7º, XIV)
+
+**Aposentadoria especial**
 - 15, 20 ou 25 anos de atividade com exposição efetiva a agentes nocivos
 - Para quem começou a contribuir depois de 13/11/2019, há também idade mínima (55, 58 ou 60 anos); para os demais, há regra de transição por pontos (EC 103/2019)
 - O PPP (Perfil Profissiográfico Previdenciário) é o principal documento de prova
 
-**Documentos importantes:**
-- PPP (Perfil Profissiográfico Previdenciário)
-- LTCAT (Laudo Técnico das Condições Ambientais do Trabalho)
-- Contracheques
+**Documentos importantes**
+- PPP e LTCAT (Laudo Técnico das Condições Ambientais do Trabalho)
+- Escalas de revezamento, cartões de ponto e contracheques, que mostram os turnos, as folgas e os adicionais pagos
 - Exames ocupacionais (ASO)
 
-**Se seus direitos forem violados:**
-- Sindicato da categoria (químicos, petroleiros, metalúrgicos, conforme a empresa)
+**Se seus direitos forem violados**
+- Sindicato da categoria (químicos e petroquímicos, petroleiros ou metalúrgicos, conforme a empresa); a convenção ou o acordo coletivo pode garantir direitos além da lei
 - Varas do Trabalho de Camaçari (endereço atualizado em trt5.jus.br)
 - Ministério do Trabalho: Alô Trabalho 158 ou denuncia.sit.trabalho.gov.br
-
-**Sindicatos:**
-- Representam os trabalhadores nas negociações coletivas
-- A convenção ou o acordo coletivo pode garantir direitos além da lei
-- Oferecem orientação e assistência jurídica`,
+- O prazo para cobrar na Justiça é de 5 anos, até 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX)`,
     area: 'trabalhista',
-    keywords: ['trabalhadores polo petroquímico camaçari', 'direitos químicos bahia', 'periculosidade camaçari', 'insalubridade polo petroquímico'],
+    keywords: ['trabalhadores polo petroquímico camaçari', 'lei 5.811 petroleiros', 'turno de revezamento petroquímica', 'indenização saída do turno', 'sobreaviso petroleiro', 'hora noturna petroquímico', 'periculosidade camaçari', 'insalubridade polo petroquímico'],
     relatedQuestions: ['bahia-26', 'trab-7', 'trab-9'],
-    metaDescription: 'Direitos dos trabalhadores do Polo Petroquímico de Camaçari: periculosidade 30%, insalubridade, adicional noturno e aposentadoria especial.'
+    metaDescription: 'Polo de Camaçari: petroquímicos têm a Lei 5.811/1972 (turno de 8h, folga a cada 3 turnos, indenização ao sair do turno), periculosidade e aposentadoria especial.',
+    updatedAt: '2026-12-28',
   },
   {
     id: 'bahia-26',

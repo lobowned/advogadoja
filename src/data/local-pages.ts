@@ -302,7 +302,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Turnos de revezamento e terceirizadas",
         body:
-          "Quem trabalha em turnos ininterruptos de revezamento tem jornada de 6 horas, salvo negociação coletiva (art. 7º, XIV, da Constituição). Empregados de terceirizadas que prestavam serviço dentro de uma indústria do polo podem incluir a tomadora no processo, que responde de forma subsidiária.",
+          "Quem trabalha em turnos ininterruptos de revezamento tem jornada de 6 horas, salvo negociação coletiva (art. 7º, XIV, da Constituição). Na indústria petroquímica, no refino e no transporte de petróleo por dutos, vale a Lei 5.811/1972: turno de 8 horas, folga de 24 horas a cada 3 turnos e indenização se a empresa tirar o empregado do revezamento com perda das vantagens (arts. 2º, 3º e 9º; Súmula 391 do TST). Empregados de terceirizadas que prestavam serviço dentro de uma indústria do polo podem incluir a tomadora no processo, que responde de forma subsidiária.",
       },
       {
         h2: "Atendimento",

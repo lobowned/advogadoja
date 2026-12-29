@@ -505,6 +505,7 @@ export const pauta3Articles: BlogArticle[] = [
       ],
     },
     relatedActions: ["demissao-sem-justa-causa", "verbas-rescisorias"],
+    relacionadosFixos: ["previdenciario/o-que-muda-em-2027-inss-e-trabalho"],
     updatedAt: "2026-12-29",
   },
   // ============================================================
@@ -645,6 +646,7 @@ export const pauta3Articles: BlogArticle[] = [
       ],
     },
     relatedActions: ["verbas-rescisorias", "demissao-sem-justa-causa"],
+    relacionadosFixos: ["previdenciario/o-que-muda-em-2027-inss-e-trabalho"],
     updatedAt: "2026-12-28",
   },
   // ============================================================

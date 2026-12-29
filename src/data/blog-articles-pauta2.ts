@@ -1922,6 +1922,7 @@ export const pauta2Articles: BlogArticle[] = [
       ],
     },
     relatedActions: ["horas-extras", "demissao-sem-justa-causa"],
+    relacionadosFixos: ["previdenciario/o-que-muda-em-2027-inss-e-trabalho"],
     updatedAt: "2026-12-28",
   },
 

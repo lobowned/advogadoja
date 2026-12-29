@@ -76,6 +76,12 @@ export const HOME_PASSOS: { titulo: string; texto: string }[] = [
 
 /** Artigos mais procurados das duas áreas, linkados da página inicial (a página mais forte do site). */
 export const HOME_DESTAQUES: { href: string; area: string; label: string }[] = [
+  // 29/12/2026: o artigo que junta as mudanças de 2027 e o BPC com os valores de 2027 (16 itens: a grade tem 2 colunas).
+  {
+    href: "/artigos/previdenciario/o-que-muda-em-2027-inss-e-trabalho",
+    area: "INSS e trabalho",
+    label: "O que muda em 2027: salário mínimo, licença-paternidade, MEI, aposentadoria e jornada",
+  },
   {
     href: "/artigos/trabalhista/fim-da-escala-6x1-jornada-40-horas",
     area: "Trabalhista",
@@ -90,6 +96,11 @@ export const HOME_DESTAQUES: { href: string; area: string; label: string }[] = [
     href: "/artigos/trabalhista/abono-salarial-pis-pasep",
     area: "Trabalhista",
     label: "Abono salarial PIS 2027: quem tem direito, valor e calendário de 15/2 a 16/8",
+  },
+  {
+    href: "/artigos/previdenciario/bpc-loas",
+    area: "INSS",
+    label: "BPC/LOAS em 2027: valor de R$ 1.743,00 e renda de até R$ 435,75 por pessoa",
   },
   // Artigos do foco publicados em 14/12/2026: até 28/12 nenhuma página que o Google visita levava a eles.
   {

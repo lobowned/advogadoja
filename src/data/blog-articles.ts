@@ -3948,55 +3948,166 @@ export const blogArticles: BlogArticle[] = [
     ],
     "updatedAt": "2026-11-05"
   },
+  // Reescrito em 29/12/2026 (item 206 do SEO-LOOP), juntando a expansão revista no item 89 (que saiu de
+  // article-expansions/previdenciario.ts). Entraram a prorrogação por internação (Lei 15.222/2025), o prazo de 30 dias
+  // do INSS com concessão provisória (Lei 15.415/2026) e a regra de 2027 para a morte de quem recebia (Lei 15.371/2026).
+  // "Pedido até 5 anos após o fato gerador" virou a regra da instrução do INSS junto com a prescrição da lei.
+  // Título, palavras-chave e resumo ficaram iguais de propósito.
+  // Conferidos em 29/12/2026: no Planalto, Lei 8.213/1991, arts. 15, 26, VI, 39, parágrafo único, 55, § 3º, 71, 71-A,
+  // 71-B, 71-C, 72, 73, 73-A (incluído pela Lei 15.415/2026), 103, parágrafo único, e 124, IV; Lei 15.415/2026 inteira;
+  // Lei 15.371/2026, arts. 8º (novos arts. 71-B, 72, § 1º-A, e 73-F) e 14; CLT, arts. 392 e 395; Decreto 3.048/1999,
+  // art. 93. No Diário Oficial, Instrução Normativa PRES/INSS 128/2022, arts. 357 e 358, e a IN 188/2025 (arts. 195,
+  // VI, 200, § 4º, e 357). O art. 103-Q do Decreto 3.048/1999 foi conferido em 29/12 para o artigo da licença-paternidade.
   {
     id: 'salario-maternidade',
     nicheId: 'previdenciario',
     slug: 'salario-maternidade',
     title: 'Salário-Maternidade: Quem Tem Direito e Como Pedir',
-    metaTitle: 'Salário-Maternidade | Licença Maternidade INSS',
-    metaDescription: 'Vai ter filho? Conheça o salário-maternidade: quem tem direito, valor, duração e como solicitar. Vale para CLT, MEI e desempregada.',
+    metaTitle: "Salário-maternidade: quem tem direito, valor e como pedir",
+    metaDescription:
+      "Teve filho, adotou ou obteve guarda? Veja quem tem direito ao salário-maternidade, os 120 dias, o valor, quem paga, o prazo do INSS e como pedir.",
     keywords: ['salário maternidade', 'licença maternidade', 'benefício gestante', 'INSS maternidade', 'auxílio maternidade', 'licença adoção'],
     excerpt: 'Guia completo sobre salário-maternidade: requisitos, valor, duração e como solicitar para CLT, autônoma ou desempregada.',
     content: {
-      intro: 'O salário-maternidade é o benefício pago à segurada durante o afastamento por nascimento de filho, adoção ou aborto. Trabalhadoras CLT, autônomas e até desempregadas podem ter direito.',
-      whatIs: 'Salário-maternidade é o benefício previdenciário pago à pessoa que se afasta do trabalho por motivo de nascimento de filho, adoção, guarda judicial ou aborto não criminoso.',
+      intro:
+        "Em resumo: o salário-maternidade é pago por 120 dias à segurada do INSS que tem filho e a quem adota ou obtém guarda judicial para fins de adoção (Lei 8.213/1991, arts. 71 e 71-A). A empregada recebe a remuneração integral, paga pela empresa (art. 72); as demais seguradas recebem direto do INSS, nunca menos que um salário mínimo (art. 73). O INSS não exige mais carência de nenhuma segurada (Instrução Normativa PRES/INSS 128/2022, art. 195, VI) e, quando é ele quem paga, tem 30 dias para conceder o benefício; se passar disso, a concessão é provisória e automática (Lei 15.415/2026). Quem está desempregada mantém o direito enquanto tiver a qualidade de segurada (art. 15).",
+      whatIs:
+        "É o benefício da Previdência pago durante o afastamento do trabalho por parto, aborto não criminoso, adoção ou guarda judicial para fins de adoção. Ele dura 120 dias, que podem começar até 28 dias antes do parto (Lei 8.213/1991, art. 71), e exige o afastamento do trabalho ou da atividade: quem trabalhar durante o benefício tem o pagamento suspenso (art. 71-C). No aborto não criminoso, comprovado por atestado médico, o benefício é de 2 semanas (Decreto 3.048/1999, art. 93, § 5º).",
       whenYouHaveRight: [
-        'Nascimento de filho',
-        'Adoção de criança',
-        'Guarda judicial para adoção',
-        'Aborto não criminoso',
-        'Natimorto',
+        "Parto, inclusive parto antecipado e natimorto (Decreto 3.048/1999, art. 93, § 4º; Instrução Normativa PRES/INSS 128/2022, art. 358, I)",
+        "Adoção ou guarda judicial para fins de adoção, para a segurada ou o segurado (Lei 8.213/1991, art. 71-A)",
+        "Aborto não criminoso, comprovado por atestado médico, por 2 semanas (Decreto 3.048/1999, art. 93, § 5º)",
+        "Morte da segurada ou do segurado que tinha direito ao benefício: o restante é pago a outra pessoa que seja segurada (Lei 8.213/1991, art. 71-B)",
+        "Desempregada que ainda tem a qualidade de segurada, dentro do período de graça (art. 15)",
+        "Empregada, doméstica, avulsa, autônoma, MEI, facultativa e trabalhadora rural em economia familiar, sem carência (Instrução Normativa PRES/INSS 128/2022, art. 195, VI)",
       ],
       documents: [
-        'Certidão de nascimento ou termo de guarda',
-        'Atestado médico (aborto)',
-        'Documentos pessoais',
-        'Carteira de trabalho (se CLT)',
-        'Carnês de contribuição (se autônoma)',
-        'Comprovante de contribuições',
+        "Certidão de nascimento ou, se o afastamento começar antes do parto, atestado médico",
+        "Termo de guarda ou sentença de adoção",
+        "Atestado médico, no caso de aborto não criminoso",
+        "Documento de identidade com CPF",
+        "Carteira de trabalho ou comprovantes de contribuição, como carnês e guias do MEI",
+        "Autodeclaração de segurada especial e documentos da atividade rural em nome da trabalhadora ou da família",
+        "Comprovante da internação hospitalar ligada ao parto, se o benefício precisar ser prorrogado",
       ],
-      deadlines: 'Duração: 120 dias (parto), 120 dias (adoção), 14 dias (aborto). Pedido até 5 anos após o fato gerador.',
+      deadlines:
+        "O benefício dura 120 dias e pode começar entre 28 dias antes do parto e a data do parto (Lei 8.213/1991, art. 71); para quem está desempregada, começa no nascimento (Instrução Normativa PRES/INSS 128/2022, art. 358, I). Quando o INSS paga direto, ele tem 30 dias, contados do pedido, para conceder o benefício (Lei 15.415/2026). O pedido pode ser feito em até 5 anos depois do parto, da adoção ou da guarda (Instrução Normativa PRES/INSS 128/2022, art. 357, § 5º), e as parcelas não cobradas nesse prazo se perdem (Lei 8.213/1991, art. 103, parágrafo único).",
       faq: [
         {
-          question: 'Qual o valor do salário-maternidade?',
-          answer: 'Para CLT: salário integral. Para autônomas: média das últimas 12 contribuições. Mínimo: salário mínimo.',
+          question: "Quem tem direito ao salário-maternidade?",
+          answer:
+            "Toda segurada do INSS que tem filho: empregada, empregada doméstica, trabalhadora avulsa, contribuinte individual (como a autônoma e a MEI), facultativa e segurada especial, que é a trabalhadora rural em economia familiar. Também tem direito quem adota ou obtém guarda judicial para fins de adoção, homem ou mulher (Lei 8.213/1991, art. 71-A), e quem está desempregada, mas ainda tem a qualidade de segurada (art. 15).",
         },
         {
-          question: 'Desempregada tem direito?',
-          answer: 'Sim, se ainda estiver no período de graça, ou seja, mantendo a qualidade de segurada na data do parto.',
+          question: "Qual é o valor do salário-maternidade?",
+          answer:
+            "Para a empregada e a trabalhadora avulsa, é a remuneração integral (Lei 8.213/1991, art. 72). Para a empregada doméstica, é o último salário de contribuição; para a autônoma, a MEI, a facultativa e a desempregada, um doze avos da soma dos 12 últimos salários de contribuição, apurados em até 15 meses (art. 73, I e III, e parágrafo único). A trabalhadora rural em economia familiar recebe, em regra, um salário mínimo (art. 39, parágrafo único). Quando o INSS paga direto, o valor nunca fica abaixo de um salário mínimo (art. 73).",
         },
         {
-          question: 'Pai tem direito ao salário-maternidade?',
-          answer: 'Sim, em caso de morte da mãe, adoção por homem solo, ou em casais homoafetivos masculinos.',
+          question: "Desempregada tem direito ao salário-maternidade?",
+          answer:
+            "Sim, se o parto acontecer enquanto ela ainda tem a qualidade de segurada. Em regra, isso dura até 12 meses depois da última contribuição, até 24 meses para quem tem mais de 120 contribuições sem perder a qualidade de segurada, e mais 12 meses se o desemprego for comprovado pelo registro no órgão próprio do Ministério do Trabalho (Lei 8.213/1991, art. 15, II e §§ 1º e 2º). O pedido é feito ao INSS, e o valor é calculado sobre os últimos salários de contribuição, sem ficar abaixo de um salário mínimo (art. 73, parágrafo único).",
         },
         {
-          question: 'MEI tem direito?',
-          answer: 'Sim. O INSS deixou de exigir as 10 contribuições (Instrução Normativa 188/2025, depois da decisão do STF); é preciso ser segurada na data do parto. Valor: um salário mínimo.',
+          question: "MEI e autônoma ainda precisam de 10 contribuições?",
+          answer:
+            "Não. A Lei 8.213/1991 exigia 10 contribuições (art. 25, III), mas o Supremo Tribunal Federal declarou essa exigência inconstitucional na ADI 2.110, e o INSS deixou de cobrar carência de todas as seguradas nos pedidos feitos desde 5 de abril de 2024 e nos que estavam pendentes nessa data (Instrução Normativa PRES/INSS 128/2022, arts. 195, VI, e 200, § 4º, na redação da IN 188/2025). Basta ter a qualidade de segurada na data do parto, da adoção ou da guarda.",
+        },
+        {
+          question: "Trabalhadora rural precisa provar quanto tempo de atividade?",
+          answer:
+            "Depois da decisão do Supremo Tribunal Federal, o INSS também deixou de exigir carência da segurada especial (Instrução Normativa PRES/INSS 128/2022, art. 195, VI). Ela precisa provar o trabalho rural em economia familiar que lhe dá a qualidade de segurada na data do parto. Testemunhas ajudam, mas não bastam sozinhas: a lei exige início de prova material, como documentos em nome dela ou da família (Lei 8.213/1991, art. 55, § 3º).",
+        },
+        {
+          question: "Homem pode receber salário-maternidade?",
+          answer:
+            "Sim. O segurado que adota ou obtém guarda judicial para fins de adoção tem direito ao benefício (Lei 8.213/1991, art. 71-A), e o cônjuge ou companheiro que seja segurado recebe o restante do benefício se a segurada morrer (art. 71-B). Na adoção ou guarda pelo casal, só um dos dois recebe o salário-maternidade (art. 71-A, § 2º). A partir de 1º de janeiro de 2027, o outro pode receber ao mesmo tempo o salário-paternidade pela mesma criança (Lei 15.371/2026).",
+        },
+        {
+          question: "A mãe morreu. Quem recebe o benefício?",
+          answer:
+            "Hoje, o cônjuge ou companheiro sobrevivente que tenha a qualidade de segurado recebe o benefício pelo período todo ou pelo que faltava, salvo se a criança morrer ou for abandonada. O pedido deve ser feito até o último dia em que o benefício original terminaria, e o pagamento é feito direto pelo INSS (Lei 8.213/1991, art. 71-B, §§ 1º e 2º). A partir de 1º de janeiro de 2027, o benefício vai para quem assumir legalmente as responsabilidades parentais, desde que tenha a qualidade de segurado (Lei 15.371/2026).",
+        },
+        {
+          question: "A mãe ou o bebê ficou internado depois do parto. O prazo aumenta?",
+          answer:
+            "Sim. Se a internação da mãe ou do recém-nascido passar de 2 semanas por complicações ligadas ao parto, o salário-maternidade é pago durante a internação e por mais 120 dias depois da alta, descontado o tempo recebido antes do parto (Lei 8.213/1991, art. 71, § 3º, incluído pela Lei 15.222/2025). A licença-maternidade da empregada segue a mesma lógica (CLT, art. 392, § 7º).",
+        },
+        {
+          question: "Em quanto tempo o INSS precisa conceder o benefício?",
+          answer:
+            "Quando o salário-maternidade é pago direto pelo INSS, o benefício deve ser concedido em até 30 dias, contados do pedido. Se o prazo passar, a concessão é provisória e automática, e o INSS analisa os requisitos depois: se estiverem cumpridos, o benefício vira definitivo; se não, é cortado. O que foi recebido no período provisório não precisa ser devolvido, salvo má-fé comprovada (Lei 15.415/2026).",
+        },
+        {
+          question: "Posso trabalhar ou receber outro benefício durante o salário-maternidade?",
+          answer:
+            "Não. O benefício exige o afastamento do trabalho ou da atividade, e quem trabalhar durante o período tem o pagamento suspenso (Lei 8.213/1991, art. 71-C). Ele também não pode ser recebido junto com o auxílio-doença (art. 124, IV).",
+        },
+        {
+          question: "Até quando posso pedir o salário-maternidade?",
+          answer:
+            "O INSS aceita o pedido em até 5 anos depois do parto, da adoção ou da guarda (Instrução Normativa PRES/INSS 128/2022, art. 357, § 5º). Passado esse prazo, as parcelas se perdem (Lei 8.213/1991, art. 103, parágrafo único). Quem teve filho há alguns anos e ainda não pediu pode verificar se está dentro do prazo.",
+        },
+        {
+          question: "Mãe de primeira viagem que nunca trabalhou tem direito?",
+          answer:
+            "Só se tiver a qualidade de segurada na data do parto, por exemplo, contribuindo como facultativa antes do parto, ou se for trabalhadora rural em economia familiar e provar a atividade.",
         },
       ],
+      sections: [
+        {
+          title: "Quem paga e como pedir",
+          paragraphs: [
+            "A empregada com carteira assinada recebe o salário-maternidade pela própria empresa, que depois compensa o valor nas contribuições ao INSS (Lei 8.213/1991, art. 72, § 1º): basta entregar ao RH o atestado médico ou a certidão de nascimento. O INSS paga direto a trabalhadora avulsa e a empregada do MEI (art. 72, § 3º), a empregada doméstica, a autônoma, a MEI, a facultativa, a desempregada e a trabalhadora rural (art. 73), e também o benefício por adoção ou guarda, mesmo de quem é empregado (art. 71-A, § 1º).",
+            "No Meu INSS, procure Salário-maternidade urbano ou Salário-maternidade rural. Informe a data do parto, da adoção ou da guarda e anexe a certidão de nascimento ou o termo de guarda e os documentos pessoais. A trabalhadora rural anexa a autodeclaração de segurada especial e os documentos da atividade no campo. Também é possível pedir pelo telefone 135.",
+            "Quando o INSS paga direto, ele tem 30 dias, contados do pedido, para conceder o benefício. Se não cumprir o prazo, a concessão é provisória e automática, e a análise vem depois; os valores recebidos nesse período não precisam ser devolvidos, salvo má-fé comprovada (Lei 15.415/2026, que incluiu essa regra na Lei 8.213/1991).",
+          ],
+        },
+        {
+          title: "Carência depois do julgamento do STF",
+          paragraphs: [
+            "A Lei 8.213/1991 exigia 10 contribuições mensais da contribuinte individual (autônoma e MEI), da facultativa e da segurada especial (art. 25, III). Em 2024, ao julgar a ADI 2.110, o Supremo Tribunal Federal considerou essa exigência inconstitucional. O INSS aplica a decisão a todas as seguradas, nos pedidos feitos desde 5 de abril de 2024 e nos que estavam pendentes nessa data (Instrução Normativa PRES/INSS 128/2022, arts. 195, VI, e 200, § 4º, na redação da IN 188/2025).",
+            "Na prática, a autônoma, a MEI e a facultativa precisam ter a qualidade de segurada na data do parto, mas não precisam mais comprovar 10 meses de contribuição, e pedidos negados por falta de carência depois dessa decisão podem ser revistos. A trabalhadora rural em economia familiar também deixou de cumprir os 10 meses: ela precisa provar o trabalho rural que lhe dá a qualidade de segurada na data do parto, com documentos em nome dela ou da família, porque a lei não aceita prova só de testemunhas (Lei 8.213/1991, art. 55, § 3º).",
+          ],
+        },
+        {
+          title: "Desempregada: como saber se ainda tem direito",
+          paragraphs: [
+            "Quem saiu do emprego mantém a qualidade de segurada por um tempo, chamado período de graça (Lei 8.213/1991, art. 15): em regra, até 12 meses depois da última contribuição; até 24 meses para quem tem mais de 120 contribuições sem interrupção que faça perder a qualidade; e mais 12 meses se o desemprego for comprovado pelo registro no órgão próprio do Ministério do Trabalho. Se o parto acontecer dentro desse período, há direito ao benefício, pago pelo INSS e calculado sobre os últimos salários de contribuição (art. 73, parágrafo único). Nesse caso, o benefício começa na data do nascimento (Instrução Normativa PRES/INSS 128/2022, art. 358, I).",
+            "Exemplo: mulher demitida em março, que teve o bebê em dezembro do mesmo ano, ainda está no período de graça e pode pedir. Se a dispensa ocorreu durante a gravidez, também pode haver direitos trabalhistas pela estabilidade da gestante, que são uma questão separada.",
+          ],
+        },
+        {
+          title: "Adoção, morte de quem recebia e salário-paternidade",
+          paragraphs: [
+            "Quem adota ou obtém guarda judicial para fins de adoção, homem ou mulher, tem direito a 120 dias de salário-maternidade, pagos direto pelo INSS (Lei 8.213/1991, art. 71-A, caput e § 1º). Na adoção ou guarda pelo casal, só um dos dois recebe o benefício (art. 71-A, § 2º). A partir de 1º de janeiro de 2027, o outro pode receber o salário-paternidade pela mesma criança, ao mesmo tempo (Lei 15.371/2026), e, quando a criança é registrada por dois pais, um recebe o salário-maternidade e o outro o salário-paternidade (Decreto 3.048/1999, art. 103-Q).",
+            "Se a segurada ou o segurado que tinha direito ao benefício morrer, o restante é pago, hoje, ao cônjuge ou companheiro que tenha a qualidade de segurado, salvo se a criança morrer ou for abandonada; o pedido deve ser feito até o último dia do benefício original (art. 71-B, caput e § 1º). Pela redação da Lei 15.371/2026, em vigor em 1º de janeiro de 2027, o benefício passa a quem assumir legalmente as responsabilidades parentais, desde que tenha a qualidade de segurado, e quem tiver direito também ao salário-paternidade pelo mesmo fato recebe o de maior valor.",
+          ],
+        },
+        {
+          title: "Internação, criança com deficiência por Zika e aborto",
+          paragraphs: [
+            "Se a mãe ou o recém-nascido ficar internado por mais de 2 semanas por complicações ligadas ao parto, o salário-maternidade é pago durante a internação e por mais 120 dias depois da alta, descontado o tempo recebido antes do parto (Lei 8.213/1991, art. 71, § 3º, incluído pela Lei 15.222/2025). Para a empregada, a licença-maternidade pode se estender até 120 dias depois da alta da mãe e do bebê (CLT, art. 392, § 7º). Guarde o comprovante da internação para pedir a prorrogação.",
+            "No nascimento, na adoção ou na guarda de criança com deficiência permanente decorrente de síndrome congênita associada ao vírus Zika, o benefício é prorrogado por 60 dias (art. 71, § 2º, e art. 71-A, § 3º, incluídos pela Lei 15.156/2025). Em caso de aborto não criminoso, comprovado por atestado médico, o benefício é de 2 semanas (Decreto 3.048/1999, art. 93, § 5º), e a empregada tem o mesmo repouso remunerado, com direito de voltar à função que ocupava (CLT, art. 395).",
+          ],
+        },
+        {
+          title: "Erros que fazem perder o benefício",
+          paragraphs: [
+            "Achar que desempregada não tem direito; deixar passar o prazo de 5 anos; trabalhar durante o benefício, o que suspende o pagamento (Lei 8.213/1991, art. 71-C); e, na zona rural, levar só testemunhas, sem nenhum documento em nome da segurada ou da família. Também vale conferir se um pedido negado por falta de carência depois de abril de 2024 pode ser revisto.",
+          ],
+        },
+        {
+          title: "Quando vale pedir uma análise",
+          paragraphs: [
+            "Vale conferir o caso quando o pedido foi negado por falta de carência ou de qualidade de segurada, quando a prova do trabalho rural é difícil, quando o INSS não reconheceu contribuições, quando o pai ou a pessoa que adotou precisa pedir o benefício ou quando o INSS passou dos 30 dias sem responder. Também é útil para ver se um indeferimento antigo pode ser revisto à luz da decisão do Supremo Tribunal Federal.",
+          ],
+        },
+      ],
+      titulos: { quando: "Quem tem direito", documentos: "Documentos para pedir", prazos: "Duração e prazos" },
     },
     relatedActions: ['auxilio-doenca', 'aposentadoria'],
-    updatedAt: '2025-01-01',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'revisao-aposentadoria',

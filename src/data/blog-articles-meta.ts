@@ -1030,7 +1030,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "salario-maternidade",
   "title": "Salário-Maternidade: Quem Tem Direito e Como Pedir",
   "excerpt": "Guia completo sobre salário-maternidade: requisitos, valor, duração e como solicitar para CLT, autônoma ou desempregada.",
-  "metaDescription": "Vai ter filho? Conheça o salário-maternidade: quem tem direito, valor, duração e como solicitar. Vale para CLT, MEI e desempregada.",
+  "metaDescription": "Teve filho, adotou ou obteve guarda? Veja quem tem direito ao salário-maternidade, os 120 dias, o valor, quem paga, o prazo do INSS e como pedir.",
   "keywords": [
    "salário maternidade",
    "licença maternidade",
@@ -1040,8 +1040,8 @@ export const articlesMeta: ArticleMeta[] = [
    "licença adoção"
   ],
   "updatedAt": "2026-12-29",
-  "readingTime": 6,
-  "documentsCount": 6
+  "readingTime": 13,
+  "documentsCount": 7
  },
  {
   "id": "revisao-aposentadoria",

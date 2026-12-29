@@ -6,6 +6,7 @@ import { Label } from "@/components/ui/label";
 import CalculatorInput from "./CalculatorInput";
 import CalculatorResult from "./CalculatorResult";
 import CalculatorDisclaimer from "./CalculatorDisclaimer";
+import { calcularSaidaFGTS, type SaidaFGTS } from "@/lib/calculo-fgts";
 
 interface CalculationResult {
   total: number;
@@ -33,91 +34,49 @@ const FGTSCalculator = () => {
     setIsCalculating(true);
     
     setTimeout(() => {
-      const salarioNum = parseValue(salario);
+      // Conta em src/lib/calculo-fgts.ts, conferida na Lei 8.036/1990 (item 151 do SEO-LOOP).
       const meses = parseNumber(mesesTrabalhados);
-      
-      // FGTS = 8% do salário por mês
-      const depositoMensal = salarioNum * 0.08;
-      const saldoFGTS = depositoMensal * meses;
-      
-      // Multa rescisória
-      let multaPercentual = 0;
-      let multaDescricao = "";
-      
-      switch (tipoDemissao) {
-        case "sem_justa_causa":
-          multaPercentual = 0.40;
-          multaDescricao = "Multa 40% (demissão sem justa causa)";
-          break;
-        case "acordo":
-          multaPercentual = 0.20;
-          multaDescricao = "Multa 20% (acordo/rescisão consensual)";
-          break;
-        case "pedido":
-        case "justa_causa":
-        default:
-          multaPercentual = 0;
-          multaDescricao = "Sem multa rescisória";
-      }
-      
-      const multa = saldoFGTS * multaPercentual;
-      
-      // Saque-rescisão vs Saque-aniversário
-      let valorSaque = 0;
-      let descricaoSaque = "";
-      
-      const semSaque = tipoDemissao === "pedido" || tipoDemissao === "justa_causa";
-      if (semSaque) {
-        // Pedido de demissão e justa causa não liberam o saque na rescisão: o saldo fica na conta
-        valorSaque = 0;
-        descricaoSaque = "Nesse tipo de saída o saldo não é liberado na rescisão; fica na conta do FGTS";
-      } else if (saqueAniversario === "sim") {
-        // No saque-aniversário, só pode sacar parcela anual + multa
-        // A parcela anual depende do saldo
-        const faixas = [
-          { limite: 500, percentual: 0.50, adicional: 0 },
-          { limite: 1000, percentual: 0.40, adicional: 50 },
-          { limite: 5000, percentual: 0.30, adicional: 150 },
-          { limite: 10000, percentual: 0.20, adicional: 650 },
-          { limite: 15000, percentual: 0.15, adicional: 1150 },
-          { limite: 20000, percentual: 0.10, adicional: 1900 },
-          { limite: Infinity, percentual: 0.05, adicional: 2900 }
-        ];
-        
-        const faixa = faixas.find(f => saldoFGTS <= f.limite)!;
-        const saqueAnual = (saldoFGTS * faixa.percentual) + faixa.adicional;
-        valorSaque = saqueAnual + multa;
-        descricaoSaque = `Saque-aniversário: parcela anual + multa`;
-      } else {
-        // Saque-rescisão: saldo integral + multa
-        const parteDoSaldo = tipoDemissao === "acordo" ? 0.8 : 1;
-        valorSaque = saldoFGTS * parteDoSaldo + multa;
-        descricaoSaque = tipoDemissao === "acordo"
-          ? "No acordo: até 80% do saldo + multa de 20%"
-          : "Saque integral do saldo + multa";
-      }
+      const aniversario = saqueAniversario === "sim";
+      const r = calcularSaidaFGTS(parseValue(salario), meses, tipoDemissao as SaidaFGTS, aniversario);
 
-      const items = [
+      const multaDescricao = tipoDemissao === "sem_justa_causa"
+        ? "Multa de 40% (demissão sem justa causa)"
+        : tipoDemissao === "acordo" ? "Multa de 20% (acordo, CLT, art. 484-A)" : "Sem multa rescisória";
+      const descricaoSaque = {
+        "saldo-e-multa": "Saque do saldo todo + multa de 40% (Lei 8.036/1990, art. 18, § 1º)",
+        "80-e-multa": "No acordo: até 80% do saldo + multa de 20% (CLT, art. 484-A)",
+        "so-multa": tipoDemissao === "acordo"
+          ? "No saque-aniversário, o acordo libera só a multa de 20%; o saldo fica na conta (Lei 8.036/1990, art. 20-A, § 2º, II, e orientação oficial do FGTS para o acordo)"
+          : "No saque-aniversário, a demissão sem justa causa libera só a multa de 40%; o saldo fica na conta (Lei 8.036/1990, art. 20-A, § 2º, II, e art. 20-D, § 7º)",
+        nada: "Nesse tipo de saída o saldo não é liberado na rescisão; fica na conta do FGTS",
+      }[r.liberado];
+
+      const items: CalculationResult["items"] = [
         {
           label: "Saldo FGTS Estimado",
-          value: saldoFGTS,
+          value: r.saldo,
           description: `Suposição: 8% do último salário × ${meses} meses, sem juros e correção; confira no extrato do FGTS`
         },
         {
           label: "Multa Rescisória",
-          value: multa,
+          value: r.multa,
           description: multaDescricao
         },
         {
           label: "Valor Disponível para Saque",
-          value: valorSaque,
+          value: r.saque,
           description: descricaoSaque,
-          ...(semSaque ? { format: "text" as const } : {})
-        }
+          ...(r.saque === 0 ? { format: "text" as const } : {})
+        },
+        ...(aniversario ? [{
+          label: "Parcela Anual do Saque-Aniversário",
+          value: r.parcelaAnual,
+          description: "Não sai na rescisão: é liberada uma vez por ano, no mês do aniversário, pela tabela da Lei 8.036/1990 (art. 20, XX, e Anexo), calculada sobre o saldo estimado"
+        }] : []),
       ];
 
       setResult({
-        total: valorSaque,
+        total: r.saque,
         items
       });
       setIsCalculating(false);
@@ -211,7 +170,7 @@ const FGTSCalculator = () => {
           <li>• <strong>Demissão sem justa causa:</strong> saque integral + multa de 40%</li>
           <li>• <strong>Acordo (art. 484-A CLT):</strong> saque de 80% + multa de 20%</li>
           <li>• <strong>Pedido de demissão/Justa causa:</strong> não pode sacar (fica rendendo)</li>
-          <li>• <strong>Saque-Aniversário:</strong> parcela anual no mês de aniversário, mas perde saque integral na demissão</li>
+          <li>• <strong>Saque-Aniversário:</strong> parcela anual no mês do aniversário; na demissão sem justa causa ou no acordo, saca só a multa, e o saldo fica na conta</li>
         </ul>
       </Card>
     </div>

@@ -2,6 +2,14 @@
 
 Tudo o que dependia do código já está no GitHub. Estes passos precisam da sua conta, assinatura ou pagamento.
 
+## 2-A. Rodada de 28/12/2026 (loop do tráfego orgânico)
+Diagnóstico: o Google conhece as 373 páginas, mas só tem 12 indexadas e deu 8 impressões em 28 dias. Não é defeito técnico (122 páginas do foco conferidas, nenhuma com problema). É domínio novo sem links de fora: o Google só visitou o que foi pedido à mão em novembro. Em 28/12 foram pedidas 9 páginas do foco, e a aposta está em APOSTAS.md (conferir em 04/01/2027).
+
+O que espera você:
+- **Publicar** (Lovable: Publicar no topo e depois o botão azul Publicar alterações; eu publico se você disser "publique"):
+  - artigo da escala 6x1 atualizado para as 42 horas em vigor, com a decisão do STF de 15/12 e o Decreto 13.173/2026 (o texto no ar ainda fala da mudança no futuro).
+- **Bing Webmaster**: está deslogado no Chrome e o login é seu. Basta entrar uma vez em bing.com/webmasters com a sua conta; depois eu meço e mando os 100 endereços por dia.
+
 ## 0. Dados de clientes: RESOLVIDO (07/11)
 - A página /admin, que mostrava os contatos sem login, saiu do ar.
 - Em 07/11, às 2h26, o banco foi fechado com a correção grátis do Lovable, autorizada por você. Teste como visitante: nenhum contato, caso ou arquivo aparece.

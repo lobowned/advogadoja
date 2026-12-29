@@ -1738,43 +1738,54 @@ export const pauta2Articles: BlogArticle[] = [
 
   // ============================================================
   // 24. FIM DA ESCALA 6X1 (EC 141/2026)
-  // Conferido em 08/11/2026 no Planalto: Emenda Constitucional 141, de 16/10/2026 (DOU de
-  // 16/10/2026, edição extra), arts. 1º a 10; Constituição art. 7º, XIII, XV, XVI, § 1º a § 3º
-  // (texto compilado, com o novo XV em vigência futura); CLT arts. 58 e 67 ainda sem adaptação.
-  // Teto do INSS 2026 em src/data/valores-vigentes.ts.
+  // Conferido em 28/12/2026: Emenda Constitucional 141, de 16/10/2026 (Planalto, DOU de 16/10/2026,
+  // edição extra), arts. 1º a 10; Decreto 13.173, de 19/11/2026 (Planalto, DOU de 19/11/2026, edição
+  // extra), arts. 1º a 7º; STF, ADIs 8041, 8042, 8051 e 8052, decisão de julgamento da sessão virtual
+  // extraordinária de 14 e 15/12/2026, itens I a IX (ata no DJE, divulgada em 16/12/2026; portal do STF,
+  // ADI 8051, incidente 7759706). Portarias MTE 2.041, 2.141 e 2.184/2026 são citadas na decisão e não
+  // foram lidas: o texto não usa o conteúdo delas. Leis complementares até a LC 242, de 18/12/2026, e leis
+  // ordinárias posteriores à emenda até a Lei 15.598, de 23/12/2026: nenhuma sobre jornada ou repouso; a
+  // lei complementar do art. 5º da emenda não foi publicada; CLT e LC 150/2015 sem alteração por lei
+  // depois da emenda. Teto do INSS 2026 em src/data/valores-vigentes.ts.
   // ============================================================
   {
     id: "fim-da-escala-6x1-jornada-40-horas",
     nicheId: "trabalhista",
     slug: "fim-da-escala-6x1-jornada-40-horas",
-    title: "Fim da Escala 6x1: Jornada de 40 Horas e Duas Folgas por Semana (Emenda Constitucional 141/2026)",
-    metaTitle: "Fim da Escala 6x1: Jornada de 40 Horas, 2 Folgas e Datas",
+    title: "Fim da Escala 6x1: Jornada de 42 Horas desde 16/12/2026, 40 Horas em 2027 e Duas Folgas (EC 141/2026)",
+    metaTitle: "Fim da Escala 6x1: 42 Horas desde 16/12/2026 e 40 em 2027",
     metaDescription:
-      "Fim da escala 6x1 (EC 141/2026): 42 horas e 2 folgas a partir de 16/12/2026, 40 horas a partir de 16/12/2027, sem redução de salário. Veja quem é afetado.",
+      "A escala 6x1 acabou? Desde 16/12/2026 valem 42 horas e 2 folgas por semana, sem redução de salário; o STF admitiu 8h24 por dia. Em 2027, 40 horas.",
     keywords: [
       "fim da escala 6x1",
       "escala 6x1",
-      "pec 6x1",
+      "escala 6x1 acabou",
+      "jornada 42 horas",
+      "42 horas semanais",
+      "escala 5x2",
       "jornada de 40 horas",
       "emenda constitucional 141",
+      "decreto 13.173",
+      "divisor 210",
+      "escala 12x36",
       "duas folgas semanais",
       "redução da jornada de trabalho",
-      "jornada 42 horas",
     ],
     excerpt:
-      "A Emenda Constitucional 141/2026 reduz a jornada máxima para 40 horas semanais e garante 2 dias de descanso por semana, sem redução de salário. A mudança é gradual: 42 horas e 2 folgas a partir de 16/12/2026 e 40 horas a partir de 16/12/2027.",
+      "Desde 16/12/2026, a jornada máxima é de 42 horas semanais, com 2 dias de descanso por semana e sem redução de salário (Emenda Constitucional 141/2026). O STF manteve a data e, sem acordo coletivo, admitiu 8h24 por dia em 5 dias; o Decreto 13.173/2026 fixou o divisor 210. Em 16/12/2027, o limite cai para 40 horas.",
     content: {
       intro:
-        "Em resumo: a Emenda Constitucional 141, promulgada em 16 de outubro de 2026, mudou o art. 7º da Constituição: a jornada normal passa a ter no máximo 8 horas por dia e 40 por semana, e o descanso semanal remunerado passa a ser de 2 dias, um deles preferencialmente no domingo, o que acaba com a escala 6x1 como regra. A mudança é gradual: a partir de 16 de dezembro de 2026, a jornada não pode passar de 42 horas semanais e valem as 2 folgas; a partir de 16 de dezembro de 2027, o limite cai para 40 horas. Nada disso pode reduzir o salário, nem os pisos da categoria. As regras valem para os contratos que já estão em vigor e também para empregadas e empregados domésticos.",
+        "Em resumo: desde 16 de dezembro de 2026, a jornada normal de trabalho tem limite de 42 horas por semana, e o descanso semanal remunerado é de 2 dias, um deles preferencialmente no domingo. Na prática, é o fim da escala 6x1 como regra (Emenda Constitucional 141/2026). Em 16 de dezembro de 2027, o limite cai para 40 horas semanais. No julgamento concluído em 15/12/2026, o Supremo Tribunal Federal manteve essas datas e admitiu, até 15/12/2027, a jornada de até 8 horas e 24 minutos em 5 dias sem adicional de hora extra pelos 24 minutos, para empresas sem autorização em acordo ou convenção coletiva até 15/12/2026. O Decreto 13.173/2026 manda calcular o valor da hora com o divisor 210 enquanto o limite for de 42 horas. Nada disso pode reduzir o salário, nem os pisos, e as regras valem para os contratos em vigor, inclusive de trabalhadores rurais e domésticos.",
       whatIs:
-        "A escala 6x1 é a rotina de 6 dias de trabalho para 1 de folga, permitida enquanto a Constituição previa descanso semanal de 1 dia e jornada de até 44 horas. Com a EC 141/2026, o inciso XIII do art. 7º passa a prever 8 horas diárias e 40 semanais, e o inciso XV, 2 dias de repouso semanal remunerado. Convenções e acordos coletivos podem criar um regime compensatório que garanta, na média do mês, 2 dias de descanso por semana, com pelo menos 1 folga em cada semana (art. 7º, § 2º), e uma lei poderá tratar de regimes diferenciados, respeitados os novos limites (§ 3º). A CLT ainda não foi adaptada, mas a Constituição prevalece.",
+        "A escala 6x1 é a rotina de 6 dias de trabalho para 1 de folga, permitida enquanto a Constituição previa descanso semanal de 1 dia e jornada de até 44 horas. Com a EC 141/2026, o inciso XIII do art. 7º passou a prever 8 horas diárias e 40 semanais, e o inciso XV, 2 dias de repouso semanal remunerado, este em vigor desde 16/12/2026. Até 15/12/2027 vale o limite intermediário de 42 horas (art. 6º da emenda). Em caráter excepcional, convenções e acordos coletivos podem criar regime compensatório que garanta, na média do mês, 2 dias de descanso por semana (art. 7º, § 2º), e uma lei poderá tratar de regimes diferenciados, respeitados os novos limites (§ 3º). A CLT não foi alterada depois da emenda, mas a Constituição prevalece, e o Decreto 13.173/2026 regulamentou pontos como turnos de revezamento, escala 12x36 e o cálculo do salário-hora.",
       whenYouHaveRight: [
-        "Jornada de até 42 horas semanais a partir de 16/12/2026 e de até 40 horas a partir de 16/12/2027 (art. 6º da EC 141/2026)",
-        "2 dias de descanso semanal remunerado a partir de 16/12/2026, um deles preferencialmente no domingo (art. 7º, XV, da Constituição, e art. 10, I, da EC)",
+        "Jornada de até 42 horas semanais desde 16/12/2026 e de até 40 horas a partir de 16/12/2027 (art. 6º da EC 141/2026)",
+        "2 dias de descanso semanal remunerado desde 16/12/2026, como regra na mesma semana, um deles preferencialmente no domingo (art. 7º, XV, da Constituição, e decisão do STF de 15/12/2026)",
         "Manter o salário, sem redução nominal, proporcional ou de qualquer outra espécie, inclusive nos pisos salariais (art. 2º da EC)",
-        "Receber como hora extra, com pelo menos 50% a mais, o que passar dos novos limites (art. 7º, XVI, da Constituição)",
+        "Valor da hora calculado com o divisor 210 enquanto o limite for de 42 horas, e 200 quando for de 40, ou com divisor menor se a lei, a convenção ou o contrato for mais favorável (art. 5º do Decreto 13.173/2026)",
+        "Receber como hora extra, com pelo menos 50% a mais, o que passar da jornada normal (art. 7º, XVI, da Constituição); sem autorização coletiva, a jornada de até 8h24 em 5 dias não gera adicional pelos 24 minutos até 15/12/2027 (STF)",
         "Quem já trabalha 40 horas ou menos não tem a jornada reduzida, mas também passa a ter 2 dias de descanso (art. 4º da EC)",
-        "Empregadas e empregados domésticos têm os mesmos limites de jornada e o mesmo descanso (art. 7º, § 1º, da Constituição)",
+        "Empregadas e empregados domésticos têm os mesmos limites de jornada e o mesmo descanso (art. 7º, § 1º, da Constituição, e art. 1º do Decreto 13.173/2026)",
       ],
       documents: [
         "Contrato de trabalho e acordos de jornada ou de compensação",
@@ -1783,47 +1794,72 @@ export const pauta2Articles: BlogArticle[] = [
         "Contracheques, para conferir salário e horas extras",
       ],
       deadlines:
-        "A emenda foi publicada em 16/10/2026. A partir de 16/12/2026 valem o limite de 42 horas semanais e os 2 dias de descanso, e perdem efeito as cláusulas de convenções e acordos coletivos incompatíveis (arts. 3º, 6º, I, e 10, I, da EC). A partir de 16/12/2027, o limite é de 40 horas semanais (art. 6º, II). Até lá, convenções e acordos coletivos podem ampliar a jornada diária para distribuir as 42 horas, respeitando as 2 folgas (art. 7º da EC). Para cobrar diferenças na Justiça do Trabalho, o prazo é de 2 anos depois do fim do contrato, alcançando os últimos 5 anos.",
+        "A emenda foi publicada em 16/10/2026. Desde 16/12/2026 valem o limite de 42 horas semanais e os 2 dias de descanso, e perderam efeito as cláusulas de convenções e acordos coletivos incompatíveis (arts. 3º, 6º, I, e 10, I, da EC). Pela decisão do STF, sindicatos e empregadores têm 90 dias, contados de 16/12/2026, para rever as contrapartidas negociadas, prazo que pode ser prorrogado em caráter excepcional por protesto judicial; enquanto isso, os direitos da emenda já valem. Até 15/12/2027, convenção ou acordo coletivo pode ampliar a jornada diária para distribuir as 42 horas (art. 7º da EC); a partir de 16/12/2027, o limite é de 40 horas (art. 6º, II). Para cobrar diferenças na Justiça do Trabalho, o prazo é de 2 anos depois do fim do contrato, alcançando os últimos 5 anos.",
       faq: [
         {
-          question: "A escala 6x1 acabou?",
+          question: "A escala 6x1 acabou mesmo? Vale para todos?",
           answer:
-            "Como regra, sim, a partir de 16 de dezembro de 2026, quando o descanso semanal remunerado passa a ser de 2 dias (art. 7º, XV, da Constituição, com a EC 141/2026). Por convenção ou acordo coletivo, é possível um regime compensatório que garanta, na média do mês, 2 dias de descanso por semana, desde que haja pelo menos 1 folga em cada semana (art. 7º, § 2º).",
+            "Como regra, sim. Desde 16/12/2026, todo empregado tem direito a 2 dias de descanso semanal remunerado (art. 7º, XV, da Constituição), e o STF manteve essa data no julgamento concluído em 15/12/2026. As 2 folgas devem ser tiradas, como regra, na mesma semana, uma delas de preferência no domingo. Uma folga só pode ser adiada em caráter excepcional, por acordo ou convenção coletiva, e o trabalhador tem de receber depois dias inteiros de descanso: compensar com horas não basta. A emenda não criou exceção para o comércio nem para outros setores; regimes compensatórios já previstos em lei ou regulamento continuam valendo se forem compatíveis com as novas regras.",
         },
         {
-          question: "Quando começa a jornada de 40 horas?",
+          question: "42 horas semanais são quantas horas por dia?",
           answer:
-            "A redução é em duas etapas: a partir de 16/12/2026, a jornada não pode passar de 42 horas semanais; a partir de 16/12/2027, de 40 horas (art. 6º da EC 141/2026). O limite diário continua de 8 horas, com a possibilidade de compensação por acordo ou convenção coletiva.",
+            "Em 5 dias de trabalho, 42 horas dão 8 horas e 24 minutos por dia. Pela decisão do STF, se não havia autorização em acordo ou convenção coletiva até 15/12/2026, a empresa pode adotar essa jornada até 15/12/2027 sem pagar adicional de hora extra pelos 24 minutos além da oitava hora. Com negociação coletiva, as 42 horas podem ser divididas de forma desigual entre os 5 dias, até 10 horas por dia (art. 59, § 2º, da CLT), desde que as horas sejam compensadas e o limite semanal respeitado. A empresa também pode adotar jornada menor, como 8 horas por dia (40 na semana).",
+        },
+        {
+          question: "Quando começou a jornada de 42 horas e quando chegam as 40?",
+          answer:
+            "As 42 horas e as 2 folgas valem desde 16/12/2026; as 40 horas, a partir de 16/12/2027 (art. 6º da EC 141/2026). O STF manteve esse calendário e esclareceu que a falta de acordo coletivo não antecipa o limite de 40 horas.",
+        },
+        {
+          question: "Como calcular a hora extra com a jornada de 42 horas?",
+          answer:
+            "Divida o salário mensal por 210 para achar o valor da hora normal (art. 5º do Decreto 13.173/2026) e acrescente pelo menos 50% (art. 7º, XVI, da Constituição), ou o percentual maior da convenção coletiva. Exemplo ilustrativo: salário de R$ 2.100,00 dividido por 210 dá R$ 10,00 por hora; a hora extra com 50% vale R$ 15,00. Para horas extras feitas até 15/12/2026, a conta de quem trabalhava 44 horas usa o divisor 220. Se a lei, a convenção ou o contrato previr divisor menor, vale o mais favorável ao empregado.",
+        },
+        {
+          question: "Como fica a escala 12x36?",
+          answer:
+            "Continua permitida (art. 59-A da CLT), e o STF manteve os regimes compensatórios previstos em lei, desde que compatíveis com a emenda. Na média, a 12x36 soma 42 horas por semana: em 14 dias, são 7 plantões de 12 horas. O Decreto 13.173/2026 manda compensar as horas ou pagá-las como extras quando a média do mês passar do limite semanal da Constituição, nos termos da convenção ou do acordo coletivo (art. 3º). Isso pode acontecer nos meses com mais plantões e, a partir de 16/12/2027, quando o limite cair para 40 horas.",
+        },
+        {
+          question: "O comércio continua na escala 6x1?",
+          answer:
+            "Não. A emenda não tem exceção para o comércio: lojas, supermercados e shoppings também seguem o limite de 42 horas e as 2 folgas desde 16/12/2026. As autorizações de trabalho em domingos e feriados que já estavam nas convenções continuam valendo se respeitarem as novas regras, e a convenção pode, em caráter excepcional, adiar uma das folgas, sempre garantidos os 2 dias de descanso. Microempresas e empresas de pequeno porte do comércio seguem as regras gerais enquanto o Congresso não aprovar regras próprias (STF).",
         },
         {
           question: "Meu salário pode diminuir por causa da jornada menor?",
           answer:
-            "Não. A emenda proíbe qualquer redução salarial, nominal, proporcional ou de outra espécie, e a regra vale também para os pisos salariais (art. 2º da EC 141/2026).",
+            "Não. A emenda proíbe qualquer redução salarial, nominal, proporcional ou de outra espécie, e a regra vale também para os pisos salariais (art. 2º da EC 141/2026). O STF confirmou que em nenhuma hipótese a jornada menor ou a folga a mais podem reduzir o salário.",
         },
         {
           question: "Vale para empregada doméstica?",
           answer:
-            "Vale. A Constituição garante aos trabalhadores domésticos os direitos de jornada (inciso XIII) e de descanso semanal (inciso XV) do art. 7º (§ 1º). Assim, a doméstica também passa a ter limite de 42 horas e 2 folgas a partir de 16/12/2026, e de 40 horas a partir de 16/12/2027.",
+            "Vale. A Constituição garante aos trabalhadores domésticos os direitos de jornada (inciso XIII) e de descanso semanal (inciso XV) do art. 7º (§ 1º), e o Decreto 13.173/2026 se aplica expressamente aos domésticos (art. 1º, parágrafo único). Assim, desde 16/12/2026, a doméstica tem limite de 42 horas e 2 folgas por semana; a partir de 16/12/2027, de 40 horas.",
+        },
+        {
+          question: "E o turno ininterrupto de revezamento?",
+          answer:
+            "Continua de 6 horas por dia (art. 7º, XIV, da Constituição), salvo convenção ou acordo coletivo diferente, respeitados, no mês, a média do limite semanal e os 2 dias de descanso (art. 2º do Decreto 13.173/2026).",
         },
         {
           question: "Quem já trabalha 40 horas ou menos ganha alguma coisa?",
           answer:
-            "A jornada não é reduzida proporcionalmente, mas o trabalhador também passa a ter direito aos 2 dias de descanso semanal remunerado a partir de 16/12/2026 (art. 4º da EC 141/2026).",
+            "A jornada não é reduzida proporcionalmente, mas o trabalhador também tem direito aos 2 dias de descanso semanal remunerado desde 16/12/2026 (art. 4º da EC 141/2026). O STF acrescentou que quem já trabalhava menos de 42 horas não tem direito a redução proporcional nesta etapa.",
         },
         {
           question: "Pequenas empresas e MEI têm regra diferente?",
           answer:
-            "A emenda permite que uma lei complementar crie medidas transitórias para microempreendedores individuais, microempresas e empresas de pequeno porte, condicionadas à manutenção do nível de emprego (art. 5º). Enquanto essa lei não existir, valem as regras gerais. Vale acompanhar se ela será aprovada.",
+            "Por enquanto, não. A emenda permite que uma lei complementar crie medidas transitórias para microempreendedores individuais, microempresas e empresas de pequeno porte, condicionadas à manutenção do nível de emprego (art. 5º), mas essa lei não tinha sido publicada até 28/12/2026. O STF decidiu que, até a lei, microempresas e empresas de pequeno porte seguem as regras gerais da emenda, sem prejuízo dos benefícios que a legislação já lhes dá e de soluções por negociação coletiva, e que o tratamento diferenciado não poderá afastar o limite de jornada nem as 2 folgas.",
         },
         {
           question: "Quem ganha salário alto tem a mesma regra?",
           answer:
-            "Não necessariamente. Para o empregado com diploma de nível superior que ganhe pelo menos 2,5 vezes o teto do INSS (em 2026, R$ 8.475,55, o que dá R$ 21.188,88), as regras de duração e controle de jornada só se aplicam por liberalidade do empregador ou por acordo ou convenção coletiva, mas os 2 dias de descanso continuam valendo (art. 8º da EC). A exceção não vale para empregados públicos.",
+            "Não necessariamente. Para o empregado com diploma de nível superior que ganhe pelo menos 2,5 vezes o teto do INSS (em 2026, R$ 8.475,55, o que dá R$ 21.188,88), as regras de duração e controle de jornada só se aplicam por liberalidade do empregador ou por acordo ou convenção coletiva, mas os 2 dias de descanso continuam valendo (art. 8º da EC). A emenda exclui os empregados públicos dessa regra, mas o STF decidiu que ela vale para empregados de empresas públicas e sociedades de economia mista que atuam em concorrência com empresas privadas, se cumprirem os mesmos requisitos.",
         },
         {
           question: "E se a empresa não cumprir as novas regras?",
           answer:
-            "As horas que passarem dos novos limites devem ser pagas como extras, com pelo menos 50% a mais, e a falta das 2 folgas também pode ser cobrada. Converse com o RH e com o sindicato, guarde registros de ponto e escalas e, se necessário, denuncie ao Ministério do Trabalho ou entre na Justiça do Trabalho, no prazo de 2 anos depois do fim do contrato.",
+            "O que passar da jornada normal ou das 42 horas semanais deve ser pago como hora extra, com pelo menos 50% a mais e divisor 210, e a falta das 2 folgas também pode ser cobrada. Converse com o RH e com o sindicato, guarde registros de ponto, escalas e contracheques e, se necessário, denuncie ao Ministério do Trabalho e Emprego ou procure a Justiça do Trabalho, no prazo de 2 anos depois do fim do contrato.",
         },
       ],
       sections: [
@@ -1831,41 +1867,58 @@ export const pauta2Articles: BlogArticle[] = [
           title: "O que a Emenda 141 mudou",
           paragraphs: [
             "A EC 141/2026 alterou dois incisos do art. 7º da Constituição. O XIII passou a fixar a duração normal do trabalho em até 8 horas por dia e 40 por semana, mantida a possibilidade de compensação e de redução por acordo ou convenção coletiva. O XV passou a garantir 2 dias de repouso semanal remunerado, um deles preferencialmente aos domingos.",
-            "A emenda vale para os contratos em vigor e proíbe qualquer redução de salário por causa da jornada menor (art. 2º). Também criou dois parágrafos no art. 7º: o § 2º permite que convenções e acordos coletivos garantam as 2 folgas na média do mês, com pelo menos 1 por semana, inclusive para regimes diferenciados previstos em lei ou norma regulamentadora; o § 3º permite que uma lei trate de regimes diferenciados, respeitados os novos limites.",
+            "A emenda vale para os contratos em vigor e proíbe qualquer redução de salário por causa da jornada menor (art. 2º). Também criou dois parágrafos no art. 7º: o § 2º permite, em caráter excepcional, que convenções e acordos coletivos garantam as 2 folgas na média do mês, com pelo menos 1 por semana, inclusive para regimes diferenciados previstos em lei ou norma regulamentadora; o § 3º permite que uma lei trate de regimes diferenciados, respeitados os novos limites.",
           ],
         },
         {
-          title: "As datas: 42 horas em 2026, 40 horas em 2027",
+          title: "As datas: 42 horas desde 16/12/2026, 40 horas em 2027",
           paragraphs: [
-            "A redução é progressiva (art. 6º da EC). Dois meses depois da publicação, ou seja, a partir de 16 de dezembro de 2026, a jornada normal não pode passar de 42 horas semanais. Um ano depois disso, a partir de 16 de dezembro de 2027, o limite passa a ser de 40 horas semanais.",
-            "Os 2 dias de descanso semanal também começam a valer em 16 de dezembro de 2026 (art. 10, I). Nessa mesma data, perdem efeito as cláusulas de convenções e acordos coletivos sobre jornada e descanso que contrariem a emenda (art. 3º). Até 16 de dezembro de 2027, convenções e acordos podem ampliar a jornada diária para distribuir as 42 horas, respeitadas as 2 folgas (art. 7º).",
+            "A redução é progressiva (art. 6º da EC). Desde 16 de dezembro de 2026, dois meses depois da publicação, a jornada normal não pode passar de 42 horas semanais. A partir de 16 de dezembro de 2027, o limite passa a ser de 40 horas semanais.",
+            "Os 2 dias de descanso semanal também valem desde 16 de dezembro de 2026 (art. 10, I). Nessa mesma data, perderam efeito as cláusulas de convenções e acordos coletivos sobre jornada e descanso que contrariem a emenda (art. 3º). Até 15 de dezembro de 2027, convenções e acordos podem ampliar a jornada diária para distribuir as 42 horas, respeitadas as 2 folgas (art. 7º).",
+          ],
+        },
+        {
+          title: "O que o STF decidiu em 15/12/2026",
+          paragraphs: [
+            "A CNI, a CNC e entidades patronais pediram ao Supremo Tribunal Federal mais prazo e mudanças na transição (ADIs 8041, 8042, 8051 e 8052). Na sessão virtual de 14 e 15/12/2026, o tribunal, por maioria, manteve o calendário da emenda e fixou como ela, o Decreto 13.173/2026 e portarias do Ministério do Trabalho e Emprego devem ser aplicados, nos termos do voto do relator, ministro Flávio Dino. Ficaram vencidos em parte os ministros Edson Fachin, Luiz Fux e André Mendonça.",
+            "Sobre a jornada: se havia acordo ou convenção coletiva até 15/12/2026, vale o que foi negociado, desde que compatível com a emenda, e autorizações coletivas anteriores que já sejam suficientes podem ser aproveitadas. Por negociação coletiva, as 42 horas podem ser distribuídas de forma desigual nos 5 dias, até 10 horas por dia, sem adicional sobre o que passar de 8 horas, se as horas forem compensadas dentro do limite semanal. Sem autorização coletiva, a empresa pode adotar, até 15/12/2027, 5 jornadas de até 8 horas e 24 minutos, sem adicional de hora extra pelos 24 minutos. A falta de acordo não antecipa as 40 horas, e quem já trabalhava menos de 42 horas não tem direito a redução proporcional.",
+            "Sobre as folgas: os 2 dias devem ser tirados, como regra, na mesma semana, um deles de preferência no domingo. Em caráter excepcional, acordo ou convenção coletiva pode adiar uma folga, mas o trabalhador tem de receber depois dias inteiros de descanso: compensar com horas não basta, e o descanso não pode ser suprimido, nem em parte. Até 90 dias depois de 16/12/2026, se a negociação coletiva comprovadamente fracassar e houver risco para serviços essenciais, uma portaria conjunta de três ministérios pode regular a compensação das folgas.",
+            "Sobre acordos e salários: as cláusulas incompatíveis com a emenda perderam efeito em 16/12/2026, mas as demais continuam valendo, inclusive autorizações de trabalho em domingos e feriados que respeitem as novas regras. Sindicatos e empregadores têm 90 dias, contados de 16/12/2026, para rever as contrapartidas negociadas; sem novo acordo, elas continuam valendo até o fim do instrumento coletivo, sem mudança unilateral, e uma revisão só vale para o futuro, sem devolução de valores. Em nenhuma hipótese a jornada menor ou a folga a mais podem reduzir salários ou pisos.",
+          ],
+        },
+        {
+          title: "Decreto 13.173/2026: divisor 210, escala 12x36 e turnos de revezamento",
+          paragraphs: [
+            "Publicado em 19/11/2026, o decreto regulamenta a emenda para empregados urbanos, rurais e domésticos e, no que couber, para trabalhadores avulsos (art. 1º). Para calcular o salário-hora, manda usar o divisor 210 quando o limite for de 42 horas semanais e 200 quando for de 40, salvo divisor menor previsto em lei, convenção, acordo ou contrato, valendo sempre o mais favorável ao empregado (art. 5º).",
+            "Na escala 12x36, as horas devem ser compensadas ou pagas como extras quando a média do mês passar do limite semanal da Constituição, nos termos da convenção ou do acordo coletivo (art. 3º). Nos turnos ininterruptos de revezamento, a jornada é de 6 horas, salvo norma coletiva diferente, respeitados a média mensal do limite semanal e os 2 dias de descanso (art. 2º). A CNI questionou o decreto no STF (ADI 8051), e o tribunal o manteve aplicável no que for compatível com a emenda e com a interpretação fixada no julgamento de 15/12/2026.",
           ],
         },
         {
           title: "Salário, pisos e horas extras",
           paragraphs: [
             "Com menos horas e mais folgas, o salário mensal continua o mesmo: a emenda proíbe redução nominal, proporcional ou de qualquer espécie, e estende a proteção aos pisos salariais. Quem trabalha por hora ou recebe por produção deve conferir como a convenção da categoria vai tratar a mudança.",
-            "O que passar dos novos limites é hora extra, com acréscimo de pelo menos 50% (art. 7º, XVI). Por isso, a partir de 16/12/2026, a 43ª hora da semana deve ser paga como extra, salvo regime de compensação válido.",
+            "O que passar da jornada normal é hora extra, com acréscimo de pelo menos 50% (art. 7º, XVI), calculada com o divisor 210 enquanto o limite for de 42 horas. A exceção, até 15/12/2027, são os 24 minutos da jornada de 8h24 em 5 dias adotada sem autorização coletiva, que não têm adicional, segundo o STF. Desde 16/12/2026, a 43ª hora da semana deve ser paga como extra, salvo regime de compensação válido.",
           ],
         },
         {
           title: "Quem tem regra diferente",
           paragraphs: [
-            "Empregados com diploma de nível superior e salário de pelo menos 2,5 vezes o teto do INSS ficam fora das regras de duração e controle de jornada, salvo liberalidade do empregador ou previsão em acordo ou convenção coletiva, mas mantêm as 2 folgas (art. 8º). A exceção não se aplica a empregados públicos, e as ações sobre ela correm na Justiça do Trabalho.",
-            "Nos contratos da administração pública com mão de obra terceirizada, a redução depende de aditamento para reequilibrar o contrato, no prazo máximo de 1 ano da publicação; passado esse prazo, os empregados terceirizados ficam abrangidos mesmo sem aditamento (art. 9º). Para MEI, microempresas e empresas de pequeno porte, uma lei complementar ainda pode criar medidas transitórias (art. 5º).",
+            "Empregados com diploma de nível superior e salário de pelo menos 2,5 vezes o teto do INSS ficam fora das regras de duração e controle de jornada, salvo liberalidade do empregador ou previsão em acordo ou convenção coletiva, mas mantêm as 2 folgas (art. 8º). A emenda exclui os empregados públicos dessa regra; o STF decidiu que ela alcança os empregados de estatais que atuam em concorrência com empresas privadas, se cumprirem os requisitos. As ações sobre o tema correm na Justiça do Trabalho.",
+            "Nos contratos da administração pública com mão de obra terceirizada, a redução depende de aditamento para reequilibrar o contrato, no prazo máximo de 1 ano da publicação; passado esse prazo, os empregados terceirizados ficam abrangidos mesmo sem aditamento (art. 9º). O STF manteve o prazo de 180 dias, contado da publicação da emenda, para a administração responder aos pedidos de reequilíbrio, que devem cobrir os custos adicionais desde 16/12/2026, inclusive o da concessão imediata do segundo dia de folga.",
+            "Para MEI, microempresas e empresas de pequeno porte, uma lei complementar pode criar medidas transitórias (art. 5º), mas ela não tinha sido publicada até 28/12/2026; até lá, segundo o STF, valem as regras gerais. Leis sobre regimes diferenciados de certas atividades (§ 3º) poderão adaptar a forma e o momento do descanso, mas não afastar a jornada menor nem as 2 folgas, e os regimes já previstos em lei, como os de plataformas de petróleo e da aviação, continuam valendo no que forem compatíveis.",
           ],
         },
         {
           title: "Empregadas e empregados domésticos",
           paragraphs: [
-            "Os domésticos têm na Constituição os mesmos direitos de jornada e descanso semanal dos demais empregados (art. 7º, § 1º). Por isso, a partir de 16/12/2026, a doméstica que trabalha 44 horas por semana deve passar a trabalhar no máximo 42 e ter 2 dias de folga, sem redução do salário; a partir de 16/12/2027, o limite é de 40 horas.",
+            "Os domésticos têm na Constituição os mesmos direitos de jornada e descanso semanal dos demais empregados (art. 7º, § 1º), e o Decreto 13.173/2026 se aplica a eles. Por isso, desde 16/12/2026, a doméstica que trabalhava 44 horas por semana deve trabalhar no máximo 42 e ter 2 dias de folga, sem redução do salário; a partir de 16/12/2027, o limite é de 40 horas.",
             "A Lei Complementar 150/2015 ainda fala em 44 horas semanais, mas a Constituição prevalece. Empregadores domésticos devem ajustar horários e registro de ponto e, se houver acordo de compensação ou de 12x36, conferir se ele respeita os novos limites.",
           ],
         },
       ],
     },
     relatedActions: ["horas-extras", "demissao-sem-justa-causa"],
-    updatedAt: "2026-11-08",
+    updatedAt: "2026-12-28",
   },
 
   // ============================================================

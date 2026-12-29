@@ -4,7 +4,8 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 // Índice leve (sem o texto dos artigos): a calculadora não baixa o texto de todos os artigos.
 import { liveArticlesMeta } from "@/data/blog-articles-meta";
-import { programmaticFAQs } from "@/data/programmatic-faqs";
+// Índice leve das perguntas (sem as respostas).
+import { faqsMeta } from "@/data/faqs-meta";
 import { calculatorInfo, CalculatorType, CalculatorInfo } from "@/data/calculator-config";
 
 interface RelatedContentProps {
@@ -57,11 +58,10 @@ const RelatedContent = ({
   });
 
   // Get related FAQs
-  const relatedFaqs = programmaticFAQs
-    .filter((faq) => {
-      const faqNiche = faq.id.split("-")[0];
-      return faqNiche === nicheId && faq.slug !== currentSlug;
-    })
+  // Pela área da pergunta. Até 29/12/2026 comparava o começo do id ("trab", "prev", "cons") com a área
+  // ("trabalhista"...), e as calculadoras de trabalho e INSS nunca mostravam perguntas.
+  const relatedFaqs = faqsMeta
+    .filter((faq) => faq.area === nicheId && !faq.noindex && faq.slug !== currentSlug)
     .slice(0, limit);
 
   return (

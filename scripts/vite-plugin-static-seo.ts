@@ -457,6 +457,7 @@ async function loadData(root: string) {
       routeRedirects: await load("src/data/route-redirects.ts"),
       noindex: await load("src/data/noindex-paths.ts"),
       articlesMeta: await load("src/data/blog-articles-meta.ts"),
+      faqsMeta: await load("src/data/faqs-meta.ts"),
       componentSources: Object.fromEntries(
         COMPONENT_PAGES.map((c) => {
           try {
@@ -939,6 +940,11 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
   const calcInfo: Record<string, any> = d.calcInfo?.calculatorInfo || {};
   const calcSchemas: any[] = Object.values(d.calcSchemas?.calculatorSchemas || {});
   const calcRoutes = Object.values(calcInfo).map((c: any) => c.url as string);
+  // "Conteúdo relacionado" como no RelatedContent da página: 2 artigos e 3 perguntas da área.
+  const calcRedirected: Set<string> = d.redirects?.redirectedPaths || new Set();
+  const calcNoindex: ReadonlySet<string> = d.noindex?.NOINDEX_PATHS || new Set();
+  const calcArticles: any[] = ((d.articles?.blogArticles || []) as any[]).filter((a) => !calcRedirected.has(`/artigos/${a.nicheId}/${a.slug}`));
+  const calcFaqs: any[] = (d.faqs?.programmaticFAQs || []) as any[];
   for (const route of calcRoutes) {
     const info = Object.values(calcInfo).find((c: any) => c.url === route) as any;
     const s = calcSchemas.find((x) => x.url === abs(route));
@@ -953,6 +959,18 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       intro: s.description,
       sections: [{ h2: "O que a calculadora considera", paragraphs: [], list: s.features || [] }],
       faq,
+      linkGroups: [
+        {
+          h2: "Conteúdo relacionado",
+          links: [
+            ...calcArticles.filter((a) => a.nicheId === area).slice(0, 2).map((a) => ({ href: `/artigos/${a.nicheId}/${a.slug}`, label: a.title })),
+            ...calcFaqs
+              .filter((f) => f.area === area && !calcNoindex.has(`/perguntas/${f.slug}`))
+              .slice(0, 3)
+              .map((f) => ({ href: `/perguntas/${f.slug}`, label: f.question })),
+          ],
+        },
+      ],
       links: [
         ...(guideSlugs.has(area) ? [{ href: `/guia/${area}`, label: "Guia completo da área" }] : []),
         { href: "/calculadoras", label: "Todas as calculadoras" },
@@ -1100,6 +1118,12 @@ export default function staticSeo(): Plugin {
           const key = (a: any) => `${a.nicheId}/${a.slug}|${a.title}|${a.updatedAt}`;
           const liteKeys = new Set(lite.map(key));
           const stale = full.filter((a) => !liteKeys.has(key(a)));
+          const faqFull: any[] = data.faqs?.programmaticFAQs || [];
+          const faqLite = new Set(((data.faqsMeta?.faqsMeta || []) as any[]).map((f) => `${f.slug}|${f.question}|${f.area}`));
+          const faqStale = faqFull.filter((f) => !faqLite.has(`${f.slug}|${f.question}|${f.area}`));
+          if (faqStale.length || faqLite.size !== faqFull.length) {
+            console.warn(`[static-seo] AVISO: src/data/faqs-meta.ts desatualizado (${faqStale.length} pergunta(s) diferentes). Rode: npx tsx scripts/generate-sitemap.ts`);
+          }
           if (stale.length || lite.length !== full.length) {
             console.warn(
               `[static-seo] AVISO: src/data/blog-articles-meta.ts desatualizado (${stale.length} artigo(s) diferentes, ${lite.length} no índice e ${full.length} nos dados). ` +

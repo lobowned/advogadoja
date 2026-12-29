@@ -436,6 +436,31 @@ export const liveArticlesMeta: ArticleMeta[] = articlesMeta.filter((a) => !a.red
 fs.writeFileSync(path.resolve(process.cwd(), 'src/data/blog-articles-meta.ts'), metaTs, 'utf-8');
 console.log(`🗂️  blog-articles-meta.ts: ${meta.length} artigos`);
 
+// Índice leve das perguntas (src/data/faqs-meta.ts): as calculadoras mostram 3 perguntas da área sem
+// baixar as respostas de todas (programmatic-faqs, 66 KB comprimidos em 29/12/2026).
+const faqsMeta = programmaticFAQs.map(f => ({
+  id: f.id,
+  slug: f.slug,
+  question: f.question,
+  area: f.area,
+  ...(NOINDEX_PATHS.has(`/perguntas/${f.slug}`) ? { noindex: true } : {}),
+}));
+const faqsTs = `// GERADO por scripts/generate-sitemap.ts (npx tsx scripts/generate-sitemap.ts). Não editar à mão.
+// Índice leve das perguntas, sem as respostas, para as telas que só mostram a pergunta e o link.
+export type FaqMeta = {
+  id: string;
+  slug: string;
+  question: string;
+  area: string;
+  /** Fora do índice do Google (src/data/noindex-paths.ts). */
+  noindex?: boolean;
+};
+
+export const faqsMeta: FaqMeta[] = ${JSON.stringify(faqsMeta, null, 1)};
+`;
+fs.writeFileSync(path.resolve(process.cwd(), 'src/data/faqs-meta.ts'), faqsTs, 'utf-8');
+console.log(`❓ faqs-meta.ts: ${faqsMeta.length} perguntas`);
+
 console.log(`✅ Sitemap gerado com sucesso!`);
 console.log(`📁 Arquivo: ${outputPath}`);
 console.log(`📅 Data: ${TODAY}`);

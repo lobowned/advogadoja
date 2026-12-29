@@ -12,6 +12,7 @@ O que espera você:
   - calculadora de horas extras com a jornada de 42 horas (divisor 210, Decreto 13.173/2026) e textos de horas extras e adicional noturno com o divisor novo.
   - 115 páginas fora do foco (perguntas de consumidor, família, cível e penal; áreas por cidade fora de Salvador; artigos de consumidor por cidade) saem do Google com noindex e do sitemap, para o Google gastar a visita com trabalhista e INSS. Continuam no ar. Volta atrás em minutos se quiser.
   - os 12 posts do blog com o texto limpo para quem lê sem JavaScript (antes saíam as marcas do código no meio do texto).
+  - /advogado-trabalhista com título próprio ("Advogado Trabalhista na Bahia"); antes tinha o mesmo título de /advogado-trabalhista-online e as duas disputavam a mesma busca.
 - **Links de fora** (é o que mais faz o Google visitar um domínio novo; só você pode criar):
   - Instagram @advoga_prev: pôr https://riccioadvocacia.online no link da bio. A bio aparece no Google com "Análise gratuita do seu caso"; no site evitamos a palavra "gratuita" pela regra da OAB que você pediu.
   - Perfis que já aparecem no Google quando se busca "Riccio Advocacia": Correspondentes na Web e Jurídico Certo. Pôr o endereço do site em cada um.

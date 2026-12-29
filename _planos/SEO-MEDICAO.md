@@ -26,6 +26,8 @@ As 12 páginas indexadas em 28/12/2026 (Search Console, "Ver dados sobre página
 ## Títulos e descrições alterados (para medir depois)
 | Data | Página | Antes | Depois | Impressões e CTR antes |
 |---|---|---|---|---|
+| 28/12/2026 | /advogado-trabalhista | Advogado Trabalhista Online \| Riccio Advocacia (h1 igual ao de /advogado-trabalhista-online) | Advogado Trabalhista na Bahia \| Riccio Advocacia (h1 Advogado Trabalhista na Bahia) | não indexada; o Google não conhecia o endereço em 28/12 |
+| 28/12/2026 | /artigos/trabalhista/fim-da-escala-6x1-jornada-40-horas | Fim da Escala 6x1 (versão de 08/11, mudança no futuro) | Fim da Escala 6x1: 42 Horas desde 16/12/2026 e 40 em 2027 | não indexada |
 
 ## Leis conferidas no Planalto
 - 10/11/2026 (post de pacotes de viagem e página inicial): CDC (Lei 8.078/1990, texto compilado) arts. 6º, III e VI, 7º, parágrafo único, 14, 20, 25, § 1º, 26, 27, 30, 31, 34, 35, 37, § 1º, 49 e 51, II e IV; Lei 11.771/2008 art. 27 (redação da Lei 14.978/2024; § 8º limita a multa por alteração ou cancelamento ao valor total dos serviços; §§ 9º e 10 vetados); Lei 9.099/1995 arts. 3º, I (até 40 salários mínimos), e 9º (até 20 sem advogado); Lei 14.046/2020 art. 2º (com a Lei 14.390/2022: só adiamentos e cancelamentos de 01/01/2020 a 31/12/2022); Constituição art. 7º, XXIX (ação trabalhista: 5 anos, até 2 anos após o fim do contrato).

@@ -176,6 +176,7 @@ No JusBrasil, publique 1 artigo por mês (pode ser a versão resumida de um guia
 - A imagem do topo da /riccioadvocacia (a página do anúncio) traz o lema "Direitos. Dignidade. Resultados.". O Provimento 205/2021 veda prometer resultado; "Resultados" solto num lema pode ser lido assim. Se quiser, troco a imagem por uma sem a palavra (é página de anúncio, por isso não mexo sem o seu "pode").
 - O rodapé da página /criminal cita Camaçari; o resto do site cita Salvador.
 - A página /criminal diz que o escritório atua em "tribunais superiores". Se não for o caso, eu tiro.
+- Páginas de anúncio que disputam a busca com os artigos (achado de 29/12, item 192): /prev/salario-maternidade e o artigo do salário-maternidade, /prev/invalidez e o artigo da aposentadoria por invalidez, /prev/auxilio-doenca e o artigo "INSS negou o auxílio-doença". Com os dois no Google, ele escolhe um e deixa o outro de fora: a /prev/invalidez foi visitada e recusada. Sugestão: pôr "noindex" nas páginas de anúncio (o anúncio continua igual, porque o Google Ads não depende de a página estar no Google) e deixar a busca para os artigos, que têm mais texto. Como são páginas de anúncio, só faço com o seu "pode".
 
 ## Cuidados (Provimento OAB 205/2021)
 - Não anunciar consulta gratuita, valores de honorários, percentuais de êxito nem resultados de processos.

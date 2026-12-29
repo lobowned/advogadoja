@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { PISO_INSS, ANO_VIGENTE, brl } from "@/data/valores-vigentes";
+import { PISO_INSS, ANO_SALARIO_MINIMO, brl } from "@/data/valores-vigentes";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
@@ -188,7 +188,7 @@ const DeathPensionCalculator = () => {
         <h3 className="font-semibold mb-3">Regras da Pensão por Morte (Pós-Reforma 2019)</h3>
         <ul className="text-sm text-muted-foreground space-y-2">
           <li>• <strong>Cálculo:</strong> 50% do valor + 10% por dependente (máximo 100%)</li>
-          <li>• <strong>Piso:</strong> 1 salário mínimo ({brl(PISO_INSS)} em {ANO_VIGENTE})</li>
+          <li>• <strong>Piso:</strong> 1 salário mínimo ({brl(PISO_INSS)} em {ANO_SALARIO_MINIMO})</li>
           <li>• <strong>Cônjuge:</strong> de 3 anos a vitalícia, conforme a idade na data do óbito (vitalícia a partir de 45 anos); em regra, 4 meses se não havia 18 contribuições ou 2 anos de casamento ou união</li>
           <li>• <strong>Filhos:</strong> até 21 anos, mesmo que esteja na faculdade</li>
           <li>• <strong>Filhos inválidos:</strong> enquanto durar a invalidez</li>

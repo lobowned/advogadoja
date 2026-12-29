@@ -6,7 +6,7 @@ import UnemploymentInsuranceCalculator from "@/components/calculators/Unemployme
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
 import { getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
-import { ANO_VIGENTE } from "@/data/valores-vigentes";
+import { ANO_SEGURO_DESEMPREGO } from "@/data/valores-vigentes";
 
 const CalculadoraSeguroDesemprego = () => {
   const scrollToChat = () => {
@@ -20,9 +20,9 @@ const CalculadoraSeguroDesemprego = () => {
   return (
     <>
       <Helmet>
-        <title>{`Calculadora de Seguro-Desemprego ${ANO_VIGENTE}: valor e parcelas`}</title>
-        <meta name="description" content={`Quanto vou receber de seguro-desemprego? Simule o valor e o número de parcelas com a tabela oficial de ${ANO_VIGENTE}: informe os 3 últimos salários e o tempo trabalhado.`} />
-        <meta name="keywords" content={`calcular seguro desemprego, calculadora seguro desemprego, simulador seguro desemprego, quanto vou receber de seguro desemprego, seguro desemprego ${ANO_VIGENTE}`} />
+        <title>{`Calculadora de Seguro-Desemprego ${ANO_SEGURO_DESEMPREGO}: valor e parcelas`}</title>
+        <meta name="description" content={`Quanto vou receber de seguro-desemprego? Simule o valor e o número de parcelas com a tabela oficial de ${ANO_SEGURO_DESEMPREGO}: informe os 3 últimos salários e o tempo trabalhado.`} />
+        <meta name="keywords" content={`calcular seguro desemprego, calculadora seguro desemprego, simulador seguro desemprego, quanto vou receber de seguro desemprego, seguro desemprego ${ANO_SEGURO_DESEMPREGO}`} />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-seguro-desemprego" />
         {webAppSchema && <script type="application/ld+json">{JSON.stringify(webAppSchema)}</script>}
         {faqSchema && <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>}
@@ -52,7 +52,7 @@ const CalculadoraSeguroDesemprego = () => {
                   Calculadora de Seguro-Desemprego
                 </h1>
                 <p className="text-muted-foreground">
-                  Descubra o valor e quantas parcelas você pode receber, pela tabela de {ANO_VIGENTE}
+                  Descubra o valor e quantas parcelas você pode receber, pela tabela de {ANO_SEGURO_DESEMPREGO}
                 </p>
               </div>
             </div>

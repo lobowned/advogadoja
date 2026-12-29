@@ -6,7 +6,7 @@ import { Label } from "@/components/ui/label";
 import CalculatorInput from "./CalculatorInput";
 import CalculatorResult from "./CalculatorResult";
 import CalculatorDisclaimer from "./CalculatorDisclaimer";
-import { ANO_VIGENTE, SEGURO_DESEMPREGO, brl } from "@/data/valores-vigentes";
+import { ANO_SALARIO_MINIMO, ANO_SEGURO_DESEMPREGO, SEGURO_DESEMPREGO, brl } from "@/data/valores-vigentes";
 
 interface CalculationResult {
   total: number;
@@ -189,14 +189,14 @@ const UnemploymentInsuranceCalculator = () => {
       <CalculatorDisclaimer />
 
       <Card className="p-6 bg-amber-50 dark:bg-amber-950/20 border-amber-200 dark:border-amber-800">
-        <h3 className="font-semibold mb-3">Regras do Seguro-Desemprego ({ANO_VIGENTE})</h3>
+        <h3 className="font-semibold mb-3">Regras do Seguro-Desemprego</h3>
         <ul className="text-sm text-muted-foreground space-y-2">
           <li>• <strong>1ª solicitação:</strong> salário em pelo menos 12 dos últimos 18 meses → 4 parcelas (12 a 23 meses) ou 5 parcelas (24 meses ou mais)</li>
           <li>• <strong>2ª solicitação:</strong> salário em pelo menos 9 dos últimos 12 meses → 3 parcelas (9 a 11 meses), 4 (12 a 23) ou 5 (24 ou mais)</li>
           <li>• <strong>3ª em diante:</strong> salário em cada um dos 6 meses antes da demissão → 3 parcelas (6 a 11 meses), 4 (12 a 23) ou 5 (24 ou mais)</li>
           <li>• <strong>Valor:</strong> média até {brl(SEGURO_DESEMPREGO.faixa1Ate)} recebe 80%; de {brl(SEGURO_DESEMPREGO.faixa1Ate + 0.01)} a {brl(SEGURO_DESEMPREGO.faixa2Ate)}, {brl(SEGURO_DESEMPREGO.faixa2Base)} + 50% do que passar de {brl(SEGURO_DESEMPREGO.faixa1Ate)}; acima disso, o teto</li>
-          <li>• <strong>Piso:</strong> {brl(SEGURO_DESEMPREGO.piso)} (salário mínimo) · <strong>Teto:</strong> {brl(SEGURO_DESEMPREGO.teto)}</li>
-          <li>• Tabela do Ministério do Trabalho em vigor desde {SEGURO_DESEMPREGO.vigencia}. Contagem de meses: Lei 7.998/1990, art. 4º.</li>
+          <li>• <strong>Piso:</strong> {brl(SEGURO_DESEMPREGO.piso)} (salário mínimo de {ANO_SALARIO_MINIMO}) · <strong>Teto:</strong> {brl(SEGURO_DESEMPREGO.teto)}</li>
+          <li>• Tabela de {ANO_SEGURO_DESEMPREGO} do Ministério do Trabalho, em vigor desde {SEGURO_DESEMPREGO.vigencia}. Contagem de meses: Lei 7.998/1990, art. 4º.</li>
         </ul>
       </Card>
     </div>

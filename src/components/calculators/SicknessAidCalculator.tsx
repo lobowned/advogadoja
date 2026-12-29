@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { PISO_INSS, TETO_INSS, ANO_VIGENTE, brl } from "@/data/valores-vigentes";
+import { PISO_INSS, TETO_INSS, ANO_SALARIO_MINIMO, ANO_TETO_INSS, brl } from "@/data/valores-vigentes";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
@@ -167,8 +167,8 @@ const SicknessAidCalculator = () => {
           <li>• <strong>Valor:</strong> 91% da média de todos os salários de contribuição, sem passar da média dos últimos 12 (limite que esta calculadora não confere)</li>
           <li>• <strong>Carência (comum):</strong> 12 meses de contribuição</li>
           <li>• <strong>Carência (acidentário):</strong> sem carência</li>
-          <li>• <strong>Piso:</strong> 1 salário mínimo ({brl(PISO_INSS)})</li>
-          <li>• <strong>Teto:</strong> {brl(TETO_INSS)} (teto do INSS em {ANO_VIGENTE})</li>
+          <li>• <strong>Piso:</strong> 1 salário mínimo ({brl(PISO_INSS)} em {ANO_SALARIO_MINIMO})</li>
+          <li>• <strong>Teto:</strong> {brl(TETO_INSS)} (teto do INSS em {ANO_TETO_INSS})</li>
           <li>• <strong>Primeiros 15 dias:</strong> pagos pelo empregador (CLT)</li>
           <li>• <strong>Duração:</strong> enquanto persistir a incapacidade (perícia médica)</li>
         </ul>

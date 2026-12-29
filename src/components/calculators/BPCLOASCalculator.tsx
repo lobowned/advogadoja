@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { SALARIO_MINIMO, ANO_VIGENTE, brl } from "@/data/valores-vigentes";
+import { SALARIO_MINIMO, ANO_SALARIO_MINIMO, brl } from "@/data/valores-vigentes";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
@@ -173,7 +173,7 @@ const BPCLOASCalculator = () => {
             <div className="bg-background/50 p-4 rounded-lg">
               <p className="text-sm text-muted-foreground">Renda Per Capita</p>
               <p className="text-xl font-bold">{brl(result.rendaPerCapita)}</p>
-              <p className="text-xs text-muted-foreground">Limite: {brl(SALARIO_MINIMO / 4)} (1/4 do salário mínimo de {ANO_VIGENTE})</p>
+              <p className="text-xs text-muted-foreground">Limite: {brl(SALARIO_MINIMO / 4)} (1/4 do salário mínimo de {ANO_SALARIO_MINIMO})</p>
             </div>
             <div className="bg-background/50 p-4 rounded-lg">
               <p className="text-sm text-muted-foreground">Valor do Benefício</p>

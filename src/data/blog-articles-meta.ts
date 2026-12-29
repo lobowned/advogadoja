@@ -1998,9 +1998,9 @@ export const articlesMeta: ArticleMeta[] = [
   "id": "receptacao",
   "nicheId": "penal",
   "slug": "receptacao",
-  "title": "Receptação: O Que É, Pena em 2026, Receptação Culposa e Como se Defender",
+  "title": "Receptação: O Que É, Pena em 2027, Receptação Culposa e Como se Defender",
   "excerpt": "Receptação é comprar, receber ou esconder coisa que se sabe ser produto de crime. Desde 4 de maio de 2026 a pena é de 2 a 6 anos de reclusão; quem compra sem saber, mas devia desconfiar pelo preço ou pela origem, responde por receptação culposa.",
-  "metaDescription": "Receptação (art. 180 do Código Penal) com as penas de 2026: dolosa, culposa e qualificada, compra de celular ou moto de origem duvidosa e como se defender.",
+  "metaDescription": "Receptação (art. 180 do Código Penal) com as penas em 2027: dolosa, culposa e qualificada, compra de celular ou moto de origem duvidosa e como se defender.",
   "keywords": [
    "receptação",
    "receptação pena",
@@ -2008,9 +2008,10 @@ export const articlesMeta: ArticleMeta[] = [
    "receptação qualificada",
    "artigo 180 código penal",
    "comprei celular roubado",
-   "receptação 2026"
+   "receptação 2027",
+   "pena de receptação 2027"
   ],
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-12-29",
   "readingTime": 9,
   "documentsCount": 5
  },

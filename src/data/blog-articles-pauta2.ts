@@ -302,14 +302,16 @@ export const pauta2Articles: BlogArticle[] = [
   // pela Lei 15.397/2026, em vigor em 04/05/2026; § 5º revogado pela Lei 15.358, de 24/03/2026,
   // DOU de 25/03/2026; §§ 6º a 8º) e art. 180-A; CPP arts. 28-A, 313 e 322; Lei 9.099/1995 art. 89.
   // ============================================================
+  // 29/12/2026 (item 117 do SEO-LOOP): art. 180 do Código Penal conferido no Planalto; o texto já tinha as
+  // mudanças de 2026 (Leis 15.358 e 15.397, inclusive a revogação do § 5º) e o ano do título passou a 2027.
   {
     id: "receptacao",
     nicheId: "penal",
     slug: "receptacao",
-    title: "Receptação: O Que É, Pena em 2026, Receptação Culposa e Como se Defender",
-    metaTitle: "Receptação (Art. 180): Pena em 2026, Culposa e Qualificada",
+    title: "Receptação: O Que É, Pena em 2027, Receptação Culposa e Como se Defender",
+    metaTitle: "Receptação (Art. 180): Pena em 2027, Culposa e Qualificada",
     metaDescription:
-      "Receptação (art. 180 do Código Penal) com as penas de 2026: dolosa, culposa e qualificada, compra de celular ou moto de origem duvidosa e como se defender.",
+      "Receptação (art. 180 do Código Penal) com as penas em 2027: dolosa, culposa e qualificada, compra de celular ou moto de origem duvidosa e como se defender.",
     keywords: [
       "receptação",
       "receptação pena",
@@ -317,7 +319,8 @@ export const pauta2Articles: BlogArticle[] = [
       "receptação qualificada",
       "artigo 180 código penal",
       "comprei celular roubado",
-      "receptação 2026",
+      "receptação 2027",
+      "pena de receptação 2027",
     ],
     excerpt:
       "Receptação é comprar, receber ou esconder coisa que se sabe ser produto de crime. Desde 4 de maio de 2026 a pena é de 2 a 6 anos de reclusão; quem compra sem saber, mas devia desconfiar pelo preço ou pela origem, responde por receptação culposa.",
@@ -344,7 +347,7 @@ export const pauta2Articles: BlogArticle[] = [
         "A receptação é crime de ação pública incondicionada: não depende de pedido da vítima do crime anterior. Quem descobre que comprou algo de origem criminosa deve procurar orientação logo e não revender nem se desfazer do bem, porque isso pode agravar a situação. Quem é preso em flagrante deve ser apresentado ao juiz em até 24 horas.",
       faq: [
         {
-          question: "Qual a pena de receptação em 2026?",
+          question: "Qual a pena de receptação em 2027?",
           answer:
             "Receptação simples: reclusão de 2 a 6 anos e multa, para fatos a partir de 4 de maio de 2026 (antes, 1 a 4 anos). Receptação qualificada, praticada no comércio ou na indústria: 3 a 8 anos. Receptação culposa: detenção de 1 mês a 1 ano, ou multa, ou as duas. A pena da simples é aplicada em dobro se o bem é público ou de concessionária de serviço público, e também em fios, cabos e equipamentos de energia, telefonia ou dados.",
         },
@@ -423,7 +426,7 @@ export const pauta2Articles: BlogArticle[] = [
       ],
     },
     relatedActions: ["crimes-patrimoniais"],
-    updatedAt: "2026-11-08",
+    updatedAt: "2026-12-29",
   },
 
   // ============================================================

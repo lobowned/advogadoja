@@ -25,10 +25,12 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     url: `${BASE_URL}/calculadora-trabalhista`,
     category: "trabalhista",
     features: ["Aviso Prévio", "FGTS + Multa 40%", "13º Proporcional", "Férias + 1/3", "Multas CLT"],
+    // Respostas conferidas no Planalto em 29/12/2026: CLT, arts. 484-A e 487; Lei 12.506/2011; Lei 8.036/1990,
+    // art. 18; Lei 4.090/1962, art. 1º; Decreto 10.854/2021, art. 82 (item 137 do SEO-LOOP).
     faqs: [
-      { question: "O que é aviso prévio?", answer: "O aviso prévio é um direito do trabalhador que é comunicado da demissão. Ele pode ser trabalhado ou indenizado. O mínimo são 30 dias, acrescidos de 3 dias por ano trabalhado na empresa, até o máximo de 90 dias." },
-      { question: "Como funciona a multa de 40% do FGTS?", answer: "Quando o empregador demite sem justa causa, ele deve pagar uma multa de 40% sobre o saldo total do FGTS do trabalhador. Esse valor é depositado na conta vinculada do FGTS." },
-      { question: "Quando tenho direito ao 13º salário proporcional?", answer: "Você tem direito ao 13º salário proporcional sempre que for demitido, independentemente do tipo de demissão (exceto justa causa). O cálculo considera os meses trabalhados no ano, sendo que 15 dias ou mais no mês conta como mês completo." }
+      { question: "O que é aviso prévio?", answer: "É o aviso antecipado do fim do contrato. Quando a empresa demite sem justa causa, são 30 dias para quem tem até 1 ano na empresa, com mais 3 dias por ano de serviço na mesma empresa, até 90 dias no total (Lei 12.506/2011). O aviso pode ser trabalhado ou indenizado e conta como tempo de serviço (CLT, art. 487, § 1º). Quem pede demissão também deve avisar a empresa com antecedência; sem o aviso, a empresa pode descontar os salários do período (CLT, art. 487, § 2º)." },
+      { question: "Como funciona a multa de 40% do FGTS?", answer: "Na demissão sem justa causa, a empresa deposita na conta do FGTS 40% de todos os depósitos feitos durante o contrato, com correção e juros (Lei 8.036/1990, art. 18, § 1º). Na culpa recíproca ou força maior reconhecida pela Justiça do Trabalho, são 20% (art. 18, § 2º). Na saída por acordo entre empregado e empresa, a multa e o aviso prévio indenizado caem pela metade, e o saque fica limitado a 80% dos depósitos (CLT, art. 484-A)." },
+      { question: "Quando tenho direito ao 13º salário proporcional?", answer: "Em toda saída da empresa, inclusive no pedido de demissão, no fim do contrato por prazo determinado e na aposentadoria. Só a dispensa por justa causa tira esse direito (Decreto 10.854/2021, art. 82; Lei 4.090/1962, art. 1º, § 3º). O valor é 1/12 da remuneração por mês trabalhado no ano, e 15 dias ou mais de trabalho no mês contam como mês inteiro (Lei 4.090/1962, art. 1º, §§ 1º e 2º)." }
     ]
   },
   "horas-extras": {
@@ -40,10 +42,12 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     url: `${BASE_URL}/calculadora-horas-extras`,
     category: "trabalhista",
     features: ["Adicional 50%", "Feriados 100%", "Reflexos CLT", "Adicional Noturno"],
+    // Respostas conferidas no Planalto em 29/12/2026: CLT, arts. 59, 73, 142 e 487; Lei 605/1949, arts. 7º e 9º;
+    // Lei 5.889/1973, art. 7º; Lei 4.090/1962, art. 1º; Lei 8.036/1990, art. 15 (item 137 do SEO-LOOP).
     faqs: [
-      { question: "Qual o adicional de horas extras?", answer: "As horas extras comuns têm adicional de no mínimo 50% sobre a hora normal. Já as horas extras em domingos e feriados devem ter adicional de 100% (dobro do valor)." },
-      { question: "O que são reflexos das horas extras?", answer: "Os reflexos são os valores que as horas extras habituais geram em outras verbas como 13º salário, férias + 1/3, FGTS e aviso prévio. Se você faz horas extras com frequência, tem direito a esses reflexos." },
-      { question: "Como funciona o adicional noturno?", answer: "O trabalho noturno (entre 22h e 5h) tem adicional mínimo de 20% sobre a hora diurna. Além disso, a hora noturna é reduzida (52 minutos e 30 segundos conta como 1 hora)." }
+      { question: "Qual o adicional de horas extras?", answer: "A hora extra vale pelo menos 50% a mais que a hora normal (CLT, art. 59, § 1º), e o acordo ou a convenção coletiva da categoria pode prever percentual maior. A lei permite até 2 horas extras por dia (CLT, art. 59). Trabalho em feriado, quando a empresa não dá outro dia de folga no lugar, é pago em dobro (Lei 605/1949, art. 9º)." },
+      { question: "O que são reflexos das horas extras?", answer: "São os valores que as horas extras feitas com frequência acrescentam a outras verbas: o descanso semanal remunerado (Lei 605/1949, art. 7º), as férias com o terço (CLT, art. 142, § 5º), o aviso prévio indenizado (CLT, art. 487, § 5º), o 13º salário, calculado sobre a remuneração (Lei 4.090/1962, art. 1º, § 1º), e o FGTS, que incide sobre a remuneração do mês (Lei 8.036/1990, art. 15)." },
+      { question: "Como funciona o adicional noturno?", answer: "Para o trabalhador urbano, é noturno o trabalho entre 22h e 5h, com adicional de pelo menos 20% sobre a hora diurna, e cada 52 minutos e 30 segundos contam como uma hora (CLT, art. 73). No campo, o horário noturno vai das 21h às 5h na lavoura e das 20h às 4h na pecuária, com adicional de 25% (Lei 5.889/1973, art. 7º)." }
     ]
   },
   "seguro-desemprego": {
@@ -55,10 +59,12 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     url: `${BASE_URL}/calculadora-seguro-desemprego`,
     category: "trabalhista",
     features: ["Valor da Parcela", "Número de Parcelas", `Faixas ${ANO_SEGURO_DESEMPREGO}`, "Requisitos"],
+    // Respostas conferidas no Planalto em 29/12/2026: Lei 7.998/1990, arts. 3º e 4º; Lei 8.213/1991, art. 124;
+    // CLT, art. 484-A (item 137 do SEO-LOOP).
     faqs: [
-      { question: "Quantas parcelas de seguro-desemprego posso receber?", answer: "O número de parcelas varia conforme seu histórico: na 1ª solicitação, de 4 a 5 parcelas (mínimo 12 meses trabalhados); na 2ª, de 3 a 5 parcelas (mínimo 9 meses); a partir da 3ª, de 3 a 5 parcelas (mínimo 6 meses)." },
+      { question: "Quantas parcelas de seguro-desemprego posso receber?", answer: "De 3 a 5, conforme os meses de trabalho com carteira nos 36 meses antes da dispensa e o número de pedidos já feitos (Lei 7.998/1990, art. 4º). No 1º pedido, são 4 parcelas para 12 a 23 meses trabalhados e 5 para 24 meses ou mais. No 2º, 3 parcelas para 9 a 11 meses, 4 para 12 a 23 e 5 para 24 ou mais. Do 3º em diante, 3 parcelas para 6 a 11 meses, 4 para 12 a 23 e 5 para 24 ou mais. Fração de 15 dias ou mais conta como mês inteiro." },
       { question: `Qual o valor máximo do seguro-desemprego em ${ANO_SEGURO_DESEMPREGO}?`, answer: `Pela tabela em vigor desde ${SEGURO_DESEMPREGO.vigencia}, a parcela máxima é de ${brl(SEGURO_DESEMPREGO.teto)}. A mínima é de 1 salário mínimo (${brl(SEGURO_DESEMPREGO.piso)} em ${ANO_SALARIO_MINIMO}).` },
-      { question: "Quem tem direito ao seguro-desemprego?", answer: "Tem direito quem foi demitido sem justa causa, trabalhou com carteira assinada pelo período mínimo exigido, não tem renda própria suficiente para sua manutenção e não está recebendo outro benefício previdenciário (exceto pensão por morte e auxílio-acidente)." }
+      { question: "Quem tem direito ao seguro-desemprego?", answer: "Quem foi dispensado sem justa causa e recebeu salário em pelo menos 12 dos 18 meses anteriores à dispensa, no 1º pedido; em 9 dos últimos 12 meses, no 2º; e em cada um dos 6 meses anteriores, nos demais (Lei 7.998/1990, art. 3º). Também é preciso não ter renda própria suficiente para o sustento da família e não estar recebendo benefício mensal da Previdência, como aposentadoria ou auxílio-doença; pensão por morte e auxílio-acidente não impedem (Lei 8.213/1991, art. 124, parágrafo único). A saída por acordo com a empresa não dá direito ao seguro (CLT, art. 484-A, § 2º)." }
     ]
   },
   fgts: {
@@ -71,10 +77,12 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     url: `${BASE_URL}/calculadora-fgts`,
     category: "trabalhista",
     features: ["Saldo FGTS", "Multa 40%", "Saque-Aniversário", "Saque-Rescisão"],
+    // Respostas conferidas no Planalto em 29/12/2026: Lei 8.036/1990, arts. 15, 18, 20, 20-A, 20-C e 20-D; CLT,
+    // art. 484-A (item 137 do SEO-LOOP).
     faqs: [
-      { question: "O que é o saque-aniversário do FGTS?", answer: "O saque-aniversário permite sacar uma parte do FGTS todo ano, no mês do seu aniversário. Porém, ao aderir, você perde o direito ao saque total em caso de demissão sem justa causa, recebendo apenas a multa de 40%." },
-      { question: "Quanto recebo de FGTS na demissão?", answer: "Na demissão sem justa causa, você tem direito ao saldo total do FGTS mais uma multa de 40% sobre esse saldo. O empregador deposita 8% do seu salário mensalmente na conta do FGTS." },
-      { question: "Posso sacar o FGTS a qualquer momento?", answer: "O FGTS pode ser sacado em situações específicas: demissão sem justa causa, aposentadoria, compra de imóvel, doenças graves, ou pelo saque-aniversário (se aderir)." }
+      { question: "O que é o saque-aniversário do FGTS?", answer: "É a opção de sacar todo ano, no mês do aniversário, uma parte do saldo, calculada pelas faixas da lei (Lei 8.036/1990, arts. 20, XX, e 20-D). Quem adere e depois é demitido sem justa causa saca só a multa rescisória, não o saldo da conta (arts. 20-A, § 2º, e 20-D, § 7º). A adesão vale na hora, mas a volta ao saque-rescisão só vale a partir do primeiro dia do 25º mês depois do pedido (art. 20-C)." },
+      { question: "Quanto recebo de FGTS na demissão?", answer: "Na demissão sem justa causa, você pode sacar o FGTS da conta desse emprego e recebe a multa de 40% de todos os depósitos feitos durante o contrato, com correção e juros (Lei 8.036/1990, arts. 18, § 1º, e 20, I). Quem aderiu ao saque-aniversário saca só a multa (art. 20-D, § 7º). Durante o contrato, a empresa deposita todo mês 8% da remuneração, incluindo o 13º salário, ou 2% no contrato de aprendiz (art. 15)." },
+      { question: "Posso sacar o FGTS a qualquer momento?", answer: "Não. Só nas situações da lei, como demissão sem justa causa, saída por acordo (até 80% dos depósitos), fim do contrato por prazo determinado, aposentadoria, compra da casa própria, câncer, HIV, doença rara ou doença grave em estágio terminal do trabalhador ou de um dependente, 70 anos de idade, três anos seguidos fora do regime do FGTS, desastre natural reconhecido pelo governo federal e o saque-aniversário, para quem aderiu (Lei 8.036/1990, art. 20)." }
     ]
   },
   insalubridade: {
@@ -86,10 +94,11 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     url: `${BASE_URL}/calculadora-insalubridade`,
     category: "trabalhista",
     features: ["Insalubridade", "Periculosidade", "Reflexos", "FGTS"],
+    // Respostas conferidas no Planalto em 29/12/2026: CLT, arts. 192, 193 e 195 (item 137 do SEO-LOOP).
     faqs: [
-      { question: "Qual o valor do adicional de insalubridade?", answer: "O adicional de insalubridade é calculado sobre o salário mínimo e varia conforme o grau: mínimo (10%), médio (20%) ou máximo (40%)." },
-      { question: "O que é adicional de periculosidade?", answer: "O adicional de periculosidade é de 30% sobre o salário base e é devido a trabalhadores expostos a riscos como inflamáveis, explosivos, energia elétrica, segurança pessoal ou patrimonial e motocicleta." },
-      { question: "Posso acumular insalubridade e periculosidade?", answer: "Não. A CLT não permite acumular os dois adicionais. O trabalhador deve optar pelo mais vantajoso financeiramente." }
+      { question: "Qual o valor do adicional de insalubridade?", answer: "Pela CLT, 10%, 20% ou 40% do salário mínimo, conforme o grau seja mínimo, médio ou máximo (art. 192). O grau depende do agente e da exposição, segundo as normas do Ministério do Trabalho, e é apurado por perícia de médico ou engenheiro do trabalho (art. 195)." },
+      { question: "O que é adicional de periculosidade?", answer: "É o adicional de 30% sobre o salário, sem gratificações, prêmios ou participação nos lucros (CLT, art. 193, § 1º), devido a quem trabalha exposto de forma permanente a inflamáveis, explosivos ou energia elétrica, a roubos ou violência na segurança pessoal ou patrimonial, ou a acidentes e violência no trabalho de agente de trânsito, e também ao trabalhador em motocicleta (art. 193, I a III e § 4º)." },
+      { question: "Posso acumular insalubridade e periculosidade?", answer: "Não. A CLT prevê que o empregado com direito à periculosidade pode optar pelo adicional de insalubridade, se também tiver direito a ele (art. 193, § 2º), e assim recebe um dos dois. Vale comparar: a periculosidade é de 30% do salário, e a insalubridade, de 10% a 40% do salário mínimo." }
     ]
   },
   pensao: {

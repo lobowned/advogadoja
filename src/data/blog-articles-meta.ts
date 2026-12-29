@@ -2518,6 +2518,31 @@ export const articlesMeta: ArticleMeta[] = [
   "foraDasSugestoes": true
  },
  {
+  "id": "ferias-coletivas",
+  "nicheId": "trabalhista",
+  "slug": "ferias-coletivas",
+  "title": "Férias Coletivas: Regras, Quem Tem Menos de 1 Ano e Quando a Empresa Paga",
+  "excerpt": "Como funcionam as férias coletivas de fim de ano: o que a empresa precisa avisar e pagar, como ficam as férias de quem tem menos de 1 ano e o que fazer se o pagamento atrasar.",
+  "metaDescription": "Férias coletivas: até 2 períodos de 10 dias ou mais, aviso 15 dias antes, pagamento com o terço 2 dias antes e o que muda com menos de 1 ano de empresa.",
+  "keywords": [
+   "férias coletivas",
+   "férias coletivas regras",
+   "férias coletivas CLT",
+   "férias coletivas como funciona",
+   "férias coletivas menos de 1 ano",
+   "férias coletivas de fim de ano",
+   "férias coletivas descontam das férias",
+   "férias coletivas são obrigatórias",
+   "férias coletivas pagamento",
+   "férias coletivas quantos dias",
+   "férias coletivas abono"
+  ],
+  "updatedAt": "2026-12-29",
+  "readingTime": 7,
+  "documentsCount": 5,
+  "foraDasSugestoes": true
+ },
+ {
   "id": "rpv-precatorio-inss-falecido-quem-recebe",
   "nicheId": "previdenciario",
   "slug": "rpv-precatorio-inss-falecido-quem-recebe",

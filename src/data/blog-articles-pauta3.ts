@@ -1642,4 +1642,133 @@ export const pauta3Articles: BlogArticle[] = [
     foraDasSugestoes: true,
     updatedAt: "2026-12-29",
   },
+  // ============================================================
+  // FÉRIAS COLETIVAS (29/12/2026, item 190 do SEO-LOOP): regras, quem tem menos de 1 ano, aviso, pagamento e abono.
+  // Assunto de fim de ano e de janeiro que o site não tinha.
+  // Conferido em 29/12/2026 no Planalto: CLT, arts. 130, 134, 136, 137, 139 (caput e §§ 1º a 3º), 140, 143, § 2º, e 145
+  // (o art. 141 foi revogado pela Lei 13.874/2019); Lei Complementar 123/2006, art. 51, V; Constituição, art. 7º, XVII e
+  // XXIX. No STF: ADPF 501, julgada no Plenário virtual de 1º/7 a 5/8/2022, declarou inconstitucional a Súmula 450 do TST
+  // (decisão de julgamento lida no portal do STF).
+  // Dias de férias coletivas além do direito de quem tem menos de 1 ano: a CLT não trata; o texto só manda conferir.
+  // Até o veredito das apostas (15/01/2027, item 184): sem perguntas e fora dos relacionados automáticos, como o do item 188.
+  // ============================================================
+  {
+    id: "ferias-coletivas",
+    nicheId: "trabalhista",
+    slug: "ferias-coletivas",
+    title: "Férias Coletivas: Regras, Quem Tem Menos de 1 Ano e Quando a Empresa Paga",
+    metaTitle: "Férias coletivas: regras e quem tem menos de 1 ano",
+    metaDescription:
+      "Férias coletivas: até 2 períodos de 10 dias ou mais, aviso 15 dias antes, pagamento com o terço 2 dias antes e o que muda com menos de 1 ano de empresa.",
+    keywords: [
+      "férias coletivas",
+      "férias coletivas regras",
+      "férias coletivas CLT",
+      "férias coletivas como funciona",
+      "férias coletivas menos de 1 ano",
+      "férias coletivas de fim de ano",
+      "férias coletivas descontam das férias",
+      "férias coletivas são obrigatórias",
+      "férias coletivas pagamento",
+      "férias coletivas quantos dias",
+      "férias coletivas abono",
+    ],
+    excerpt:
+      "Como funcionam as férias coletivas de fim de ano: o que a empresa precisa avisar e pagar, como ficam as férias de quem tem menos de 1 ano e o que fazer se o pagamento atrasar.",
+    content: {
+      intro:
+        "Em resumo: a empresa pode dar férias coletivas a todos os empregados ou só a alguns estabelecimentos ou setores, em até dois períodos por ano, nenhum com menos de 10 dias corridos (CLT, art. 139). Ela precisa avisar o Ministério do Trabalho e o sindicato com pelo menos 15 dias de antecedência e afixar o aviso no local de trabalho; a microempresa e a empresa de pequeno porte estão dispensadas só do aviso ao Ministério (Lei Complementar 123/2006, art. 51, V). As férias coletivas são férias como as outras: os dias contam no direito a férias do empregado e são pagos com o terço até 2 dias antes do início (CLT, art. 145). Quem tem menos de 12 meses de empresa tira férias proporcionais e começa um novo período aquisitivo (CLT, art. 140).",
+      whatIs:
+        "Férias coletivas são as férias dadas ao mesmo tempo a todos os empregados da empresa ou de um estabelecimento ou setor, como acontece no fim de ano em fábricas, lojas e escritórios (CLT, art. 139). Elas seguem as regras das férias comuns: os dias contam no direito a férias de cada empregado, o pagamento sai antes do início, com o terço, e o empregado não precisa concordar com a data, porque a época das férias é escolhida pelo empregador (CLT, art. 136). O que muda é a forma: o aviso vai ao Ministério do Trabalho e ao sindicato, a divisão segue uma regra própria e quem ainda não completou um ano de empresa sai junto, com férias proporcionais.",
+      whenYouHaveRight: [
+        "Férias para todos os empregados ou para estabelecimentos ou setores inteiros da empresa (CLT, art. 139)",
+        "No máximo 2 períodos por ano, nenhum com menos de 10 dias corridos (CLT, art. 139, § 1º)",
+        "Comunicação ao Ministério do Trabalho com pelo menos 15 dias de antecedência, com as datas e os setores (CLT, art. 139, § 2º); a microempresa e a empresa de pequeno porte estão dispensadas desse aviso (Lei Complementar 123/2006, art. 51, V)",
+        "No mesmo prazo, cópia do aviso ao sindicato da categoria e aviso afixado no local de trabalho (CLT, art. 139, § 3º)",
+        "Pagamento das férias, com o terço, até 2 dias antes do início (CLT, art. 145; Constituição, art. 7º, XVII)",
+        "Férias proporcionais para quem tem menos de 12 meses de empresa, com um novo período aquisitivo a partir daí (CLT, art. 140)",
+      ],
+      documents: [
+        "Aviso das férias coletivas, afixado no local de trabalho ou enviado pela empresa",
+        "Recibo de férias, com as datas de início e de fim e o valor pago",
+        "Contracheques do mês das férias e do mês seguinte",
+        "Carteira de trabalho digital, para conferir a data de admissão e contar o período aquisitivo",
+        "Convenção ou acordo coletivo da categoria, que pode tratar do abono nas férias coletivas",
+      ],
+      deadlines:
+        "A empresa avisa o Ministério do Trabalho e o sindicato com pelo menos 15 dias de antecedência (CLT, art. 139, §§ 2º e 3º) e paga as férias até 2 dias antes do início (art. 145). As férias de cada período aquisitivo devem ser dadas nos 12 meses seguintes; depois desse prazo, a remuneração é paga em dobro (arts. 134 e 137). O prazo para cobrar na Justiça do Trabalho é de 5 anos, limitado a 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX).",
+      faq: [
+        {
+          question: "A empresa pode dar férias coletivas sem o empregado concordar?",
+          answer:
+            "Pode. A época das férias é definida pelo empregador (CLT, art. 136), e as férias coletivas podem abranger toda a empresa ou só alguns estabelecimentos ou setores (art. 139). O que a lei exige é o aviso com 15 dias de antecedência ao Ministério do Trabalho e ao sindicato, com o aviso afixado no local de trabalho (art. 139, §§ 2º e 3º).",
+        },
+        {
+          question: "Férias coletivas descontam das minhas férias?",
+          answer:
+            "Sim. Férias coletivas são férias: os dias contam no direito a férias do período aquisitivo e são pagos com o terço (Constituição, art. 7º, XVII). Quem tem 30 dias de direito e recebe 20 de férias coletivas fica com 10 dias para tirar depois.",
+        },
+        {
+          question: "Quem tem menos de 1 ano de empresa entra nas férias coletivas?",
+          answer:
+            "Entra. Quem foi contratado há menos de 12 meses tira, nas férias coletivas, as férias proporcionais ao tempo de empresa, e a partir daí começa um novo período aquisitivo (CLT, art. 140).",
+        },
+        {
+          question: "Quando a empresa tem que pagar as férias coletivas?",
+          answer:
+            "Até 2 dias antes do início, com o terço (CLT, art. 145; Constituição, art. 7º, XVII). Se só o pagamento atrasar, o STF decidiu em 2022 que isso não gera o pagamento em dobro: declarou inconstitucional a Súmula 450 do TST (ADPF 501). O pagamento em dobro da CLT continua valendo quando as férias são dadas depois do prazo de 12 meses que a empresa tem para concedê-las (art. 137).",
+        },
+        {
+          question: "Posso vender 10 dias das férias coletivas?",
+          answer:
+            "Nas férias coletivas, a venda de um terço das férias, o chamado abono, precisa estar em acordo coletivo entre a empresa e o sindicato; havendo esse acordo, ela não depende de pedido de cada empregado (CLT, art. 143, § 2º).",
+        },
+        {
+          question: "Quantos dias podem ter as férias coletivas?",
+          answer:
+            "Podem ser divididas em até 2 períodos no ano, e nenhum pode ter menos de 10 dias corridos (CLT, art. 139, § 1º). Para cada empregado, os dias de férias coletivas contam no direito a férias dele, que é de 30 dias para quem teve até 5 faltas no período aquisitivo e menor para quem faltou mais (art. 130).",
+        },
+        {
+          question: "Microempresa precisa avisar o Ministério do Trabalho das férias coletivas?",
+          answer:
+            "Não. A microempresa e a empresa de pequeno porte estão dispensadas de comunicar as férias coletivas ao Ministério do Trabalho (Lei Complementar 123/2006, art. 51, V). A dispensa é só desse aviso: a lei complementar não trata do aviso ao sindicato nem do aviso no local de trabalho.",
+        },
+      ],
+      sections: [
+        {
+          title: "Quem tem menos de 1 ano de empresa",
+          paragraphs: [
+            "Quem foi contratado há menos de 12 meses também sai nas férias coletivas, com férias proporcionais ao tempo de empresa, e começa então um novo período aquisitivo (CLT, art. 140). Daí em diante, as próximas férias desse empregado seguem esse novo período, e não mais a data de admissão.",
+            "Quando as férias coletivas são mais longas que os dias a que o empregado tem direito, a CLT não diz como ficam os dias que sobram. Vale conferir no contracheque se esses dias foram pagos normalmente e, se houve desconto, pedir uma análise.",
+          ],
+        },
+        {
+          title: "Pagamento atrasado e férias fora do prazo",
+          paragraphs: [
+            "Quando a empresa atrasa só o pagamento das férias, o STF decidiu em 2022 que o atraso não gera o pagamento em dobro: declarou inconstitucional a Súmula 450 do TST, que mandava pagar em dobro nesse caso (ADPF 501). O valor atrasado continua devido e pode ser cobrado.",
+            "O dobro previsto na CLT continua valendo para as férias dadas depois dos 12 meses que a empresa tinha para concedê-las (arts. 134 e 137). Se esse prazo venceu sem férias, o empregado pode pedir à Justiça do Trabalho que marque a data delas (art. 137, § 1º).",
+          ],
+        },
+        {
+          title: "Quando vale pedir uma análise",
+          paragraphs: [
+            "Vale conferir quando as férias coletivas não foram pagas até 2 dias antes, quando o terço não veio, quando os dias além do direito de quem tem menos de 1 ano foram descontados do salário, quando a empresa dividiu as férias em períodos de menos de 10 dias ou quando as férias de um período aquisitivo passaram do prazo de 12 meses sem ser dadas.",
+          ],
+        },
+      ],
+      titulos: { quando: "O que a empresa precisa cumprir", documentos: "Documentos para conferir as férias", prazos: "Prazos de aviso, de pagamento e para cobrar" },
+    },
+    relatedActions: ["verbas-rescisorias", "demissao-sem-justa-causa"],
+    relacionadosFixos: [
+      "trabalhista/ferias-nao-pagas-como-receber",
+      "trabalhista/decimo-terceiro-salario",
+      "trabalhista/contrato-temporario-direitos",
+      "trabalhista/demissao-sem-justa-causa",
+    ],
+    perguntasFixas: ["o-que-e-justica-gratuita", "quanto-tempo-demora-processo-judicial"],
+    perguntasSoFixas: true,
+    // Fora dos relacionados automáticos até o veredito das apostas (15/01/2027, item 184), como o artigo do item 188.
+    foraDasSugestoes: true,
+    updatedAt: "2026-12-29",
+  },
 ];

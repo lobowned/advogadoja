@@ -153,6 +153,8 @@ export const HOME_DESTAQUES: { href: string; area: string; label: string }[] = [
  * Perguntas do foco linkadas da página inicial. Até 29/12/2026 nenhuma delas tinha link da home,
  * a página que o Google mais visita, e quase todas estavam "Detectada, mas não indexada".
  * A lista também vai no HTML pronto da home (vite-plugin-static-seo), que avisa se o link não existir.
+ * Em 29/12/2026 entraram o perdão das dívidas do MEI e o aposentado que trabalha, que mudam em 1º/1/2027;
+ * as duas ficam fora da base da aposta do item 72 do SEO-LOOP (as 12 de antes).
  */
 export const HOME_PERGUNTAS: { href: string; area: string; label: string }[] = [
   { href: "/perguntas/quanto-tempo-para-entrar-com-processo-trabalhista", area: "Trabalhista", label: "Quanto tempo tenho para entrar com processo trabalhista?" },
@@ -165,6 +167,8 @@ export const HOME_PERGUNTAS: { href: string; area: string; label: string }[] = [
   { href: "/perguntas/inss-negou-beneficio-o-que-fazer", area: "INSS", label: "O INSS negou meu benefício. O que fazer?" },
   { href: "/perguntas/auxilio-doenca-pode-virar-aposentadoria-invalidez", area: "INSS", label: "Auxílio-doença pode virar aposentadoria por invalidez?" },
   { href: "/perguntas/pode-receber-dois-beneficios-inss", area: "INSS", label: "Posso receber dois benefícios do INSS ao mesmo tempo?" },
+  { href: "/perguntas/perdao-das-dividas-do-mei", area: "INSS", label: "Como funciona o perdão das dívidas do MEI?" },
+  { href: "/perguntas/posso-trabalhar-recebendo-aposentadoria", area: "INSS", label: "Posso trabalhar recebendo aposentadoria?" },
   { href: "/perguntas/vara-trabalho-salvador-endereco", area: "Bahia", label: "Onde fica a Vara do Trabalho de Salvador?" },
   { href: "/perguntas/direitos-trabalhadores-polo-petroquimico", area: "Bahia", label: "Quais os direitos dos trabalhadores do Polo Petroquímico de Camaçari?" },
 ];

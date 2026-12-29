@@ -3286,6 +3286,8 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
     relatedQuestions: ['bahia-1', 'bahia-3', 'cons-1'],
     metaDescription: 'Quanto tempo demora um processo de consumidor no TJBA? Veja os prazos que a lei fixa no Juizado e na Justiça Comum, onde ver dados oficiais e o que acelera.'
   },
+  // Revisto em 29/12/2026: Decreto 3.048/1999, art. 305, § 1º, e Lei 10.259/2001, art. 3º, conferidos no Planalto; Central 135 no site do INSS (gov.br/inss);
+  // Juizados Especiais Federais de Salvador no site da Justiça Federal da Bahia (trf1.jus.br/sjba) e DPU Salvador em dpu.def.br/unidade-salvador-ba.
   {
     id: 'bahia-6',
     slug: 'inss-salvador-agendar-pericia',
@@ -3300,7 +3302,8 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
 5. Anote o número do protocolo
 
 **Agências do INSS em Salvador:**
-- A lista de agências e endereços aparece no próprio Meu INSS durante o agendamento e também pode ser informada pela Central 135
+- Salvador tem mais de uma agência: no serviço "Encontre uma Agência" do Meu INSS, que não pede senha, você informa o CEP ou o endereço e vê a agência, com endereço e horário de atendimento
+- A lista de agências também aparece durante o agendamento e pode ser informada pela Central 135
 - Confirme sempre o endereço indicado no seu comprovante de agendamento
 - Em alguns casos, o pedido de auxílio-doença pode ser analisado pelos documentos médicos enviados pelo Meu INSS, sem perícia presencial
 
@@ -3318,12 +3321,18 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
 - Chegue com antecedência ao local indicado
 - Leve todos os laudos e exames originais
 - Descreva suas limitações com clareza e sem exageros
-- Se o benefício for negado, você pode recorrer em 30 dias ou entrar com ação judicial (Juizado Especial Federal, até 60 salários mínimos)
-- Quem não pode pagar advogado pode procurar a Defensoria Pública da União (dpu.def.br)`,
+
+**Se o benefício for negado:**
+- Recurso em até 30 dias, pelo Meu INSS (Decreto 3.048/1999, art. 305, § 1º)
+- Ação judicial: causas contra o INSS de até 60 salários mínimos vão ao Juizado Especial Federal (Lei 10.259/2001, art. 3º)
+- Juizados Especiais Federais de Salvador: Quarta Avenida, s/n, Edifício Arx Tourinho, Centro Administrativo da Bahia (em frente à sede da Embasa), CEP 41745-002, telefone (71) 3616-4600
+- Defensoria Pública da União em Salvador, para quem não pode pagar advogado: Av. Paulo VI, 844, Edifício Redenção Trade II, Pituba, CEP 41810-001; atendimento ao público de segunda a sexta, das 8h às 14h
+- Endereços e horários conforme os sites da Justiça Federal da Bahia e da DPU em 29/12/2026; confirme antes de ir`,
     area: 'previdenciario',
     keywords: ['agendar perícia inss salvador', 'inss salvador agência', 'meu inss bahia', 'perícia médica salvador'],
     relatedQuestions: ['prev-1', 'prev-3', 'bahia-20'],
-    metaDescription: 'Como agendar perícia do INSS em Salvador: pelo Meu INSS ou Central 135 (seg. a sáb., 7h às 22h). Documentos para a perícia e o que fazer se o benefício for negado.'
+    metaDescription: 'Perícia do INSS em Salvador: agende pelo Meu INSS ou 135 (seg. a sáb., 7h às 22h). Documentos, recurso em 30 dias e endereços do Juizado Federal e da DPU.',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'bahia-7',

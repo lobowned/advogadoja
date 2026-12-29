@@ -30,43 +30,27 @@ const CalculadoraDevolucaoEmDobro = () => {
     }
   };
 
+  // Perguntas da tela, do FAQPage e do HTML pronto (o plugin static-seo lê "question"/"answer" daqui).
+  // Conferido no Planalto em 29/12/2026: CDC, arts. 27, 42 e 42-A (item 177 do SEO-LOOP). Até então a página
+  // dizia que o prazo era de cinco anos contados do pagamento, o que a lei não diz: os cinco anos do art. 27
+  // são os da reparação de danos por fato do produto ou do serviço.
+  const perguntas = [
+    { question: "O que é a devolução em dobro?", answer: "É o direito de quem pagou uma cobrança indevida de receber de volta o dobro do que pagou a mais, com correção monetária e juros, salvo engano justificável da empresa (Código de Defesa do Consumidor, art. 42, parágrafo único)." },
+    { question: "Preciso ter pago para ter direito?", answer: "Sim. A lei fala no dobro do que o consumidor pagou em excesso (CDC, art. 42, parágrafo único). Se você só recebeu a cobrança e ainda não pagou, não há valor a devolver: o caminho é contestar a cobrança com a empresa e, se ela não resolver, na Justiça." },
+    { question: "Qual o prazo para pedir?", answer: "Não há um prazo único para todos os casos: ele depende do tipo de cobrança e do contrato. Os cinco anos do art. 27 do CDC, que muita gente cita, são para os danos causados por defeito do produto ou do serviço, que é outra situação. Por isso, não deixe para depois e guarde faturas, boletos e comprovantes de pagamento." },
+    { question: "Posso também pedir danos morais?", answer: "Depende do caso. A devolução em dobro cobre o dinheiro pago a mais. Quando a cobrança indevida vem junto com corte do serviço, nome negativado ou outro constrangimento, pode caber também indenização por danos morais, que é analisada caso a caso e não tem valor de tabela." },
+    { question: "A empresa pode me constranger para cobrar?", answer: "Não. Na cobrança de dívidas, o consumidor, mesmo em atraso, não pode ser exposto a ridículo nem sofrer constrangimento ou ameaça (CDC, art. 42)." },
+    { question: "O que precisa constar no boleto ou na fatura de cobrança?", answer: "Todo documento de cobrança entregue ao consumidor deve trazer o nome, o endereço e o CPF ou CNPJ de quem fornece o produto ou o serviço (CDC, art. 42-A). Se faltar algum desses dados, peça esclarecimento antes de pagar." },
+  ];
+
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "O que é a devolução em dobro?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "A devolução em dobro é um direito previsto no Art. 42 do Código de Defesa do Consumidor. Quando o consumidor paga um valor cobrado indevidamente, pode pedir de volta o dobro do que pagou em excesso, salvo engano justificável da empresa, com correção monetária e juros."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Quando tenho direito à devolução em dobro?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Você tem direito quando: pagou por serviço não contratado, foi cobrado por valor maior que o correto, continuou sendo cobrado após cancelamento, pagou taxa indevida ou qualquer outra cobrança irregular."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Preciso ter pago para ter direito?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Sim, para a devolução em dobro (Art. 42 CDC), é necessário ter efetivamente pago o valor indevido. Se apenas foi cobrado mas não pagou, você pode contestar a cobrança e pedir danos morais."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Qual o prazo para pedir a devolução em dobro?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "O prazo é de 5 anos a partir do pagamento indevido. É importante guardar todos os comprovantes de pagamento e faturas."
-        }
-      }
-    ]
+    "mainEntity": perguntas.map((p) => ({
+      "@type": "Question",
+      "name": p.question,
+      "acceptedAnswer": { "@type": "Answer", "text": p.answer },
+    })),
   };
 
   return (
@@ -100,8 +84,8 @@ const CalculadoraDevolucaoEmDobro = () => {
                 Calculadora de <span className="text-orange-500">Devolução em Dobro</span>
               </h1>
               <p className="text-lg text-muted-foreground">
-                Pagou algo que não devia? Faça uma estimativa da devolução. 
-                O Código de Defesa do Consumidor garante a <strong>devolução em dobro</strong> do valor pago indevidamente.
+                Pagou algo que não devia? Faça uma estimativa da devolução. O Código de Defesa do Consumidor
+                prevê a <strong>devolução em dobro</strong> do valor pago indevidamente, salvo engano justificável da empresa.
               </p>
             </div>
 
@@ -116,7 +100,7 @@ const CalculadoraDevolucaoEmDobro = () => {
               </div>
               <div className="flex items-center gap-2 text-sm">
                 <CheckCircle className="w-4 h-4 text-green-500" />
-                <span>Baseado em Jurisprudência</span>
+                <span>Baseado no CDC</span>
               </div>
             </div>
           </div>
@@ -153,8 +137,8 @@ const CalculadoraDevolucaoEmDobro = () => {
                 </div>
                 <h3 className="font-semibold mb-2">Valor Cobrado a Maior</h3>
                 <p className="text-sm text-muted-foreground">
-                  Pagou mais do que deveria? A diferença deve ser devolvida em dobro. 
-                  Muito comum em contas de luz, telefone e cartão.
+                  Pagou mais do que deveria? O que foi pago a mais pode voltar em dobro, salvo engano
+                  justificável da empresa. Acontece em contas de luz, telefone e cartão.
                 </p>
               </Card>
 
@@ -164,8 +148,8 @@ const CalculadoraDevolucaoEmDobro = () => {
                 </div>
                 <h3 className="font-semibold mb-2">Cobrança Após Cancelamento</h3>
                 <p className="text-sm text-muted-foreground">
-                  Cancelou o serviço e continuam cobrando? Além da devolução em dobro, 
-                  pode haver danos morais pelo transtorno.
+                  Cancelou o serviço e a cobrança continuou? O que foi pago depois do cancelamento pode
+                  voltar em dobro e, conforme o caso, cabe pedir danos morais.
                 </p>
               </Card>
             </div>
@@ -177,37 +161,12 @@ const CalculadoraDevolucaoEmDobro = () => {
           <div className="container mx-auto px-4">
             <h2 className="text-2xl font-bold text-center mb-8">Perguntas Frequentes</h2>
             <div className="max-w-3xl mx-auto space-y-4">
-              <Card className="p-6">
-                <h3 className="font-semibold mb-2">O que é a devolução em dobro?</h3>
-                <p className="text-sm text-muted-foreground">
-                  É um direito previsto no Art. 42 do CDC. Quando você paga um valor cobrado indevidamente, 
-                  pode pedir de volta o dobro do que pagou em excesso, salvo engano justificável da empresa, com correção monetária e juros.
-                </p>
-              </Card>
-
-              <Card className="p-6">
-                <h3 className="font-semibold mb-2">Preciso ter pago para ter direito?</h3>
-                <p className="text-sm text-muted-foreground">
-                  Sim, para a devolução em dobro é necessário ter efetivamente pago o valor indevido. 
-                  Se apenas foi cobrado mas não pagou, você pode contestar a cobrança e pedir danos morais.
-                </p>
-              </Card>
-
-              <Card className="p-6">
-                <h3 className="font-semibold mb-2">Qual o prazo para pedir?</h3>
-                <p className="text-sm text-muted-foreground">
-                  O prazo é de 5 anos a partir do pagamento indevido. Guarde todos os comprovantes 
-                  de pagamento e faturas para comprovar seu direito.
-                </p>
-              </Card>
-
-              <Card className="p-6">
-                <h3 className="font-semibold mb-2">Posso também pedir danos morais?</h3>
-                <p className="text-sm text-muted-foreground">
-                  Sim! Além da devolução em dobro, se você passou por transtornos como corte de serviço, 
-                  negativação indevida ou constrangimento, pode pedir indenização por danos morais.
-                </p>
-              </Card>
+              {perguntas.map((p) => (
+                <Card key={p.question} className="p-6">
+                  <h3 className="font-semibold mb-2">{p.question}</h3>
+                  <p className="text-sm text-muted-foreground">{p.answer}</p>
+                </Card>
+              ))}
             </div>
           </div>
         </section>

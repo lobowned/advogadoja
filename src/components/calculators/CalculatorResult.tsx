@@ -21,9 +21,11 @@ interface CalculatorResultProps {
   items: ResultItem[];
   specialty: "trabalhista" | "familia" | "consumidor" | "previdenciario" | "civil";
   calculatorType: string;
+  /** Rótulo do valor em destaque (padrão "Estimativa do cálculo:"). */
+  totalLabel?: string;
 }
 
-const CalculatorResult = ({ total, items, specialty, calculatorType }: CalculatorResultProps) => {
+const CalculatorResult = ({ total, items, specialty, calculatorType, totalLabel = "Estimativa do cálculo:" }: CalculatorResultProps) => {
   const navigate = useNavigate();
   const shouldReduceMotion = useReducedMotion();
   const [displayTotal, setDisplayTotal] = useState(0);
@@ -111,7 +113,7 @@ const CalculatorResult = ({ total, items, specialty, calculatorType }: Calculato
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2, duration: 0.5 }}
         >
-          <p className="text-sm text-muted-foreground mb-2">Estimativa do cálculo:</p>
+          <p className="text-sm text-muted-foreground mb-2">{totalLabel}</p>
           <m.p 
             className={`text-4xl md:text-5xl font-bold ${accentColor}`}
             animate={isAnimating && !shouldReduceMotion ? { scale: [1, 1.02, 1] } : {}}

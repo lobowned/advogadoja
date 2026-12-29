@@ -13,6 +13,7 @@ import CalculatorDisclaimer from "./CalculatorDisclaimer";
 
 interface CalculationResult {
   total: number;
+  totalLabel?: string;
   items: { label: string; value: number; description?: string; format?: "currency" | "count" | "percent" | "text" }[];
 }
 
@@ -46,16 +47,38 @@ const RetirementCalculator = () => {
     const { idadeMinima, tempoMinimo, elegivel } = regraGeral(idadeNum, tempoNum, sexoConta, filiadoAntes !== "nao");
     const aposentadoria = valorDaAposentadoria(salarioNum, tempoNum, sexoConta, false, PISO_INSS, TETO_INSS);
     const percentual = aposentadoria.percentual;
-    const valorFinal = elegivel ? aposentadoria.valor : 0;
+    // Até 29/12/2026 quem ainda não cumpria a regra geral via "R$ 0,00" em destaque, como se não fosse receber
+    // nada (item 162 do SEO-LOOP). Agora vê quanto falta e a estimativa pela regra geral com o tempo e a média de hoje.
+    const valorFinal = aposentadoria.valor;
+    const anos = (n: number) => `${n} ${n === 1 ? "ano" : "anos"}`;
+    const falta = [
+      idadeNum < idadeMinima ? `${anos(idadeMinima - idadeNum)} de idade` : "",
+      tempoNum < tempoMinimo ? `${anos(tempoMinimo - tempoNum)} de contribuição` : "",
+    ].filter(Boolean).join(" e ");
+    const situacao = elegivel
+      ? "Pelos dados informados, idade e tempo da regra geral estão preenchidos"
+      : (falta
+          ? `Pelos dados informados, faltam ${falta} para a regra geral.`
+          : "Pelos dados informados, a regra geral ainda não está preenchida.") +
+        (filiadoAntes !== "nao"
+          ? " Há regras de transição, para quem já contribuía antes de 13/11/2019, que esta calculadora não confere: vale conferir o seu caso com o escritório."
+          : "");
+    const notaAjuste =
+      aposentadoria.ajuste === "piso"
+        ? `elevada ao salário mínimo (${brl(PISO_INSS)} em ${ANO_SALARIO_MINIMO}): nenhuma aposentadoria fica abaixo dele`
+        : aposentadoria.ajuste === "teto"
+          ? `limitada ao teto do INSS (${brl(TETO_INSS)} em ${ANO_TETO_INSS})`
+          : "";
 
     setTimeout(() => {
       setResult({
         total: valorFinal,
+        totalLabel: elegivel ? undefined : "Estimativa pela regra geral, quando você cumprir idade e tempo:",
         items: [
-          { 
-            label: "Situação", 
+          {
+            label: "Situação",
             value: 0, format: "text" as const,
-            description: elegivel ? "Pelos dados informados, idade e tempo da regra geral estão preenchidos" : "Pelos dados informados, a regra geral ainda não está preenchida; há regras de transição que esta calculadora não confere" 
+            description: situacao,
           },
           { 
             label: "Idade Mínima Necessária", 
@@ -84,12 +107,10 @@ const RetirementCalculator = () => {
             label: "Estimativa Mensal",
             value: valorFinal,
             description: !elegivel
-              ? "Procure um advogado para análise completa"
-              : aposentadoria.ajuste === "piso"
-                ? `Elevada ao salário mínimo (${brl(PISO_INSS)} em ${ANO_SALARIO_MINIMO}): nenhuma aposentadoria fica abaixo dele`
-                : aposentadoria.ajuste === "teto"
-                  ? `Limitada ao teto do INSS (${brl(TETO_INSS)} em ${ANO_TETO_INSS})`
-                  : "Valor aproximado do benefício",
+              ? `Pela regra geral, com o tempo e a média informados hoje${notaAjuste ? `; ${notaAjuste}` : ""}`
+              : notaAjuste
+                ? notaAjuste.charAt(0).toUpperCase() + notaAjuste.slice(1)
+                : "Valor aproximado do benefício",
           },
         ],
       });
@@ -199,6 +220,7 @@ const RetirementCalculator = () => {
           <div className="mt-6">
             <CalculatorResult
               total={result.total}
+              totalLabel={result.totalLabel}
               items={result.items}
               specialty="previdenciario"
               calculatorType="aposentadoria"

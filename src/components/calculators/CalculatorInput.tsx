@@ -46,7 +46,9 @@ const CalculatorInput = ({
     } else if (type === "number") {
       const num = rawValue.replace(/\D/g, '');
       if (max !== undefined && parseInt(num) > max) return;
-      if (min !== undefined && parseInt(num) < min) return;
+      // O mínimo só barra quando o número já tem os dígitos do mínimo. Antes barrava o primeiro dígito, e num
+      // campo com mínimo 18 (idade) não dava para digitar "35": o "3" era recusado (item 145b do SEO-LOOP).
+      if (min !== undefined && num.length >= String(min).length && parseInt(num) < min) return;
       onChange(num);
     } else {
       onChange(rawValue);

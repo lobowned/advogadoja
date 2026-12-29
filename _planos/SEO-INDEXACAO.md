@@ -38,6 +38,18 @@ Próximos (as 9 primeiras estão no ar desde 15/12, mas ficaram fora do sitemap 
 - [ ] https://riccioadvocacia.online/calculadora-trabalhista
 - [ ] https://riccioadvocacia.online/prev/auxilio-doenca
 - [ ] https://riccioadvocacia.online/prev/aposentadorias
+- [ ] https://riccioadvocacia.online/perguntas/posso-recusar-fazer-hora-extra (da lista do item 52 do SEO-LOOP; no sitemap de foco)
+- [ ] https://riccioadvocacia.online/perguntas/direitos-trabalhadores-polo-petroquimico (da lista do item 52 do SEO-LOOP; no sitemap de foco)
+- [ ] https://riccioadvocacia.online/perguntas/seguro-desemprego-quem-tem-direito (da lista do item 52 do SEO-LOOP; no sitemap de foco)
+- [ ] https://riccioadvocacia.online/perguntas/o-que-sao-verbas-rescisorias (da lista do item 52 do SEO-LOOP; no sitemap de foco)
+- [ ] https://riccioadvocacia.online/perguntas/quanto-tempo-para-entrar-com-processo-trabalhista (da lista do item 52 do SEO-LOOP; no sitemap de foco)
+- [ ] https://riccioadvocacia.online/perguntas/empresa-nao-pagou-horas-extras (da lista do item 52 do SEO-LOOP; no sitemap de foco)
+- [ ] https://riccioadvocacia.online/perguntas/posso-processar-empresa-ainda-trabalhando (da lista do item 52 do SEO-LOOP; no sitemap de foco)
+- [ ] https://riccioadvocacia.online/perguntas/o-que-e-bpc-loas-quem-tem-direito (da lista do item 52 do SEO-LOOP; no sitemap de foco)
+- [ ] https://riccioadvocacia.online/perguntas/quanto-tempo-sacar-fgts-apos-demissao (da lista do item 52 do SEO-LOOP; no sitemap de foco)
+- [ ] https://riccioadvocacia.online/perguntas/inss-negou-beneficio-o-que-fazer (da lista do item 52 do SEO-LOOP; no sitemap de foco)
+- [ ] https://riccioadvocacia.online/perguntas/vara-trabalho-feira-de-santana (da lista do item 52 do SEO-LOOP; no sitemap de foco)
+- [ ] https://riccioadvocacia.online/perguntas/vara-trabalho-salvador-endereco (da lista do item 52 do SEO-LOOP; no sitemap de foco)
 
 ### Fila antiga (de novembro)
 - [x] https://riccioadvocacia.online/prev/invalidez (pedido em 09/11)
@@ -100,6 +112,7 @@ Próximos (as 9 primeiras estão no ar desde 15/12, mas ficaram fora do sitemap 
 - 09/11/2026: 100 endereços ("Success: 100 URLs submitted"): /riccioadvocacia, os 10 corrigidos, escala 6x1, jovem aprendiz, antecedentes, páginas com visita do Google, área /prev, calculadoras, páginas de consumidor, cidades da Bahia e páginas por área e cidade. Lista em `scripts/pauta/bing-enviados-2026-11-09.txt`. Faltam 167 do sitemap.
 
 ## Registro
+- 29/12/2026, 13h05: o site foi publicado de novo depois das 12h56, com o número novo do escritório (outra sessão). No Search Console: sitemap-foco.xml enviado (138) e sitemap.xml reenviado (274), os dois processados na hora; o sitemap.xml não era lido desde 14/12. IndexNow das 274 de novo (HTTP 200). As 12 perguntas da lista do item 52 entraram no fim de "Próximos".
 - 29/12/2026: o Dr. disse "publique vamos" e o site foi publicado às 12h21 (versão 39e924b). IndexNow aceitou as 274 URLs do sitemap (HTTP 200) às 12h25. Google: a cota volta perto das 21h (os 9 pedidos de 28/12 foram entre 21h e 21h45). Ordem para os pedidos de hoje à noite, primeiro as páginas que só agora existem no ar e que a virada do ano faz procurar: /artigos/previdenciario/calendario-inss-2027, /artigos/previdenciario/o-que-muda-em-2027-inss-e-trabalho, /artigos/trabalhista/licenca-paternidade, /artigos/trabalhista/abono-salarial-pis-pasep, /perguntas/perdao-das-dividas-do-mei; depois as que já tiveram posição: /advogado-gilberto-riccio, /advogado-bahia, /artigos/previdenciario/pericia-inss, /artigos/consumidor/conta-de-luz-coelba-alta, /artigos/consumidor/terminei-de-pagar-consorcio-e-agora; e então o começo de "Próximos".
 - 28/12/2026: sem pedidos desde 13/11 (as rotinas foram apagadas). Às 21h o Google aceitou 9 pedidos do foco (lista acima) e deu "tente novamente em algumas horas" no 10º. Das 9 páginas, 8 apareciam como "O Google não reconhece o URL". Achado: 9 páginas do foco criadas em 14/12 estão no ar, mas fora do sitemap publicado; IndexNow delas em 28/12 (HTTP 200) e sitemap novo no GitHub, aguardando Publish.
 - 08/11/2026: pedidos feitos na conversa com o Dr., por volta das 8h40: inquérito policial, auxílio-acidente, conta de luz da Coelba, pensão atrasada, perícia do INSS e lesão corporal, todos com "Indexação solicitada". O 7º (crime de ameaça) deu "cota excedida". O Google ainda dizia "O URL não está no Google" para os 6 (a pensão atrasada aparecia como "Detectada, mas não indexada"). Relatórios de Desempenho e de Páginas da propriedade nova ainda "em processamento" (dados só até 06/11, 0 cliques e 0 impressões). "site:riccioadvocacia.online" no Google: cerca de 25 páginas. No Bing: nenhuma página, nem do domínio novo nem do antigo (o robô do Bing recebe as páginas com código 200 e o robots.txt libera tudo). Fila ampliada com 10 páginas de serviço (Salvador por área e páginas de área).

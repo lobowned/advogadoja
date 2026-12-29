@@ -2747,53 +2747,162 @@ export const blogArticles: BlogArticle[] = [
   },
 
   // PREVIDENCIÁRIO - Artigos Atualizados 2025
+  // Reescrito em 29/12/2026 (item 209 do SEO-LOOP), juntando a expansão de 05/11/2026 (que saiu de
+  // article-expansions/previdenciario.ts). Corrigido: o Meu INSS aceita conta gov.br nível bronze, prata ou ouro (o
+  // texto antigo dizia só prata ou ouro). Saíram a frase sobre procurador sem fonte, os exemplos sem fonte, as frases de
+  // frequência e "Quando procurar um advogado". Título, palavras-chave e resumo ficaram iguais de propósito.
+  // Conferidos em 29/12/2026: no Planalto, Emenda Constitucional 103/2019, arts. 15 a 20, 25, § 2º, 26 (caput e §§ 1º,
+  // 2º, 3º, 5º e 6º), 29 e 36, e o art. 195, § 14, da Constituição, incluído por ela; Lei 8.213/1991, arts. 29, § 2º,
+  // 29-A (caput e §§ 2º e 3º), 55 (I e §§ 2º e 3º) e 94. No gov.br, a página do serviço Simular Aposentadoria
+  // (modificada em 20/08/2026). No site do INSS, as notícias "INSS 2027: conheça as novas regras para se aposentar"
+  // (26/11/2026), "Saiba como simular o tempo necessário para se aposentar" (atualizada em 26/10/2026) e "Saiba como
+  // consultar extratos de contribuições pelo site ou aplicativo Meu INSS" (atualizada em 28/10/2026).
   {
     id: 'simulacao-aposentadoria',
     nicheId: 'previdenciario',
     slug: 'simular-aposentadoria-meu-inss',
     title: 'Como Simular Sua Aposentadoria no Meu INSS',
-    metaTitle: 'Simular Aposentadoria Meu INSS | Passo a Passo',
-    metaDescription: 'Aprenda a fazer a simulação de aposentadoria no app Meu INSS. Veja quando pode se aposentar e quanto vai receber. Tutorial completo.',
+    metaTitle: "Simular aposentadoria no Meu INSS: passo a passo e cuidados",
+    metaDescription:
+      "Como usar o Simular Aposentadoria do Meu INSS, o que o resultado mostra, por que ele pode errar e como conferir o CNIS antes de pedir o benefício.",
     keywords: ['simular aposentadoria', 'Meu INSS', 'quando posso aposentar', 'simulação INSS', 'calcular aposentadoria', 'app INSS'],
     excerpt: 'Aprenda passo a passo como usar o Meu INSS para simular sua aposentadoria, verificar tempo de contribuição e planejar o futuro.',
     content: {
-      intro: 'O aplicativo Meu INSS permite que você simule sua aposentadoria de forma gratuita e veja em quanto tempo pode se aposentar, qual valor estimado receberá e qual regra é mais vantajosa. Aprenda a usar essa ferramenta essencial.',
-      whatIs: 'A simulação de aposentadoria é uma ferramenta do Meu INSS que analisa seu histórico de contribuições e mostra todas as regras de aposentadoria disponíveis, com estimativa de data e valor do benefício.',
+      intro:
+        "Em resumo: o serviço Simular Aposentadoria, do Meu INSS, mostra quanto tempo falta para se aposentar em cada regra, por idade ou por tempo de contribuição, com os dados que o INSS tem no Cadastro Nacional de Informações Sociais (CNIS). É gratuito, funciona pelo aplicativo ou pelo site e aceita conta gov.br nível bronze, prata ou ouro. O resultado vale só para consulta e não garante o benefício: a análise definitiva acontece no pedido. Por isso, antes de confiar na data e no valor, confira o extrato do CNIS.",
+      whatIs:
+        "É a calculadora do INSS dentro do Meu INSS. Ela lê os vínculos, as contribuições e a data de nascimento registrados no CNIS e mostra, para cada regra de aposentadoria, se os requisitos já foram cumpridos ou a data estimada em que serão; também simula o valor do benefício. O INSS usa as informações do CNIS para calcular o benefício e comprovar o tempo de contribuição (Lei 8.213/1991, art. 29-A). Por isso, um erro no cadastro aparece também na simulação.",
       whenYouHaveRight: [
-        'Qualquer pessoa pode fazer a simulação',
-        'É gratuito e disponível 24 horas',
-        'Ajuda a planejar a melhor data para pedir',
-        'Identifica contribuições faltantes',
-        'Compara diferentes regras de aposentadoria',
+        "Saber quanto tempo falta em cada regra de aposentadoria",
+        "Conferir se todos os empregos e contribuições aparecem no CNIS",
+        "Comparar as regras de transição de quem já contribuía antes de 13/11/2019",
+        "Acompanhar a mudança das regras de um ano para o outro",
+        "Baixar o resultado em PDF para guardar ou levar a uma análise",
+        "Fazer o pedido de aposentadoria a partir do resultado",
       ],
       documents: [
-        'CPF (para criar conta Gov.br)',
-        'Celular com câmera (para validação facial)',
-        'Carteiras de trabalho (para conferir o CNIS)',
-        'Carnês de contribuição antigos',
+        "Conta gov.br (nível bronze, prata ou ouro), com CPF e senha",
+        "Extrato do CNIS, emitido no próprio Meu INSS",
+        "Carteiras de trabalho, inclusive as antigas",
+        "Carnês e guias pagas como autônomo, MEI ou facultativo",
+        "Contracheques e termos de rescisão, para conferir os salários",
+        "Documentos de trabalho rural, serviço militar ou serviço público, se houver",
+        "PPP (Perfil Profissiográfico Previdenciário) e laudos, para quem trabalhou exposto a agentes nocivos à saúde",
       ],
-      deadlines: 'A simulação pode ser feita a qualquer momento. Recomendamos fazer periodicamente para acompanhar sua situação previdenciária.',
+      deadlines:
+        "A simulação pode ser feita a qualquer momento, sem prazo. As regras de transição, porém, mudam todo ano: em 2027, a regra de pontos passa a exigir 94 pontos para mulheres e 104 para homens, e a idade mínima progressiva passa a 60 anos para mulheres e 65 para homens (Emenda Constitucional 103/2019, arts. 15 e 16). Segundo o INSS, quem cumpriu todos os requisitos de uma regra até 31/12/2026 pode pedir a aposentadoria por ela depois, mesmo com a mudança de 2027.",
       faq: [
         {
-          question: 'Como acessar o Meu INSS?',
-          answer: 'Baixe o app Meu INSS ou acesse meu.inss.gov.br. Faça login com sua conta Gov.br (nível prata ou ouro). Vá em "Simular Aposentadoria".',
+          question: "Como simular a aposentadoria no Meu INSS?",
+          answer:
+            "Entre no Meu INSS, pelo aplicativo ou pelo site, com o CPF e a senha da conta gov.br. Em “Do que você precisa?”, digite “Simular aposentadoria”. Confira ou altere seus dados, como a data de nascimento ou os vínculos, clicando no lápis, e toque em “Recalcular”. No resultado, é possível pedir a aposentadoria ou baixar o PDF.",
         },
         {
-          question: 'A simulação do INSS é confiável?',
-          answer: 'É uma estimativa baseada nos dados cadastrados. Pode haver contribuições não computadas. Sempre verifique o CNIS e complemente se necessário.',
+          question: "Que nível de conta gov.br é preciso?",
+          answer:
+            "Bronze, prata ou ouro: a página do serviço no gov.br informa que qualquer um dos três níveis dá acesso à simulação. O serviço é gratuito e o resultado sai na hora.",
         },
         {
-          question: 'O resultado da simulação é garantido?',
-          answer: 'Não. A simulação é informativa. O valor final pode variar após análise completa do INSS no momento do pedido.',
+          question: "A simulação do Meu INSS é confiável?",
+          answer:
+            "Ela usa as informações que estão no CNIS. Com o cadastro completo e correto, ajuda a planejar; se faltar um emprego, um salário ou um período, o resultado sai errado. O INSS avisa que o resultado vale só para consulta, não garante o direito e que a análise definitiva só acontece no pedido.",
         },
         {
-          question: 'Posso simular para outras pessoas?',
-          answer: 'Você só pode simular para você mesmo, com seu CPF. Procuradores legais podem simular com autorização.',
+          question: "A simulação mostra o valor da aposentadoria?",
+          answer:
+            "Mostra uma estimativa, calculada com os salários que estão no CNIS. Se houver salários faltando ou períodos ainda não reconhecidos, o valor real pode ser diferente. Pela regra geral, o valor é de 60% da média de todos os salários de contribuição desde julho de 1994, mais 2 pontos percentuais por ano de contribuição acima de 20 anos, para homens, ou de 15 anos, para mulheres (Emenda Constitucional 103/2019, art. 26).",
+        },
+        {
+          question: "Por que a data da simulação é diferente da minha conta?",
+          answer:
+            "O INSS conta a idade e o tempo de contribuição em dias, com as frações, e não só em anos completos; na regra de pontos, isso está na própria Emenda Constitucional 103/2019 (art. 15, § 2º). Além disso, a simulação só considera o que está no CNIS: um vínculo sem data de saída, um período faltando ou um mês com contribuição abaixo do mínimo mudam a data.",
+        },
+        {
+          question: "Mês com contribuição abaixo do mínimo conta?",
+          answer:
+            "Desde a Reforma da Previdência, só conta como tempo de contribuição o mês em que a contribuição é igual ou maior que a mínima exigida para a categoria (Constituição, art. 195, § 14). Quem recebeu no mês menos que o limite mínimo do salário de contribuição pode complementar a contribuição, usar o que passou do mínimo em outro mês ou agrupar contribuições menores, mas esses ajustes só valem dentro do mesmo ano civil (Emenda Constitucional 103/2019, art. 29).",
+        },
+        {
+          question: "O que fazer se faltar um emprego ou uma contribuição no CNIS?",
+          answer:
+            "A lei permite pedir, a qualquer momento, a inclusão, a exclusão ou a correção de dados do CNIS, com documentos que comprovem a divergência (Lei 8.213/1991, art. 29-A, § 2º). Segundo o INSS, o caminho é ligar para a Central 135 e pedir o acerto de vínculos e remunerações; depois, o pedido aparece em “Meus pedidos” no Meu INSS, onde se anexam os documentos.",
+        },
+        {
+          question: "Incluir um vínculo na simulação corrige o CNIS?",
+          answer:
+            "Não. A página do serviço permite incluir vínculos e alterar a data de nascimento no momento da simulação, o que serve para ver como ficaria o resultado. A correção do cadastro é outro pedido, feito com documentos (Lei 8.213/1991, art. 29-A, § 2º), e é ela que faz o período contar no pedido de aposentadoria.",
+        },
+        {
+          question: "Posso pedir a aposentadoria direto pela simulação?",
+          answer:
+            "O resultado traz a opção “Pedir Aposentadoria”. O INSS orienta que, quando a simulação indica que os requisitos de alguma regra foram cumpridos, o pedido é o caminho para saber se o benefício será concedido, e que podem ser pedidos documentos para comprovar os períodos. Antes de confirmar, confira o CNIS e qual regra está sendo usada.",
+        },
+        {
+          question: "A simulação considera tempo rural, militar, de serviço público ou especial?",
+          answer:
+            "A simulação trabalha com o que está no CNIS. Períodos que ainda não estão lá, como trabalho rural antigo sem contribuição, serviço militar, tempo em regime próprio de servidor público ou atividade especial ainda não reconhecida, precisam ser comprovados no pedido. A lei admite esses períodos nas condições dela (Lei 8.213/1991, arts. 55 e 94; Emenda Constitucional 103/2019, art. 25, § 2º).",
+        },
+        {
+          question: "Quais regras de aposentadoria a simulação compara?",
+          answer:
+            "O INSS informa que a simulação traz sete opções de cálculo, entre aposentadoria por idade e por tempo de contribuição. Para quem já contribuía antes de 13/11/2019, valem as regras de transição da Reforma da Previdência: pontos, idade mínima progressiva, pedágio de 50%, pedágio de 100% e aposentadoria por idade (Emenda Constitucional 103/2019, arts. 15 a 18 e 20). Para quem começou a contribuir depois dessa data, vale a regra permanente: 62 anos e 15 anos de contribuição para mulheres; 65 anos e 20 anos de contribuição para homens (art. 19).",
+        },
+        {
+          question: "O que muda na simulação em 2027?",
+          answer:
+            "Em 2027, a regra de pontos passa a exigir 94 pontos para mulheres e 104 para homens, com 30 e 35 anos de contribuição; a idade mínima progressiva passa a 60 anos para mulheres e 65 para homens, com o mesmo tempo de contribuição (Emenda Constitucional 103/2019, arts. 15 e 16). Para os homens, as duas regras param de subir: 65 anos já em 2027 e 105 pontos em 2028. Para as mulheres, a idade sobe até 62 anos em 2031 e os pontos até 100 em 2033.",
         },
       ],
+      sections: [
+        {
+          title: "Passo a passo no Meu INSS",
+          paragraphs: [
+            "Baixe o aplicativo Meu INSS (Google Play ou App Store) ou acesse o site do Meu INSS e entre com o CPF e a senha da conta gov.br. Em “Do que você precisa?”, digite “Simular aposentadoria”. A tela mostra os dados que o INSS tem: confira a data de nascimento e os vínculos e, se algo estiver diferente, use o lápis para ajustar e toque em “Recalcular”.",
+            "No resultado aparecem as regras de aposentadoria, com o que já foi cumprido e a data estimada para o que falta. O detalhe de cada regra aparece ao abrir as setas ao lado de cada tipo de aposentadoria no arquivo gerado. Vale baixar o PDF e guardar: com ele, dá para comparar a simulação de hoje com a de alguns meses depois.",
+            "Para dúvidas sobre o próprio serviço, o INSS indica a Central 135.",
+          ],
+        },
+        {
+          title: "Confira o CNIS antes de confiar na data",
+          paragraphs: [
+            "No Meu INSS, a opção “Extrato de Contribuição (CNIS)” mostra os vínculos, as remunerações e as contribuições registrados em seu nome. O INSS oferece três versões: Relações Previdenciárias, com os períodos trabalhados ou contribuídos; Relações Previdenciárias e Remunerações, que inclui os valores; e Ano Civil, com as contribuições ano a ano a partir de novembro de 2019.",
+            "Compare o extrato com as carteiras de trabalho, os carnês e os contracheques. Pontos de atenção: emprego que não aparece, vínculo sem data de saída, meses sem salário, salários menores que os recebidos e meses com contribuição abaixo do mínimo, que desde a Reforma da Previdência não contam como tempo de contribuição, salvo complementação ou agrupamento dentro do mesmo ano civil (Constituição, art. 195, § 14; Emenda Constitucional 103/2019, art. 29).",
+            "Para corrigir, a lei permite pedir a inclusão, a exclusão ou a correção de dados, com documentos (Lei 8.213/1991, art. 29-A, § 2º). O INSS orienta a ligar para a Central 135 e pedir o acerto de vínculos e remunerações; depois, o pedido aparece em “Meus pedidos” no Meu INSS, para anexar os documentos. Informações incluídas fora do prazo dependem de comprovação (art. 29-A, § 3º).",
+          ],
+        },
+        {
+          title: "O que a simulação não enxerga sozinha",
+          paragraphs: [
+            "A simulação trabalha com o CNIS. Alguns períodos podem contar para a aposentadoria sem estar lá e, nesse caso, precisam ser comprovados no pedido: o tempo de trabalhador rural anterior à Lei 8.213/1991, que conta sem contribuição, exceto para carência (art. 55, § 2º); o tempo de serviço militar (art. 55, I); o tempo de serviço público em regime próprio, que pode ser somado pela contagem recíproca (art. 94); e a atividade especial, com exposição a agentes nocivos à saúde, exercida até 13/11/2019, que pode ser convertida em tempo comum (Emenda Constitucional 103/2019, art. 25, § 2º).",
+            "Para comprovar tempo de serviço, a lei exige início de prova material da época e só admite prova apenas por testemunhas em caso de força maior ou caso fortuito (Lei 8.213/1991, art. 55, § 3º). Documentos do período, como carteira, contratos, recibos, certidões e o PPP, fazem diferença.",
+          ],
+        },
+        {
+          title: "As regras de aposentadoria em 2027",
+          paragraphs: [
+            "Para quem já contribuía antes de 13/11/2019, a Reforma da Previdência criou regras de transição (Emenda Constitucional 103/2019). Pontos (art. 15): 30 anos de contribuição para mulheres e 35 para homens, e a soma da idade com o tempo de contribuição, incluídas as frações, de 94 pontos para mulheres e 104 para homens em 2027. Idade mínima progressiva (art. 16): o mesmo tempo de contribuição e, em 2027, 60 anos para mulheres e 65 para homens.",
+            "Pedágio de 50% (art. 17): para quem, em 13/11/2019, tinha mais de 28 anos de contribuição (mulheres) ou mais de 33 (homens); exige completar 30 ou 35 anos e mais metade do tempo que faltava naquela data, sem idade mínima, e o valor leva o fator previdenciário. Pedágio de 100% (art. 20): 57 anos de idade para mulheres e 60 para homens, 30 ou 35 anos de contribuição e mais o mesmo tempo que faltava em 13/11/2019.",
+            "Aposentadoria por idade (art. 18): 62 anos para mulheres e 65 para homens, com 15 anos de contribuição. Para quem começou a contribuir depois de 13/11/2019, vale a regra permanente (art. 19): 62 anos e 15 anos de contribuição para mulheres; 65 anos e 20 anos de contribuição para homens.",
+          ],
+        },
+        {
+          title: "Como o valor é calculado",
+          paragraphs: [
+            "Nas regras de pontos, de idade mínima progressiva, de aposentadoria por idade e na regra permanente, o valor é de 60% da média de todos os salários de contribuição desde julho de 1994, com acréscimo de 2 pontos percentuais por ano de contribuição acima de 20 anos, para homens, ou de 15 anos, para mulheres (Emenda Constitucional 103/2019, art. 26, §§ 2º e 5º). A média é limitada ao teto do INSS (art. 26, § 1º). No pedágio de 50%, o valor é a média multiplicada pelo fator previdenciário (art. 17, parágrafo único); no pedágio de 100%, é de 100% da média (art. 26, § 3º, I).",
+            "A lei também permite tirar da média as contribuições que reduzem o valor, desde que se mantenha o tempo mínimo de contribuição; o tempo retirado deixa de contar para qualquer fim, inclusive para o acréscimo de 2 pontos percentuais (art. 26, § 6º). Cada ano a mais de contribuição acima de 20 anos, para homens, ou de 15 anos, para mulheres, acrescenta 2 pontos percentuais, mas esperar também significa deixar de receber os meses em que a aposentadoria já poderia ser paga. Comparar as regras e as datas antes de pedir mostra qual caminho rende mais.",
+          ],
+        },
+        {
+          title: "Quando vale pedir uma análise",
+          paragraphs: [
+            "Vale conferir o caso com documentos quando o CNIS tem vínculos faltando ou salários diferentes dos recebidos, quando há tempo rural, militar, de serviço público ou de atividade especial que não aparece na simulação, ou quando duas regras levam a datas ou valores diferentes. A análise compara as regras com o que os documentos provam, e não só com o que está no cadastro, antes de o pedido ser feito.",
+          ],
+        },
+      ],
+      titulos: { quando: "Para que a simulação serve", documentos: "O que ter em mãos", prazos: "Quando simular e quando pedir" },
     },
     relatedActions: ['aposentadoria-2025', 'auxilio-doenca', 'bpc-loas'],
-    updatedAt: '2025-01-01',
+    updatedAt: '2026-12-29',
   },
 
   // FAMÍLIA - Artigos Atualizados

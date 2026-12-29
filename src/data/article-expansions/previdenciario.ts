@@ -64,61 +64,6 @@ const expansions: Record<string, ArticleExpansion> = {
     ],
   },
 
-  "previdenciario/simular-aposentadoria-meu-inss": {
-    updatedAt: U,
-    sections: [
-      {
-        title: "Passo a passo detalhado no aplicativo",
-        paragraphs: [
-          "Acesse o Meu INSS com sua conta Gov.br. Na tela inicial, procure Simular Aposentadoria. O sistema lê automaticamente o seu CNIS (Cadastro Nacional de Informações Sociais) e mostra, para cada regra, se você já cumpriu os requisitos ou quanto falta. Leia com calma cada cartão: ele indica tempo de contribuição considerado, idade, pontos e a data provável.",
-          "Antes de confiar no resultado, baixe o extrato do CNIS em Extrato de Contribuição (CNIS) e compare com suas carteiras de trabalho, carnês e contracheques. Procure vínculos sem data de saída, períodos faltando, salários zerados e indicadores de pendência ao lado das linhas, que mostram que o INSS ainda não aceitou aquele dado.",
-          "Se houver erro, use o serviço Atualizar vínculos e remunerações ou o pedido de acerto de CNIS, anexando documentos. Corrigir o cadastro antes de pedir a aposentadoria evita negativa e cálculo menor.",
-        ],
-      },
-      {
-        title: "Entendendo as regras que aparecem na simulação",
-        paragraphs: [
-          "A EC 103/2019 criou a regra permanente e regras de transição para quem já contribuía até 13/11/2019. Na regra permanente, a idade mínima é 62 anos para mulher e 65 para homem, com 15 anos de contribuição para mulher e 15 ou 20 anos para homem, conforme a data de filiação.",
-          "As transições mais comuns são: regra de pontos (idade mais tempo de contribuição, com pontuação que sobe a cada ano); idade mínima progressiva; pedágio de 50% para quem estava perto de se aposentar em 2019; pedágio de 100%, com idade mínima de 57 anos para mulher e 60 para homem; e a transição da aposentadoria por idade (arts. 15 a 20 da EC 103/2019). A simulação mostra todas, mas não diz qual paga mais.",
-        ],
-      },
-      {
-        title: "Por que a simulação pode estar errada",
-        paragraphs: [
-          "A ferramenta só enxerga o que está no CNIS. Ela não considera, por conta própria, tempo especial (insalubridade e periculosidade), tempo rural sem contribuição, tempo de serviço militar, de aluno-aprendiz ou de regime próprio de servidor que ainda não foi averbado. Esses períodos podem antecipar a aposentadoria em anos.",
-          "Um exemplo típico: um trabalhador que passou 10 anos exposto a ruído em uma fábrica aparece na simulação como faltando três anos, mas, convertido o tempo especial anterior a 13/11/2019, já poderia ter se aposentado. Outro caso comum é a mulher que trabalhou na roça com a família na adolescência e não sabe que esse período pode ser reconhecido.",
-        ],
-      },
-      {
-        title: "Valor estimado: como é calculado",
-        paragraphs: [
-          "Pela regra geral da EC 103/2019, o benefício corresponde a 60% da média de todos os salários de contribuição desde julho de 1994, mais 2% por ano que passar de 15 anos de contribuição (mulheres) ou de 20 anos (homens). Algumas transições, como o pedágio de 100%, têm cálculo próprio. O valor fica sempre entre o salário mínimo vigente e o teto vigente.",
-          "Por isso, às vezes vale a pena esperar alguns meses: cada ano a mais de contribuição soma 2% e pode alcançar uma regra mais vantajosa. Em outros casos, esperar não muda nada e só faz perder parcelas. Essa comparação é o que se chama de planejamento previdenciário.",
-        ],
-      },
-      {
-        title: "Quando procurar um advogado",
-        paragraphs: [
-          "Vale fazer uma análise profissional quando há tempo especial, rural, de servidor público ou no exterior; quando o CNIS tem muitas pendências; ou quando a diferença entre as regras é grande. O advogado pode calcular cada cenário com base nos documentos, e não só no que o INSS registrou, e indicar a data mais adequada para o pedido.",
-        ],
-      },
-    ],
-    faq: [
-      {
-        question: "Simulação do Meu INSS mostra o valor da aposentadoria?",
-        answer: "Mostra uma estimativa, calculada só com os salários do CNIS. Se houver salários faltando ou tempo especial não reconhecido, o valor real pode ser diferente.",
-      },
-      {
-        question: "O que significa pendência no CNIS?",
-        answer: "São indicadores de que o INSS ainda não validou aquela informação, como vínculo sem data de saída ou contribuição abaixo do mínimo. Esses períodos podem ser desconsiderados até serem corrigidos com documentos.",
-      },
-      {
-        question: "Posso pedir a aposentadoria direto pela simulação?",
-        answer: "Quando algum requisito está cumprido, o aplicativo oferece a opção de fazer o pedido. Antes de confirmar, confira o CNIS e se a regra escolhida é a mais vantajosa.",
-      },
-    ],
-  },
-
   "previdenciario/revisao-aposentadoria": {
     updatedAt: U,
     sections: [

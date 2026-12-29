@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:50:27 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:15:29 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -56,6 +56,15 @@
       <category>previdenciario</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Auxílio-doença (auxílio por incapacidade temporária): quem tem direito, carência, como pedir no Meu INSS, quanto se recebe e o que fazer se o INSS negar.</description>
+    </item>
+    <item>
+      <title>Simular aposentadoria no Meu INSS: passo a passo e cuidados</title>
+      <link>https://riccioadvocacia.online/artigos/previdenciario/simular-aposentadoria-meu-inss</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/previdenciario/simular-aposentadoria-meu-inss</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>previdenciario</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Como usar o Simular Aposentadoria do Meu INSS, o que o resultado mostra, por que ele pode errar e como conferir o CNIS antes de pedir o benefício.</description>
     </item>
     <item>
       <title>Intervalo de almoço: regras da CLT e o que fazer se faltar</title>
@@ -452,15 +461,6 @@
       <category>penal</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Caiu em golpe ou fraude? Saiba o que fazer: como denunciar, recuperar dinheiro e processar criminalmente. Pix, internet, WhatsApp.</description>
-    </item>
-    <item>
-      <title>Quanto Cobra Advogado Trabalhista | Honorários OAB/BA</title>
-      <link>https://riccioadvocacia.online/artigos/trabalhista/quanto-cobra-advogado-trabalhista</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/trabalhista/quanto-cobra-advogado-trabalhista</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-      <category>trabalhista</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Entenda como funciona a cobrança do advogado trabalhista: Tabela de Honorários OAB/BA, êxito, consulta e contrato. Veja o que considerar antes de contratar.</description>
     </item>
   </channel>
 </rss>

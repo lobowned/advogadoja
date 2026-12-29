@@ -640,7 +640,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "simular-aposentadoria-meu-inss",
   "title": "Como Simular Sua Aposentadoria no Meu INSS",
   "excerpt": "Aprenda passo a passo como usar o Meu INSS para simular sua aposentadoria, verificar tempo de contribuição e planejar o futuro.",
-  "metaDescription": "Aprenda a fazer a simulação de aposentadoria no app Meu INSS. Veja quando pode se aposentar e quanto vai receber. Tutorial completo.",
+  "metaDescription": "Como usar o Simular Aposentadoria do Meu INSS, o que o resultado mostra, por que ele pode errar e como conferir o CNIS antes de pedir o benefício.",
   "keywords": [
    "simular aposentadoria",
    "Meu INSS",
@@ -649,9 +649,9 @@ export const articlesMeta: ArticleMeta[] = [
    "calcular aposentadoria",
    "app INSS"
   ],
-  "updatedAt": "2026-11-05",
-  "readingTime": 5,
-  "documentsCount": 4
+  "updatedAt": "2026-12-29",
+  "readingTime": 12,
+  "documentsCount": 7
  },
  {
   "id": "divorcio-litigioso",

@@ -514,7 +514,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- ===== ARTIGOS DO BLOG (LEGACY) (122 URLs) ===== -->
+  <!-- ===== ARTIGOS DO BLOG (LEGACY) (123 URLs) ===== -->
   <url>
     <loc>https://riccioadvocacia.online/artigos/trabalhista/demissao-sem-justa-causa</loc>
     <lastmod>2026-11-05</lastmod>
@@ -1231,6 +1231,12 @@
   </url>
   <url>
     <loc>https://riccioadvocacia.online/artigos/previdenciario/o-que-muda-em-2027-inss-e-trabalho</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://riccioadvocacia.online/artigos/previdenciario/calendario-inss-2027</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

@@ -2383,6 +2383,29 @@ export const articlesMeta: ArticleMeta[] = [
   "documentsCount": 5
  },
  {
+  "id": "calendario-inss-2027",
+  "nicheId": "previdenciario",
+  "slug": "calendario-inss-2027",
+  "title": "Calendário do INSS 2027: Datas de Pagamento por Final do Benefício",
+  "excerpt": "O INSS divulgou em 8/12/2026 a tabela de pagamentos de 2027. Quem recebe até um salário mínimo recebe o benefício de janeiro de 25/1 a 5/2; quem recebe acima do piso, de 1º a 5/2. Veja as datas de cada mês e como achar o seu final.",
+  "metaDescription": "Tabela oficial do INSS para 2027: até um salário mínimo, o benefício de janeiro cai de 25/1 a 5/2; acima do piso, de 1º a 5/2. Veja as datas de todos os meses.",
+  "keywords": [
+   "calendário INSS 2027",
+   "calendário de pagamento INSS 2027",
+   "tabela de pagamento INSS 2027",
+   "pagamento INSS janeiro 2027",
+   "pagamento INSS dezembro 2026",
+   "final do benefício INSS",
+   "quando cai o INSS",
+   "data de pagamento aposentadoria 2027",
+   "calendário BPC 2027",
+   "INSS acima do salário mínimo 2027"
+  ],
+  "updatedAt": "2026-12-29",
+  "readingTime": 6,
+  "documentsCount": 4
+ },
+ {
   "id": "rpv-precatorio-inss-falecido-quem-recebe",
   "nicheId": "previdenciario",
   "slug": "rpv-precatorio-inss-falecido-quem-recebe",

@@ -18,6 +18,7 @@ export interface DestinoTriagem {
  */
 const WHATSAPP_DIRETO: Record<string, { titulo: string; area: "trab" | "prev" }> = {
   "previdenciario/o-que-muda-em-2027-inss-e-trabalho": { titulo: "Ficou com dúvida sobre o que muda no seu caso?", area: "prev" },
+  "previdenciario/calendario-inss-2027": { titulo: "O benefício não caiu na data ou foi suspenso?", area: "prev" },
   "previdenciario/pensao-por-morte": { titulo: "Dúvida sobre a pensão por morte?", area: "prev" },
   "previdenciario/auxilio-reclusao": { titulo: "Dúvida sobre o auxílio-reclusão?", area: "prev" },
   "previdenciario/auxilio-acidente": { titulo: "Dúvida sobre o auxílio-acidente?", area: "prev" },

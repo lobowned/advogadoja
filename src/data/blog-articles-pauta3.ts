@@ -790,6 +790,7 @@ export const pauta3Articles: BlogArticle[] = [
     relatedActions: ["bpc-loas", "auxilio-doenca"],
     relacionadosFixos: [
       "trabalhista/licenca-paternidade",
+      "previdenciario/calendario-inss-2027",
       "previdenciario/aposentadoria-2026-regras",
       "previdenciario/bpc-loas",
       "trabalhista/abono-salarial-pis-pasep",
@@ -801,6 +802,188 @@ export const pauta3Articles: BlogArticle[] = [
       "posso-trabalhar-recebendo-aposentadoria",
       "o-que-e-bpc-loas-quem-tem-direito",
     ],
+    updatedAt: "2026-12-29",
+  },
+  // ============================================================
+  // CALENDÁRIO DO INSS 2027 (29/12/2026): a tabela oficial de pagamentos, mês a mês.
+  // Conferido em 29/12/2026 no gov.br/inss ("Calendário de pagamentos do INSS de 2027 está disponível", publicado em
+  // 08/12/2026, imagem calendario_2027.jpeg) e na Agência Gov da mesma data (texto do INSS: final do benefício,
+  // Extrato de Pagamento e Central 135 de segunda a sábado, das 7h às 22h). As 130 datas foram conferidas contra os
+  // dias úteis (item108_edita.py). Salário mínimo, Constituição art. 201 § 2º e Lei 8.213 art. 41-A: artigo de 2027.
+  // ============================================================
+  {
+    id: "calendario-inss-2027",
+    nicheId: "previdenciario",
+    slug: "calendario-inss-2027",
+    title: "Calendário do INSS 2027: Datas de Pagamento por Final do Benefício",
+    metaTitle: "Calendário do INSS 2027: datas por final do benefício",
+    metaDescription:
+      "Tabela oficial do INSS para 2027: até um salário mínimo, o benefício de janeiro cai de 25/1 a 5/2; acima do piso, de 1º a 5/2. Veja as datas de todos os meses.",
+    keywords: [
+      "calendário INSS 2027",
+      "calendário de pagamento INSS 2027",
+      "tabela de pagamento INSS 2027",
+      "pagamento INSS janeiro 2027",
+      "pagamento INSS dezembro 2026",
+      "final do benefício INSS",
+      "quando cai o INSS",
+      "data de pagamento aposentadoria 2027",
+      "calendário BPC 2027",
+      "INSS acima do salário mínimo 2027",
+    ],
+    excerpt:
+      "O INSS divulgou em 8/12/2026 a tabela de pagamentos de 2027. Quem recebe até um salário mínimo recebe o benefício de janeiro de 25/1 a 5/2; quem recebe acima do piso, de 1º a 5/2. Veja as datas de cada mês e como achar o seu final.",
+    content: {
+      intro:
+        "Em resumo: a data em que o benefício do INSS cai na conta depende do último número do cartão, antes do traço, e de quanto a pessoa recebe. Em 2027, quem recebe até um salário mínimo recebe o benefício de janeiro entre 25 de janeiro e 5 de fevereiro; quem recebe acima do piso, entre 1º e 5 de fevereiro. As tabelas abaixo são as do calendário oficial que o INSS divulgou em 8 de dezembro de 2026.",
+      whatIs:
+        "O calendário de pagamentos é a tabela anual do INSS com o dia em que cada benefício é depositado em cada mês: aposentadorias, pensões, auxílios e o BPC/LOAS. São duas tabelas. Quem recebe até um salário mínimo recebe nos últimos dias úteis do mês ou nos primeiros do mês seguinte, conforme o final do benefício. Quem recebe acima do piso recebe nos primeiros dias úteis do mês seguinte. A data vale para o benefício do mês: o de janeiro de 2027, por exemplo, é pago entre 25 de janeiro e 5 de fevereiro.",
+      whenYouHaveRight: [
+        "Pegue o número do benefício: ele está no cartão, na carta de concessão e no Meu INSS",
+        "Veja o último número antes do traço, sem o dígito que vem depois do hífen: no benefício 010.123.456-8, o final é 6",
+        "Quem recebe até um salário mínimo procura o seu final nas tabelas de até um salário mínimo, do final 1 ao final 0",
+        "Quem recebe acima do salário mínimo procura nas tabelas de acima do piso, em que os finais vêm em pares: 1 e 6, 2 e 7, 3 e 8, 4 e 9, 5 e 0",
+        "O BPC/LOAS paga um salário mínimo e por isso segue as tabelas de até um salário mínimo",
+      ],
+      documents: [
+        "Meu INSS, pelo site ou pelo aplicativo, na opção \"Extrato de Pagamento\"",
+        "Calendário de 2027 em PDF, no site ou no aplicativo Meu INSS",
+        "Central de Atendimento 135, de segunda a sábado, das 7h às 22h",
+        "Cartão do benefício ou carta de concessão, para saber o número do benefício",
+      ],
+      deadlines:
+        "Benefício de dezembro de 2026: até um salário mínimo, finais 1 a 5 de 22 a 30/12/2026 e finais 6 a 0 de 4 a 8/1/2027; acima do piso, de 4 a 8/1/2027. Benefício de janeiro de 2027, o primeiro com o salário mínimo de R$ 1.743,00: até um salário mínimo, de 25/1 a 5/2/2027; acima do piso, de 1º a 5/2/2027. Benefício de dezembro de 2027: até um salário mínimo, de 23/12/2027 a 7/1/2028; acima do piso, de 3 a 7/1/2028.",
+      faq: [
+        {
+          question: "Quando cai o pagamento do INSS de janeiro de 2027?",
+          answer:
+            "Para quem recebe até um salário mínimo, de 25 de janeiro a 5 de fevereiro de 2027, conforme o final do benefício: final 1 em 25/1 e final 0 em 5/2. Para quem recebe acima do piso, de 1º a 5 de fevereiro. As datas são as da tabela de pagamentos de 2027 divulgada pelo INSS em 8/12/2026.",
+        },
+        {
+          question: "Como saber o final do meu benefício?",
+          answer:
+            "É o último número antes do traço, sem o dígito que vem depois do hífen. No benefício 010.123.456-8, o final é 6. O número está no cartão do benefício, na carta de concessão e no Meu INSS.",
+        },
+        {
+          question: "Quando cai o benefício de dezembro de 2026?",
+          answer:
+            "Para quem recebe até um salário mínimo, os finais 1 a 5 recebem de 22 a 30 de dezembro de 2026, e os finais 6 a 0, de 4 a 8 de janeiro de 2027. Quem recebe acima do piso recebe de 4 a 8 de janeiro de 2027.",
+        },
+        {
+          question: "O BPC/LOAS segue qual tabela?",
+          answer:
+            "A de quem recebe até um salário mínimo, porque o BPC/LOAS paga exatamente um salário mínimo por mês: R$ 1.743,00 a partir do benefício de janeiro de 2027.",
+        },
+        {
+          question: "Quando recebo o benefício com o reajuste de 2027?",
+          answer:
+            "No benefício de janeiro de 2027. Quem recebe o piso passa a R$ 1.743,00 e recebe de 25 de janeiro a 5 de fevereiro; quem recebe acima do mínimo tem o reajuste pelo INPC (Lei 8.213/1991, art. 41-A) e recebe de 1º a 5 de fevereiro.",
+        },
+        {
+          question: "Onde vejo a data e o valor do meu benefício?",
+          answer:
+            "No Meu INSS, pelo site ou pelo aplicativo, na opção \"Extrato de Pagamento\". A Central de Atendimento 135 também informa, de segunda a sábado, das 7h às 22h.",
+        },
+      ],
+      sections: [
+        {
+          title: "Até um salário mínimo: benefícios de dezembro de 2026 a junho de 2027",
+          paragraphs: [
+            "Cada coluna é o mês do benefício, e cada linha, o último número do cartão antes do traço. Os finais 1 a 5 recebem no fim do próprio mês; os finais 6 a 0, no começo do mês seguinte. O benefício de dezembro de 2026 do final 6, por exemplo, cai em 4 de janeiro de 2027.",
+          ],
+          tabela: {
+            colunas: ["Final", "Dez 2026", "Jan 2027", "Fev 2027", "Mar 2027", "Abr 2027", "Mai 2027", "Jun 2027"],
+            linhas: [
+              ["1", "22/dez", "25/jan", "22/fev", "24/mar", "26/abr", "24/mai", "24/jun"],
+              ["2", "23/dez", "26/jan", "23/fev", "25/mar", "27/abr", "25/mai", "25/jun"],
+              ["3", "28/dez", "27/jan", "24/fev", "29/mar", "28/abr", "26/mai", "28/jun"],
+              ["4", "29/dez", "28/jan", "25/fev", "30/mar", "29/abr", "28/mai", "29/jun"],
+              ["5", "30/dez", "29/jan", "26/fev", "31/mar", "30/abr", "31/mai", "30/jun"],
+              ["6", "4/jan", "1/fev", "1/mar", "1/abr", "3/mai", "1/jun", "1/jul"],
+              ["7", "5/jan", "2/fev", "2/mar", "2/abr", "4/mai", "2/jun", "2/jul"],
+              ["8", "6/jan", "3/fev", "3/mar", "5/abr", "5/mai", "3/jun", "5/jul"],
+              ["9", "7/jan", "4/fev", "4/mar", "6/abr", "6/mai", "4/jun", "6/jul"],
+              ["0", "8/jan", "5/fev", "5/mar", "7/abr", "7/mai", "7/jun", "7/jul"],
+            ],
+          },
+        },
+        {
+          title: "Até um salário mínimo: benefícios de julho a dezembro de 2027",
+          paragraphs: [
+            "O benefício de dezembro de 2027 dos finais 6 a 0 é pago em janeiro de 2028, de 3 a 7 de janeiro.",
+          ],
+          tabela: {
+            colunas: ["Final", "Jul 2027", "Ago 2027", "Set 2027", "Out 2027", "Nov 2027", "Dez 2027"],
+            linhas: [
+              ["1", "26/jul", "25/ago", "24/set", "25/out", "24/nov", "23/dez"],
+              ["2", "27/jul", "26/ago", "27/set", "26/out", "25/nov", "27/dez"],
+              ["3", "28/jul", "27/ago", "28/set", "27/out", "26/nov", "28/dez"],
+              ["4", "29/jul", "30/ago", "29/set", "28/out", "29/nov", "29/dez"],
+              ["5", "30/jul", "31/ago", "30/set", "29/out", "30/nov", "30/dez"],
+              ["6", "2/ago", "1/set", "1/out", "1/nov", "1/dez", "3/jan"],
+              ["7", "3/ago", "2/set", "4/out", "3/nov", "2/dez", "4/jan"],
+              ["8", "4/ago", "3/set", "5/out", "4/nov", "3/dez", "5/jan"],
+              ["9", "5/ago", "6/set", "6/out", "5/nov", "6/dez", "6/jan"],
+              ["0", "6/ago", "8/set", "7/out", "8/nov", "7/dez", "7/jan"],
+            ],
+          },
+        },
+        {
+          title: "Acima do salário mínimo: benefícios de dezembro de 2026 a junho de 2027",
+          paragraphs: [
+            "Quem recebe mais que o salário mínimo recebe nos primeiros dias úteis do mês seguinte ao do benefício, e cada data serve para dois finais.",
+          ],
+          tabela: {
+            colunas: ["Finais", "Dez 2026", "Jan 2027", "Fev 2027", "Mar 2027", "Abr 2027", "Mai 2027", "Jun 2027"],
+            linhas: [
+              ["1 e 6", "4/jan", "1/fev", "1/mar", "1/abr", "3/mai", "1/jun", "1/jul"],
+              ["2 e 7", "5/jan", "2/fev", "2/mar", "2/abr", "4/mai", "2/jun", "2/jul"],
+              ["3 e 8", "6/jan", "3/fev", "3/mar", "5/abr", "5/mai", "3/jun", "5/jul"],
+              ["4 e 9", "7/jan", "4/fev", "4/mar", "6/abr", "6/mai", "4/jun", "6/jul"],
+              ["5 e 0", "8/jan", "5/fev", "5/mar", "7/abr", "7/mai", "7/jun", "7/jul"],
+            ],
+          },
+        },
+        {
+          title: "Acima do salário mínimo: benefícios de julho a dezembro de 2027",
+          paragraphs: [
+            "O benefício de dezembro de 2027 de quem recebe acima do piso é pago de 3 a 7 de janeiro de 2028.",
+          ],
+          tabela: {
+            colunas: ["Finais", "Jul 2027", "Ago 2027", "Set 2027", "Out 2027", "Nov 2027", "Dez 2027"],
+            linhas: [
+              ["1 e 6", "2/ago", "1/set", "1/out", "1/nov", "1/dez", "3/jan"],
+              ["2 e 7", "3/ago", "2/set", "4/out", "3/nov", "2/dez", "4/jan"],
+              ["3 e 8", "4/ago", "3/set", "5/out", "4/nov", "3/dez", "5/jan"],
+              ["4 e 9", "5/ago", "6/set", "6/out", "5/nov", "6/dez", "6/jan"],
+              ["5 e 0", "6/ago", "8/set", "7/out", "8/nov", "7/dez", "7/jan"],
+            ],
+          },
+        },
+        {
+          title: "Janeiro de 2027: o primeiro pagamento com o novo salário mínimo",
+          paragraphs: [
+            "O salário mínimo passa a R$ 1.743,00 em 1º de janeiro de 2027 (Decreto 13.219/2026, art. 1º). Como nenhum benefício que substitui o salário pode ser menor que o mínimo (Constituição, art. 201, § 2º), quem recebe o piso passa a receber R$ 1.743,00 no benefício de janeiro, pago de 25 de janeiro a 5 de fevereiro. O BPC/LOAS também passa a R$ 1.743,00.",
+            "Quem recebe acima do mínimo tem o reajuste anual na mesma data, pelo INPC do IBGE, proporcional ao tempo de benefício no último ano (Lei 8.213/1991, art. 41-A). O índice sai em janeiro, e o valor novo vem no benefício de janeiro, pago de 1º a 5 de fevereiro. O benefício de dezembro de 2026, pago entre 22 de dezembro e 8 de janeiro, ainda é calculado com os valores de 2026.",
+          ],
+        },
+        {
+          title: "Se o benefício não cair na data",
+          paragraphs: [
+            "O primeiro passo é abrir o Meu INSS, na opção \"Extrato de Pagamento\", onde ficam as informações dos pagamentos de cada mês, ou ligar para a Central 135. Se houver aviso de suspensão ou de corte do benefício, guarde a carta ou a mensagem do INSS com o motivo.",
+            "Se o INSS suspendeu ou cortou o benefício e a pessoa não concorda com o motivo, a equipe do escritório pode analisar os documentos pelo WhatsApp e explicar os caminhos possíveis.",
+          ],
+        },
+      ],
+      titulos: { quando: "Como achar a sua data", documentos: "Onde conferir a data e o valor", prazos: "Datas mais procuradas" },
+    },
+    relatedActions: ["bpc-loas", "auxilio-doenca"],
+    relacionadosFixos: [
+      "previdenciario/o-que-muda-em-2027-inss-e-trabalho",
+      "previdenciario/bpc-loas",
+      "previdenciario/aposentadoria-2026-regras",
+    ],
+    perguntasFixas: ["o-que-e-bpc-loas-quem-tem-direito", "posso-trabalhar-recebendo-aposentadoria"],
     updatedAt: "2026-12-29",
   },
 ];

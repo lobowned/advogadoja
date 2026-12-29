@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:01:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:53:04 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -56,6 +56,15 @@
       <category>previdenciario</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Salário mínimo de R$ 1.743, licença-paternidade de 10 dias, perdão das dívidas do MEI, aposentadoria com 94 e 104 pontos e jornada de 40 horas: datas de 2027.</description>
+    </item>
+    <item>
+      <title>Calendário do INSS 2027: datas por final do benefício</title>
+      <link>https://riccioadvocacia.online/artigos/previdenciario/calendario-inss-2027</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/previdenciario/calendario-inss-2027</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>previdenciario</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Tabela oficial do INSS para 2027: até um salário mínimo, o benefício de janeiro cai de 25/1 a 5/2; acima do piso, de 1º a 5/2. Veja as datas de todos os meses.</description>
     </item>
     <item>
       <title>Horas Extras Não Pagas | Como Cobrar na Justiça</title>
@@ -452,15 +461,6 @@
       <category>familia</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Pensão atrasada: como cobrar na Justiça, quando cabe prisão (3 últimas parcelas), penhora, desconto em folha, protesto e quando a dívida prescreve.</description>
-    </item>
-    <item>
-      <title>Inquérito Policial: O Que É, Prazos e Direitos do Investigado</title>
-      <link>https://riccioadvocacia.online/artigos/penal/inquerito-policial</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/penal/inquerito-policial</guid>
-      <pubDate>Sat, 07 Nov 2026 12:00:00 GMT</pubDate>
-      <category>penal</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Inquérito policial: como começa, prazos de 10 e 30 dias, direito ao silêncio, acesso do advogado, arquivamento e acordo de não persecução penal.</description>
     </item>
   </channel>
 </rss>

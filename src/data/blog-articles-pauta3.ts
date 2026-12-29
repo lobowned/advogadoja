@@ -703,12 +703,12 @@ export const pauta3Articles: BlogArticle[] = [
         "Carteira de Trabalho Digital, para conferir os meses de 2025 que contam para o abono",
       ],
       deadlines:
-        "1º/1/2027: salário mínimo de R$ 1.743,00, licença-paternidade de 10 dias, perdão das dívidas do MEI e novas exigências das regras de transição. Até 10/1/2027: data que a PGFN indica para o extrato do MEI aparecer zerado no Regularize. Janeiro: portaria com o teto do INSS e as faixas de contribuição de 2027. 15/2/2027: começa o pagamento do abono PIS/Pasep, para os nascidos em janeiro. De 20/2 a 20/7/2027: vencem os DAS de janeiro a junho, que o MEI precisa pagar em dia para manter o perdão. 16/12/2027: a jornada máxima passa a 40 horas por semana.",
+        "1º/1/2027: salário mínimo de R$ 1.743,00, licença-paternidade de 10 dias, perdão das dívidas do MEI e novas exigências das regras de transição. Até 10/1/2027: data que a PGFN indica para o extrato do MEI aparecer zerado no Regularize. Janeiro: portaria com o teto do INSS e as faixas de contribuição de 2027. De 25/1 a 5/2/2027: pagamento do benefício de janeiro do INSS, o primeiro com os valores de 2027 (de 1º a 5/2 para quem recebe acima do salário mínimo). 15/2/2027: começa o pagamento do abono PIS/Pasep, para os nascidos em janeiro. De 20/2 a 20/7/2027: vencem os DAS de janeiro a junho, que o MEI precisa pagar em dia para manter o perdão. 16/12/2027: a jornada máxima passa a 40 horas por semana.",
       faq: [
         {
           question: "Qual é o salário mínimo de 2027?",
           answer:
-            "R$ 1.743,00, a partir de 1º de janeiro de 2027 (Decreto 13.219/2026, art. 1º). Em 2026 era R$ 1.621,00. É também o menor valor das aposentadorias, pensões e auxílios do INSS e o valor do BPC/LOAS.",
+            "R$ 1.743,00, a partir de 1º de janeiro de 2027 (Decreto 13.219/2026, art. 1º). Em 2026 era R$ 1.621,00. É também o menor valor das aposentadorias, pensões e auxílios do INSS e o valor do BPC/LOAS. No INSS, o valor novo vem no benefício de janeiro, pago a partir de 25 de janeiro.",
         },
         {
           question: "O que muda na licença-paternidade em 2027?",
@@ -740,7 +740,7 @@ export const pauta3Articles: BlogArticle[] = [
         {
           title: "1º de janeiro: salário mínimo de R$ 1.743,00",
           paragraphs: [
-            "O salário mínimo passa de R$ 1.621,00 para R$ 1.743,00 em 1º de janeiro de 2027 (Decreto 13.219/2026, art. 1º). Nenhum benefício do INSS que substitua o salário, como aposentadoria, pensão por morte e auxílio por incapacidade, pode ser menor que o salário mínimo (Constituição, art. 201, § 2º); por isso, quem recebe o piso passa a receber R$ 1.743,00. Quem recebe mais que o mínimo tem o reajuste anual na mesma data, pelo INPC do IBGE, proporcional ao tempo de benefício no último ano (Lei 8.213/1991, art. 41-A); o índice sai em janeiro.",
+            "O salário mínimo passa de R$ 1.621,00 para R$ 1.743,00 em 1º de janeiro de 2027 (Decreto 13.219/2026, art. 1º). Nenhum benefício do INSS que substitua o salário, como aposentadoria, pensão por morte e auxílio por incapacidade, pode ser menor que o salário mínimo (Constituição, art. 201, § 2º); por isso, quem recebe o piso passa a receber R$ 1.743,00. Quem recebe mais que o mínimo tem o reajuste anual na mesma data, pelo INPC do IBGE, proporcional ao tempo de benefício no último ano (Lei 8.213/1991, art. 41-A); o índice sai em janeiro. O valor novo chega no benefício de janeiro: segundo o calendário de pagamentos que o INSS divulgou em 8 de dezembro de 2026, ele é pago de 25 de janeiro a 5 de fevereiro para quem recebe até um salário mínimo, conforme o final do benefício, e de 1º a 5 de fevereiro para quem recebe acima.",
             "O BPC/LOAS, que paga um salário mínimo por mês ao idoso com 65 anos ou mais e à pessoa com deficiência de família de baixa renda, também passa a R$ 1.743,00. O limite de renda para ter direito é de 1/4 do salário mínimo por pessoa da família (Lei 8.742/1993, art. 20, § 3º): R$ 435,75 em 2027.",
           ],
         },

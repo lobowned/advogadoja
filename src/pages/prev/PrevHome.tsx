@@ -24,7 +24,7 @@ const FAQ_HOME = [
   },
   {
     q: "Trabalhei na roça quando era novo mas não tinha carteira. Conta?",
-    a: "Conta sim! É o que chamam de tempo rural. Pra provar, a gente reúne documentos da época (declaração do sindicato rural, notas de produtor, contratos) e em alguns casos faz prova com testemunha. Quando bem documentado, pode dar direito a aposentadoria mais cedo (60 anos pra homem, 55 pra mulher) ou somar ao tempo urbano (aposentadoria híbrida).",
+    a: "Conta sim! É o que chamam de tempo rural. Pra provar, a gente reúne a autodeclaração do segurado especial e documentos da época (notas de produtor, contratos) e em alguns casos faz prova com testemunha. Quando bem documentado, pode dar direito a aposentadoria mais cedo (60 anos pra homem, 55 pra mulher) ou somar ao tempo urbano (aposentadoria híbrida).",
   },
   {
     q: "Sou de outra cidade ou outro estado. Vocês atendem?",

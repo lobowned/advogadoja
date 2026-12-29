@@ -17,7 +17,7 @@ export default function PrevAposentadoriaIdade() {
       commonMistakes={[
         "Pedir pela regra nova sem simular as regras de transição (há casos em que a transição é mais vantajosa).",
         "Não anexar PPP/LTCAT quando trabalhou em ambiente insalubre — sem eles o tempo especial não é reconhecido, e ele pode aumentar a contagem.",
-        "Ignorar tempo de roça antigo — declaração de sindicato + testemunhas pode contar para a aposentadoria rural ou híbrida.",
+        "Ignorar tempo de roça antigo — documentos da época + testemunhas podem contar para a aposentadoria rural ou híbrida.",
         "Esquecer carnês antigos de autônomo ou MEI que somam tempo de contribuição.",
         "Pedir sem revisar o CNIS — vínculos faltando ou com datas erradas acontecem, e o INSS não corrige sozinho.",
       ]}
@@ -41,7 +41,7 @@ export default function PrevAposentadoriaIdade() {
         "Todas as Carteiras de Trabalho (até as antigas!) e número do PIS/PASEP.",
         "Carnês de quem pagou como autônomo, MEI ou facultativo.",
         "Extrato do CNIS atualizado — você baixa no app Meu INSS (a gente te ensina).",
-        "Trabalhou na roça? Declaração do sindicato rural, notas de produtor, contratos.",
+        "Trabalhou na roça? Autodeclaração do segurado especial, notas de produtor, contratos.",
         "Trabalhou em ambiente insalubre/perigoso? PPP e LTCAT da empresa (a gente explica o que é).",
       ]}
       strategyTitle="Por que vale conversar antes de pedir"
@@ -67,7 +67,7 @@ Só aí montamos o pedido, com toda documentação certa, pra não dar problema 
         },
         {
           q: "Trabalhei na roça quando era novo, conta como INSS?",
-          a: "Conta sim! É o que chama 'tempo rural'. Pra provar precisa de documentos da época (declaração de sindicato, notas, contratos), e às vezes prova com testemunha. Quando bem documentado, pode somar ao tempo necessário ou viabilizar aposentadoria híbrida (rural + urbano).",
+          a: "Conta sim! É o que chama 'tempo rural'. Pra provar precisa da autodeclaração do segurado especial e de documentos da época (notas, contratos), e às vezes prova com testemunha. Quando bem documentado, pode somar ao tempo necessário ou viabilizar aposentadoria híbrida (rural + urbano).",
         },
         {
           q: "Pedi e veio valor baixo. Posso desistir e pedir outra?",

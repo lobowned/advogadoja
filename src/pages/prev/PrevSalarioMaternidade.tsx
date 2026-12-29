@@ -45,7 +45,7 @@ export default function PrevSalarioMaternidade() {
         "Carteira de Trabalho ou comprovantes de quem paga INSS (carnês, declarações, contratos).",
         "Certidão de nascimento da criança (ou termo de adoção / guarda).",
         "Atestado médico com data prevista do parto (pra pedir antes do nascimento) ou data do parto.",
-        "Pra rural: declaração do sindicato, notas de produtor, contratos de arrendamento.",
+        "Pra rural: autodeclaração de segurada especial, notas de produtor, contratos de arrendamento.",
         "Pra desempregada: rescisão do último emprego, comprovantes de tentativa de emprego.",
       ]}
       strategyTitle="Como a gente conduz seu caso"

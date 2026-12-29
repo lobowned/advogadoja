@@ -1688,7 +1688,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Salário-maternidade da trabalhadora rural",
         body:
-          "A trabalhadora rural segurada especial tem direito a salário-maternidade, mesmo sem contribuição formal, bastando comprovar a atividade rural no período de carência (10 meses). A negativa por falta de prova material ainda é comum e costuma ser revertida na Justiça com os documentos certos e testemunhas.",
+          "A trabalhadora rural segurada especial tem direito a salário-maternidade, mesmo sem contribuição formal, bastando provar o trabalho rural. Desde a decisão do STF de 2024, o INSS não exige mais carência para esse benefício, nem os antigos 10 meses de atividade rural (Instrução Normativa PRES/INSS 128/2022, art. 195, VI). A negativa por falta de prova material ainda é comum e pode ser questionada na Justiça com os documentos certos e testemunhas.",
       },
       {
         h2: "Ação na Subseção Federal de Juazeiro",
@@ -1708,7 +1708,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       },
       {
         q: "Gestante que trabalha na roça tem direito a salário-maternidade?",
-        a: "Tem, como segurada especial, cumprido o período de carência de 10 meses de atividade rural, provada por documentos e testemunhas.",
+        a: "Tem, como segurada especial, se provar o trabalho rural com documentos e testemunhas. Desde 2024 o INSS não exige mais carência para o salário-maternidade, nem da trabalhadora rural.",
       },
       {
         q: "Preciso ir a Salvador para processar o INSS?",

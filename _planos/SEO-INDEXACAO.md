@@ -7,6 +7,7 @@ Já pedidos em 07/11/2026: /advogado-gilberto-riccio e /artigos/previdenciario/a
 
 ## Fila (na ordem)
 Antes de pedir uma página que acabou de mudar, confira no ar (ou com `node scripts/auditar-render.cjs`) que, depois do JavaScript, o canonical é o próprio endereço em https://riccioadvocacia.online/.
+**Até 15/01/2027, não pedir à mão nenhuma pergunta do foco (/perguntas/...)**, salvo as duas que estão fora da aposta (perdão das dívidas do MEI e aposentado que trabalha): as outras 27 estão na aposta do item 72 em APOSTAS.md, que compara as perguntas com link da página inicial com as sem link, e um pedido à mão estraga a comparação. Pular para a próxima página da fila; depois de 15/01, as perguntas voltam na ordem.
 
 ### Foco trabalhista e INSS (desde 28/12/2026; estas vêm antes de todas as outras)
 Pedidos aceitos em 28/12, por volta das 21h (o 10º deu "tente novamente em algumas horas"):

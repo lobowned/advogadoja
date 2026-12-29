@@ -41,7 +41,7 @@ type Page = {
   intro?: string;
   /** HTML já montado (resposta das perguntas, com listas e tabelas). Vai logo depois da introdução. */
   html?: string;
-  sections?: { h2: string; paragraphs: string[]; list?: string[]; table?: { head: string[]; rows: string[][] } }[];
+  sections?: { h2: string; paragraphs: string[]; list?: string[]; ordenada?: boolean; table?: { head: string[]; rows: string[][] } }[];
   faq?: Faq[];
   /** Listas de links com título (índices: perguntas por área, artigos por área, cidades). */
   linkGroups?: { h2: string; links: { href: string; label: string }[] }[];
@@ -143,7 +143,16 @@ function extractComponentPage(src: string) {
     if (q && a && !faq.some((f) => f.q === q)) faq.push({ q, a });
   }
   const noindex = /name="robots"\s+content="noindex/.test(src);
-  return { title, description, h1, intro, faq, noindex };
+  // Lista "O que você pode conseguir" das páginas SimpleConsumerLanding (prop rights), que a página mostra
+  // logo depois da chamada; até 29/12/2026 ficava fora do HTML pronto (item 161).
+  const rights: string[] = [];
+  let rightsTitle = "";
+  if (isSimpleLanding) {
+    const bloco = src.match(/\brights=\{\[([\s\S]*?)\]\}/)?.[1] || "";
+    for (const m of bloco.matchAll(/"((?:[^"\\]|\\.)*)"/g)) rights.push(unq(m[1]));
+    rightsTitle = pick(/\brightsTitle="([^"]+)"/) || "O que você pode conseguir";
+  }
+  return { title, description, h1, intro, faq, noindex, rights, rightsTitle };
 }
 
 /**
@@ -530,7 +539,11 @@ function renderBody(p: Page): string {
   for (const s of p.sections || []) {
     if (s.h2) parts.push(`<h2>${esc(s.h2)}</h2>`);
     for (const para of s.paragraphs) parts.push(`<p>${esc(para)}</p>`);
-    if (s.list?.length) parts.push(`<ul>${s.list.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>`);
+    if (s.list?.length) {
+      // lista numerada na página (passo a passo) sai numerada também no HTML pronto (item 161)
+      const tag = s.ordenada ? "ol" : "ul";
+      parts.push(`<${tag}>${s.list.map((i) => `<li>${esc(i)}</li>`).join("")}</${tag}>`);
+    }
     if (s.table?.rows?.length)
       parts.push(
         `<table><thead><tr>${s.table.head.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>` +
@@ -853,7 +866,7 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
         { h2: "Casos atendidos", paragraphs: [], list: (n.commonCases || []).map((c: any) => `${c.title}: ${c.description}`) },
         { h2: "Como funciona o atendimento", paragraphs: [], list: n.benefits || [] },
         // Texto próprio da área (item 147 do SEO-LOOP)
-        ...((n.explicacoes || []) as any[]).map((e) => ({ h2: e.h2, paragraphs: e.paragraphs || [], list: e.list || [] })),
+        ...((n.explicacoes || []) as any[]).map((e) => ({ h2: e.h2, paragraphs: e.paragraphs || [], list: e.list || [], ordenada: !!e.ordenada })),
       ],
       links: [
         // Artigos em destaque da área (os mesmos que a página mostra), para levar link aos novos
@@ -1414,6 +1427,7 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       // com o texto inteiro da página, a descrição não entra como parágrafo (não aparece assim na página)
       intro: corpo ? undefined : info.intro !== info.h1 ? info.intro : undefined,
       html: corpo,
+      sections: info.rights.length ? [{ h2: info.rightsTitle, paragraphs: [], list: info.rights }] : undefined,
       faq: info.faq,
       links: AREA_LINKS[c.area] || [],
       robots: info.noindex ? "noindex, follow" : undefined,

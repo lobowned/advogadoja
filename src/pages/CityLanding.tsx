@@ -10,6 +10,7 @@ import { Badge } from "@/components/ui/badge";
 import Navbar from "@/components/Navbar";
 import PageTransition from "@/components/motion/PageTransition";
 import { getCityBySlug, brazilianCities, isCityIndexable } from "@/data/cities";
+import { isNoindexPath } from "@/data/noindex-paths";
 import { LOCAL_PAGE_ROUTES, LOCAL_NICHE_NAMES } from "@/data/local-page-keys";
 import { cityFaq, cityPageMeta } from "@/data/city-page";
 import { CityLocalGuide } from "@/components/CityLocalGuide";
@@ -27,7 +28,8 @@ const CityLanding = () => {
   }
 
   const canonicalUrl = `https://riccioadvocacia.online/advogado/${city.slug}`;
-  const indexable = isCityIndexable(city.slug);
+  // Fora da Bahia, noindex; na Bahia também, desde 29/12/2026, enquanto o texto for de molde (src/data/noindex-paths.ts)
+  const indexable = isCityIndexable(city.slug) && !isNoindexPath(`/advogado/${city.slug}`);
 
   const meta = cityPageMeta(city);
   const faqItems = cityFaq(city);

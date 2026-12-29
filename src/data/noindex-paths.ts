@@ -6,6 +6,9 @@
 // sem nota fiscal e o artigo do plano de saúde em Camaçari (os dois tiveram visitas), as liminares e as
 // 12 páginas que o Google já tinha indexado em 28/12/2026 (entre elas, as perguntas da cobrança indevida
 // em dobro e da fraude bancária em Ilhéus).
+// Em 29/12/2026 (item 169 do SEO-LOOP) entraram as 12 páginas gerais de cidade (/advogado/<cidade>): o único grupo
+// de molde do site (29% a 38% de texto próprio, 235 a 278 palavras; _ferramentas-site/advogadoja-links/audita_parecidas.py),
+// nenhuma indexada nem com impressão; as cidades grandes têm a página trabalhista própria (/advogado-trabalhista-<cidade>).
 // Reversível: tirar o endereço daqui, rodar scripts/generate-sitemap.ts e publicar.
 export const NOINDEX_PATHS: ReadonlySet<string> = new Set([
   // Perguntas de consumidor, cível, família e penal (80)
@@ -126,6 +129,19 @@ export const NOINDEX_PATHS: ReadonlySet<string> = new Set([
   "/artigos/consumidor/produto-defeituoso-lauro-freitas",
   "/artigos/consumidor/produto-defeituoso-salvador",
   "/artigos/consumidor/voo-cancelado-salvador",
+  // Páginas gerais de cidade, texto de molde (12; item 169, 29/12/2026)
+  "/advogado/alagoinhas",
+  "/advogado/barreiras",
+  "/advogado/camacari",
+  "/advogado/feira-de-santana",
+  "/advogado/ilheus",
+  "/advogado/itabuna",
+  "/advogado/jequie",
+  "/advogado/juazeiro",
+  "/advogado/lauro-de-freitas",
+  "/advogado/porto-seguro",
+  "/advogado/salvador",
+  "/advogado/vitoria-da-conquista",
 ]);
 
 export function isNoindexPath(path: string): boolean {

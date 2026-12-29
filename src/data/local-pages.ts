@@ -2,6 +2,10 @@
 // Só fatos verificáveis: nada de endereço, telefone, juiz, estatística ou resultado inventado.
 // Chave: `${nicheSlug}-${citySlug}` — os mesmos slugs de CityNicheLanding/legalAreas e cities.ts.
 // A lista de chaves mora em local-page-keys.ts (o App usa só ela, sem carregar este conteúdo).
+// Revisão jurídica das páginas trabalhistas de cidade (item 179 do SEO-LOOP, 29/12/2026), conferida no Planalto e no TST:
+// CLT arts. 193 § 2º, 235-C, 317 a 323 e 457 (caput e § 3º); Lei 11.959/2009, art. 8º, I, b; Lei 13.103/2015, art. 2º, V, b;
+// Lei 605/1949, art. 9º; LC 150/2015, arts. 2º, 17 e 21; Súmulas 146 e 354 do TST; Tema 932 do STF (art. 927, parágrafo único, do CC).
+// Honorários: sem forma de pagamento na publicidade (Provimento 205/2021 da OAB), mesma frase da página inicial.
 import {
   LOCAL_PAGE_KEYS,
   LOCAL_PAGE_ROUTES,
@@ -286,7 +290,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       },
       {
         q: "Quanto custa?",
-        a: "Os honorários são combinados com o cliente, em geral sobre o valor obtido ao final. Quem não pode pagar custas pode pedir justiça gratuita.",
+        a: "Os honorários são combinados por escrito antes de qualquer ação e dependem do tipo de caso, conforme a tabela da OAB/BA. Quem não pode pagar as custas do processo pode pedir justiça gratuita.",
       },
     ],
     areaLink: { href: "/advogado-trabalhista-online", label: "Advogado trabalhista online: como funciona" },
@@ -309,7 +313,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Insalubridade e periculosidade no polo",
         body:
-          "Contato com agentes químicos, inflamáveis e ruído pode garantir adicional de insalubridade (10%, 20% ou 40% do salário mínimo) ou de periculosidade (30% do salário-base). O direito é apurado por perícia técnica no processo, e os mesmos fatos servem depois para o tempo especial no INSS.",
+          "Contato com agentes químicos, inflamáveis e ruído pode garantir adicional de insalubridade (10%, 20% ou 40% do salário mínimo) ou de periculosidade (30% do salário-base). O direito é apurado por perícia técnica no processo, e os mesmos fatos podem servir depois para o tempo especial no INSS.",
       },
       {
         h2: "Turnos de revezamento e terceirizadas",
@@ -329,7 +333,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       },
       {
         q: "Posso receber insalubridade e periculosidade juntas?",
-        a: "Pelo entendimento atual do TST, não: o trabalhador escolhe o adicional mais vantajoso.",
+        a: "Não. Quem tem direito aos dois escolhe um deles (CLT, art. 193, § 2º), em geral o de valor maior.",
       },
       {
         q: "Qual o prazo para entrar com a ação?",
@@ -543,7 +547,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       },
       {
         q: "Quanto custa?",
-        a: "Os honorários são combinados com o cliente, em geral sobre os atrasados recebidos ao final.",
+        a: "Os honorários são combinados por escrito antes de qualquer ação e dependem do tipo de caso, conforme a tabela da OAB/BA.",
       },
     ],
     areaLink: { href: "/prev", label: "Direito previdenciário: benefícios e calculadoras" },
@@ -566,7 +570,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Demandas comuns no município",
         body:
-          "Comércio, condomínios residenciais, hotelaria e serviços ligados ao aeroporto e à orla concentram pedidos de horas extras, trabalho em domingos e feriados, vínculo sem carteira assinada, acúmulo de função e verbas rescisórias não pagas. Empregada doméstica também tem direito a FGTS, horas extras e férias desde a LC 150/2015.",
+          "Comércio, condomínios residenciais, hotelaria e serviços ligados ao aeroporto e à orla concentram pedidos de horas extras, trabalho em domingos e feriados, vínculo sem carteira assinada, acúmulo de função e verbas rescisórias não pagas. Empregada doméstica também tem direito a horas extras, FGTS e férias com 1/3 (Lei Complementar 150/2015, arts. 2º, 17 e 21).",
       },
       {
         h2: "Prazos que não podem passar",
@@ -594,7 +598,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       },
       {
         q: "Quanto custa?",
-        a: "Os honorários são combinados com o cliente, em geral sobre o valor obtido ao final. Quem não pode pagar custas pode pedir justiça gratuita.",
+        a: "Os honorários são combinados por escrito antes de qualquer ação e dependem do tipo de caso, conforme a tabela da OAB/BA. Quem não pode pagar as custas do processo pode pedir justiça gratuita.",
       },
     ],
     areaLink: { href: "/advogado-trabalhista-online", label: "Advogado trabalhista online: como funciona" },
@@ -927,7 +931,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Motorista profissional e transporte",
         body:
-          "A Lei 13.103/2015 regula a jornada do motorista profissional empregado: controle de jornada, tempo de espera, horas extras e intervalos. Quem roda em transporte urbano, interestadual de passageiros ou de carga a partir de Feira pode cobrar horas extras sonegadas, descanso semanal remunerado dobrado quando trabalhado em domingo sem folga compensatória e reflexos em férias, 13º e FGTS.",
+          "A Lei 13.103/2015 regula a jornada do motorista profissional empregado: jornada de 8 horas por dia, registrada de forma fiel em diário de bordo, papeleta ou sistema eletrônico, horas extras e intervalos (Lei 13.103/2015, art. 2º, V, b; CLT, art. 235-C). Quem roda em transporte urbano, interestadual de passageiros ou de carga a partir de Feira pode cobrar horas extras sonegadas, pagamento em dobro do domingo trabalhado sem folga compensatória (Súmula 146 do TST) e reflexos em férias, 13º e FGTS.",
       },
       {
         h2: "Comércio e Centro Industrial do Subaé",
@@ -947,11 +951,11 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       },
       {
         q: "Motorista tem direito a hora extra?",
-        a: "Sim. A Lei 13.103/2015 prevê jornada controlada, tempo de espera remunerado de forma específica e horas extras conforme a jornada efetiva.",
+        a: "Sim. A jornada do motorista empregado é de 8 horas por dia, com até 2 horas extras, ou até 4 se a convenção ou o acordo coletivo permitir, e as horas extras são pagas com o adicional ou compensadas (CLT, art. 235-C, caput e § 5º).",
       },
       {
         q: "Conversas de WhatsApp com o chefe valem como prova?",
-        a: "Sim. Guarde o arquivo original. Tira dúvida sobre jornada, acerto de função e cobrança informal.",
+        a: "Podem valer. Guarde o celular e a conversa inteira, sem apagar nada: mensagens sobre horário, função e pagamento ajudam a mostrar o que aconteceu.",
       },
       {
         q: "Qual o prazo para entrar com a ação?",
@@ -1140,7 +1144,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Professor e técnico administrativo em universidade",
         body:
-          "Professor tem regras próprias (arts. 317 a 324 da CLT): hora-aula, reajuste anual, repouso sobre horas-aula. Em instituições privadas de ensino superior, pedidos comuns são de descumprimento da convenção coletiva, horas-atividade, reajustes e direitos de desligamento. Técnico administrativo, celetista, segue as regras gerais da CLT e tem direito a adicionais, horas extras e verbas rescisórias corretas.",
+          "Professor tem regras próprias na CLT (arts. 317 a 323): o salário é calculado pelo número de aulas por semana, com o mês contado como quatro semanas e meia (art. 320), aulas a mais são pagas à parte (art. 321) e, nas férias escolares, a remuneração continua a mesma do período de aulas (art. 322). Em instituições privadas de ensino superior, pedidos comuns são de descumprimento da convenção coletiva, horas-atividade, reajustes e direitos de desligamento. Técnico administrativo, celetista, segue as regras gerais da CLT e tem direito a adicionais, horas extras e verbas rescisórias corretas.",
       },
       {
         h2: "Atendimento e prazos",
@@ -1159,7 +1163,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       },
       {
         q: "Professor universitário tem direito a reajuste anual?",
-        a: "Sim, nos termos da convenção coletiva da categoria. Reajustes aplicados sobre salário-base impactam a hora-aula.",
+        a: "Depende da convenção coletiva da categoria, que costuma fixar a data-base e o índice; a CLT não fixa reajuste anual para professor. Quando há reajuste, ele vale também para o valor da hora-aula.",
       },
       {
         q: "Qual o prazo para entrar com a ação?",
@@ -1346,7 +1350,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Hotelaria, pesca e serviços municipais celetistas",
         body:
-          "Na hotelaria e no turismo, pedidos frequentes são de horas extras, descanso semanal remunerado dobrado, trabalho em feriados e gorjeta integrada ao salário, conforme a Lei 13.419/2017. Pescador embarcado tem regime próprio pela Lei 11.959/2009. Empregado celetista de autarquia ou fundação municipal também tem contrato regido pela CLT e ação na Justiça do Trabalho.",
+          "Na hotelaria e no turismo, pedidos frequentes são de horas extras, descanso semanal remunerado dobrado, trabalho em feriados e gorjeta, que entra na remuneração do empregado (CLT, art. 457). Na pesca industrial, o pescador pode ser empregado ou trabalhar em parceria por cotas-partes (Lei 11.959/2009, art. 8º, I, b); se for empregado, tem os direitos da CLT. Empregado celetista de autarquia ou fundação municipal também tem contrato regido pela CLT e ação na Justiça do Trabalho.",
       },
       {
         h2: "Atendimento e prazos",
@@ -1357,15 +1361,15 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
     faq: [
       {
         q: "Trabalhei na roça sem carteira. Posso cobrar?",
-        a: "Sim, provando a relação de emprego pelo CPC trabalhista: testemunhas, conversas, pagamentos. A Justiça reconhece o vínculo e as verbas.",
+        a: "Pode, provando a relação de emprego com testemunhas, conversas e comprovantes de pagamento. Se a Justiça reconhecer o vínculo, as verbas do período são devidas.",
       },
       {
         q: "Gorjeta é salário?",
-        a: "A Lei 13.419/2017 trata a gorjeta como receita do empregado, com rateio e integração ao salário conforme critérios da convenção coletiva.",
+        a: "Não é salário pago pelo empregador, mas entra na remuneração do empregado (CLT, art. 457). Conta como gorjeta tanto o que o cliente dá por conta própria quanto a taxa de serviço cobrada pela empresa e destinada aos empregados (art. 457, § 3º, na redação da Lei 13.419/2017).",
       },
       {
-        q: "Trabalho sazonal no verão dá direitos integrais?",
-        a: "Sim. Contrato por prazo determinado tem férias proporcionais, 13º proporcional, FGTS e demais direitos, observadas as regras do tipo de contrato.",
+        q: "Quem trabalha só na temporada de verão tem direitos?",
+        a: "Tem. Contrato por prazo determinado garante férias proporcionais com 1/3, 13º proporcional e FGTS do período trabalhado.",
       },
       {
         q: "Qual o prazo para entrar com a ação?",
@@ -1754,7 +1758,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Trabalhador rural, contrato de safra e insalubridade",
         body:
-          "A Lei 5.889/1973 rege o trabalho rural. Trabalhador de uva, manga, melão, cebola e outras culturas irrigadas tem direito a carteira assinada, 13º, férias com 1/3, FGTS e, provada a exposição a agrotóxicos ou calor, adicional de insalubridade na forma da NR-15 e NR-31. O contrato de safra (Lei 5.889/1973 e art. 14 da Lei 5.889) é por prazo determinado, mas garante todos os direitos proporcionais, inclusive FGTS.",
+          "A Lei 5.889/1973 rege o trabalho rural. Trabalhador de uva, manga, melão, cebola e outras culturas irrigadas tem direito a carteira assinada, 13º, férias com 1/3, FGTS e, provada a exposição a agrotóxicos ou calor, adicional de insalubridade na forma da NR-15 e NR-31. O contrato de safra (Lei 5.889/1973, art. 14) é por prazo determinado, mas garante todos os direitos proporcionais, inclusive FGTS.",
       },
       {
         h2: "Cooperativa de mão de obra e vínculo",
@@ -1961,7 +1965,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
         // 12×36: CLT, art. 59-A, conferido no Planalto em 29/12/2026 (item 178 do SEO-LOOP): vale também por acordo individual escrito.
         h2: "Gorjeta, 12×36 e trabalho em feriado",
         body:
-          "A Lei 13.419/2017 trata a gorjeta como receita do empregado, com rateio e integração ao salário conforme critérios da convenção coletiva. A escala 12×36, usada em muitos hotéis, precisa ser combinada por escrito, em acordo individual, acordo coletivo ou convenção coletiva (CLT, art. 59-A). Trabalho em domingo e feriado, sem folga compensatória, gera descanso semanal remunerado em dobro.",
+          "A gorjeta, inclusive a taxa de serviço cobrada pela empresa e destinada aos empregados, entra na remuneração do empregado (CLT, art. 457, caput e § 3º, este na redação da Lei 13.419/2017). A escala 12×36, usada em muitos hotéis, precisa ser combinada por escrito, em acordo individual, acordo coletivo ou convenção coletiva (CLT, art. 59-A). Domingo ou feriado trabalhado sem folga em outro dia deve ser pago em dobro, sem prejuízo da remuneração do descanso semanal (Súmula 146 do TST; Lei 605/1949, art. 9º).",
       },
       {
         h2: "Contrato de temporada e vínculo sem carteira",
@@ -1977,7 +1981,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
     faq: [
       {
         q: "Gorjeta é só do garçom?",
-        a: "Não. O rateio e o repasse seguem a convenção coletiva da categoria, e o valor integra o salário para 13º, férias e FGTS.",
+        a: "Não necessariamente. A taxa de serviço cobrada pela empresa é destinada à distribuição aos empregados (CLT, art. 457, § 3º), e a convenção ou o acordo coletivo pode trazer regras de divisão. A gorjeta entra na remuneração, mas não serve de base para aviso-prévio, adicional noturno, horas extras e descanso semanal remunerado (Súmula 354 do TST).",
       },
       {
         q: "Trabalhei só na temporada. Tenho FGTS?",
@@ -2167,12 +2171,12 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Contrato de safra e trabalhador rural",
         body:
-          "O contrato de safra é por prazo determinado (Lei 5.889/1973 e art. 14 da mesma lei), e garante FGTS, 13º proporcional, férias proporcionais com 1/3 e verbas rescisórias próprias. Trabalhador rural em contato habitual com agrotóxico pode ter adicional de insalubridade (NR-15 e NR-31), apurado por perícia; o uso de EPI pelo empregador é discutido caso a caso.",
+          "O contrato de safra é por prazo determinado (Lei 5.889/1973, art. 14), e garante FGTS, 13º proporcional, férias proporcionais com 1/3 e verbas rescisórias próprias. Trabalhador rural em contato habitual com agrotóxico pode ter adicional de insalubridade (NR-15 e NR-31), apurado por perícia; o uso de EPI pelo empregador é discutido caso a caso.",
       },
       {
         h2: "Acidente agrícola e responsabilidade da fazenda",
         body:
-          "Acidente em colheitadeira, pulverizador, transporte ou armazém de grãos pode gerar indenização por danos materiais, morais e estéticos, inclusive quando a empresa não entregou EPI ou não treinou o trabalhador. A culpa presumida da empresa em atividades de risco já foi reconhecida pelo STF (art. 927, parágrafo único, do Código Civil).",
+          "Acidente em colheitadeira, pulverizador, transporte ou armazém de grãos pode gerar indenização por danos materiais, morais e estéticos, inclusive quando a empresa não entregou EPI ou não treinou o trabalhador. Em atividade de risco, a empresa pode responder pelo acidente mesmo sem culpa: o STF decidiu que essa regra do Código Civil (art. 927, parágrafo único) vale para o empregador (Tema 932 da repercussão geral).",
       },
       {
         h2: "Atendimento e prazos",

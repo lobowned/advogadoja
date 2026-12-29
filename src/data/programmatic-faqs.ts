@@ -4663,6 +4663,8 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
     relatedQuestions: ['bahia-35', 'bahia-36', 'bahia-2'],
     metaDescription: 'Procon em Juazeiro-BA: posto do Procon-BA no Juá Garden Shopping (Rodovia Lomanto Júnior, km 6), seg. a sex., 8h às 17h. Agendamento, Juizados e Defensoria.'
   },
+  // Revisto em 29/12/2026: Decreto 3.048/1999, art. 305, § 1º, e Lei 10.259/2001, art. 3º, conferidos no Planalto; Subseção Judiciária de Juazeiro
+  // em trf1.jus.br/sjba (endereços e telefones) e DPU Petrolina/Juazeiro em dpu.def.br/unidade-petrolina-pe-juazeiro-ba; agência do INSS no serviço Encontre uma Agência do Meu INSS (código 04024050).
   {
     id: 'bahia-35',
     slug: 'inss-juazeiro-bahia',
@@ -4670,8 +4672,9 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
     answer: `O **INSS** atende Juazeiro e região pela agência local, com atendimento presencial agendado, e pelos canais remotos.
 
 **Agência do INSS em Juazeiro:**
-- Não conseguimos confirmar em fonte oficial o endereço da agência para publicar aqui
-- O endereço é informado pelo Meu INSS e pela Central 135 no momento do agendamento; confira sempre o seu comprovante
+- Agência da Previdência Social Juazeiro: Av. Dr. Adolfo Viana, s/nº, Centro, CEP 48903-580
+- Atendimento de segunda a sexta, das 7h às 13h, segundo o serviço "Encontre uma Agência" do Meu INSS (consultado em 29/12/2026)
+- O atendimento presencial é, em regra, agendado; confira sempre o endereço que aparece no seu comprovante de agendamento
 
 **Central 135:**
 - Segunda a sábado, das 7h às 22h (horário de Brasília)
@@ -4701,15 +4704,18 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
 - Levar todos os exames e laudos
 
 **Se o benefício for negado:**
-- Recurso em até 30 dias, pelo Meu INSS
-- Ação na Justiça Federal (Juizado Especial Federal, até 60 salários mínimos)
-- Quem não pode pagar advogado: Defensoria Pública da União (dpu.def.br)
+- Recurso em até 30 dias, pelo Meu INSS (Decreto 3.048/1999, art. 305, § 1º)
+- Ação na Justiça Federal: causas de até 60 salários mínimos vão ao Juizado Especial Federal (Lei 10.259/2001, art. 3º)
+- Justiça Federal em Juazeiro: Av. Comissão do Vale, s/n, Piranga, CEP 48900-056, telefone (74) 3212-1200; informações processuais de segunda a sexta, das 9h às 16h
+- Defensoria Pública da União: a unidade que atende Juazeiro fica em Petrolina (PE), na Rua Engenheiro Carlos Pinheiro, 275, Centro, CEP 56304-070; atendimento ao público de segunda a sexta, das 8h às 12h e das 13h às 15h, telefone (87) 3866-3957 e WhatsApp (87) 99647-3536
+- Endereços e horários conforme os sites da Justiça Federal da Bahia e da DPU em 29/12/2026; confirme antes de ir
 
 **Dica:** A maioria dos serviços pode ser feita online pelo Meu INSS, sem precisar ir à agência.`,
     area: 'previdenciario',
     keywords: ['inss juazeiro bahia', 'agência inss juazeiro', 'previdência juazeiro', 'aposentadoria juazeiro'],
     relatedQuestions: ['bahia-34', 'bahia-6', 'prev-1'],
-    metaDescription: 'INSS em Juazeiro-BA: como agendar pelo Meu INSS ou Central 135 (seg. a sáb., 7h às 22h), serviços, documentos e o que fazer se o benefício for negado.'
+    metaDescription: 'Agência do INSS em Juazeiro-BA: Av. Dr. Adolfo Viana, s/nº, Centro (seg. a sex., 7h às 13h). Como agendar, documentos e o que fazer se o INSS negar.',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'bahia-36',

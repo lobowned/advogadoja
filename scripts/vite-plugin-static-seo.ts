@@ -116,7 +116,21 @@ function extractComponentPage(src: string) {
   );
   if (!title || !description) return null;
   const isSimpleLanding = src.includes("<SimpleConsumerLanding");
-  const h1 = (isSimpleLanding && pick(/<SimpleConsumerLanding[\s\S]*?\btitle="([^"]+)"/)) || title.split(/\s[|—–]\s/)[0].trim();
+  // h1 de verdade do componente, quando ele está no próprio arquivo e é texto fixo (o mesmo que o visitante
+  // vê); senão, o começo do <title>. Até 28/12/2026 era sempre o <title>, e /advogado-trabalhista-online
+  // saía com o mesmo h1 de /advogado-trabalhista.
+  const jsxH1 = (() => {
+    const m = src.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/);
+    if (!m) return "";
+    const t = m[1]
+      .replace(/\{\s*["'`]\s*["'`]\s*\}/g, " ")
+      .replace(/<[^>]+>/g, " ")
+      .replace(/\s+/g, " ")
+      .replace(/\s+([.,;:!?])/g, "$1")
+      .trim();
+    return /[{}<>]/.test(t) ? "" : t;
+  })();
+  const h1 = (isSimpleLanding && pick(/<SimpleConsumerLanding[\s\S]*?\btitle="([^"]+)"/)) || jsxH1 || title.split(/\s[|—–]\s/)[0].trim();
   const intro = pick(/\bsubtitle="([^"]+)"/, /\bheroSubtitle="([^"]+)"/) || description;
   const faq: Faq[] = [];
   const reFaq = /\b(?:question|q)\s*:\s*(?:"((?:[^"\\]|\\.)+)"|`([^`$]+)`)\s*,\s*(?:answer|a)\s*:\s*(?:"((?:[^"\\]|\\.)+)"|`([^`$]+)`)/g;
@@ -592,7 +606,7 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
     const cityLinks = n.localNiche
       ? localRoutes
           .filter((r) => r.nicheSlug === n.localNiche)
-          .map((r) => ({ href: `/advogado-${r.key}`, label: `${n.title.replace(" Online", "")} em ${cityNames[r.citySlug] || r.citySlug}` }))
+          .map((r) => ({ href: `/advogado-${r.key}`, label: `${n.title.replace(/ (Online|na Bahia)$/, "")} em ${cityNames[r.citySlug] || r.citySlug}` }))
       : [];
     pages.push({
       route,

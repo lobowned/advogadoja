@@ -68,11 +68,13 @@ export const nicheData: Record<string, NicheData> = {
   trabalhista: {
     id: "trabalhista",
     slug: "advogado-trabalhista",
-    title: "Advogado Trabalhista Online",
+    // "Online" fica com /advogado-trabalhista-online (a landing); esta página mira "advogado trabalhista
+    // bahia", busca que o Google sugere com as cidades (28/12/2026). Antes as duas tinham o mesmo título.
+    title: "Advogado Trabalhista na Bahia",
     subtitle: "Atendimento online · OAB/BA 46.638",
-    metaTitle: "Advogado Trabalhista Online | Riccio Advocacia",
+    metaTitle: "Advogado Trabalhista na Bahia | Riccio Advocacia",
     metaDescription:
-      "Demissão, verbas rescisórias, horas extras, acidente de trabalho ou assédio moral: entenda seus direitos e fale com um advogado trabalhista pelo WhatsApp.",
+      "Demissão, verbas rescisórias, horas extras, acidente de trabalho ou assédio moral: entenda seus direitos e fale com um advogado trabalhista na Bahia pelo WhatsApp.",
     keywords: ["advogado trabalhista", "demissão sem justa causa", "horas extras", "verbas rescisórias", "direitos trabalhistas", "reclamação trabalhista"],
     heroDescription:
       "Atuação em demissão, verbas rescisórias, horas extras, acidente de trabalho, assédio moral e trabalho sem carteira assinada. Atendimento online, com conferência dos seus documentos e cálculos.",

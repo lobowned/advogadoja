@@ -15,31 +15,31 @@ export const pautaArticles: BlogArticle[] = [
     id: "aposentadoria-2026-regras",
     nicheId: "previdenciario",
     slug: "aposentadoria-2026-regras",
-    title: "Aposentadoria em 2026 e 2027: Regras de Transição, Idade Mínima e Pontos",
-    metaTitle: "Aposentadoria 2026 e 2027: Regras, Idade e Pontos",
+    title: "Aposentadoria em 2027: Regras de Transição, Idade Mínima e Pontos",
+    metaTitle: "Aposentadoria 2027: Regras, Idade Mínima e Pontos",
     metaDescription:
-      "Aposentadoria do INSS: 93 e 103 pontos em 2026, 94 e 104 em 2027; idade mínima de 59,5 e 64,5 anos em 2026, 60 e 65 em 2027; pedágios e cálculo do valor.",
+      "Aposentadoria do INSS em 2027: 94 pontos (mulher) e 104 (homem), idade mínima de 60 e 65 anos, pedágios de 50% e 100% e o que muda em relação a 2026.",
     keywords: [
-      "aposentadoria 2026",
-      "aposentadoria 2026 regras",
-      "regras de transição 2026",
-      "pontos aposentadoria 2026",
       "aposentadoria 2027",
+      "regras aposentadoria 2027",
       "pontos aposentadoria 2027",
-      "idade mínima aposentadoria 2026",
-      "aposentadoria 2026 mulher",
-      "valor aposentadoria 2026",
+      "idade mínima aposentadoria 2027",
+      "regras de transição 2027",
+      "aposentadoria 2027 mulher",
+      "valor aposentadoria 2027",
+      "aposentadoria 2026",
+      "regras de transição 2026",
     ],
     excerpt:
-      "Em 2026 valem as regras da Reforma da Previdência: 93 pontos para a mulher e 103 para o homem, idade mínima de 59 anos e 6 meses ou 64 anos e 6 meses, pedágios de 50% e 100% e a aposentadoria por idade aos 62 e 65 anos.",
+      "Em 2027, a regra dos pontos exige 94 pontos da mulher e 104 do homem, e a idade mínima progressiva chega a 60 e 65 anos. Os pedágios de 50% e de 100% e a aposentadoria por idade aos 62 e 65 anos não mudam.",
     content: {
       intro:
-        "Em resumo: em 2026 a aposentadoria do INSS continua seguindo a Reforma da Previdência (Emenda Constitucional 103, em vigor desde 13/11/2019). Quem já contribuía antes da reforma pode usar uma das regras de transição: 93 pontos para a mulher e 103 para o homem, idade mínima de 59 anos e 6 meses (mulher) ou 64 anos e 6 meses (homem) com 30 ou 35 anos de contribuição, os pedágios de 50% e de 100% ou a aposentadoria por idade aos 62 e 65 anos. Quem começou a contribuir depois da reforma segue a regra permanente. O que muda a cada 1º de janeiro são os pontos e a idade mínima das regras de transição; por isso a regra que era a melhor no ano passado pode não ser a melhor agora.",
+        "Em resumo: a aposentadoria do INSS segue a Reforma da Previdência (Emenda Constitucional 103, em vigor desde 13/11/2019). Em 2027, quem já contribuía antes da reforma pode usar uma das regras de transição: 94 pontos para a mulher e 104 para o homem, idade mínima de 60 anos (mulher) ou 65 anos (homem) com 30 ou 35 anos de contribuição, os pedágios de 50% e de 100% ou a aposentadoria por idade aos 62 e 65 anos. Em 2026 eram 93 e 103 pontos e 59 anos e 6 meses ou 64 anos e 6 meses: os pontos e a idade mínima sobem a cada 1º de janeiro, por isso a regra que era a melhor no ano passado pode não ser a melhor agora. Quem começou a contribuir depois da reforma segue a regra permanente.",
       whatIs:
         "Regra de transição é o caminho que a Reforma da Previdência criou para quem já era filiado ao INSS em 13/11/2019 não cair de uma vez nas exigências novas. São cinco caminhos diferentes, com requisitos e cálculos próprios, e a mesma pessoa pode cumprir mais de um. A regra permanente vale para quem se filiou depois dessa data: idade mínima de 62 anos (mulher) ou 65 anos (homem), com 15 anos de contribuição para a mulher e 20 para o homem. Quem completou todos os requisitos das regras antigas até 13/11/2019 tem direito adquirido e pode se aposentar por elas a qualquer tempo (art. 3º da Emenda 103).",
       whenYouHaveRight: [
-        "Regra dos pontos (art. 15): 30 anos de contribuição (mulher) ou 35 (homem) e, em 2026, 93 pontos (mulher) ou 103 pontos (homem), somando idade e tempo de contribuição; a partir de 1º de janeiro de 2027, 94 e 104 pontos",
-        "Idade mínima progressiva (art. 16): 30 ou 35 anos de contribuição e, em 2026, 59 anos e 6 meses (mulher) ou 64 anos e 6 meses (homem); a partir de 1º de janeiro de 2027, 60 anos (mulher) ou 65 anos (homem)",
+        "Regra dos pontos (art. 15): 30 anos de contribuição (mulher) ou 35 (homem) e, em 2027, 94 pontos (mulher) ou 104 pontos (homem), somando idade e tempo de contribuição (em 2026 eram 93 e 103)",
+        "Idade mínima progressiva (art. 16): 30 ou 35 anos de contribuição e, em 2027, 60 anos (mulher) ou 65 anos (homem); em 2026 eram 59 anos e 6 meses e 64 anos e 6 meses",
         "Pedágio de 50% (art. 17): só para quem tinha mais de 28 anos (mulher) ou 33 anos (homem) de contribuição em 13/11/2019; cumpre metade do tempo que faltava, sem idade mínima",
         "Pedágio de 100% (art. 20): 57 anos (mulher) ou 60 anos (homem), 30 ou 35 anos de contribuição e o dobro do tempo que faltava em 13/11/2019",
         "Aposentadoria por idade de quem já contribuía antes da reforma (art. 18): 62 anos (mulher) ou 65 anos (homem) e 15 anos de contribuição",
@@ -60,29 +60,34 @@ export const pautaArticles: BlogArticle[] = [
         "Não há prazo para pedir a aposentadoria: o direito não se perde com o tempo, mas o pagamento só começa a contar do pedido (ou da saída do emprego, se o pedido for feito em até 90 dias). Se o INSS negar, o recurso administrativo à Junta de Recursos tem prazo de 30 dias da ciência da decisão. Depois de concedida, a revisão do cálculo pode ser pedida em até 10 anos (art. 103 da Lei 8.213/1991).",
       faq: [
         {
-          question: "Quais são as regras da aposentadoria em 2026?",
+          question: "Quais são as regras da aposentadoria em 2027?",
           answer:
-            "Continuam as da Emenda Constitucional 103/2019. Para quem já contribuía antes de 13/11/2019 há cinco regras de transição: pontos (93 para a mulher e 103 para o homem em 2026), idade mínima progressiva (59 anos e 6 meses ou 64 anos e 6 meses), pedágio de 50%, pedágio de 100% e aposentadoria por idade (62 ou 65 anos, com 15 anos de contribuição). Para quem começou depois, vale a regra permanente.",
+            "Continuam as da Emenda Constitucional 103/2019. Para quem já contribuía antes de 13/11/2019 há cinco regras de transição: pontos (94 para a mulher e 104 para o homem em 2027), idade mínima progressiva (60 anos ou 65 anos, com 30 ou 35 anos de contribuição), pedágio de 50%, pedágio de 100% e aposentadoria por idade (62 ou 65 anos, com 15 anos de contribuição). Para quem começou depois, vale a regra permanente.",
         },
         {
-          question: "O que muda na aposentadoria em 2027?",
+          question: "O que mudou de 2026 para 2027?",
           answer:
             "Duas regras de transição sobem em 1º de janeiro de 2027, como manda a Emenda Constitucional 103/2019. Na regra dos pontos (art. 15, § 1º), a exigência passa de 93 para 94 pontos para a mulher e de 103 para 104 para o homem. Na idade mínima progressiva (art. 16, § 1º), passa de 59 anos e 6 meses para 60 anos (mulher) e de 64 anos e 6 meses para 65 anos (homem), que é o limite da regra para o homem. Os pedágios de 50% e de 100% e a aposentadoria por idade não mudam. Quem completa os requisitos ainda em 2026 mantém o direito pela regra de 2026, mesmo que faça o pedido depois.",
         },
         {
-          question: "Com quantos anos a mulher se aposenta em 2026?",
+          question: "Com quantos anos a mulher se aposenta em 2027?",
           answer:
-            "Depende da regra. Pela aposentadoria por idade, aos 62 anos, com 15 anos de contribuição. Pela idade mínima progressiva, aos 59 anos e 6 meses, desde que tenha 30 anos de contribuição. Pela regra dos pontos não há idade mínima: basta somar 93 pontos entre idade e contribuição, com pelo menos 30 anos de contribuição. Pelo pedágio de 50%, também não há idade mínima.",
+            "Depende da regra. Pela aposentadoria por idade, aos 62 anos, com 15 anos de contribuição. Pela idade mínima progressiva, aos 60 anos, desde que tenha 30 anos de contribuição. Pela regra dos pontos não há idade mínima: basta somar 94 pontos entre idade e contribuição, com pelo menos 30 anos de contribuição. Pelo pedágio de 50%, também não há idade mínima.",
         },
         {
-          question: "Quantos pontos preciso em 2026?",
+          question: "Com quantos anos o homem se aposenta em 2027?",
           answer:
-            "93 pontos se for mulher e 103 se for homem, além de 30 ou 35 anos de contribuição. A pontuação sobe 1 ponto por ano até chegar a 100 para a mulher (em 2033) e 105 para o homem (em 2028). Idade e tempo de contribuição são contados em dias, então meses quebrados também entram na soma.",
+            "Pela aposentadoria por idade, aos 65 anos, com 15 anos de contribuição (20 anos para quem começou a contribuir depois de 13/11/2019). Pela idade mínima progressiva, também aos 65 anos, mas com 35 anos de contribuição: em 2027 essa regra chega ao limite para o homem. Pela regra dos pontos não há idade mínima: são 104 pontos, com pelo menos 35 anos de contribuição.",
+        },
+        {
+          question: "Quantos pontos preciso em 2027?",
+          answer:
+            "94 pontos se for mulher e 104 se for homem, além de 30 ou 35 anos de contribuição. A pontuação sobe 1 ponto por ano até chegar a 105 para o homem (em 2028) e 100 para a mulher (em 2033). Idade e tempo de contribuição são contados em dias, então meses quebrados também entram na soma (art. 15, § 2º, da Emenda 103).",
         },
         {
           question: "Como é calculado o valor da aposentadoria?",
           answer:
-            "Pela média de todos os salários de contribuição desde julho de 1994. Na maioria das regras, o benefício é 60% dessa média mais 2% por ano de contribuição acima de 15 anos (mulher) ou 20 anos (homem). No pedágio de 100% o valor é 100% da média; no pedágio de 50% a média é multiplicada pelo fator previdenciário. Em 2026 nenhum benefício fica abaixo de R$ 1.621,00 nem acima de R$ 8.475,55.",
+            "Pela média de todos os salários de contribuição desde julho de 1994. Na maioria das regras, o benefício é 60% dessa média mais 2% por ano de contribuição acima de 15 anos (mulher) ou 20 anos (homem). No pedágio de 100% o valor é 100% da média; no pedágio de 50% a média é multiplicada pelo fator previdenciário. Nenhum benefício fica abaixo do salário mínimo, que é de R$ 1.743,00 a partir de 1º de janeiro de 2027 (Decreto 13.219/2026), nem acima do teto do INSS (R$ 8.475,55 em 2026; o teto de 2027 é divulgado em janeiro).",
         },
         {
           question: "Comecei a contribuir depois de 2019. Qual regra vale para mim?",
@@ -109,15 +114,23 @@ export const pautaArticles: BlogArticle[] = [
         {
           title: "Regra dos pontos: idade mais tempo de contribuição",
           paragraphs: [
-            "É a regra mais procurada por quem começou a trabalhar cedo. Exige 30 anos de contribuição para a mulher e 35 para o homem e uma pontuação mínima, que é a soma da idade com o tempo de contribuição. Em 2026, são 93 pontos para a mulher e 103 para o homem. Exemplo: uma mulher com 61 anos e 32 anos de contribuição soma 93 pontos e cumpre a regra.",
+            "É a regra mais procurada por quem começou a trabalhar cedo. Exige 30 anos de contribuição para a mulher e 35 para o homem e uma pontuação mínima, que é a soma da idade com o tempo de contribuição. Em 2027, são 94 pontos para a mulher e 104 para o homem (em 2026 eram 93 e 103). Exemplo: uma mulher com 61 anos e 33 anos de contribuição soma 94 pontos e cumpre a regra.",
             "A pontuação sobe 1 ponto a cada 1º de janeiro, até 100 pontos para a mulher e 105 para o homem. Como a conta é feita em dias, quem está perto da pontuação pode alcançá-la no meio do ano. O valor segue o cálculo geral: 60% da média mais 2% por ano acima de 15 anos de contribuição (mulher) ou 20 anos (homem).",
           ],
         },
         {
           title: "Idade mínima progressiva",
           paragraphs: [
-            "Exige 30 anos de contribuição (mulher) ou 35 (homem) e uma idade mínima que sobe 6 meses por ano. Em 2026, são 59 anos e 6 meses para a mulher e 64 anos e 6 meses para o homem. A idade do homem chega a 65 anos em 2027; a da mulher, a 62 anos em 2031.",
+            "Exige 30 anos de contribuição (mulher) ou 35 (homem) e uma idade mínima que sobe 6 meses por ano. Em 2027, são 60 anos para a mulher e 65 anos para o homem (em 2026 eram 59 anos e 6 meses e 64 anos e 6 meses). Para o homem, 65 anos é o limite da regra; a idade da mulher continua subindo 6 meses por ano até 62 anos, em 2031.",
             "Costuma interessar a quem tem bastante tempo de contribuição, mas ainda não alcançou a pontuação. O cálculo do valor é o mesmo da regra dos pontos.",
+          ],
+        },
+        {
+          title: "Pontos e idade mínima, ano a ano",
+          paragraphs: [
+            "Regra dos pontos, mulher: 93 em 2026, 94 em 2027, 95 em 2028, 96 em 2029, 97 em 2030, 98 em 2031, 99 em 2032 e 100 de 2033 em diante. Homem: 103 em 2026, 104 em 2027 e 105 de 2028 em diante.",
+            "Idade mínima progressiva, mulher: 59 anos e 6 meses em 2026, 60 anos em 2027, 60 anos e 6 meses em 2028, 61 anos em 2029, 61 anos e 6 meses em 2030 e 62 anos de 2031 em diante. Homem: 64 anos e 6 meses em 2026 e 65 anos de 2027 em diante.",
+            "Cada número vale a partir de 1º de janeiro do ano (Emenda 103/2019, art. 15, § 1º, e art. 16, § 1º). Quem completa os requisitos num ano fica com a regra daquele ano, mesmo que peça a aposentadoria depois.",
           ],
         },
         {
@@ -144,7 +157,7 @@ export const pautaArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ["aposentadoria", "idade", "pensao-morte"],
-    updatedAt: "2026-11-07",
+    updatedAt: "2026-12-28",
   },
 
   // ============================================================

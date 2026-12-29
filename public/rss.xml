@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:35:45 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:35:57 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -29,6 +29,15 @@
       <category>trabalhista</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Trabalha à noite? Entenda o adicional noturno de 20%, a hora reduzida de 52min30s, a prorrogação após as 5h, os reflexos e como cobrar valores não pagos.</description>
+    </item>
+    <item>
+      <title>Aposentadoria 2027: Regras, Idade Mínima e Pontos</title>
+      <link>https://riccioadvocacia.online/artigos/previdenciario/aposentadoria-2026-regras</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/previdenciario/aposentadoria-2026-regras</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>previdenciario</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Aposentadoria do INSS em 2027: 94 pontos (mulher) e 104 (homem), idade mínima de 60 e 65 anos, pedágios de 50% e 100% e o que muda em relação a 2026.</description>
     </item>
     <item>
       <title>Fim da Escala 6x1: 42 Horas desde 16/12/2026 e 40 em 2027</title>
@@ -380,15 +389,6 @@
       <category>familia</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Pensão atrasada: como cobrar na Justiça, quando cabe prisão (3 últimas parcelas), penhora, desconto em folha, protesto e quando a dívida prescreve.</description>
-    </item>
-    <item>
-      <title>Aposentadoria 2026 e 2027: Regras, Idade e Pontos</title>
-      <link>https://riccioadvocacia.online/artigos/previdenciario/aposentadoria-2026-regras</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/previdenciario/aposentadoria-2026-regras</guid>
-      <pubDate>Sat, 07 Nov 2026 12:00:00 GMT</pubDate>
-      <category>previdenciario</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Aposentadoria do INSS: 93 e 103 pontos em 2026, 94 e 104 em 2027; idade mínima de 59,5 e 64,5 anos em 2026, 60 e 65 em 2027; pedágios e cálculo do valor.</description>
     </item>
     <item>
       <title>Auxílio-Acidente: Quem Tem Direito, Valor e Como Pedir</title>

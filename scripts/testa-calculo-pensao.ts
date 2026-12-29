@@ -1,6 +1,6 @@
 // Teste da conta da pensão por morte (src/lib/calculo-pensao-morte.ts), sem instalar nada.
-// Uso: npx tsx scripts/testa-calculo-pensao.ts   Item 144 do SEO-LOOP, 29/12/2026.
-import { calcularPensaoMorte } from "../src/lib/calculo-pensao-morte";
+// Uso: npx tsx scripts/testa-calculo-pensao.ts   Itens 144 e 145 do SEO-LOOP, 29/12/2026.
+import { calcularPensaoMorte, aposentadoriaPorIncapacidade } from "../src/lib/calculo-pensao-morte";
 
 const PISO = 1621;
 const TETO = 8475.55;
@@ -39,6 +39,33 @@ confere("0 dependente conta como 1", [r.percentual, r.cotaPorDependente], [60, 1
 // 6. Centavos arredondados.
 r = calcularPensaoMorte(1234.56 * 2, 2, false, PISO, TETO);
 confere("centavos", [r.valor, r.cotaPorDependente], [1728.38, 864.19]);
+
+// 7. Falecido que não era aposentado: a base é a aposentadoria por incapacidade permanente (item 145;
+//    Emenda Constitucional 103/2019, art. 23, caput, e art. 26, §§ 1º, 2º, III, 3º, II, e 5º).
+let a = aposentadoriaPorIncapacidade(3000, 25, "M", false, PISO, TETO);
+confere("homem, 25 anos: 70%", [a.percentual, a.valor, a.ajuste], [70, 2100, null]);
+a = aposentadoriaPorIncapacidade(3000, 25, "F", false, PISO, TETO);
+confere("mulher, 25 anos: 80%", [a.percentual, a.valor], [80, 2400]);
+a = aposentadoriaPorIncapacidade(3000, 15, "M", false, PISO, TETO);
+confere("homem, 15 anos: 60%, sem ponto negativo", [a.percentual, a.valor], [60, 1800]);
+a = aposentadoriaPorIncapacidade(3000, 3, "M", true, PISO, TETO);
+confere("acidente do trabalho: 100%", [a.percentual, a.valor], [100, 3000]);
+a = aposentadoriaPorIncapacidade(12000, 20, "M", false, PISO, TETO);
+confere("média acima do teto", [a.media, a.mediaLimitada, a.valor], [8475.55, true, 5085.33]);
+a = aposentadoriaPorIncapacidade(1621, 10, "M", false, PISO, TETO);
+confere("piso na aposentadoria", [a.valor, a.ajuste], [1621, "piso"]);
+a = aposentadoriaPorIncapacidade(3000, 40, "F", false, PISO, TETO);
+confere("mulher, 40 anos: 110%", [a.percentual, a.valor], [110, 3300]);
+a = aposentadoriaPorIncapacidade(8000, 40, "F", false, PISO, TETO);
+confere("110% limitado ao teto", [a.valor, a.ajuste], [8475.55, "teto"]);
+
+// 8. Conta inteira: a pensão sai da aposentadoria a que teria direito, não do salário.
+r = calcularPensaoMorte(aposentadoriaPorIncapacidade(3000, 25, "M", false, PISO, TETO).valor, 2, false, PISO, TETO);
+confere("não aposentado, 2 dependentes", [r.valor, r.valorFinal, r.cotaPorDependente], [1470, 1621, 810.5]);
+r = calcularPensaoMorte(aposentadoriaPorIncapacidade(5000, 30, "F", false, PISO, TETO).valor, 1, false, PISO, TETO);
+confere("não aposentada, 1 dependente", [r.base, r.valorFinal], [4500, 2700]);
+r = calcularPensaoMorte(aposentadoriaPorIncapacidade(4000, 5, "M", true, PISO, TETO).valor, 3, false, PISO, TETO);
+confere("acidente do trabalho, 3 dependentes", [r.base, r.valorFinal], [4000, 3200]);
 
 console.log(falhas ? `${falhas} falha(s)` : "Tudo certo");
 process.exit(falhas ? 1 : 0);

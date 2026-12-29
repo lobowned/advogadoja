@@ -2046,37 +2046,52 @@ O CPC (art. 611) manda abrir o inventário em até 2 meses do óbito. O atraso p
   },
 
   // PREVIDENCIÁRIO (4 novas)
+  // Revisto em 29/12/2026: Lei 8.212/1991, art. 21, §§ 2º, 3º e 5º; LC 123/2006, art. 18-A, § 3º, IV; Lei 8.213/1991, arts. 18,
+  // §§ 1º e 3º, 25, 26 e 80; EC 103/2019, arts. 18 e 19; LC 238/2026, arts. 5º, 6º, 9º e 10; Lei 15.371/2026, arts. 8º (art. 73-E),
+  // 11 e 14, conferidos no Planalto. STF, ADI 2.110 (decisão de 21/03/2024), lida no portal do STF.
   {
     id: 'prev-6',
     slug: 'mei-tem-direito-aposentadoria',
     question: 'Quem paga MEI tem direito a aposentadoria?',
-    answer: `**Sim!** O MEI (Microempreendedor Individual) que paga o DAS em dia é segurado do INSS e tem direito a benefícios.
+    answer: `**Sim.** O MEI é segurado obrigatório do INSS, como contribuinte individual, e a contribuição vem dentro do DAS mensal: 5% do salário mínimo (Lei 8.212/1991, art. 21, § 2º, II, a; Lei Complementar 123/2006, art. 18-A, § 3º, IV).
 
-**Benefícios inclusos no MEI:**
+**Benefícios do MEI:**
 - Aposentadoria por idade
-- Auxílio por incapacidade temporária (auxílio-doença) e aposentadoria por incapacidade permanente
-- Salário-maternidade
-- Pensão por morte (para dependentes)
-- Auxílio-reclusão (para dependentes)
+- Auxílio por incapacidade temporária (auxílio-doença) e aposentadoria por incapacidade permanente: 12 contribuições de carência (Lei 8.213/1991, art. 25, I), sem carência em acidente de qualquer natureza, doença profissional ou do trabalho e doenças da lista oficial (art. 26, II)
+- Salário-maternidade: o STF declarou inconstitucional a exigência de carência para esse benefício (ADI 2.110, julgada em 21/03/2024)
+- Salário-paternidade, a partir de 1º de janeiro de 2027, pago diretamente pela Previdência: 10 dias em 2027, 15 dias em 2028 e 20 dias a partir de 2029 (este último prazo depende do cumprimento da meta fiscal), com afastamento da atividade (Lei 15.371/2026, arts. 8º, 11 e 14)
+- Pensão por morte para os dependentes, sem carência (Lei 8.213/1991, art. 26, I)
+- Auxílio-reclusão para os dependentes do segurado de baixa renda preso em regime fechado, com 24 contribuições de carência (arts. 25, IV, e 80)
+
+**O que o MEI não tem:**
+- Aposentadoria por tempo de contribuição das regras de transição, sem complementar a contribuição (Lei 8.213/1991, art. 18, § 3º)
+- Auxílio-acidente, que a lei reserva a empregados, domésticos, avulsos e segurados especiais (art. 18, § 1º)
 
 **Aposentadoria por idade (MEI):**
-- Mulher: 62 anos + 15 anos de contribuição
-- Homem que já contribuía até 13/11/2019: 65 anos + 15 anos de contribuição
-- Homem que começou a contribuir depois de 13/11/2019: 65 anos + 20 anos de contribuição (Emenda Constitucional 103/2019)
-- Carência mínima: 180 contribuições mensais
-- Valor: 1 salário mínimo
+- Mulher: 62 anos e 15 anos de contribuição (Emenda Constitucional 103/2019, arts. 18 e 19)
+- Homem que já era filiado ao INSS até 13/11/2019: 65 anos e 15 anos de contribuição (EC 103/2019, art. 18)
+- Homem filiado depois de 13/11/2019: 65 anos e 20 anos de contribuição (EC 103/2019, art. 19)
+- Carência: 180 contribuições mensais (Lei 8.213/1991, art. 25, II)
+- Valor: como a contribuição é sobre o salário mínimo, o benefício sai, em regra, no valor de 1 salário mínimo
 
 **Quer usar o tempo de MEI para outras aposentadorias?**
-O MEI contribui com 5% do salário mínimo. Para que esse período conte como tempo de contribuição (regras de transição da aposentadoria por tempo) ou para levá-lo a outro regime, é preciso complementar com mais 15% sobre o salário mínimo, com juros quando houver atraso (Lei 8.212/1991, art. 21, §3º).
+Para contar o período de MEI como tempo de contribuição nas regras de transição da aposentadoria por tempo ou levá-lo a outro regime (contagem recíproca), é preciso complementar cada mês com a diferença até 20%, ou seja, mais 15% sobre o salário mínimo daquele mês, com juros de mora (Lei 8.212/1991, art. 21, § 3º). A complementação pode ser feita a qualquer tempo, mas sem ela o benefício que depende desse tempo é indeferido (art. 21, § 5º).
+
+**Dívidas do DAS perdoadas em 2026:**
+- A Lei Complementar 238/2026 perdoou as dívidas de contribuição do MEI com a União, inscritas ou não em dívida ativa, até 13/10/2026, com juros e multas, inclusive as que estavam parceladas (art. 5º, § 1º)
+- Em troca, o MEI precisa pagar em dia as contribuições que vencerem nos 6 meses seguintes à entrada em vigor da lei, ou o perdão é cancelado (art. 5º, § 4º)
+- A baixa das dívidas depende de pedido do MEI, com desistência de eventuais ações judiciais sobre elas (art. 6º), conforme ato da Procuradoria-Geral da Fazenda Nacional (art. 9º); quem já pagou não recebe de volta (art. 5º, § 3º)
+- A lei não diz que os meses perdoados contam para o INSS: antes de pedir benefício, confira no extrato do CNIS (Meu INSS) quais meses aparecem pagos
 
 **Importante:**
 - A complementação não aumenta o valor do benefício acima do mínimo, porque a base continua sendo o salário mínimo
 - Para receber mais, é preciso contribuir sobre valor maior, em outra categoria de segurado; avalie com um profissional antes
-- Mantenha o DAS em dia para garantir a qualidade de segurado`,
+- Mantenha o DAS em dia: mês sem pagamento não conta como contribuição`,
     area: 'previdenciario',
-    keywords: ['MEI aposentadoria', 'microempreendedor aposentadoria', 'MEI INSS benefícios', 'DAS MEI direitos'],
+    keywords: ['MEI aposentadoria', 'microempreendedor aposentadoria', 'MEI INSS benefícios', 'DAS MEI direitos', 'MEI salário-maternidade', 'complementação MEI 15%', 'perdão dívida MEI', 'LC 238/2026', 'salário-paternidade MEI'],
     relatedQuestions: ['prev-1', 'prev-3'],
-    metaDescription: 'Quem paga MEI tem direito a aposentadoria? Sim! Entenda quais benefícios o MEI tem direito e como conseguir valor maior.'
+    metaDescription: 'MEI tem direito a aposentadoria? Sim: por idade, de 1 salário mínimo, além de auxílio-doença, salário-maternidade e pensão. Veja carências e o perdão do DAS.',
+    updatedAt: '2026-12-29',
   },
   // Revisto em 29/12/2026: Lei 8.213/1991, arts. 65, parágrafo único, 66, 86, §§ 2º e 3º, e 124; EC 103/2019, arts. 24 e 27;
   // Decreto 3.048/1999, art. 167-A; Lei 8.742/1993, art. 20, § 4º (redação da Lei 14.601/2023); Lei 14.601/2023, art. 1º, § 1º,

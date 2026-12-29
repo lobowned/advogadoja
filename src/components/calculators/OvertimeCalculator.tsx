@@ -17,6 +17,7 @@ interface CalculationResult {
 
 const OvertimeCalculator = () => {
   const [salario, setSalario] = useState<string>("");
+  const [jornada, setJornada] = useState<string>("44");
   const [horasSemana, setHorasSemana] = useState<string>("");
   const [meses, setMeses] = useState<string>("");
   const [horasFeriado, setHorasFeriado] = useState<string>("");
@@ -40,9 +41,10 @@ const OvertimeCalculator = () => {
     const periodoMeses = parseNumber(meses);
     const horasFeriadoNum = parseNumber(horasFeriado);
 
-    // Cálculo do valor da hora
-    const jornadaMensal = 220; // Jornada de 44 h semanais, limite até 15/12/2026 (EC 141/2026)
-    const valorHora = salarioBase / jornadaMensal;
+    // Valor da hora: divisor da jornada semanal da época das horas extras.
+    // 44 h -> 220 (limite até 15/12/2026); 42 h -> 210 e 40 h -> 200 (Decreto 13.173/2026, art. 5º)
+    const divisor = Number(jornada) * 5;
+    const valorHora = salarioBase / divisor;
 
     // Horas extras normais (50% adicional)
     const horasExtraMes = horasExtraSemana * 4.33; // Semanas por mês
@@ -72,7 +74,7 @@ const OvertimeCalculator = () => {
       setResult({
         total: total,
         items: [
-          { label: "Horas Extras (50%)", value: totalHorasExtrasValor, description: `${totalHorasExtras.toFixed(0)} horas × R$ ${valorHoraExtra.toFixed(2)}` },
+          { label: "Horas Extras (50%)", value: totalHorasExtrasValor, description: `${totalHorasExtras.toFixed(0)} horas × R$ ${valorHoraExtra.toFixed(2)} (salário ÷ ${divisor})` },
           { label: "Horas em Feriados (100%)", value: totalFeriados, description: `${horasFeriadoNum} horas × R$ ${valorHoraFeriado.toFixed(2)}` },
           ...(adicionalNoturno ? [{ label: "Adicional Noturno (20%)", value: adicionalNoturnoValor, description: "Suposição: todas as horas extras foram à noite" }] : []),
           { label: "Reflexo no DSR", value: reflexoDSR, description: "Descanso semanal remunerado" },
@@ -110,6 +112,30 @@ const OvertimeCalculator = () => {
             tooltip="Seu salário bruto mensal"
             type="currency"
           />
+
+          <div className="space-y-2">
+            <div className="flex items-center gap-2">
+              <Label>Jornada semanal na época das horas extras</Label>
+              <Tooltip>
+                <TooltipTrigger>
+                  <Info className="w-4 h-4 text-muted-foreground" />
+                </TooltipTrigger>
+                <TooltipContent>
+                  <p className="max-w-xs">Define o divisor do salário: 220 para 44 horas, 210 para 42 horas e 200 para 40 horas (Decreto 13.173/2026)</p>
+                </TooltipContent>
+              </Tooltip>
+            </div>
+            <Select value={jornada} onValueChange={setJornada}>
+              <SelectTrigger>
+                <SelectValue placeholder="Selecione" />
+              </SelectTrigger>
+              <SelectContent>
+                <SelectItem value="44">44 horas por semana (até 15/12/2026)</SelectItem>
+                <SelectItem value="42">42 horas por semana (desde 16/12/2026)</SelectItem>
+                <SelectItem value="40">40 horas por semana</SelectItem>
+              </SelectContent>
+            </Select>
+          </div>
 
           <CalculatorInput
             id="horas"
@@ -216,8 +242,9 @@ const OvertimeCalculator = () => {
         <Card className="mt-6 p-4 bg-muted/30 border-dashed">
           <h3 className="font-semibold mb-2 text-sm">⏰ Sobre Horas Extras</h3>
           <ul className="text-xs text-muted-foreground space-y-1">
-            <li>• Suposição da conta: jornada de 44 horas semanais (salário dividido por 220), o limite até 15/12/2026</li>
-            <li>• Desde 16/12/2026 o limite é de 42 horas semanais, sem redução de salário (Emenda Constitucional 141/2026). Para esse período, a hora vale mais do que a conta mostra</li>
+            <li>• Valor da hora: salário dividido por 220 (44 horas semanais, limite até 15/12/2026), por 210 (42 horas, desde 16/12/2026) ou por 200 (40 horas), conforme o Decreto 13.173/2026</li>
+            <li>• Desde 16/12/2026 o limite é de 42 horas semanais, sem redução de salário (Emenda Constitucional 141/2026). Se o período passa dessa data, faça uma conta para cada parte</li>
+            <li>• Até 15/12/2027, sem acordo coletivo, os 24 minutos da jornada de 8h24 em 5 dias não têm adicional de hora extra (STF, 15/12/2026)</li>
             <li>• Hora extra normal: adicional de 50%</li>
             <li>• Hora extra em feriado: adicional de 100%</li>
             <li>• Máximo: 2 horas extras por dia (CLT)</li>

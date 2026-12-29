@@ -490,7 +490,7 @@ export const blogArticles: BlogArticle[] = [
         {
           "title": "Como calcular, passo a passo",
           "paragraphs": [
-            "Primeiro, encontre o valor da hora normal: divida o salário mensal pelo divisor da jornada (220 para quem trabalha 44 horas semanais; com a jornada menor da Emenda Constitucional 141/2026, de 42 horas a partir de 16/12/2026 e 40 a partir de 16/12/2027, o divisor diminui, e para 40 horas costuma ser 200). Depois, acrescente o adicional de 20%. Exemplo ilustrativo: salário de R$ 2.200,00 dividido por 220 resulta em hora de R$ 10,00; com o adicional, a hora noturna vale R$ 12,00.",
+            "Primeiro, encontre o valor da hora normal: divida o salário mensal pelo divisor da jornada (220 para horas de até 15/12/2026, com jornada de 44 horas semanais; 210 desde 16/12/2026, com o limite de 42 horas da Emenda Constitucional 141/2026, conforme o Decreto 13.173/2026; e 200 para 40 horas semanais). Depois, acrescente o adicional de 20%. Exemplo ilustrativo: salário de R$ 2.100,00 dividido por 210 resulta em hora de R$ 10,00; com o adicional, a hora noturna vale R$ 12,00.",
             "Em seguida, converta as horas de relógio em horas noturnas. Quem trabalha das 22h às 5h cumpre 7 horas de relógio, que equivalem a 8 horas noturnas (420 minutos divididos por 52,5). No exemplo, seriam 8 horas de R$ 12,00 por noite. Os valores são apenas ilustrativos; o cálculo real depende do salário, da jornada e da norma coletiva."
           ]
         },
@@ -567,7 +567,7 @@ export const blogArticles: BlogArticle[] = [
       "horas-extras",
       "intervalo-intrajornada"
     ],
-    "updatedAt": "2026-11-08"
+    "updatedAt": "2026-12-28"
   },
   {
     id: 'ferias-nao-pagas',

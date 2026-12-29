@@ -145,7 +145,7 @@ const LaborCalculator = () => {
         items.push({ 
           label: "Horas Extras (50%)", 
           value: valorHoraExtra,
-          description: `${horasExtrasNum}h/mês x ${meses} meses. Suposição: jornada de 44 h semanais, o limite até 15/12/2026`
+          description: `${horasExtrasNum}h/mês x ${meses} meses. Suposição: jornada de 44 h semanais (salário ÷ 220), o limite até 15/12/2026; para horas feitas desde 16/12/2026, o divisor é 210 (Decreto 13.173/2026)`
         });
       }
 

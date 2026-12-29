@@ -24,6 +24,7 @@ O que espera você:
   - pergunta "Posso me recusar a fazer hora extra?" reescrita só com o que a CLT diz, com os limites da jornada de 2027.
   - auxílio-reclusão com o valor de 2027 (R$ 1.743,00, um salário mínimo).
   - BPC/LOAS com o valor de 2027 (R$ 1.743,00) e o limite de renda por pessoa (R$ 435,75): é a busca que mais cresce em janeiro no INSS.
+  - artigo novo do abono salarial PIS 2027: a consulta abre em 5/2/2027 e o pagamento começa em 15/2; precisa estar no ar e indexado antes disso para pegar a busca.
 - **Proposta (decisão sua): tirar este site do Lovable, como o do CT em 22/12.** Hoje cada melhoria só entra no ar quando você clica em Publicar; em 28/12 ficaram 27 envios esperando (o site no ar é o de 16/12). No Cloudflare grátis, ligado ao GitHub, cada envio já publica sozinho em cerca de 2 minutos, o selo "Edit with Lovable" sai e os redirecionamentos viram 301 de verdade (melhor para o Google). O domínio continua seu, no mesmo lugar. Precisa do seu OK e do seu login no Cloudflare e no Lovable; a troca é de madrugada, com até 1 hora de erro intermitente (lição do CT).
 - **Links de fora** (é o que mais faz o Google visitar um domínio novo; só você pode criar):
   - Instagram @advoga_prev: pôr https://riccioadvocacia.online no link da bio. A bio aparece no Google com "Análise gratuita do seu caso"; no site evitamos a palavra "gratuita" pela regra da OAB que você pediu.

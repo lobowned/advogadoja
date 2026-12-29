@@ -2333,6 +2333,28 @@ export const articlesMeta: ArticleMeta[] = [
   "documentsCount": 7
  },
  {
+  "id": "abono-salarial-pis-pasep",
+  "nicheId": "trabalhista",
+  "slug": "abono-salarial-pis-pasep",
+  "title": "Abono Salarial PIS/Pasep 2027: Quem Tem Direito, Valor e Calendário de Pagamento",
+  "excerpt": "O abono salarial de 2027, do trabalho feito em 2025, começa a ser pago em 15 de fevereiro. Vale até um salário mínimo (R$ 1.743,00), proporcional aos meses trabalhados, para quem ganhou em média até R$ 2.874,00 por mês.",
+  "metaDescription": "Abono salarial 2027 (ano-base 2025): até R$ 1.743,00 para quem ganhou em média até R$ 2.874,00 por mês. Calendário de 15/2 a 16/8/2027 e o que fazer se não receber.",
+  "keywords": [
+   "abono salarial 2027",
+   "PIS 2027",
+   "calendário PIS 2027",
+   "abono salarial quem tem direito",
+   "valor do abono salarial 2027",
+   "PIS/Pasep 2027",
+   "abono salarial ano-base 2025",
+   "não recebi o abono salarial",
+   "abono salarial empregada doméstica"
+  ],
+  "updatedAt": "2026-12-28",
+  "readingTime": 11,
+  "documentsCount": 4
+ },
+ {
   "id": "rpv-precatorio-inss-falecido-quem-recebe",
   "nicheId": "previdenciario",
   "slug": "rpv-precatorio-inss-falecido-quem-recebe",

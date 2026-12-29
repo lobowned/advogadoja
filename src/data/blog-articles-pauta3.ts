@@ -471,4 +471,144 @@ export const pauta3Articles: BlogArticle[] = [
     relatedActions: ["demissao-sem-justa-causa", "verbas-rescisorias"],
     updatedAt: "2026-12-28",
   },
+  // ============================================================
+  // ABONO SALARIAL PIS/PASEP 2027 (ano-base 2025)
+  // Conferido em 28/12/2026: Constituição, art. 239, caput e §§ 2º, 3º e 3º-A (EC 135/2024), art. 7º, XXIX, e ADCT,
+  // art. 121, no Planalto; Lei 7.998/1990, arts. 9º e 9º-A; Lei Complementar 7/1970, art. 1º, § 1º; Código Civil,
+  // arts. 186 e 927; Decreto 13.219/2026 (salário mínimo de 2027); Resolução Codefat/MTE nº 1.032/2025 (DOU de
+  // 31/12/2025), arts. 2º a 6º e 15; notícia do MTE de 09/12/2026 (calendário de 2027, limite de R$ 2.874,00, saque
+  // até 30/12/2027); página do MTE sobre o abono (limite de 2026, R$ 2.766,00); Súmula 300 do TST no site do tribunal.
+  // Valores por mês: 1/12 de R$ 1.743,00 vezes os meses, arredondado para o real seguinte (art. 9º, § 4º).
+  // ============================================================
+  {
+    id: "abono-salarial-pis-pasep",
+    nicheId: "trabalhista",
+    slug: "abono-salarial-pis-pasep",
+    title: "Abono Salarial PIS/Pasep 2027: Quem Tem Direito, Valor e Calendário de Pagamento",
+    metaTitle: "Abono salarial PIS 2027: valor, calendário e quem recebe",
+    metaDescription:
+      "Abono salarial 2027 (ano-base 2025): até R$ 1.743,00 para quem ganhou em média até R$ 2.874,00 por mês. Calendário de 15/2 a 16/8/2027 e o que fazer se não receber.",
+    keywords: [
+      "abono salarial 2027",
+      "PIS 2027",
+      "calendário PIS 2027",
+      "abono salarial quem tem direito",
+      "valor do abono salarial 2027",
+      "PIS/Pasep 2027",
+      "abono salarial ano-base 2025",
+      "não recebi o abono salarial",
+      "abono salarial empregada doméstica",
+    ],
+    excerpt:
+      "O abono salarial de 2027, do trabalho feito em 2025, começa a ser pago em 15 de fevereiro. Vale até um salário mínimo (R$ 1.743,00), proporcional aos meses trabalhados, para quem ganhou em média até R$ 2.874,00 por mês.",
+    content: {
+      intro:
+        "Em resumo: o abono salarial de 2027 é pago a quem trabalhou com carteira assinada em empresa, ou como servidor público, por pelo menos 30 dias em 2025, ganhou em média até R$ 2.874,00 por mês naquele ano e está cadastrado no PIS/Pasep há pelo menos 5 anos. O valor é proporcional aos meses trabalhados em 2025 e chega a R$ 1.743,00, o salário mínimo de 2027, para quem trabalhou o ano todo. O pagamento começa em 15 de fevereiro de 2027 para os nascidos em janeiro e vai até 16 de agosto, conforme o mês de nascimento, e o dinheiro fica disponível até 30 de dezembro de 2027, segundo o calendário divulgado pelo Ministério do Trabalho e Emprego em 9 de dezembro de 2026.",
+      whatIs:
+        "O abono salarial é um benefício anual de até um salário mínimo, previsto na Constituição (art. 239, § 3º) e na Lei 7.998/1990 (art. 9º), para o trabalhador de renda mais baixa cujo empregador contribui para o PIS, no caso das empresas, ou para o Pasep, no caso dos órgãos públicos. O dinheiro vem do Fundo de Amparo ao Trabalhador e é pago pela Caixa (PIS) ou pelo Banco do Brasil (Pasep), sem necessidade de pedido: o governo cruza os dados que o empregador informou no eSocial. O abono de cada ano se refere ao trabalho de dois anos antes, o chamado ano-base: o de 2027 usa os dados de 2025.",
+      whenYouHaveRight: [
+        "Estar cadastrado no PIS/Pasep há pelo menos 5 anos, contados dia a dia desde a admissão no primeiro emprego com empregador que contribui para o programa (Lei 7.998/1990, art. 9º, II, e Resolução Codefat/MTE nº 1.032/2025, art. 3º, § 9º)",
+        "Ter trabalhado pelo menos 30 dias em 2025, seguidos ou não, para empresa ou órgão público que contribui para o PIS ou o Pasep (art. 9º, I)",
+        "Ter recebido em 2025 remuneração média de até R$ 2.874,00 por mês, o limite do abono de 2027 (Constituição, art. 239, § 3º, na redação da Emenda Constitucional 135/2024)",
+        "Ter os dados de 2025 informados corretamente pelo empregador no eSocial (Resolução Codefat/MTE nº 1.032/2025, art. 5º)",
+      ],
+      documents: [
+        "CPF e documento oficial com foto, para sacar na Caixa ou no Banco do Brasil",
+        "Aplicativo Carteira de Trabalho Digital ou conta gov.br, para consultar valor e data a partir de 5 de fevereiro de 2027",
+        "Carteira de trabalho ou contrato do primeiro emprego, para conferir a data que conta para os 5 anos de cadastro",
+        "Se o abono não aparecer: contracheques, termo de rescisão e extrato do FGTS de 2025, que mostram os meses trabalhados e o salário",
+      ],
+      deadlines:
+        "A consulta abre em 5 de fevereiro de 2027 (Resolução Codefat/MTE nº 1.032/2025, art. 6º) e o saque vai até 30 de dezembro de 2027. Se a empresa informar ou corrigir os dados fora do prazo normal, até 20 de junho de 2027, o pagamento sai em 15 de outubro de 2027; depois disso, só no calendário seguinte, sem recurso administrativo (art. 5º, §§ 2º e 3º). Correções feitas pela empresa nos 5 anos-base anteriores também são processadas e pagas (art. 5º, § 4º). Para cobrar da empresa na Justiça do Trabalho, o prazo é de 5 anos, até 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX).",
+      faq: [
+        {
+          question: "Qual o valor do abono salarial em 2027?",
+          answer:
+            "Depende dos meses trabalhados em 2025. Cada mês vale 1/12 do salário mínimo da data do pagamento, R$ 1.743,00 em 2027; a fração de 15 dias ou mais conta como mês inteiro, e o resultado é arredondado para o real seguinte (Lei 7.998/1990, art. 9º, §§ 2º a 4º). Pela regra da lei, quem trabalhou 12 meses recebe R$ 1.743,00; 6 meses, R$ 872,00; 1 mês, R$ 146,00. O valor exato de cada pessoa aparece na consulta, a partir de 5 de fevereiro.",
+        },
+        {
+          question: "Qual o calendário do PIS 2027?",
+          answer:
+            "É pelo mês de nascimento: janeiro recebe a partir de 15/02/2027; fevereiro, 15/03; março e abril, 15/04; maio e junho, 17/05; julho e agosto, 15/06; setembro e outubro, 15/07; novembro e dezembro, 16/08/2027. Todos podem sacar até 30/12/2027 (Ministério do Trabalho e Emprego e Resolução Codefat/MTE nº 1.032/2025, art. 15).",
+        },
+        {
+          question: "Quem ganhou mais de R$ 2.874,00 em algum mês perde o abono?",
+          answer:
+            "Não necessariamente. O limite vale para a média das remunerações dos meses trabalhados em 2025 (Resolução Codefat/MTE nº 1.032/2025, art. 3º, § 6º). Entram na conta salário, gorjetas e outras parcelas pagas pelo trabalho; 13º salário e terço de férias ficam de fora (art. 3º, §§ 4º e 5º).",
+        },
+        {
+          question: "Empregada doméstica tem direito ao abono salarial?",
+          answer:
+            "Em regra, não. O abono é só para quem trabalhou para empregador que contribui para o PIS ou o Pasep, e o PIS é pago por empresas, que a lei define como pessoas jurídicas (Lei Complementar 7/1970, art. 1º, § 1º); o patrão do empregado doméstico é pessoa física. Quem também trabalhou em empresa em 2025, por pelo menos 30 dias, pode ter direito, se cumprir os outros requisitos.",
+        },
+        {
+          question: "Trabalhei só um mês em 2025. Recebo o abono?",
+          answer:
+            "Recebe, se trabalhou pelo menos 30 dias no ano, seguidos ou não, e cumpre os outros requisitos (Lei 7.998/1990, art. 9º, I). O valor de um mês em 2027 é R$ 146,00.",
+        },
+        {
+          question: "Como consultar se tenho direito ao abono de 2027?",
+          answer:
+            "A partir de 5 de fevereiro de 2027, pelo aplicativo Carteira de Trabalho Digital ou pelo portal gov.br, que mostram o valor e a data de pagamento (Resolução Codefat/MTE nº 1.032/2025, art. 6º). Também dá para perguntar no telefone 158, do Ministério do Trabalho, ou numa Superintendência Regional do Trabalho.",
+        },
+        {
+          question: "O abono não apareceu. O que fazer?",
+          answer:
+            "Confira primeiro os requisitos de 2025. Se você cumpre todos, o motivo mais comum é a empresa não ter informado seus dados no eSocial, ou ter informado errado. Peça a correção à empresa: as informações enviadas até 20 de junho de 2027 entram no pagamento de 15 de outubro de 2027 (Resolução Codefat/MTE nº 1.032/2025, art. 5º, § 2º). Se a empresa não corrigir e você perder o abono por isso, dá para cobrar dela o valor na Justiça do Trabalho, que julga as ações dos empregados contra os empregadores sobre o cadastramento no PIS (Súmula 300 do TST), com base no dever de reparar o dano causado por omissão (Código Civil, arts. 186 e 927).",
+        },
+        {
+          question: "Servidor público recebe o abono salarial?",
+          answer:
+            "Recebe pelo Pasep, pago pelo Banco do Brasil, com os mesmos requisitos: 5 anos de cadastro, pelo menos 30 dias de trabalho no ano-base e remuneração média dentro do limite (Lei 7.998/1990, arts. 9º e 9º-A, § 1º).",
+        },
+        {
+          question: "Abono salarial é o mesmo que as cotas do PIS?",
+          answer:
+            "Não. O abono é o benefício anual de até um salário mínimo. As cotas do PIS/Pasep são o saldo das contas individuais que recebiam depósitos até a Constituição de 1988, que preservou esse patrimônio (art. 239, § 2º); as contas não reclamadas por mais de 20 anos podem ser encerradas depois de aviso no Diário Oficial (ADCT, art. 121, incluído pela Emenda Constitucional 126/2022).",
+        },
+      ],
+      sections: [
+        {
+          title: "Quem tem direito ao abono salarial de 2027",
+          paragraphs: [
+            "São quatro requisitos ao mesmo tempo, todos olhando para 2025, o ano-base do abono de 2027: estar cadastrado no PIS/Pasep há pelo menos 5 anos; ter trabalhado pelo menos 30 dias no ano, seguidos ou não, para empresa ou órgão público que contribui para o PIS ou o Pasep; ter recebido remuneração média de até R$ 2.874,00 por mês; e ter os dados informados corretamente pelo empregador no eSocial (Lei 7.998/1990, art. 9º; Constituição, art. 239, § 3º; Resolução Codefat/MTE nº 1.032/2025, arts. 3º e 5º).",
+            "Os 5 anos de cadastro são contados dia a dia, a partir da admissão no primeiro emprego com empregador que contribui para o programa, e precisam estar completos no ano-base (Resolução Codefat/MTE nº 1.032/2025, arts. 2º e 3º, § 9º). Quem teve o primeiro emprego com carteira assinada em 2021 ou depois ainda não completa os 5 anos em 2025 e fica fora do abono de 2027.",
+          ],
+        },
+        {
+          title: "Quanto você recebe: valor por meses trabalhados em 2025",
+          paragraphs: [
+            "O abono vale 1/12 do salário mínimo da data do pagamento para cada mês trabalhado no ano-base. A fração de 15 dias ou mais conta como mês inteiro, e o valor final é arredondado para o real seguinte (Lei 7.998/1990, art. 9º, §§ 2º a 4º).",
+            "Com o salário mínimo de R$ 1.743,00 (Decreto 13.219/2026), a regra da lei dá: 1 mês, R$ 146,00; 2 meses, R$ 291,00; 3 meses, R$ 436,00; 4 meses, R$ 581,00; 5 meses, R$ 727,00; 6 meses, R$ 872,00; 7 meses, R$ 1.017,00; 8 meses, R$ 1.162,00; 9 meses, R$ 1.308,00; 10 meses, R$ 1.453,00; 11 meses, R$ 1.598,00; 12 meses, R$ 1.743,00. O valor oficial de cada trabalhador aparece na consulta a partir de 5 de fevereiro de 2027.",
+            "Quem tem conta individual antiga no PIS-Pasep tem os rendimentos dessa conta computados no valor do abono (Lei 7.998/1990, art. 9º, § 1º).",
+          ],
+        },
+        {
+          title: "Calendário de pagamento do abono 2027",
+          paragraphs: [
+            "O calendário divulgado pelo Ministério do Trabalho e Emprego segue o mês de nascimento: janeiro, a partir de 15 de fevereiro de 2027; fevereiro, 15 de março; março e abril, 15 de abril; maio e junho, 17 de maio; julho e agosto, 15 de junho; setembro e outubro, 15 de julho; novembro e dezembro, 16 de agosto. O dinheiro fica disponível até 30 de dezembro de 2027. A regra está na Resolução Codefat/MTE nº 1.032/2025 (art. 15): dia 15 de cada período ou o primeiro dia útil seguinte.",
+            "Na Caixa (PIS), o pagamento sai de preferência por crédito em conta corrente, poupança, Conta Digital ou no CAIXA Tem; quem não tem conta saca em agências, lotéricas, caixas eletrônicos e correspondentes CAIXA Aqui. No Banco do Brasil (Pasep), o crédito vai para a conta no banco, por TED ou PIX para contas de outros bancos, ou é pago no caixa da agência para quem não tem chave PIX, segundo o Ministério do Trabalho.",
+          ],
+        },
+        {
+          title: "Como é calculado o limite de R$ 2.874,00",
+          paragraphs: [
+            "Antes da Emenda Constitucional 135/2024, o limite era de dois salários mínimos de remuneração mensal. A emenda fixou o limite em duas vezes o salário mínimo do ano-base do abono de 2025 e passou a corrigi-lo, a partir de 2026, pela inflação medida pelo INPC do segundo ano anterior ao pagamento, e não mais pelo salário mínimo (Constituição, art. 239, § 3º). Por isso o limite do abono de 2026 foi de R$ 2.766,00 e o de 2027 é de R$ 2.874,00, segundo o Ministério do Trabalho.",
+            "Como o limite passou a seguir a inflação, e não o salário mínimo, ele pode valer menos salários mínimos com o passar dos anos. A Constituição garante que ele não fique abaixo de 1,5 salário mínimo do período trabalhado (art. 239, § 3º-A).",
+            "Para saber se você está dentro do limite, some as remunerações dos meses trabalhados em 2025 e divida pelo número desses meses (Resolução Codefat/MTE nº 1.032/2025, art. 3º, § 6º). Entram salário, horas extras, adicionais e gorjetas; ficam de fora o 13º salário e o terço de férias (art. 3º, §§ 4º e 5º). Exemplo: quem trabalhou 10 meses em 2025 e recebeu R$ 28.000,00 nesses meses, sem contar 13º e terço de férias, teve média de R$ 2.800,00 e está dentro do limite.",
+          ],
+        },
+        {
+          title: "Se o abono não aparecer: eSocial, correção e Justiça do Trabalho",
+          paragraphs: [
+            "O governo identifica quem tem direito pelo que o empregador declarou no eSocial (Resolução Codefat/MTE nº 1.032/2025, art. 5º). Se a empresa não informou o vínculo, informou o salário errado ou deixou de enviar os dados, o abono não aparece. O primeiro passo é pedir a correção à empresa; o Ministério do Trabalho atende pelo telefone 158 e nas Superintendências Regionais do Trabalho.",
+            "A resolução dá prazos: as informações enviadas até 20 de junho de 2027 entram no pagamento de 15 de outubro de 2027; depois disso, só no calendário seguinte, sem recurso administrativo; e as correções dos 5 anos-base anteriores também são processadas e pagas (art. 5º, §§ 2º a 4º). Ou seja, um abono perdido por erro da empresa em anos anteriores ainda pode ser recebido se ela corrigir o eSocial.",
+            "Se a empresa se recusar a corrigir, ou se o abono já tiver sido perdido, o trabalhador pode cobrar dela o valor na Justiça do Trabalho, que julga as ações dos empregados contra os empregadores sobre o cadastramento no PIS (Súmula 300 do TST). O fundamento é o dever de reparar o dano causado por omissão (Código Civil, arts. 186 e 927), e o prazo é de 5 anos, até 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX). Contracheques, termo de rescisão e extrato do FGTS ajudam a provar os meses trabalhados e o salário.",
+          ],
+        },
+      ],
+    },
+    relatedActions: ["verbas-rescisorias", "demissao-sem-justa-causa"],
+    updatedAt: "2026-12-28",
+  },
 ];

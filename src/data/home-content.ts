@@ -86,6 +86,11 @@ export const HOME_DESTAQUES: { href: string; area: string; label: string }[] = [
     area: "Trabalhista",
     label: "Licença-paternidade de 10 dias a partir de 1º/1/2027: salário-paternidade e estabilidade",
   },
+  {
+    href: "/artigos/trabalhista/abono-salarial-pis-pasep",
+    area: "Trabalhista",
+    label: "Abono salarial PIS 2027: quem tem direito, valor e calendário de 15/2 a 16/8",
+  },
   // Artigos do foco publicados em 14/12/2026: até 28/12 nenhuma página que o Google visita levava a eles.
   {
     href: "/artigos/previdenciario/inss-negou-auxilio-doenca-o-que-fazer",

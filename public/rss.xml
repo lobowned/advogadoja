@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 02:22:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:33:24 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -92,6 +92,15 @@
       <category>trabalhista</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Lei 15.371/2026: licença-paternidade de 10 dias a partir de 1º/1/2027 (15 em 2028, 20 em 2029), salário-paternidade do INSS, estabilidade e aviso à empresa.</description>
+    </item>
+    <item>
+      <title>Abono salarial PIS 2027: valor, calendário e quem recebe</title>
+      <link>https://riccioadvocacia.online/artigos/trabalhista/abono-salarial-pis-pasep</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/trabalhista/abono-salarial-pis-pasep</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>trabalhista</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Abono salarial 2027 (ano-base 2025): até R$ 1.743,00 para quem ganhou em média até R$ 2.874,00 por mês. Calendário de 15/2 a 16/8/2027 e o que fazer se não receber.</description>
     </item>
     <item>
       <title>Empresa não deu baixa na carteira: o que fazer</title>
@@ -452,15 +461,6 @@
       <category>penal</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Boletim de ocorrência online na Bahia: como registrar na Delegacia Virtual com gov.br, o que não pode ser feito pela internet e como acompanhar.</description>
-    </item>
-    <item>
-      <title>Reclamação no Procon-BA e no consumidor.gov.br: Como Fazer</title>
-      <link>https://riccioadvocacia.online/artigos/consumidor/reclamacao-procon-bahia-consumidor-gov</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/consumidor/reclamacao-procon-bahia-consumidor-gov</guid>
-      <pubDate>Sat, 07 Nov 2026 12:00:00 GMT</pubDate>
-      <category>consumidor</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Como reclamar no Procon da Bahia (formulário on-line ou posto) e no consumidor.gov.br: prazos de resposta, documentos e quando levar o caso ao Juizado.</description>
     </item>
   </channel>
 </rss>

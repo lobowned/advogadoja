@@ -155,6 +155,7 @@ export const guiaTrabalhista: Guia = {
   artigosRelacionados: [
     "/artigos/trabalhista/fim-da-escala-6x1-jornada-40-horas",
     "/artigos/trabalhista/licenca-paternidade",
+    "/artigos/trabalhista/abono-salarial-pis-pasep",
     "/artigos/trabalhista/demissao-sem-justa-causa",
     "/artigos/trabalhista/verbas-rescisorias-o-que-voce-tem-direito",
     "/artigos/trabalhista/rescisao-indireta",

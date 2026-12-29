@@ -21,6 +21,8 @@ import {
 const dataBr = (iso: string) => iso.slice(0, 10).split("-").reverse().join("/");
 import { getRelatedCalculatorsForFAQ, getRelatedArticlesForFAQ } from '@/data/faq-internal-links';
 import PageTransition from '@/components/motion/PageTransition';
+import { mensagemDaPagina, linkDoWhatsapp } from '@/lib/mensagem-da-pagina';
+import { trackWhatsappClick, type WhatsappEvent } from '@/lib/whatsapp-track';
 import { isNoindexPath } from '@/data/noindex-paths';
 
 const FAQQuestion = () => {
@@ -54,7 +56,17 @@ const FAQQuestion = () => {
   const relatedArticles = getRelatedArticlesForFAQ(faq);
 
   const canonicalUrl = `https://riccioadvocacia.online/perguntas/${faq.slug}`;
-  const whatsappUrl = `https://wa.me/5571997036269?text=${encodeURIComponent(`Olá, li a pergunta "${faq.question}" no site e quero falar sobre o meu caso.`)}`;
+  // A mensagem diz a pergunta lida (origem "site: <pergunta>" no atendimento) e o assunto da área; nas duas áreas
+  // do escritório, o clique conta a conversão da área, como no botão verde e no botão do meio dos artigos.
+  const pedidoDaArea =
+    faq.area === 'previdenciario'
+      ? 'preciso de orientação sobre um benefício do INSS.'
+      : faq.area === 'trabalhista'
+        ? 'preciso de orientação sobre um problema trabalhista.'
+        : 'preciso de orientação.';
+  const whatsappUrl = linkDoWhatsapp(mensagemDaPagina(faq.question, pedidoDaArea));
+  const eventoDaArea: WhatsappEvent | null =
+    faq.area === 'previdenciario' ? 'whatsapp_click_prev' : faq.area === 'trabalhista' ? 'whatsapp_click_trab' : null;
   // Descrição sem a marcação de negrito/lista quando a pergunta não tem metaDescription própria
   const description =
     faq.metaDescription ||
@@ -447,7 +459,14 @@ const FAQQuestion = () => {
                         Conte o seu caso pelo WhatsApp ao Dr. Gilberto Riccio (OAB/BA 46.638) e saiba o caminho e os documentos.
                       </p>
                       <Button asChild className="w-full sm:w-auto">
-                        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+                        <a
+                          href={whatsappUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={() => {
+                            if (eventoDaArea) trackWhatsappClick(eventoDaArea, 'pergunta');
+                          }}
+                        >
                           <MessageCircle className="h-4 w-4 mr-2" />
                           Falar com Advogado
                         </a>

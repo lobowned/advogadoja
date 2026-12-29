@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:48:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:07:33 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -38,6 +38,15 @@
       <category>previdenciario</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Aposentadoria do INSS em 2027: 94 pontos (mulher) e 104 (homem), idade mínima de 60 e 65 anos, pedágios de 50% e 100% e o que muda em relação a 2026.</description>
+    </item>
+    <item>
+      <title>Auxílio-Acidente: Quem Tem Direito, Valor e Como Pedir</title>
+      <link>https://riccioadvocacia.online/artigos/previdenciario/auxilio-acidente</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/previdenciario/auxilio-acidente</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>previdenciario</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Auxílio-acidente do INSS: quem tem direito, valor (50% do salário de benefício), como pedir pelo Meu INSS e por que dá para continuar trabalhando.</description>
     </item>
     <item>
       <title>Perícia do INSS: Como Funciona, o Que Levar e Se Negarem</title>
@@ -398,15 +407,6 @@
       <category>familia</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Pensão atrasada: como cobrar na Justiça, quando cabe prisão (3 últimas parcelas), penhora, desconto em folha, protesto e quando a dívida prescreve.</description>
-    </item>
-    <item>
-      <title>Auxílio-Acidente: Quem Tem Direito, Valor e Como Pedir</title>
-      <link>https://riccioadvocacia.online/artigos/previdenciario/auxilio-acidente</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/previdenciario/auxilio-acidente</guid>
-      <pubDate>Sat, 07 Nov 2026 12:00:00 GMT</pubDate>
-      <category>previdenciario</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Auxílio-acidente do INSS: quem tem direito, valor (50% do salário de benefício), como pedir pelo Meu INSS e por que dá para continuar trabalhando.</description>
     </item>
     <item>
       <title>Inquérito Policial: O Que É, Prazos e Direitos do Investigado</title>

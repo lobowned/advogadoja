@@ -1795,10 +1795,13 @@ export const articlesMeta: ArticleMeta[] = [
    "auxílio acidente quem tem direito",
    "auxílio acidente valor",
    "auxílio acidente inss",
-   "sequela de acidente inss"
+   "sequela de acidente inss",
+   "auxílio acidente sequela leve",
+   "estabilidade acidente de trabalho 12 meses",
+   "empresa não quer emitir cat"
   ],
-  "updatedAt": "2026-11-07",
-  "readingTime": 8,
+  "updatedAt": "2026-12-28",
+  "readingTime": 11,
   "documentsCount": 6
  },
  {

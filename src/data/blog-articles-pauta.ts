@@ -164,6 +164,8 @@ export const pautaArticles: BlogArticle[] = [
   // 3. AUXÍLIO-ACIDENTE
   // Conferido em 07/11/2026: Lei 8.213/1991, arts. 18 § 1º, 26 I, 86 e 103 (texto em vigor,
   // planalto.gov.br); serviço "Solicitar Auxílio-Acidente no INSS" (gov.br, atualizado em 20/08/2026).
+  // Reforço de 28/12/2026: Lei 8.213/1991, arts. 22, 31 e 118, no Planalto; Tema 416 do STJ (tese no site
+  // do STJ); Lei 10.259/2001, art. 3º; Constituição, arts. 7º, XXIX, e 109, I; subseções da SJBA (trf1.jus.br/sjba).
   // ============================================================
   {
     id: "auxilio-acidente",
@@ -180,12 +182,15 @@ export const pautaArticles: BlogArticle[] = [
       "auxílio acidente valor",
       "auxílio acidente inss",
       "sequela de acidente inss",
+      "auxílio acidente sequela leve",
+      "estabilidade acidente de trabalho 12 meses",
+      "empresa não quer emitir cat",
     ],
     excerpt:
       "O auxílio-acidente é uma indenização mensal do INSS para quem ficou com sequela permanente de um acidente que reduz a capacidade de trabalho. Paga 50% do salário de benefício, não exige carência e pode ser recebido junto com o salário.",
     content: {
       intro:
-        "Em resumo: o auxílio-acidente é uma indenização mensal paga pelo INSS a quem, depois de um acidente de qualquer natureza (no trabalho, no trânsito, em casa), ficou com sequela permanente que reduz a capacidade para o trabalho que fazia. O valor é 50% do salário de benefício, não exige tempo mínimo de contribuição e pode ser recebido junto com o salário: a pessoa continua trabalhando. Têm direito o empregado com carteira, o empregado doméstico, o trabalhador avulso e o segurado especial (rural). O benefício termina quando a pessoa se aposenta. O pedido é feito pelo Meu INSS e passa por perícia médica.",
+        "Em resumo: o auxílio-acidente é uma indenização mensal paga pelo INSS a quem, depois de um acidente de qualquer natureza (no trabalho, no trânsito, em casa), ficou com sequela permanente que reduz a capacidade para o trabalho que fazia. O valor é 50% do salário de benefício, não exige tempo mínimo de contribuição e pode ser recebido junto com o salário: a pessoa continua trabalhando. Têm direito o empregado com carteira, o empregado doméstico, o trabalhador avulso e o segurado especial (rural). O benefício termina quando a pessoa se aposenta. O pedido é feito pelo Meu INSS e passa por perícia médica. No acidente do trabalho, até sequela mínima dá direito, se reduzir a capacidade para a atividade habitual (Tema 416 do STJ), e o trabalhador tem estabilidade de 12 meses no emprego depois do auxílio-doença acidentário.",
       whatIs:
         "Diferente do auxílio por incapacidade temporária (o antigo auxílio-doença), que substitui o salário enquanto a pessoa não pode trabalhar, o auxílio-acidente não substitui renda: é uma indenização pela perda parcial e permanente da capacidade para o trabalho (art. 86 da Lei 8.213/1991). Por isso pode ser menor que o salário mínimo e é pago junto com o salário. Em geral começa no dia seguinte ao fim do auxílio por incapacidade temporária que a pessoa recebeu por causa do acidente.",
       whenYouHaveRight: [
@@ -199,7 +204,7 @@ export const pautaArticles: BlogArticle[] = [
       documents: [
         "Documento de identidade com CPF",
         "Laudos, exames e relatórios médicos que descrevam a sequela e a limitação para o trabalho, com o CID",
-        "Registro do acidente: CAT (Comunicação de Acidente de Trabalho), boletim de ocorrência ou ficha de atendimento hospitalar",
+        "Registro do acidente: CAT (Comunicação de Acidente de Trabalho), boletim de ocorrência ou ficha de atendimento hospitalar. Se a empresa não emitiu a CAT, o próprio trabalhador, a família, o sindicato ou o médico podem emitir (art. 22, § 2º)",
         "Carta de concessão e de encerramento do auxílio por incapacidade temporária, se houve",
         "Carteira de trabalho e documentos que mostrem a atividade que a pessoa exercia",
         "Para trabalhador rural: documentos da atividade no campo",
@@ -248,6 +253,26 @@ export const pautaArticles: BlogArticle[] = [
             "Dá para recorrer à Junta de Recursos em 30 dias ou entrar na Justiça. Se o acidente foi de trabalho, a ação contra o INSS é na Justiça Estadual (Súmula 15 do STJ); se foi de outra natureza, na Justiça Federal. Nos dois casos, o juiz costuma nomear um perito para examinar a sequela.",
         },
         {
+          question: "A sequela é pequena. Ainda assim tenho direito?",
+          answer:
+            "No acidente do trabalho, sim, desde que a sequela reduza a capacidade para o trabalho que a pessoa fazia. O Superior Tribunal de Justiça decidiu em recurso repetitivo (Tema 416, REsp 1.109.591/SC) que o tamanho do dano e o grau do esforço a mais não interferem: o benefício é devido ainda que a lesão seja mínima. O que precisa ser provado é a redução da capacidade para a atividade habitual.",
+        },
+        {
+          question: "A empresa não quer emitir a CAT. E agora?",
+          answer:
+            "A empresa e o empregador doméstico devem comunicar o acidente do trabalho à Previdência até o primeiro dia útil seguinte e, em caso de morte, de imediato (Lei 8.213/1991, art. 22). Se não comunicarem, a CAT pode ser feita pelo próprio acidentado, pela família, pelo sindicato, pelo médico que atendeu ou por qualquer autoridade pública, e aí o prazo do primeiro dia útil não se aplica (art. 22, § 2º). A empresa continua responsável pela falta (art. 22, § 3º).",
+        },
+        {
+          question: "Quem sofreu acidente de trabalho tem estabilidade no emprego?",
+          answer:
+            "Sim. Quem sofreu acidente do trabalho tem o emprego garantido por, no mínimo, 12 meses depois que termina o auxílio-doença acidentário (hoje chamado auxílio por incapacidade temporária), recebendo ou não o auxílio-acidente (Lei 8.213/1991, art. 118). Nesse período, a empresa não pode dispensar sem justa causa.",
+        },
+        {
+          question: "O auxílio-acidente conta para a aposentadoria?",
+          answer:
+            "Entra no cálculo. O valor mensal do auxílio-acidente integra o salário de contribuição usado para calcular o salário de benefício de qualquer aposentadoria (Lei 8.213/1991, art. 31). Quando a aposentadoria começa, o auxílio-acidente termina, porque os dois não se acumulam (art. 86, §§ 1º e 2º).",
+        },
+        {
           question: "Acidente de trabalho também dá direito a indenização da empresa?",
           answer:
             "Pode dar, mas é outra coisa. O auxílio-acidente vem do INSS e não depende de culpa de ninguém. A indenização contra o empregador depende de dolo ou culpa da empresa (art. 7º, XXVIII, da Constituição) e é pedida na Justiça do Trabalho.",
@@ -259,6 +284,20 @@ export const pautaArticles: BlogArticle[] = [
           paragraphs: [
             "Desde 1995 a lei fala em acidente de qualquer natureza: vale o acidente de trabalho, o de trajeto, o de trânsito, a queda em casa ou o acidente no futebol do fim de semana. O que importa é o resultado: depois que as lesões se consolidam, isto é, quando o tratamento já não muda o quadro, sobra uma sequela permanente que reduz a capacidade para o trabalho que a pessoa fazia.",
             "Não precisa ser incapacidade total. Exemplos comuns são a perda parcial de movimento ou de força de um membro, a amputação de um dedo e a redução da visão. O que se avalia é se o trabalho habitual passou a exigir mais esforço ou ficou limitado. Quem decide é a perícia médica do INSS, por isso os laudos precisam descrever a limitação, e não só o diagnóstico.",
+          ],
+        },
+        {
+          title: "Sequela pequena também conta",
+          paragraphs: [
+            "Uma dúvida comum é se vale pedir quando a sequela parece pequena, como a perda de parte do movimento de um dedo. No acidente do trabalho, o Superior Tribunal de Justiça fixou a tese em recurso repetitivo: exige-se lesão que reduza a capacidade para o trabalho que a pessoa fazia, mas o tamanho do dano e o grau do esforço a mais não interferem, e o benefício é devido ainda que a lesão seja mínima (Tema 416, REsp 1.109.591/SC, julgado em 25/08/2010).",
+            "Na prática, a discussão na perícia não é se a sequela é grande, e sim se ela atrapalha a atividade habitual. Um laudo que diga o que a pessoa deixou de conseguir fazer no posto de trabalho, ou o que passou a fazer com mais esforço, vale mais do que um laudo que só repete o diagnóstico.",
+          ],
+        },
+        {
+          title: "Acidente do trabalho: CAT e estabilidade de 12 meses",
+          paragraphs: [
+            "No acidente do trabalho, a empresa ou o empregador doméstico deve comunicar o acidente à Previdência, pela CAT, até o primeiro dia útil seguinte e, em caso de morte, de imediato; o acidentado e o sindicato recebem cópia (Lei 8.213/1991, art. 22, caput e § 1º). Se a empresa não comunicar, a CAT pode ser feita pelo próprio acidentado, pela família, pelo sindicato, pelo médico que atendeu ou por qualquer autoridade pública, e a empresa continua responsável pela falta (art. 22, §§ 2º e 3º).",
+            "Depois que termina o auxílio-doença acidentário, hoje chamado auxílio por incapacidade temporária, o trabalhador tem o emprego garantido por, no mínimo, 12 meses, recebendo ou não o auxílio-acidente (art. 118). Quem foi dispensado sem justa causa nesse período pode procurar a Justiça do Trabalho, em até 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX).",
           ],
         },
         {
@@ -286,13 +325,13 @@ export const pautaArticles: BlogArticle[] = [
           title: "Se o INSS negar",
           paragraphs: [
             "A carta de indeferimento explica o motivo. Se faltou documento, um novo pedido bem instruído pode resolver. Se o problema foi a conclusão da perícia, cabe recurso à Junta de Recursos em 30 dias ou ação judicial, em que o juiz nomeia um perito de sua confiança.",
-            "Na Bahia, a ação de acidente do trabalho contra o INSS corre na Justiça Estadual; a de acidente de outra natureza, na Justiça Federal, que tem Juizado Especial Federal em Salvador e nas subseções do interior. As parcelas atrasadas podem ser cobradas dos últimos 5 anos.",
+            "Na Bahia, a ação de acidente do trabalho contra o INSS corre na Justiça Estadual (Constituição, art. 109, I; Súmula 15 do STJ). A de acidente de outra natureza vai à Justiça Federal; até 60 salários mínimos, ao Juizado Especial Federal (Lei 10.259/2001, art. 3º), o que dá R$ 97.260,00 em 2026 e R$ 104.580,00 a partir de 1º de janeiro de 2027. Além de Salvador, a Justiça Federal tem subseções em Alagoinhas, Barreiras, Bom Jesus da Lapa, Campo Formoso, Eunápolis, Feira de Santana, Guanambi, Ilhéus, Irecê, Itabuna, Jequié, Juazeiro, Paulo Afonso, Teixeira de Freitas e Vitória da Conquista. As parcelas atrasadas podem ser cobradas dos últimos 5 anos.",
           ],
         },
       ],
     },
     relatedActions: ["auxilio-doenca", "aposentadoria"],
-    updatedAt: "2026-11-07",
+    updatedAt: "2026-12-28",
   },
 
   // ============================================================

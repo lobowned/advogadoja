@@ -340,7 +340,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "auxilio-doenca",
   "title": "Auxílio-Doença: Como Pedir e Quando Você Tem Direito",
   "excerpt": "Entenda como funciona o auxílio-doença, quais os requisitos, como agendar a perícia e o que fazer se o benefício for negado.",
-  "metaDescription": "Está doente e não consegue trabalhar? Saiba como pedir auxílio-doença no INSS, passar na perícia e o que fazer se for negado.",
+  "metaDescription": "Auxílio-doença (auxílio por incapacidade temporária): quem tem direito, carência, como pedir no Meu INSS, quanto se recebe e o que fazer se o INSS negar.",
   "keywords": [
    "auxílio-doença",
    "benefício por incapacidade",
@@ -349,9 +349,9 @@ export const articlesMeta: ArticleMeta[] = [
    "recurso auxílio-doença",
    "BPC incapacidade"
   ],
-  "updatedAt": "2026-11-08",
-  "readingTime": 7,
-  "documentsCount": 6
+  "updatedAt": "2026-12-29",
+  "readingTime": 9,
+  "documentsCount": 5
  },
  {
   "id": "bpc-loas",

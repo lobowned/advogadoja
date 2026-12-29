@@ -1256,54 +1256,136 @@ export const blogArticles: BlogArticle[] = [
     "relacionadosFixos": ["previdenciario/aposentadoria-2026-regras"],
     "updatedAt": "2026-12-29"
   },
+  // Reescrito em 29/12/2026 (item 202 do SEO-LOOP), juntando a expansão de novembro (que saiu de
+  // article-expansions/previdenciario.ts) e corrigindo "O benefício é retroativo à data do agendamento ou DII" e o
+  // "Não" seco sobre trabalhar recebendo o benefício. Título, palavras-chave e resumo ficaram iguais de propósito:
+  // escolhem os relacionados e as perguntas das outras páginas.
+  // Conferidos em 29/12/2026 no Planalto: Lei 8.213/1991, arts. 15 (II e §§ 1º e 2º), 25, I, 26, II, 29, § 10, 33,
+  // 59 (caput e § 1º), 60 (caput e §§ 1º, 3º, 6º a 10, 11-A, 11-F a 11-I e 15), 61, 118 e 151; Lei 8.036/1990,
+  // art. 15, § 5º. No DOU:
+  // Portarias Conjuntas MPS/INSS 13/2026 (arts. 2º, 3º, 6º e 9º), 14/2026, 43/2026 e 54/2026.
   {
     id: 'auxilio-doenca',
     nicheId: 'previdenciario',
     slug: 'auxilio-doenca',
     title: 'Auxílio-Doença: Como Pedir e Quando Você Tem Direito',
-    metaTitle: 'Auxílio-Doença INSS | Como Pedir, Perícia, Recurso',
-    metaDescription: 'Está doente e não consegue trabalhar? Saiba como pedir auxílio-doença no INSS, passar na perícia e o que fazer se for negado.',
+    metaTitle: "Auxílio-doença: quem tem direito, como pedir e o valor",
+    metaDescription:
+      "Auxílio-doença (auxílio por incapacidade temporária): quem tem direito, carência, como pedir no Meu INSS, quanto se recebe e o que fazer se o INSS negar.",
     keywords: ['auxílio-doença', 'benefício por incapacidade', 'perícia INSS', 'afastamento doença', 'recurso auxílio-doença', 'BPC incapacidade'],
     excerpt: 'Entenda como funciona o auxílio-doença, quais os requisitos, como agendar a perícia e o que fazer se o benefício for negado.',
     content: {
-      intro: 'O auxílio-doença (hoje chamado de benefício por incapacidade temporária) é pago ao segurado que fica temporariamente incapaz de trabalhar por mais de 15 dias consecutivos.',
-      whatIs: 'É um benefício pago pelo INSS ao trabalhador que fica temporariamente incapacitado de exercer seu trabalho ou atividade habitual por motivo de doença ou acidente.',
+      intro:
+        "Em resumo: o auxílio-doença, hoje chamado de auxílio por incapacidade temporária, é pago pelo INSS a quem fica incapaz para o trabalho ou para a atividade habitual por mais de 15 dias seguidos (Lei 8.213/1991, art. 59). Em regra, exige qualidade de segurado e 12 contribuições de carência, dispensadas em acidente de qualquer natureza, em doença profissional ou do trabalho e nas doenças graves da lista legal (arts. 25, I, e 26, II). O empregado recebe da empresa os primeiros 15 dias, e o INSS paga a partir do 16º; se o pedido for feito com mais de 30 dias de afastamento, o benefício conta da data do pedido (art. 60, caput e § 1º). O valor é de 91% do salário de benefício, limitado à média dos últimos 12 salários de contribuição (arts. 61 e 29, § 10).",
+      whatIs:
+        "É o benefício do INSS para quem fica temporariamente incapaz de trabalhar por doença ou acidente. Hoje o INSS e as leis mais novas o chamam de auxílio por incapacidade temporária (Lei 8.213/1991, art. 60, § 11-F), mas as regras são as mesmas. O pedido é feito pelo Meu INSS ou pelo telefone 135, e a incapacidade é avaliada pela Perícia Médica Federal, na perícia, presencial ou por telemedicina, ou na análise dos documentos médicos enviados (art. 60, § 11-A).",
       whenYouHaveRight: [
-        'Incapacidade temporária para o trabalho habitual',
-        'Afastamento por mais de 15 dias consecutivos',
-        'Qualidade de segurado ativa (contribuinte)',
-        'Carência de 12 contribuições (exceto acidentes)',
+        "Incapacidade para o trabalho ou para a atividade habitual por mais de 15 dias seguidos (Lei 8.213/1991, art. 59)",
+        "Qualidade de segurado: estar contribuindo ou dentro do período de graça, de 12 a 36 meses depois da última contribuição, conforme o caso (art. 15)",
+        "Carência de 12 contribuições mensais, dispensada em acidente de qualquer natureza, em doença profissional ou do trabalho e nas doenças graves da lista legal (arts. 25, I, 26, II, e 151)",
+        "Doença ou lesão que não seja anterior à filiação ao INSS, salvo se a incapacidade vier da progressão ou do agravamento dela (art. 59, § 1º)",
       ],
       documents: [
-        'Laudos médicos detalhados',
-        'Exames recentes',
-        'Receitas de medicamentos',
-        'Prontuário médico',
-        'Atestados de afastamento',
-        'Documentos pessoais e CTPS',
+        "Documento oficial com foto",
+        "Atestado ou laudo com nome, data, a doença ou o CID, assinatura e registro do profissional no conselho",
+        "Exames, receitas e relatórios de tratamento",
+        "Carteira de trabalho, carnês ou outros comprovantes de contribuição",
+        "Comunicação de Acidente de Trabalho (CAT), se a doença ou o acidente tiver relação com o trabalho",
       ],
-      deadlines: 'Agende a perícia pelo Meu INSS ou 135 assim que passar de 15 dias afastado. O benefício é retroativo à data do agendamento ou DII (data início incapacidade).',
+      deadlines:
+        "O empregado pede o benefício a partir do 16º dia de afastamento; se pedir com mais de 30 dias de afastamento, recebe só a partir da data do pedido (Lei 8.213/1991, art. 60, § 1º). O benefício concedido sem data de término acaba em 120 dias, salvo pedido de prorrogação (art. 60, § 9º), que deve ser feito antes da data marcada para o fim. Contra a decisão do INSS, o recurso tem prazo de 30 dias (na análise documental, Portaria Conjunta MPS/INSS 13/2026, art. 9º); se a negativa veio da análise só dos documentos, dá para pedir a reanálise em até 10 dias, antes do recurso (Portaria Conjunta MPS/INSS 54/2026).",
       faq: [
         {
-          question: 'Preciso de carência para auxílio-doença?',
-          answer: 'Sim, 12 contribuições mensais. Mas em caso de acidente ou doenças graves listadas em lei, não há carência.',
+          question: "Desde quando o INSS paga o auxílio-doença?",
+          answer:
+            "Para o empregado, a partir do 16º dia de afastamento, porque os primeiros 15 dias são pagos pela empresa; para os demais segurados, desde o início da incapacidade (Lei 8.213/1991, art. 60, caput e § 3º). Se o pedido for feito com mais de 30 dias de afastamento, o benefício conta da data do pedido (art. 60, § 1º). Por isso não vale esperar para pedir.",
         },
         {
-          question: 'E se o INSS negar na perícia?',
-          answer: 'Você pode pedir prorrogação/reconsideração, recorrer à Junta de Recursos ou entrar com ação judicial apresentando laudos contrários.',
+          question: "Preciso de carência para o auxílio-doença?",
+          answer:
+            "Em regra, 12 contribuições mensais (art. 25, I). A carência é dispensada em acidente de qualquer natureza, em doença profissional ou do trabalho e nas doenças graves da lista legal, como tuberculose ativa, hanseníase, câncer (neoplasia maligna), cardiopatia grave, esclerose múltipla, doença de Parkinson e aids, se a doença surgiu depois da filiação ao INSS (arts. 26, II, e 151).",
         },
         {
-          question: 'Posso trabalhar recebendo auxílio-doença?',
-          answer: 'Não, o benefício é para incapacidade total temporária. Trabalhar pode caracterizar fraude e levar à suspensão.',
+          question: "Posso pedir sem perícia presencial?",
+          answer:
+            "Sim, pela análise documental: o Meu INSS permite enviar atestado ou laudo, e o INSS pode conceder só com ele. A lei limita a 30 dias o benefício concedido assim e exige perícia, presencial ou por telemedicina, para prazos maiores, mas o governo pode ampliar esse limite por prazo determinado (Lei 8.213/1991, art. 60, §§ 11-F, 11-G e 11-I). Desde março de 2026, a soma dos benefícios concedidos só por documentos, mesmo em pedidos separados, pode chegar a 90 dias, ampliação prorrogada por 365 dias em setembro de 2026 (Portarias Conjuntas MPS/INSS 13/2026, 14/2026 e 43/2026). Se o documento não bastar, ou se o limite já foi atingido, o pedido vai para a perícia.",
         },
         {
-          question: 'Qual a diferença de auxílio-doença comum e acidentário?',
-          answer: 'O acidentário (B91) é decorrente de acidente de trabalho e garante estabilidade de 12 meses. O comum (B31) não dá estabilidade.',
+          question: "O INSS negou. O que fazer?",
+          answer:
+            "Leia o motivo no Meu INSS. Se a negativa veio da análise só dos documentos, dá para pedir a reanálise em até 10 dias da ciência da decisão, com documentos novos; quem recorre antes perde essa opção (Portaria Conjunta MPS/INSS 54/2026), e um novo pedido só por documentos é aceito 30 dias depois da decisão (Portaria Conjunta MPS/INSS 13/2026, art. 6º, VI). Nos demais casos, cabe recurso à Junta de Recursos em 30 dias ou ação no Juizado Especial Federal, onde um perito nomeado pelo juiz faz novo exame.",
+        },
+        {
+          question: "O benefício vai acabar e eu continuo doente. O que fazer?",
+          answer:
+            "Peça a prorrogação pelo Meu INSS ou pelo telefone 135 antes da data marcada para o fim do benefício. Sem data marcada, ele acaba em 120 dias, salvo pedido de prorrogação (art. 60, § 9º). Se a data passou, faça um novo pedido com laudos atualizados.",
+        },
+        {
+          question: "Posso trabalhar recebendo auxílio-doença?",
+          answer:
+            "Quem volta a exercer atividade que garanta o seu sustento pode ter o benefício cancelado a partir do retorno (art. 60, § 6º). Quem tem mais de uma atividade e passa a exercer outra, diferente da que gerou o benefício, tem a incapacidade avaliada em cada uma delas (art. 60, § 7º). Se você se sentir apto antes da data prevista, peça o fim do benefício pelo Meu INSS ou pelo 135.",
+        },
+        {
+          question: "Qual a diferença entre o auxílio-doença comum e o acidentário?",
+          answer:
+            "O acidentário é concedido quando a incapacidade vem de acidente do trabalho ou de doença ocupacional. Nele, a carência é dispensada (art. 26, II), a empresa continua depositando o FGTS durante a licença (Lei 8.036/1990, art. 15, § 5º) e o empregado tem a manutenção do contrato por no mínimo 12 meses depois do fim do benefício (Lei 8.213/1991, art. 118). Se o INSS concedeu como comum algo que tem relação com o trabalho, dá para pedir a revisão, com a CAT e os laudos.",
+        },
+        {
+          question: "Desempregado tem direito ao auxílio-doença?",
+          answer:
+            "Sim, se ainda tiver a qualidade de segurado. Depois da última contribuição, ela se mantém por 12 meses, por 24 meses para quem pagou mais de 120 contribuições sem perder essa qualidade, e por mais 12 meses para o desempregado que comprova essa situação no registro próprio do Ministério do Trabalho (art. 15, II e §§ 1º e 2º).",
+        },
+        {
+          question: "Quem tem aids, Alzheimer, Parkinson ou ELA precisa passar por reavaliação?",
+          answer:
+            "Não. O INSS pode convocar quem recebe o benefício para reavaliar as condições a qualquer momento (art. 60, § 10), mas os segurados com síndrome da imunodeficiência adquirida, doença de Alzheimer, doença de Parkinson e esclerose lateral amiotrófica são dispensados dessa reavaliação (art. 60, § 15, incluído pela Lei 15.157/2025).",
+        },
+        {
+          question: "Quanto vou receber?",
+          answer:
+            "91% do salário de benefício, que é calculado sobre os salários de contribuição, mas o valor não pode passar da média dos últimos 12 salários de contribuição (arts. 61 e 29, § 10). O benefício nunca é menor que o salário mínimo nem maior que o teto do INSS (art. 33).",
         },
       ],
+      sections: [
+        {
+          title: "Passo a passo para pedir pelo Meu INSS",
+          paragraphs: [
+            "Entre no site ou no aplicativo Meu INSS com a conta gov.br, procure por benefício por incapacidade e faça o pedido. O sistema permite enviar os documentos médicos para a análise documental ou agendar a perícia. Pelo telefone 135, o pedido fica pendente até você anexar os documentos (Portaria Conjunta MPS/INSS 13/2026, art. 1º, § 3º).",
+            "O atestado ou laudo deve estar legível e sem rasuras e trazer a sua identificação, a data de emissão, a doença por extenso ou o CID, a assinatura do profissional e a identificação dele, com nome e registro no conselho, ou carimbo (Portaria Conjunta MPS/INSS 13/2026, art. 2º). O prazo estimado de afastamento não é obrigatório, mas ajuda na análise. Depois, acompanhe o pedido em Consultar pedidos, onde aparece a data prevista para o fim do benefício.",
+          ],
+        },
+        {
+          title: "Como preparar o laudo médico",
+          paragraphs: [
+            "A perícia não avalia só a doença: avalia se ela impede o seu trabalho ou a sua atividade habitual. Por isso, o laudo deve explicar a relação entre o problema de saúde e a função que você exerce. Um pedreiro com hérnia de disco tem limitações diferentes das de um atendente de telemarketing com o mesmo diagnóstico.",
+            "Peça ao seu médico que descreva sintomas, limitações (não pode carregar peso, não pode ficar muito tempo em pé, não pode dirigir), tratamento em curso, medicamentos e prazo previsto de recuperação. Exames de imagem, receitas e relatórios de fisioterapia ou de psicoterapia ajudam a mostrar a evolução do quadro.",
+          ],
+        },
+        {
+          title: "Quanto se recebe e o que muda no acidente de trabalho",
+          paragraphs: [
+            "O valor é de 91% do salário de benefício, sem passar da média dos últimos 12 salários de contribuição, e nunca fica abaixo do salário mínimo nem acima do teto do INSS (Lei 8.213/1991, arts. 61, 29, § 10, e 33).",
+            "Quando a incapacidade vem de acidente do trabalho ou de doença ocupacional, o benefício é acidentário: a empresa continua depositando o FGTS durante a licença (Lei 8.036/1990, art. 15, § 5º) e o empregado tem a manutenção do contrato por no mínimo 12 meses depois do fim do benefício (Lei 8.213/1991, art. 118).",
+          ],
+        },
+        {
+          title: "Motivos de negativa que dá para evitar",
+          paragraphs: [
+            "Entre os motivos de negativa estão o atestado sem CID ou sem a identificação do profissional, a perda da qualidade de segurado por ficar muito tempo sem contribuir (o período de graça vai de 12 a 36 meses, conforme o caso), a doença anterior à filiação ao INSS e a falta à perícia sem justificativa.",
+            "Também é um erro voltar a trabalhar e continuar recebendo, porque o benefício pode ser cancelado a partir do retorno e os valores podem ser cobrados. Se o benefício acabou e você ainda não consegue trabalhar, junte laudos atualizados e faça um novo pedido, a reanálise, o recurso ou a ação judicial, conforme o caso.",
+          ],
+        },
+        {
+          title: "Quando vale pedir uma análise",
+          paragraphs: [
+            "Vale conferir o caso quando o INSS nega mesmo com laudos claros, quando há dúvida sobre a qualidade de segurado, quando o benefício deveria ser acidentário ou quando a incapacidade parece permanente, caso em que pode caber a aposentadoria por incapacidade permanente. Na Justiça Federal, a perícia é feita por um médico nomeado pelo juiz, e o segurado pode apresentar perguntas ao perito e os laudos do seu médico.",
+          ],
+        },
+      ],
+      titulos: { quando: "Quem tem direito ao auxílio-doença", documentos: "Documentos para o pedido", prazos: "Prazos do pedido, da prorrogação e do recurso" },
     },
     relatedActions: ['aposentadoria', 'bpc-loas'],
-    updatedAt: '2025-01-01',
+    updatedAt: '2026-12-29',
   },
   // Revisto em 28/12/2026: Lei 8.742/1993, arts. 20 (caput e §§ 1º, 3º, 3º-A, 12, 12-A e 15), 21 e 37,
   // e Decreto 13.219/2026 (salário mínimo de 2027), conferidos no Planalto.
@@ -1903,6 +1985,9 @@ export const blogArticles: BlogArticle[] = [
         },
       ],
     },
+    // Item 202 (29/12/2026): a data nova do artigo auxilio-doenca ganhava o desempate e mudava esta lista, de página em
+    // aposta (aposta de 29/12, veredito em 05/01/2027; saía o link para pericia-inss). Lista fixada igual à de antes; pode voltar a ser automática depois do veredito.
+    relacionadosFixos: ['previdenciario/inss-negou-auxilio-doenca-o-que-fazer', 'previdenciario/bpc-loas', 'previdenciario/bpc-suspenso-bloqueado-ou-cortado-o-que-fazer', 'previdenciario/pericia-inss'],
     relatedActions: ['bpc-loas', 'auxilio-doenca', 'revisao-aposentadoria'],
     updatedAt: '2026-12-14',
   },
@@ -4797,6 +4882,9 @@ export const blogArticles: BlogArticle[] = [
         },
       ],
     },
+    // Item 202 (29/12/2026): a data nova do artigo auxilio-doenca ganhava o desempate e mudava esta lista, de página em
+    // aposta (aposta de 28/12, veredito em 04/01/2027; só a ordem mudava). Lista fixada igual à de antes; pode voltar a ser automática depois do veredito.
+    relacionadosFixos: ['previdenciario/como-processar-o-inss', 'previdenciario/inss-negou-auxilio-doenca-o-que-fazer', 'previdenciario/auxilio-doenca', 'previdenciario/salario-maternidade'],
     relatedActions: ['auxilio-doenca', 'aposentadoria-2025', 'bpc-loas'],
     updatedAt: '2026-01-12',
   },

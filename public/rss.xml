@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:26:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:46:46 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -20,6 +20,15 @@
       <category>previdenciario</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Entenda as regras de aposentadoria após a Reforma de 2019: idade mínima, regra dos pontos, idade progressiva, pedágios de 50% e 100% e como pedir.</description>
+    </item>
+    <item>
+      <title>Auxílio-doença: quem tem direito, como pedir e o valor</title>
+      <link>https://riccioadvocacia.online/artigos/previdenciario/auxilio-doenca</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/previdenciario/auxilio-doenca</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>previdenciario</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Auxílio-doença (auxílio por incapacidade temporária): quem tem direito, carência, como pedir no Meu INSS, quanto se recebe e o que fazer se o INSS negar.</description>
     </item>
     <item>
       <title>Estabilidade provisória: gestante, acidentado e CIPA</title>
@@ -389,15 +398,6 @@
       <category>trabalhista</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Férias vencidas: prazo para a empresa conceder, quando são pagas em dobro (art. 137 da CLT), atraso no pagamento depois da ADPF 501 e férias na rescisão.</description>
-    </item>
-    <item>
-      <title>Auxílio-Doença INSS | Como Pedir, Perícia, Recurso</title>
-      <link>https://riccioadvocacia.online/artigos/previdenciario/auxilio-doenca</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/previdenciario/auxilio-doenca</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-      <category>previdenciario</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Está doente e não consegue trabalhar? Saiba como pedir auxílio-doença no INSS, passar na perícia e o que fazer se for negado.</description>
     </item>
     <item>
       <title>Prisão em Flagrante | Direitos, Audiência de Custódia e Fiança</title>

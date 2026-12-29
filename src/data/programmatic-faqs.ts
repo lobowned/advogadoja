@@ -551,11 +551,14 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
     metaDescription: 'INSS negou o benefício? Há 30 dias para recorrer (Decreto 3.048/1999, art. 305), dá para fazer pedido novo ou ir à Justiça. Veja o que muda em cada caminho.',
     updatedAt: '2026-12-29',
   },
+  // Revisto em 29/12/2026: Lei 8.213/1991, arts. 11, § 3º, 18, § 2º, 46, 47, 57, § 8º, e 60, §§ 6º e 7º; Lei 8.742/1993,
+  // arts. 21-A e 26-A, conferidos no Planalto. STF, Temas 709 (RE 791.961) e 503 (RE 661.256): teses lidas no portal do STF.
+  // O salário-maternidade da aposentada que volta a trabalhar (Decreto 3.048/1999, art. 103) não foi conferido e ficou de fora.
   {
     id: 'prev-3',
     slug: 'posso-trabalhar-recebendo-aposentadoria',
     question: 'Posso trabalhar recebendo aposentadoria?',
-    answer: `Depende do tipo de benefício que você recebe:
+    answer: `**Depende do tipo de benefício.** Quem recebe aposentadoria por idade ou por tempo de contribuição pode trabalhar normalmente; nos benefícios por incapacidade, no BPC e na aposentadoria especial há limites.
 
 **Pode trabalhar:**
 - ✅ Aposentadoria por idade
@@ -563,29 +566,34 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
 - ✅ Aposentadoria especial, desde que fora de atividade com exposição a agentes nocivos
 
 **Não pode trabalhar (ou perde o benefício se voltar):**
-- ❌ Aposentadoria por incapacidade permanente (antiga invalidez): a volta voluntária ao trabalho leva ao cancelamento (Lei 8.213/1991, art. 46)
-- ❌ Auxílio por incapacidade temporária (auxílio-doença): quem volta a trabalhar pode ter o benefício cancelado (art. 60, §6º)
-- ❌ BPC/LOAS da pessoa com deficiência: o benefício é suspenso quando ela passa a trabalhar, podendo haver direito ao auxílio-inclusão (Lei 8.742/1993, arts. 21-A e 26-A)
+- ❌ Aposentadoria por incapacidade permanente (antiga invalidez): a volta voluntária ao trabalho cancela o benefício a partir da data do retorno (Lei 8.213/1991, art. 46)
+- ❌ Auxílio por incapacidade temporária (auxílio-doença): quem passa a exercer atividade que garanta o sustento pode ter o benefício cancelado desde o retorno; se for atividade diferente da que gerou o benefício, a incapacidade é avaliada para cada uma (art. 60, §§ 6º e 7º)
+- ❌ BPC/LOAS da pessoa com deficiência: o benefício é suspenso enquanto ela exerce atividade remunerada, inclusive como MEI (Lei 8.742/1993, art. 21-A)
+
+**BPC da pessoa com deficiência que começa a trabalhar:**
+- Quando o trabalho acaba (e, se for o caso, o seguro-desemprego), dá para pedir a volta do pagamento suspenso, se não tiver ganho direito a benefício do INSS (art. 21-A, § 1º)
+- Como aprendiz, recebe o salário e o BPC juntos por até 2 anos (art. 21-A, § 2º)
+- Com deficiência moderada ou grave e salário de até 2 salários mínimos, pode ter direito ao auxílio-inclusão, entre outras condições (Lei 8.742/1993, art. 26-A)
 
 **Aposentadoria especial:**
-- Pode trabalhar em atividade NÃO especial
-- Se continuar ou voltar à atividade especial, o benefício é cessado (STF, Tema 709)
+- Pode trabalhar em atividade que não exponha a agentes nocivos
+- Se continuar ou voltar a trabalhar exposto a agentes nocivos, mesmo em atividade diferente da que deu a aposentadoria, o pagamento é cessado (Lei 8.213/1991, art. 57, § 8º; STF, Tema 709, RE 791.961)
 
 **Consequências de trabalhar aposentado:**
-- Continua contribuindo para o INSS
-- Por essa nova atividade, a lei só garante salário-família e reabilitação profissional (Lei 8.213/1991, art. 18, §2º)
-- Não dá direito a nova aposentadoria nem a recalcular a atual: o STF decidiu que não existe "desaposentação" ou "reaposentação" sem lei (Tema 503)
+- Continua contribuindo para o INSS: quem volta a trabalhar é segurado obrigatório (Lei 8.213/1991, art. 11, § 3º)
+- Por essa nova atividade, a lei só garante salário-família e reabilitação profissional, e apenas a quem é empregado (art. 18, § 2º)
+- Não dá direito a nova aposentadoria nem a recalcular a atual: o STF decidiu que não existe "desaposentação" nem "reaposentação" sem lei (Tema 503, RE 661.256)
 
-**Aposentadoria por incapacidade:**
-- Se trabalhar, pode perder o benefício
-- O INSS pode entender como recuperação da capacidade
-- Avalie com cuidado antes de retornar
+**Se a capacidade de trabalho do aposentado por incapacidade voltar:**
+- Recuperação em até 5 anos do início do benefício (contando o auxílio-doença que veio antes): o benefício cessa de imediato para o empregado que pode voltar à função na empresa; para os demais, depois de tantos meses quantos forem os anos de benefício (Lei 8.213/1991, art. 47, I)
+- Recuperação parcial, depois de 5 anos ou só para outro tipo de trabalho: o benefício continua inteiro por 6 meses, cai 50% nos 6 meses seguintes e 75% nos outros 6, e então acaba; nesse período a pessoa pode voltar a trabalhar (art. 47, II)
 
-**Dica:** Consulte um advogado antes de retornar ao trabalho se recebe benefício por incapacidade ou BPC.`,
+**Dica:** Converse com um advogado antes de voltar ao trabalho se recebe benefício por incapacidade ou BPC.`,
     area: 'previdenciario',
-    keywords: ['trabalhar aposentado', 'aposentado pode trabalhar', 'aposentadoria e trabalho', 'continuar trabalhando aposentado'],
+    keywords: ['trabalhar aposentado', 'aposentado pode trabalhar', 'aposentadoria e trabalho', 'continuar trabalhando aposentado', 'aposentado volta a trabalhar', 'BPC e trabalho', 'aposentadoria especial trabalhar', 'desaposentação'],
     relatedQuestions: ['prev-1', 'prev-4', 'prev-5'],
-    metaDescription: 'Descubra se você pode trabalhar recebendo aposentadoria: depende do tipo de benefício. Veja as regras para cada situação.'
+    metaDescription: 'Aposentado pode trabalhar? Por idade e por tempo, sim, e segue contribuindo (Lei 8.213/1991, art. 11, § 3º). Por incapacidade, especial e BPC têm limites.',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'prev-4',

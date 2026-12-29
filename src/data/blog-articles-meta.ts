@@ -2303,6 +2303,27 @@ export const articlesMeta: ArticleMeta[] = [
   "documentsCount": 7
  },
  {
+  "id": "licenca-paternidade",
+  "nicheId": "trabalhista",
+  "slug": "licenca-paternidade",
+  "title": "Licença-Paternidade em 2027: 10 Dias, Salário-Paternidade e Estabilidade",
+  "excerpt": "A partir de 1º de janeiro de 2027, a licença-paternidade passa a 10 dias, paga como salário-paternidade da Previdência, com proteção contra demissão até 1 mês depois da licença. Sobe para 15 dias em 2028 e 20 em 2029.",
+  "metaDescription": "Lei 15.371/2026: licença-paternidade de 10 dias a partir de 1º/1/2027 (15 em 2028, 20 em 2029), salário-paternidade do INSS, estabilidade e aviso à empresa.",
+  "keywords": [
+   "licença paternidade 2027",
+   "licença paternidade 10 dias",
+   "nova lei licença paternidade",
+   "salário paternidade",
+   "salário paternidade inss",
+   "lei 15.371",
+   "licença paternidade estabilidade",
+   "licença paternidade empresa cidadã"
+  ],
+  "updatedAt": "2026-12-28",
+  "readingTime": 12,
+  "documentsCount": 7
+ },
+ {
   "id": "rpv-precatorio-inss-falecido-quem-recebe",
   "nicheId": "previdenciario",
   "slug": "rpv-precatorio-inss-falecido-quem-recebe",

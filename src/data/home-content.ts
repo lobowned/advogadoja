@@ -81,6 +81,11 @@ export const HOME_DESTAQUES: { href: string; area: string; label: string }[] = [
     area: "Trabalhista",
     label: "Fim da escala 6x1: 42 horas desde 16/12/2026, 40 horas em 2027 e duas folgas",
   },
+  {
+    href: "/artigos/trabalhista/licenca-paternidade",
+    area: "Trabalhista",
+    label: "Licença-paternidade de 10 dias a partir de 1º/1/2027: salário-paternidade e estabilidade",
+  },
   // Artigos do foco publicados em 14/12/2026: até 28/12 nenhuma página que o Google visita levava a eles.
   {
     href: "/artigos/previdenciario/inss-negou-auxilio-doenca-o-que-fazer",

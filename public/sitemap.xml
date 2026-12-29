@@ -514,7 +514,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- ===== ARTIGOS DO BLOG (LEGACY) (119 URLs) ===== -->
+  <!-- ===== ARTIGOS DO BLOG (LEGACY) (120 URLs) ===== -->
   <url>
     <loc>https://riccioadvocacia.online/artigos/trabalhista/demissao-sem-justa-causa</loc>
     <lastmod>2026-11-05</lastmod>
@@ -1214,6 +1214,12 @@
   <url>
     <loc>https://riccioadvocacia.online/artigos/previdenciario/bpc-suspenso-bloqueado-ou-cortado-o-que-fazer</loc>
     <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://riccioadvocacia.online/artigos/trabalhista/licenca-paternidade</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

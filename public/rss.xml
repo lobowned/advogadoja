@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:42:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:48:35 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -56,6 +56,15 @@
       <category>trabalhista</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>A escala 6x1 acabou? Desde 16/12/2026 valem 42 horas e 2 folgas por semana, sem redução de salário; o STF admitiu 8h24 por dia. Em 2027, 40 horas.</description>
+    </item>
+    <item>
+      <title>Licença-paternidade 2027: 10 dias e salário-paternidade</title>
+      <link>https://riccioadvocacia.online/artigos/trabalhista/licenca-paternidade</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/trabalhista/licenca-paternidade</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>trabalhista</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Lei 15.371/2026: licença-paternidade de 10 dias a partir de 1º/1/2027 (15 em 2028, 20 em 2029), salário-paternidade do INSS, estabilidade e aviso à empresa.</description>
     </item>
     <item>
       <title>Empresa não deu baixa na carteira: o que fazer</title>
@@ -452,15 +461,6 @@
       <category>trabalhista</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Entenda os prazos reais do processo trabalhista: rito sumaríssimo, rito ordinário, recursos, execução. Veja o que acelera e o que atrasa.</description>
-    </item>
-    <item>
-      <title>Audiência Trabalhista | O Que Esperar, Como se Preparar</title>
-      <link>https://riccioadvocacia.online/artigos/trabalhista/audiencia-trabalhista-o-que-esperar</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/trabalhista/audiencia-trabalhista-o-que-esperar</guid>
-      <pubDate>Fri, 06 Nov 2026 12:00:00 GMT</pubDate>
-      <category>trabalhista</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Primeira audiência trabalhista: o que acontece, o que levar, como falar, o que não dizer. Guia prático para quem vai à Justiça do Trabalho.</description>
     </item>
   </channel>
 </rss>

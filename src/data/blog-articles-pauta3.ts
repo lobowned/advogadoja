@@ -323,4 +323,152 @@ export const pauta3Articles: BlogArticle[] = [
     relatedActions: ["bpc-loas", "auxilio-doenca"],
     updatedAt: "2026-12-15",
   },
+  // ============================================================
+  // LICENÇA-PATERNIDADE E SALÁRIO-PATERNIDADE (Lei 15.371/2026, em vigor em 1º/1/2027)
+  // Conferido em 28/12/2026 no Planalto: Lei 15.371/2026 inteira (arts. 2º a 6º, 8º, 10 a 12 e 14, com a nova
+  // redação dos arts. 131, 134, 392, 392-A, 392-B, 392-D, 393 e 473 da CLT e dos arts. 71-B e 73-A a 73-H da
+  // Lei 8.213/1991); Lei 11.770/2008, art. 1º; Constituição, art. 7º, XIX e XXIX; ADCT, art. 10, § 1º;
+  // Decreto 13.219/2026 (salário mínimo de 2027).
+  // ============================================================
+  {
+    id: "licenca-paternidade",
+    nicheId: "trabalhista",
+    slug: "licenca-paternidade",
+    title: "Licença-Paternidade em 2027: 10 Dias, Salário-Paternidade e Estabilidade",
+    metaTitle: "Licença-paternidade 2027: 10 dias e salário-paternidade",
+    metaDescription:
+      "Lei 15.371/2026: licença-paternidade de 10 dias a partir de 1º/1/2027 (15 em 2028, 20 em 2029), salário-paternidade do INSS, estabilidade e aviso à empresa.",
+    keywords: [
+      "licença paternidade 2027",
+      "licença paternidade 10 dias",
+      "nova lei licença paternidade",
+      "salário paternidade",
+      "salário paternidade inss",
+      "lei 15.371",
+      "licença paternidade estabilidade",
+      "licença paternidade empresa cidadã",
+    ],
+    excerpt:
+      "A partir de 1º de janeiro de 2027, a licença-paternidade passa a 10 dias, paga como salário-paternidade da Previdência, com proteção contra demissão até 1 mês depois da licença. Sobe para 15 dias em 2028 e 20 em 2029.",
+    content: {
+      intro:
+        "Em resumo: a Lei 15.371, de 31 de março de 2026, entra em vigor em 1º de janeiro de 2027 e muda a licença-paternidade. Ela passa de 5 para 10 dias em 2027, 15 dias em 2028 e 20 dias em 2029; a etapa dos 20 dias depende do cumprimento da meta fiscal do governo. O pagamento vira um benefício da Previdência, o salário-paternidade: para quem tem carteira assinada em empresa, a empresa paga o salário integral dos dias de licença e depois é reembolsada; empregados domésticos, empregados de MEI, autônomos, MEIs, segurados especiais e desempregados que mantêm a qualidade de segurado recebem direto do INSS. O pai fica protegido contra demissão sem justa causa do início da licença até 1 mês depois do fim e deve avisar a empresa com 30 dias de antecedência.",
+      whatIs:
+        "A licença-paternidade é o direito do pai empregado de se afastar do trabalho, sem perder o emprego nem o salário, quando o filho nasce ou quando adota ou obtém a guarda judicial para adoção de uma criança ou de um adolescente (Lei 15.371/2026, art. 2º). A Constituição prevê esse direito desde 1988 (art. 7º, XIX), mas, sem lei própria, valia a regra provisória de 5 dias pagos pela empresa (Ato das Disposições Constitucionais Transitórias, art. 10, § 1º). A partir de 2027 a licença tem lei própria, e o pagamento passa a ser o salário-paternidade, um benefício da Previdência que segue, no que couber, as regras do salário-maternidade (Lei 8.213/1991, art. 73-A).",
+      whenYouHaveRight: [
+        "Nascimento de filho, inclusive em parto antes da data prevista (Lei 15.371/2026, art. 2º, § 6º, I)",
+        "Adoção ou guarda judicial para fins de adoção de criança ou de adolescente (art. 2º)",
+        "Morte da mãe: quem assume legalmente os cuidados da criança tem licença por todo o período da licença-maternidade ou pelo tempo que faltava, o que for mais favorável (CLT, art. 392-B)",
+        "Criança sem a mãe no registro de nascimento, ou adoção só pelo pai: a licença-paternidade fica igual à licença-maternidade, inclusive na duração e na estabilidade (CLT, art. 392-D)",
+        "Filho com deficiência: a licença tem um terço a mais (Lei 15.371/2026, art. 12)",
+        "Internação da mãe ou do bebê por causa do parto: a licença é prorrogada pelo tempo da internação e volta a correr a partir da alta (CLT, art. 392, § 8º; Lei 8.213/1991, art. 73-G)",
+        "Empresa que participa do Programa Empresa Cidadã: mais 15 dias além do prazo da lei, se o pai pedir em até 2 dias úteis após o parto (Lei 11.770/2008, art. 1º)",
+      ],
+      documents: [
+        "Atestado médico com a data provável do parto, para o aviso à empresa (Lei 15.371/2026, art. 3º, § 1º, I)",
+        "Na adoção, certidão da Vara da Infância e da Juventude com a previsão do termo de guarda (art. 3º, § 1º, II)",
+        "Certidão de nascimento do filho, ou termo judicial de guarda em que você conste como adotante ou guardião, entregue depois do nascimento ou da guarda (art. 3º, § 3º)",
+        "Documento de identidade com CPF e a Carteira de Trabalho Digital",
+        "Comprovante de internação hospitalar da mãe ou do bebê, se a licença precisar ser prorrogada",
+        "Na Empresa Cidadã, comprovante de participação em atividade de orientação sobre paternidade responsável (Lei 11.770/2008, art. 1º, § 1º, II)",
+        "Para quem recebe direto do INSS: extrato do CNIS, guias do MEI ou carnês de contribuição",
+      ],
+      deadlines:
+        "O aviso à empresa deve ser feito com pelo menos 30 dias de antecedência, com o atestado da data provável do parto ou a certidão da Vara da Infância (Lei 15.371/2026, art. 3º). No parto antes da hora, o afastamento é imediato, e o aviso deve ser feito assim que possível, com o documento entregue depois (art. 3º, § 2º). A licença conta da data do nascimento, da adoção ou da guarda (art. 2º, § 1º). Quem quiser emendar as férias logo depois da licença precisa pedir com 30 dias de antecedência da data esperada para o parto ou para a guarda (CLT, art. 134, § 4º). Na Empresa Cidadã, os 15 dias a mais devem ser pedidos em até 2 dias úteis após o parto (Lei 11.770/2008, art. 1º, § 1º, II). Para cobrar direitos na Justiça do Trabalho, o prazo é de até 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX).",
+      faq: [
+        {
+          question: "Quantos dias de licença-paternidade em 2027?",
+          answer:
+            "10 dias, a partir de 1º de janeiro de 2027. A licença sobe para 15 dias em 1º de janeiro de 2028 e para 20 dias em 1º de janeiro de 2029 (Lei 15.371/2026, art. 11). A etapa dos 20 dias só vale se a meta fiscal da lei de diretrizes orçamentárias for cumprida; se não for, fica para depois (art. 11, §§ 1º e 2º). Até 31 de dezembro de 2026, eram 5 dias.",
+        },
+        {
+          question: "Quem paga a licença-paternidade a partir de 2027?",
+          answer:
+            "A Previdência, por meio do salário-paternidade. Para o empregado com carteira, o valor é a remuneração integral, proporcional aos dias de licença; a empresa paga e depois é reembolsada (Lei 8.213/1991, art. 73-D). O trabalhador avulso e o empregado de MEI recebem direto do INSS (art. 73-D, § 3º), e o empregado doméstico também, no valor do último salário de contribuição (art. 73-E, I).",
+        },
+        {
+          question: "Autônomo, MEI e desempregado têm direito ao salário-paternidade?",
+          answer:
+            "Sim, se forem segurados do INSS. O contribuinte individual (autônomo e MEI) e o facultativo recebem 1/12 da soma dos 12 últimos salários de contribuição, apurados em até 15 meses; o desempregado que mantém a qualidade de segurado segue a mesma conta; o empregado doméstico recebe o valor do último salário de contribuição; o segurado especial recebe um salário mínimo. O valor é sempre proporcional aos dias de licença e não fica abaixo do salário mínimo proporcional (Lei 8.213/1991, art. 73-E). Esses segurados recebem direto do INSS.",
+        },
+        {
+          question: "Posso ser demitido depois da licença-paternidade?",
+          answer:
+            "Não sem justa causa, do início da licença até 1 mês depois do fim dela (Lei 15.371/2026, art. 4º). Se o pai avisou a empresa e foi demitido antes de começar a licença, perdendo o direito a ela, a empresa deve indenizar em dobro esse período de proteção (art. 4º, parágrafo único).",
+        },
+        {
+          question: "Preciso avisar a empresa antes?",
+          answer:
+            "Sim, com pelo menos 30 dias de antecedência, levando o atestado médico com a data provável do parto ou, na adoção, a certidão da Vara da Infância (Lei 15.371/2026, art. 3º). Se o bebê nascer antes da hora, o afastamento é imediato e o aviso é feito assim que possível, com o documento entregue depois.",
+        },
+        {
+          question: "A mãe e o pai podem receber ao mesmo tempo?",
+          answer:
+            "Sim. A lei permite receber o salário-paternidade e o salário-maternidade ao mesmo tempo pelo nascimento, adoção ou guarda da mesma criança (Lei 8.213/1991, art. 73-F).",
+        },
+        {
+          question: "E se o bebê ou a mãe ficar internado?",
+          answer:
+            "Se a internação tiver ligação com o parto, a licença é prorrogada pelo tempo da internação e volta a correr a partir da alta da mãe ou do bebê, o que ocorrer por último (CLT, art. 392, § 8º; Lei 8.213/1991, art. 73-G).",
+        },
+        {
+          question: "Posso trabalhar durante a licença?",
+          answer:
+            "Não. Durante o afastamento, o pai não pode exercer atividade remunerada e deve participar dos cuidados e da convivência com a criança (Lei 15.371/2026, art. 2º, § 2º). O salário-paternidade depende do afastamento do trabalho e é suspenso se ele não acontecer (Lei 8.213/1991, art. 73-C).",
+        },
+        {
+          question: "A empresa do Programa Empresa Cidadã dá mais dias?",
+          answer:
+            "Sim. A empresa que participa do Programa Empresa Cidadã prorroga a licença-paternidade por 15 dias além do prazo da lei (Lei 11.770/2008, art. 1º, II, na redação da Lei 15.371/2026): em 2027, são 25 dias no total. O pai precisa pedir em até 2 dias úteis após o parto e comprovar que participou de atividade de orientação sobre paternidade responsável (art. 1º, § 1º, II).",
+        },
+      ],
+      sections: [
+        {
+          title: "O que muda em 1º de janeiro de 2027",
+          paragraphs: [
+            "Até 31 de dezembro de 2026, a licença-paternidade era de 5 dias, pagos pela empresa como salário comum. Com a Lei 15.371/2026, ela passa a ter duração própria, que cresce em três etapas: 10 dias a partir de 1º de janeiro de 2027, 15 dias a partir de 1º de janeiro de 2028 e 20 dias a partir de 1º de janeiro de 2029 (art. 11). A última etapa só entra em vigor se o governo cumprir a meta fiscal prevista na lei de diretrizes orçamentárias; se não cumprir, ela fica para o segundo ano seguinte ao do cumprimento da meta (art. 11, §§ 1º e 2º).",
+            "O dinheiro da licença também muda de origem. Em vez de salário pago pela empresa, passa a ser o salário-paternidade, um benefício da Previdência Social. Para o empregado com carteira, o contracheque continua parecido: a empresa paga o salário integral dos dias de licença, mas é reembolsada pela Previdência (Lei 8.213/1991, art. 73-D, § 1º). Microempresas e empresas de pequeno porte também têm direito ao reembolso (art. 73-D, § 2º).",
+            "Nas empresas do Programa Empresa Cidadã, a licença continua tendo 15 dias a mais, agora somados ao prazo da lei: em 2027, são 25 dias no total (Lei 11.770/2008, art. 1º, II, na redação da Lei 15.371/2026).",
+          ],
+        },
+        {
+          title: "Quanto o pai recebe de salário-paternidade",
+          paragraphs: [
+            "O valor depende do tipo de segurado. Empregado com carteira e trabalhador avulso recebem a remuneração integral, proporcional aos dias de licença (Lei 8.213/1991, art. 73-D). O empregado doméstico recebe o valor do último salário de contribuição; o segurado especial, como o pequeno produtor rural e o pescador artesanal, recebe um salário mínimo; o contribuinte individual, que inclui o autônomo e o MEI, e o segurado facultativo recebem 1/12 da soma dos 12 últimos salários de contribuição, apurados em até 15 meses (art. 73-E). O desempregado que ainda mantém a qualidade de segurado segue a mesma conta do contribuinte individual (art. 73-E, § 1º).",
+            "Em todos os casos, o valor é proporcional aos dias de licença e não pode ficar abaixo de um salário mínimo proporcional (art. 73-E, § 2º); a partir de 1º de janeiro de 2027, o salário mínimo é de R$ 1.743,00 (Decreto 13.219/2026). O trabalhador avulso, o empregado de MEI, o doméstico e os segurados que não são empregados de empresa recebem direto do INSS (arts. 73-D, § 3º, e 73-E). A lei deixa os detalhes do pedido para regulamento. Como o salário-paternidade segue, no que couber, as regras do salário-maternidade (art. 73-A, § 1º), quem recebe do INSS faz o pedido pelos canais do próprio INSS (Meu INSS ou telefone 135), com a certidão de nascimento, o termo de adoção ou o termo de guarda (art. 73-A, § 2º).",
+          ],
+        },
+        {
+          title: "Estabilidade e outros direitos do pai empregado",
+          paragraphs: [
+            "Do início da licença até 1 mês depois do fim, o pai não pode ser demitido sem justa causa (Lei 15.371/2026, art. 4º). Se ele já tinha avisado a empresa e foi demitido antes de começar a licença, perdendo o direito a ela, a empresa deve pagar em dobro esse período de proteção (art. 4º, parágrafo único). A lei também proíbe tratar o empregado de forma diferente por causa da situação familiar ou da gravidez da esposa ou companheira (art. 5º, que remete ao art. 373-A da CLT).",
+            "Os dias de licença não contam como falta para as férias (CLT, art. 131, II) e são ausência permitida por lei (CLT, art. 473, III). Durante a licença, o pai tem direito ao salário integral e, quando ele é variável, à média dos últimos 6 meses (CLT, art. 393). Em troca, não pode trabalhar em outra atividade remunerada e deve participar dos cuidados com a criança (Lei 15.371/2026, art. 2º, § 2º).",
+          ],
+        },
+        {
+          title: "Passo a passo para o pai com carteira assinada",
+          paragraphs: [
+            "1. Assim que tiver o atestado com a data provável do parto, avise a empresa por escrito, com pelo menos 30 dias de antecedência, e guarde uma cópia com a data. Na adoção, o aviso vai com a certidão da Vara da Infância. 2. Se quiser emendar as férias com a licença, faça o pedido no mesmo aviso, também com 30 dias de antecedência. 3. Se a empresa participa do Programa Empresa Cidadã, peça os 15 dias a mais em até 2 dias úteis após o parto.",
+            "4. Se o bebê nascer antes da hora, o afastamento começa na hora: avise a empresa o quanto antes e entregue o documento depois. 5. Entregue a certidão de nascimento ou o termo de guarda. 6. Se a mãe ou o bebê ficar internado por causa do parto, entregue o comprovante da internação para a licença ser prorrogada até a alta. 7. Confira no contracheque o pagamento dos dias de licença e lembre que a proteção contra demissão vai até 1 mês depois do fim da licença.",
+          ],
+        },
+        {
+          title: "Casos especiais",
+          paragraphs: [
+            "Se a mãe morrer, quem assumir legalmente os cuidados da criança e for empregado tem licença por todo o período da licença-maternidade ou pelo tempo que faltava, o que for mais favorável, salvo se a criança morrer ou for abandonada (CLT, art. 392-B). O benefício da Previdência segue a mesma lógica e deve ser pedido até o último dia do benefício original (Lei 8.213/1991, art. 71-B, § 1º).",
+            "Quando a mãe não consta no registro de nascimento, ou quando só o pai adota ou obtém a guarda, a licença-paternidade e o salário-paternidade ficam iguais aos da maternidade, inclusive na duração (CLT, art. 392-D; Lei 8.213/1991, art. 73-B, § 3º). Na adoção ou guarda conjunta, um adotante tem a licença-maternidade e o outro a licença-paternidade (CLT, art. 392-A, § 5º). No nascimento ou adoção de criança ou adolescente com deficiência, a licença tem um terço a mais (Lei 15.371/2026, art. 12).",
+            "A licença pode ser suspensa, encerrada ou negada quando houver elementos concretos de violência doméstica ou familiar, ou de abandono material, praticados pelo pai contra a criança ou o adolescente (Lei 15.371/2026, art. 2º, § 3º).",
+          ],
+        },
+        {
+          title: "Se a empresa negar a licença ou demitir",
+          paragraphs: [
+            "Guarde o aviso com a data, o atestado e as mensagens trocadas com a empresa. A recusa da licença, o desconto dos dias ou a demissão sem justa causa no período de proteção podem ser levados à Justiça do Trabalho, em até 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX). Para quem recebe direto do INSS e teve o salário-paternidade negado, cabe recurso à Junta de Recursos em 30 dias ou ação na Justiça Federal. Nos dois casos, a equipe do escritório pode analisar os documentos pelo WhatsApp e explicar os caminhos possíveis.",
+          ],
+        },
+      ],
+    },
+    relatedActions: ["demissao-sem-justa-causa", "verbas-rescisorias"],
+    updatedAt: "2026-12-28",
+  },
 ];

@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 02:17:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:22:54 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -29,6 +29,15 @@
       <category>trabalhista</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Trabalha à noite? Entenda o adicional noturno de 20%, a hora reduzida de 52min30s, a prorrogação após as 5h, os reflexos e como cobrar valores não pagos.</description>
+    </item>
+    <item>
+      <title>BPC/LOAS 2027: valor de R$ 1.743 e limite de renda</title>
+      <link>https://riccioadvocacia.online/artigos/previdenciario/bpc-loas</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/previdenciario/bpc-loas</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <category>previdenciario</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>BPC/LOAS 2027: R$ 1.743,00 por mês ao idoso de 65 anos ou mais e à pessoa com deficiência. Renda por pessoa de até R$ 435,75, CadÚnico e como pedir.</description>
     </item>
     <item>
       <title>Aposentadoria 2027: Regras, Idade Mínima e Pontos</title>
@@ -452,15 +461,6 @@
       <category>consumidor</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Como reclamar no Procon da Bahia (formulário on-line ou posto) e no consumidor.gov.br: prazos de resposta, documentos e quando levar o caso ao Juizado.</description>
-    </item>
-    <item>
-      <title>Quanto Tempo Demora Processo Trabalhista | Prazo Realista</title>
-      <link>https://riccioadvocacia.online/artigos/trabalhista/quanto-tempo-demora-processo-trabalhista</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/trabalhista/quanto-tempo-demora-processo-trabalhista</guid>
-      <pubDate>Fri, 06 Nov 2026 12:00:00 GMT</pubDate>
-      <category>trabalhista</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Entenda os prazos reais do processo trabalhista: rito sumaríssimo, rito ordinário, recursos, execução. Veja o que acelera e o que atrasa.</description>
     </item>
   </channel>
 </rss>

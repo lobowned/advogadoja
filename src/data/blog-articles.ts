@@ -1276,23 +1276,25 @@ export const blogArticles: BlogArticle[] = [
     relatedActions: ['aposentadoria', 'bpc-loas'],
     updatedAt: '2025-01-01',
   },
+  // Revisto em 28/12/2026: Lei 8.742/1993, arts. 20 (caput e §§ 1º, 3º, 3º-A, 12, 12-A e 15), 21 e 37,
+  // e Decreto 13.219/2026 (salário mínimo de 2027), conferidos no Planalto.
   {
     id: 'bpc-loas',
     nicheId: 'previdenciario',
     slug: 'bpc-loas',
-    title: 'BPC/LOAS: Benefício para Idosos e Pessoas com Deficiência',
-    metaTitle: 'BPC LOAS | Benefício Assistencial Idoso Deficiente',
-    metaDescription: 'Conheça o BPC/LOAS: benefício de um salário mínimo para idosos e pessoas com deficiência de baixa renda. Saiba se você tem direito.',
-    keywords: ['BPC', 'LOAS', 'benefício assistencial', 'salário mínimo idoso', 'benefício deficiente', 'baixa renda INSS'],
-    excerpt: 'O BPC/LOAS garante um salário mínimo mensal a idosos e pessoas com deficiência em situação de vulnerabilidade. Saiba se você tem direito.',
+    title: 'BPC/LOAS em 2027: Valor, Limite de Renda e Quem Tem Direito (Idoso e Pessoa com Deficiência)',
+    metaTitle: 'BPC/LOAS 2027: valor de R$ 1.743 e limite de renda',
+    metaDescription: 'BPC/LOAS 2027: R$ 1.743,00 por mês ao idoso de 65 anos ou mais e à pessoa com deficiência. Renda por pessoa de até R$ 435,75, CadÚnico e como pedir.',
+    keywords: ['BPC', 'LOAS', 'BPC 2027', 'valor do BPC 2027', 'LOAS 2027', 'limite de renda BPC', 'benefício assistencial', 'salário mínimo idoso', 'benefício deficiente', 'baixa renda INSS'],
+    excerpt: 'O BPC/LOAS paga um salário mínimo por mês, R$ 1.743,00 a partir de 1º de janeiro de 2027, ao idoso com 65 anos ou mais e à pessoa com deficiência de baixa renda. Veja o limite de renda e como pedir.',
     content: {
-      intro: 'O Benefício de Prestação Continuada (BPC), previsto na Lei Orgânica da Assistência Social (LOAS), garante um salário mínimo mensal a idosos e pessoas com deficiência que comprovem não ter meios de se manter.',
+      intro: 'O Benefício de Prestação Continuada (BPC), previsto na Lei Orgânica da Assistência Social (LOAS), garante um salário mínimo mensal ao idoso com 65 anos ou mais e à pessoa com deficiência que comprovem não ter meios de se manter nem de ser mantidos pela família (art. 20 da Lei 8.742/1993). A partir de 1º de janeiro de 2027, o valor é de R$ 1.743,00, o novo salário mínimo (Decreto 13.219/2026); em 2026, era R$ 1.621,00. O limite de renda é de 1/4 do salário mínimo por pessoa da família: até R$ 435,75 em 2027 (R$ 405,25 em 2026).',
       whatIs: 'É um benefício assistencial (não é aposentadoria) que paga um salário mínimo mensal a quem não pode se sustentar nem ser sustentado pela família. Não exige contribuição ao INSS.',
       whenYouHaveRight: [
         'Idosos com 65 anos ou mais em baixa renda',
         'Pessoas com deficiência de qualquer idade em baixa renda',
-        'Renda familiar per capita inferior a 1/4 do salário mínimo',
-        'Inscrição no CadÚnico',
+        'Renda por pessoa da família igual ou inferior a 1/4 do salário mínimo: até R$ 435,75 em 2027 (art. 20, § 3º)',
+        'Inscrição no CPF e no Cadastro Único, mantida atualizada (art. 20, § 12)',
       ],
       documents: [
         'Documentos pessoais de todos da família',
@@ -1300,10 +1302,19 @@ export const blogArticles: BlogArticle[] = [
         'Comprovante de residência',
         'Laudos médicos (se deficiência)',
         'Número do CadÚnico/NIS',
+        'Biometria cadastrada na Carteira de Identidade Nacional, no título de eleitor ou na CNH, que a lei passou a pedir em 2024 (art. 20, § 12-A)',
         'Receitas e relatórios médicos',
       ],
-      deadlines: 'A análise pelo INSS leva em média 45 dias. Se negado, pode-se recorrer ou entrar com ação judicial. O benefício pode ser retroativo.',
+      deadlines: 'A lei manda pagar o benefício em até 45 dias depois de cumpridas as exigências, com toda a documentação apresentada (art. 37 da Lei 8.742/1993); na prática, a análise depende da fila do INSS e, no BPC da pessoa com deficiência, da perícia médica e da avaliação social. Se o pedido for negado, dá para recorrer em 30 dias ou entrar com ação na Justiça Federal. Depois de concedido, o benefício é revisto a cada 2 anos (art. 21).',
       faq: [
+        {
+          question: 'Qual o valor do BPC/LOAS em 2027?',
+          answer: 'R$ 1.743,00 por mês a partir de 1º de janeiro de 2027, porque o benefício é de um salário mínimo (art. 20 da Lei 8.742/1993 e Decreto 13.219/2026). Em 2026, era R$ 1.621,00. Mais de uma pessoa da mesma família pode receber, se cada uma cumprir os requisitos (art. 20, § 15).',
+        },
+        {
+          question: 'Qual o limite de renda do BPC em 2027?',
+          answer: 'A renda mensal por pessoa da família precisa ser igual ou inferior a 1/4 do salário mínimo (art. 20, § 3º, da Lei 8.742/1993): até R$ 435,75 em 2027 e R$ 405,25 em 2026. Some a renda de todos os que moram na mesma casa e entram no conceito de família (art. 20, §§ 1º e 3º-A) e divida pelo número dessas pessoas. Exemplo: casa com 4 pessoas e renda total de R$ 1.700,00 dá R$ 425,00 por pessoa, dentro do limite de 2027.',
+        },
         {
           question: 'Preciso ter contribuído ao INSS?',
           answer: 'Não, o BPC é um benefício assistencial que independe de contribuição. Por isso, não dá direito a 13º salário nem deixa pensão para dependentes.',
@@ -1323,7 +1334,7 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['auxilio-doenca', 'pensao-morte'],
-    updatedAt: '2025-01-01',
+    updatedAt: '2026-12-28',
   },
 
   // PENAL
@@ -4594,7 +4605,8 @@ for (const a of blogArticles) {
   if (!x) continue;
   a.content.sections = [...(a.content.sections ?? []), ...x.sections];
   if (x.faq) a.content.faq = [...a.content.faq, ...x.faq];
-  if (x.updatedAt) a.updatedAt = x.updatedAt;
+  // Fica a data mais recente: a do artigo, se ele foi revisto depois da expansão.
+  if (x.updatedAt && x.updatedAt > a.updatedAt) a.updatedAt = x.updatedAt;
 }
 
 export function getArticlesByNiche(nicheId: string): BlogArticle[] {

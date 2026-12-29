@@ -355,20 +355,24 @@ export const articlesMeta: ArticleMeta[] = [
   "id": "bpc-loas",
   "nicheId": "previdenciario",
   "slug": "bpc-loas",
-  "title": "BPC/LOAS: Benefício para Idosos e Pessoas com Deficiência",
-  "excerpt": "O BPC/LOAS garante um salário mínimo mensal a idosos e pessoas com deficiência em situação de vulnerabilidade. Saiba se você tem direito.",
-  "metaDescription": "Conheça o BPC/LOAS: benefício de um salário mínimo para idosos e pessoas com deficiência de baixa renda. Saiba se você tem direito.",
+  "title": "BPC/LOAS em 2027: Valor, Limite de Renda e Quem Tem Direito (Idoso e Pessoa com Deficiência)",
+  "excerpt": "O BPC/LOAS paga um salário mínimo por mês, R$ 1.743,00 a partir de 1º de janeiro de 2027, ao idoso com 65 anos ou mais e à pessoa com deficiência de baixa renda. Veja o limite de renda e como pedir.",
+  "metaDescription": "BPC/LOAS 2027: R$ 1.743,00 por mês ao idoso de 65 anos ou mais e à pessoa com deficiência. Renda por pessoa de até R$ 435,75, CadÚnico e como pedir.",
   "keywords": [
    "BPC",
    "LOAS",
+   "BPC 2027",
+   "valor do BPC 2027",
+   "LOAS 2027",
+   "limite de renda BPC",
    "benefício assistencial",
    "salário mínimo idoso",
    "benefício deficiente",
    "baixa renda INSS"
   ],
-  "updatedAt": "2026-11-05",
-  "readingTime": 6,
-  "documentsCount": 6
+  "updatedAt": "2026-12-28",
+  "readingTime": 8,
+  "documentsCount": 7
  },
  {
   "id": "prisao-flagrante",

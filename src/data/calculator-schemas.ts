@@ -351,25 +351,6 @@ export function getCalculatorSchemas(calculatorId: string) {
   };
 }
 
-// Generate ItemList schema for the main calculators page
-export function getCalculatorListSchema() {
-  const items = Object.values(calculatorSchemas).map((calc, index) => ({
-    "@type": "ListItem",
-    "position": index + 1,
-    "name": calc.name,
-    "url": calc.url
-  }));
-
-  return {
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    "name": "Calculadoras Jurídicas",
-    "description": "Lista completa de calculadoras jurídicas para cálculos trabalhistas, previdenciários, familiares e cíveis.",
-    "numberOfItems": items.length,
-    "itemListElement": items
-  };
-}
-
 // Generate BreadcrumbList schema
 export function getBreadcrumbSchema(calculatorId: string) {
   const data = calculatorSchemas[calculatorId];

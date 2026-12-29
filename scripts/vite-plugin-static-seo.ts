@@ -466,6 +466,7 @@ async function loadData(root: string) {
       cityPage: await load("src/data/city-page.ts"),
       calcInfo: await load("src/data/calculator-config.ts"),
       calcSchemas: await load("src/data/calculator-schemas.ts"),
+      calcIndice: await load("src/data/calculadoras-indice.ts"),
       redirects: await load("src/data/article-redirects.ts"),
       routeRedirects: await load("src/data/route-redirects.ts"),
       noindex: await load("src/data/noindex-paths.ts"),
@@ -1095,19 +1096,53 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
     });
   }
   if (calcRoutes.length) {
+    // Mesmo conteúdo da página React, lido de src/data/calculadoras-indice.ts (item 154 do SEO-LOOP). Até 29/12/2026
+    // o HTML pronto tinha só os nomes das calculadoras (72 palavras), sem a introdução, a descrição de cada uma, o
+    // contato e as perguntas que a página mostra.
+    const ci = d.calcIndice;
+    const indice: { href: string; title: string; description: string; features: string[] }[] = ci?.CALCULADORAS_INDICE || [];
+    if (indice.length) {
+      const hrefs = indice.map((c) => c.href);
+      const faltam = calcRoutes.filter((r) => !hrefs.includes(r));
+      const sobram = hrefs.filter((h) => !calcRoutes.includes(h));
+      if (faltam.length || sobram.length)
+        console.warn(
+          `[static-seo] AVISO: a lista de /calculadoras (src/data/calculadoras-indice.ts) difere de calculator-config.ts. ` +
+            `Faltam: ${faltam.join(", ") || "nenhuma"}. Sobram: ${sobram.join(", ") || "nenhuma"}.`,
+        );
+    }
     pages.push({
       route: "/calculadoras",
-      title: "Calculadoras de Direitos | Rescisão, FGTS, INSS e outras",
+      title: ci?.CALCULADORAS_TITULO || "Calculadoras de Direitos | Rescisão, FGTS, INSS e outras",
       description:
+        ci?.CALCULADORAS_DESCRICAO ||
         "Calculadoras de rescisão, horas extras, FGTS, seguro-desemprego, pensão, aposentadoria e outras, com os valores do ano e a regra da lei.",
       h1: "Calculadoras de direitos",
-      linkGroups: [
-        {
-          h2: "Calculadoras",
-          links: Object.values(calcInfo).map((c: any) => ({ href: c.url, label: calcSchemas.find((x) => x.url === abs(c.url))?.name || c.title })),
-        },
+      intro: ci?.CALCULADORAS_INTRO,
+      html: indice.length
+        ? indice
+            .map(
+              (c) =>
+                `<h2><a href="${esc(c.href)}">${esc(c.title)}</a></h2>\n<p>${esc(c.description)}</p>\n` +
+                `<ul>${c.features.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>`,
+            )
+            .join("\n")
+        : undefined,
+      sections: ci?.CALCULADORAS_CONTATO ? [{ h2: ci.CALCULADORAS_CONTATO.titulo, paragraphs: [ci.CALCULADORAS_CONTATO.texto] }] : [],
+      faq: ((ci?.PERGUNTAS_CALCULADORAS || []) as { pergunta: string; resposta: string }[]).map((p) => ({ q: p.pergunta, a: p.resposta })),
+      // Sem o índice (arquivo não carregou), volta à lista de links de antes.
+      linkGroups: indice.length
+        ? []
+        : [
+            {
+              h2: "Calculadoras",
+              links: Object.values(calcInfo).map((c: any) => ({ href: c.url, label: calcSchemas.find((x) => x.url === abs(c.url))?.name || c.title })),
+            },
+          ],
+      jsonLd: [
+        ...(ci?.listaDeCalculadorasLd ? [ci.listaDeCalculadorasLd()] : []),
+        breadcrumb([home, { name: "Calculadoras", path: "/calculadoras" }]),
       ],
-      jsonLd: [breadcrumb([home, { name: "Calculadoras", path: "/calculadoras" }])],
     });
   }
 

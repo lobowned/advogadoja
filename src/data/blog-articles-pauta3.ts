@@ -688,9 +688,10 @@ export const pauta3Articles: BlogArticle[] = [
       whenYouHaveRight: [
         "Aposentadoria, pensão ou auxílio do INSS no valor do salário mínimo: passa a R$ 1.743,00 em 1º/1/2027",
         "BPC/LOAS: R$ 1.743,00, para família com renda de até R$ 435,75 por pessoa",
-        "Pai segurado do INSS, inclusive o aposentado que voltou a trabalhar: licença-paternidade de 10 dias e salário-paternidade a partir de 1º/1/2027",
+        "Pai com carteira assinada: licença-paternidade de 10 dias a partir de 1º/1/2027",
+        "Pai segurado do INSS, inclusive o aposentado que voltou a trabalhar: salário-paternidade a partir de 1º/1/2027",
         "MEI com contribuição ao INSS vencida até 13/10/2026: perdão automático, desde que pague em dia os DAS de janeiro a junho de 2027",
-        "Quem já contribuía antes de 13/11/2019: regra de pontos com 94 (mulher) e 104 (homem) e idade mínima de 60 e 65 anos",
+        "Quem já contribuía antes de 13/11/2019: na regra de pontos, 94 (mulher) e 104 (homem); na regra da idade mínima, 60 e 65 anos; nas duas, 30 e 35 anos de contribuição",
         "Quem trabalhou com carteira assinada em 2025 e ganhou em média até R$ 2.874,00 por mês: abono PIS/Pasep a partir de 15/2/2027",
         "Empregados em geral: jornada de até 42 horas por semana, e de até 40 horas a partir de 16/12/2027",
       ],

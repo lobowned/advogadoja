@@ -4113,14 +4113,14 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
 
 **Se seus direitos forem violados**
 - Sindicato da categoria (químicos e petroquímicos, petroleiros ou metalúrgicos, conforme a empresa); a convenção ou o acordo coletivo pode garantir direitos além da lei
-- Varas do Trabalho de Camaçari (endereço atualizado em trt5.jus.br)
+- Varas do Trabalho de Camaçari, no Fórum Barachísio Lisboa, Av. do Contorno, s/nº, Centro, telefone 0800 071 0404 (site do TRT5, consultado em 29/12/2026)
 - Ministério do Trabalho: Alô Trabalho 158 ou denuncia.sit.trabalho.gov.br
 - O prazo para cobrar na Justiça é de 5 anos, até 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX)`,
     area: 'trabalhista',
     keywords: ['trabalhadores polo petroquímico camaçari', 'lei 5.811 petroleiros', 'turno de revezamento petroquímica', 'indenização saída do turno', 'sobreaviso petroleiro', 'hora noturna petroquímico', 'periculosidade camaçari', 'insalubridade polo petroquímico'],
     relatedQuestions: ['bahia-26', 'trab-7', 'trab-9'],
     metaDescription: 'Polo de Camaçari: petroquímicos têm a Lei 5.811/1972 (turno de 8h, folga a cada 3 turnos, indenização ao sair do turno), periculosidade e aposentadoria especial.',
-    updatedAt: '2026-12-28',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'bahia-26',

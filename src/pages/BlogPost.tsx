@@ -58,6 +58,7 @@ interface BlogPostProps {
 }
 
 import { triagemDoArtigo } from "@/lib/triagem-por-artigo";
+import { calculadoraDoArtigo } from "@/lib/calculadora-do-artigo";
 import { mensagemDaPagina, linkDoWhatsapp } from "@/lib/mensagem-da-pagina";
 import { trackWhatsappClick } from "@/lib/whatsapp-track";
 import { perguntasDoArtigo } from "@/lib/perguntas-do-artigo";
@@ -112,6 +113,8 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
   const readingTime = getArticleReadingTime(article.content);
   const articleUrl = `https://riccioadvocacia.online/artigos/${nicheId}/${slug}`;
   const triagem = triagemDoArtigo(nicheId, slug);
+  // Calculadora do mesmo assunto, quando houver (item 129 do SEO-LOOP); o HTML pronto mostra o mesmo link.
+  const calculadora = calculadoraDoArtigo(nicheId, slug);
   // Títulos das três partes fixas: os padrões, ou os próprios do artigo (content.titulos), iguais no HTML pronto.
   const tituloQuando = article.content.titulos?.quando ?? "Quando esse direito existe";
   const tituloDocumentos = article.content.titulos?.documentos ?? "Documentos Necessários";
@@ -456,6 +459,22 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
               <section className="mb-12">
                 <NewsletterSignup nicheId={nicheId} />
               </section>
+
+              {calculadora && (
+                <section className="mb-8" aria-label="Calculadora do assunto">
+                  <Card>
+                    <CardHeader>
+                      <CardTitle className="text-lg">Faça a conta: {calculadora.titulo}</CardTitle>
+                    </CardHeader>
+                    <CardContent className="space-y-3">
+                      <p className="text-muted-foreground">{calculadora.texto}</p>
+                      <Link to={calculadora.href} className="font-medium text-primary underline-offset-4 hover:underline">
+                        Abrir a calculadora →
+                      </Link>
+                    </CardContent>
+                  </Card>
+                </section>
+              )}
 
               {/* CTA */}
               <section className="mb-12">

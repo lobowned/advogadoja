@@ -475,6 +475,7 @@ async function loadData(root: string) {
       perguntasDaCidade: await load("src/data/perguntas-da-cidade.ts"),
       triagemDaCidade: await load("src/data/triagem-cidade.ts"),
       triagemDoArtigo: await load("src/lib/triagem-por-artigo.ts"),
+      calculadoraDoArtigo: await load("src/lib/calculadora-do-artigo.ts"),
       perguntasDoArtigo: await load("src/lib/perguntas-do-artigo.ts"),
       tituloPergunta: await load("src/lib/seo/titulo-pergunta.ts"),
       componentSources: Object.fromEntries(
@@ -748,6 +749,8 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
     const perguntasRel: any[] = d.perguntasDoArtigo?.perguntasDoArtigo?.(a, d.faqsMeta?.faqsMeta || []) || [];
     // O mesmo destino de triagem que a página React (BlogPost) mostra no artigo
     const triagemArt = d.triagemDoArtigo?.triagemDoArtigo?.(a.nicheId, a.slug) || null;
+    // A mesma calculadora do assunto que a página React mostra (src/lib/calculadora-do-artigo.ts, item 129)
+    const calcArt = d.calculadoraDoArtigo?.calculadoraDoArtigo?.(a.nicheId, a.slug) || null;
     pages.push({
       route,
       ogType: "article",
@@ -763,6 +766,7 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       ],
       links: [
         ...(triagemArt?.href ? [{ href: triagemArt.href, label: triagemArt.titulo }] : []),
+        ...(calcArt ? [{ href: calcArt.href, label: calcArt.titulo }] : []),
         ...relacionados.map((r) => ({ href: `/artigos/${r.nicheId}/${r.slug}`, label: r.title })),
         { href: `/artigos/${a.nicheId}`, label: niche?.name || "Artigos" },
         { href: "/guias", label: "Guias jurídicos por área" },

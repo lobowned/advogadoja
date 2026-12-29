@@ -11,7 +11,9 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import BlogCard from "@/components/BlogCard";
-import { niches, getArticlesByNiche, getArticleBySlug, getNicheInfo } from "@/data/blog-articles";
+// Índice leve dos artigos (sem o texto): a página não baixa o texto de todos os artigos.
+import { liveArticlesMeta } from "@/data/blog-articles-meta";
+import { niches, getNicheInfo } from "@/data/article-niches";
 import { LOCAL_PAGE_ROUTES, LOCAL_CITY_NAMES } from "@/data/local-page-keys";
 import { nicheData } from "@/data/niche-pages";
 import { trackWhatsappClick } from "@/lib/whatsapp-track";
@@ -48,12 +50,12 @@ const NicheLanding = () => {
   // Destaques da área primeiro (artigos novos ou mais procurados), completando até 3 com os demais.
   const destacados = nicheId
     ? (data?.destaques ?? []).flatMap((s) => {
-        const a = getArticleBySlug(nicheId, s);
+        const a = liveArticlesMeta.find((x) => x.nicheId === nicheId && x.slug === s);
         return a ? [a] : [];
       })
     : [];
   const articles = nicheId
-    ? [...destacados, ...getArticlesByNiche(nicheId).filter((a) => !destacados.includes(a))].slice(0, 3)
+    ? [...destacados, ...liveArticlesMeta.filter((a) => a.nicheId === nicheId && !destacados.includes(a))].slice(0, 3)
     : [];
   
   if (!data || !nicheInfo) {

@@ -404,6 +404,7 @@ const meta = blogArticles.map(a => ({
   slug: a.slug,
   title: a.title,
   excerpt: a.excerpt,
+  metaDescription: a.metaDescription,
   keywords: a.keywords,
   updatedAt: a.updatedAt,
   readingTime: getArticleReadingTime(a.content),
@@ -418,6 +419,7 @@ export type ArticleMeta = {
   slug: string;
   title: string;
   excerpt: string;
+  metaDescription: string;
   keywords: string[];
   updatedAt: string;
   readingTime: number;

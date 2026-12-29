@@ -6,6 +6,7 @@ export type ArticleMeta = {
   slug: string;
   title: string;
   excerpt: string;
+  metaDescription: string;
   keywords: string[];
   updatedAt: string;
   readingTime: number;
@@ -21,6 +22,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "demissao-sem-justa-causa",
   "title": "Demissão sem Justa Causa: Conheça Todos os Seus Direitos",
   "excerpt": "Entenda quais são todos os seus direitos ao ser demitido sem justa causa, incluindo FGTS, multa de 40%, aviso prévio e seguro-desemprego.",
+  "metaDescription": "Saiba todos os seus direitos na demissão sem justa causa: verbas rescisórias, FGTS, multa 40%, seguro-desemprego. Guia completo com advogado trabalhista.",
   "keywords": [
    "demissão sem justa causa",
    "verbas rescisórias",
@@ -39,6 +41,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "acidente-trabalho",
   "title": "Acidente de Trabalho: Direitos e Como Proceder",
   "excerpt": "Conheça seus direitos após um acidente de trabalho: estabilidade de 12 meses, auxílio-doença acidentário, e como buscar indenização.",
+  "metaDescription": "Sofreu acidente de trabalho? Saiba seus direitos: estabilidade, CAT, auxílio-doença acidentário, indenização. Fale com um advogado.",
   "keywords": [
    "acidente de trabalho",
    "CAT",
@@ -57,6 +60,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "horas-extras",
   "title": "Horas Extras Não Pagas: Como Cobrar Seus Direitos",
   "excerpt": "Entenda como funcionam as horas extras, quanto você deve receber por elas e como cobrar na Justiça caso não tenha sido pago corretamente.",
+  "metaDescription": "Trabalhou horas extras e não recebeu? Saiba como calcular, provar e cobrar na Justiça. Advogado trabalhista explica seus direitos.",
   "keywords": [
    "horas extras",
    "hora extra não paga",
@@ -75,6 +79,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "assedio-moral",
   "title": "Assédio Moral no Trabalho: Identificar e Combater",
   "excerpt": "Aprenda a identificar o assédio moral no trabalho, como reunir provas e quais medidas legais tomar para proteger seus direitos.",
+  "metaDescription": "Está sofrendo assédio moral no trabalho? Saiba identificar, reunir provas e buscar indenização. Fale com um advogado.",
   "keywords": [
    "assédio moral",
    "assédio no trabalho",
@@ -93,6 +98,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "rescisao-indireta",
   "title": "Rescisão Indireta: Quando o Empregado Pode “Demitir” a Empresa",
   "excerpt": "Entenda quando a falta grave do empregador permite encerrar o contrato com os mesmos direitos da dispensa sem justa causa, e como fazer o pedido com segurança.",
+  "metaDescription": "A empresa atrasa salário, não deposita FGTS ou comete assédio? Entenda a rescisão indireta (art. 483 da CLT), como pedir, as provas e os direitos envolvidos.",
   "keywords": [
    "rescisão indireta",
    "falta grave empregador",
@@ -113,6 +119,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "verbas-rescisorias-o-que-voce-tem-direito",
   "title": "Verbas Rescisórias: Tudo Que Você Tem Direito na Demissão",
   "excerpt": "Guia completo sobre as verbas previstas em lei para quem é demitido ou pede demissão. Entenda cada parcela e como conferir o cálculo.",
+  "metaDescription": "Saiba exatamente o que você deve receber na demissão: FGTS, multa 40%, férias, 13º. Entenda cada verba e como calcular sua rescisão.",
   "keywords": [
    "verbas rescisórias",
    "calcular rescisão",
@@ -131,6 +138,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "adicional-noturno-calcular-direitos",
   "title": "Adicional Noturno: Como Calcular e Quem Tem Direito",
   "excerpt": "Entenda o horário noturno de cada categoria, a hora reduzida, como calcular o adicional e a hora extra noturna, e como cobrar o que não foi pago.",
+  "metaDescription": "Trabalha à noite? Entenda o adicional noturno de 20%, a hora reduzida de 52min30s, a prorrogação após as 5h, os reflexos e como cobrar valores não pagos.",
   "keywords": [
    "adicional noturno",
    "trabalho noturno",
@@ -150,6 +158,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "ferias-nao-pagas-como-receber",
   "title": "Férias Vencidas e Não Pagas: Quando Recebe em Dobro e Como Cobrar",
   "excerpt": "Saiba quando você tem direito a receber férias em dobro e como cobrar férias não pagas ou vencidas do seu empregador.",
+  "metaDescription": "Férias vencidas: prazo para a empresa conceder, quando são pagas em dobro (art. 137 da CLT), atraso no pagamento depois da ADPF 501 e férias na rescisão.",
   "keywords": [
    "férias não pagas",
    "férias vencidas",
@@ -168,6 +177,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "desvio-funcao-acumulo-funcoes",
   "title": "Desvio e Acúmulo de Função: Quando Há Direito a Diferenças Salariais",
   "excerpt": "Entenda a diferença entre desvio de função, acúmulo de função e equiparação salarial, quando cada um gera direito a diferenças e como provar.",
+  "metaDescription": "Faz o trabalho de outro cargo ou acumula funções sem receber a mais? Entenda desvio e acúmulo de função, equiparação salarial, provas e prazos para cobrar.",
   "keywords": [
    "desvio de função",
    "acúmulo de função",
@@ -187,6 +197,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "pejotizacao-vinculo-empregaticio",
   "title": "Pejotização: Quando o Contrato PJ Esconde um Vínculo de Emprego",
   "excerpt": "Entenda quando a contratação como PJ ou MEI é legítima, quando é fraude trabalhista e como buscar o reconhecimento do vínculo de emprego com os direitos da CLT.",
+  "metaDescription": "Trabalha como PJ ou MEI, mas cumpre horário e recebe ordens? Entenda quando a pejotização é fraude, como provar o vínculo e quais direitos podem ser cobrados.",
   "keywords": [
    "pejotização",
    "vínculo empregatício",
@@ -207,6 +218,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "divorcio-consensual",
   "title": "Divórcio Consensual em Cartório ou na Justiça: Passo a Passo",
   "excerpt": "Quando o casal está de acordo, o divórcio pode ser feito em cartório, inclusive online pelo e-Notariado e, desde 2024, com filhos menores se guarda, visitas e pensão já foram resolvidas na Justiça. Veja requisitos, documentos e custos.",
+  "metaDescription": "Divórcio consensual em cartório, inclusive online e, desde 2024, com filhos menores: requisitos, documentos, gratuidade, advogado e quando precisa de juiz.",
   "keywords": [
    "divórcio consensual",
    "divórcio em cartório",
@@ -226,6 +238,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "pensao-alimenticia",
   "title": "Pensão Alimentícia: Direitos, Valores e Como Pedir",
   "excerpt": "Saiba como funciona a pensão alimentícia, como calcular o valor adequado, como fazer o pedido e o que fazer quando o devedor não paga.",
+  "metaDescription": "Precisa pedir pensão alimentícia para seu filho? Saiba qual o valor correto, como fazer o pedido e o que fazer se não pagarem.",
   "keywords": [
    "pensão alimentícia",
    "alimentos",
@@ -244,6 +257,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "guarda-filhos-compartilhada-unilateral",
   "title": "Guarda de Filhos: Compartilhada, Unilateral e Alternada",
   "excerpt": "Conheça os tipos de guarda, como o juiz decide pelo melhor interesse da criança, como funciona a convivência e quando é possível pedir a mudança da guarda.",
+  "metaDescription": "Separou e precisa definir a guarda? Entenda a guarda compartilhada, unilateral e alternada, a convivência, a mudança de cidade e como pedir ou revisar a guarda.",
   "keywords": [
    "guarda de filhos",
    "guarda compartilhada",
@@ -264,6 +278,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "danos-morais",
   "title": "Danos Morais: Quando Você Tem Direito a Indenização",
   "excerpt": "Entenda o que caracteriza dano moral, quando você tem direito a indenização, como calcular o valor e como entrar com a ação.",
+  "metaDescription": "Sofreu ofensa, humilhação ou constrangimento? Saiba quando você tem direito a indenização por danos morais e quanto pode receber.",
   "keywords": [
    "danos morais",
    "indenização",
@@ -282,6 +297,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "cobranca",
   "title": "Ação de Cobrança: Como Recuperar Seu Dinheiro",
   "excerpt": "Aprenda como cobrar uma dívida judicialmente, quais provas são necessárias e como funciona o processo de cobrança.",
+  "metaDescription": "Alguém te deve dinheiro e não paga? Saiba como fazer ação de cobrança, quais documentos precisa e como recuperar o valor.",
   "keywords": [
    "ação de cobrança",
    "cobrar dívida",
@@ -300,6 +316,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "aposentadoria",
   "title": "Aposentadoria pelo INSS: Regras Atuais e Regras de Transição",
   "excerpt": "Guia das regras de aposentadoria após a Reforma da Previdência: regra definitiva, as cinco transições, como o valor é calculado e como escolher a melhor opção.",
+  "metaDescription": "Entenda as regras de aposentadoria após a Reforma de 2019: idade mínima, regra dos pontos, idade progressiva, pedágios de 50% e 100% e como pedir.",
   "keywords": [
    "aposentadoria",
    "regras de transição",
@@ -321,6 +338,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "auxilio-doenca",
   "title": "Auxílio-Doença: Como Pedir e Quando Você Tem Direito",
   "excerpt": "Entenda como funciona o auxílio-doença, quais os requisitos, como agendar a perícia e o que fazer se o benefício for negado.",
+  "metaDescription": "Está doente e não consegue trabalhar? Saiba como pedir auxílio-doença no INSS, passar na perícia e o que fazer se for negado.",
   "keywords": [
    "auxílio-doença",
    "benefício por incapacidade",
@@ -339,6 +357,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "bpc-loas",
   "title": "BPC/LOAS: Benefício para Idosos e Pessoas com Deficiência",
   "excerpt": "O BPC/LOAS garante um salário mínimo mensal a idosos e pessoas com deficiência em situação de vulnerabilidade. Saiba se você tem direito.",
+  "metaDescription": "Conheça o BPC/LOAS: benefício de um salário mínimo para idosos e pessoas com deficiência de baixa renda. Saiba se você tem direito.",
   "keywords": [
    "BPC",
    "LOAS",
@@ -357,6 +376,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "prisao-flagrante-direitos",
   "title": "Prisão em Flagrante: Direitos do Preso e o Que a Família Deve Fazer",
   "excerpt": "Entenda o que é o flagrante, os direitos de quem é preso, como funciona a audiência de custódia e quais são os caminhos para a liberdade.",
+  "metaDescription": "Familiar preso em flagrante? Entenda os direitos do preso, a audiência de custódia, a fiança, a liberdade provisória e o que fazer nas primeiras horas.",
   "keywords": [
    "prisão em flagrante",
    "preso em flagrante",
@@ -377,6 +397,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "habeas-corpus",
   "title": "Habeas Corpus: Quando e Como Pedir a Liberdade",
   "excerpt": "O habeas corpus é a ação constitucional que protege a liberdade de locomoção. Entenda quando cabe, quem pode impetrar, como é julgado e seus limites.",
+  "metaDescription": "Prisão ilegal, sem fundamentação ou com excesso de prazo? Entenda quando cabe habeas corpus, preventivo ou liberatório, quem pode impetrar e como é julgado.",
   "keywords": [
    "habeas corpus",
    "pedido de liberdade",
@@ -397,6 +418,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "violencia-domestica",
   "title": "Violência Doméstica: Proteção e Direitos da Vítima",
   "excerpt": "Conheça seus direitos contra a violência doméstica, como pedir medida protetiva e onde buscar ajuda pela Lei Maria da Penha.",
+  "metaDescription": "Está sofrendo violência doméstica? Saiba como pedir medida protetiva, onde denunciar e quais seus direitos pela Lei Maria da Penha.",
   "keywords": [
    "violência doméstica",
    "Lei Maria da Penha",
@@ -415,6 +437,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "adicional-insalubridade-periculosidade",
   "title": "Adicional de Insalubridade e Periculosidade: Seus Direitos",
   "excerpt": "Conheça as diferenças entre insalubridade e periculosidade, quando cada adicional é devido e como calcular o adicional.",
+  "metaDescription": "Trabalha em ambiente insalubre ou perigoso? Saiba se tem direito ao adicional de 10%, 20%, 30% ou 40%. Guia completo com advogado.",
   "keywords": [
    "adicional insalubridade",
    "trabalho insalubre",
@@ -434,6 +457,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "multa-477-atraso-rescisao",
   "title": "Multa do Artigo 477: Atraso nas Verbas Rescisórias",
   "excerpt": "Entenda o prazo legal para pagamento das verbas rescisórias e como cobrar a multa quando a empresa atrasa.",
+  "metaDescription": "A empresa atrasou o pagamento das verbas rescisórias? A lei prevê multa de um salário nesse caso. Entenda quando ela se aplica.",
   "keywords": [
    "multa 477 CLT",
    "atraso verbas rescisórias",
@@ -452,6 +476,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "trabalhei-sem-carteira-assinada-como-provar",
   "title": "Trabalhei Sem Carteira Assinada: Como Provar e o Que Cobrar",
   "excerpt": "O que a lei considera vínculo de emprego, quais provas servem para quem nunca teve um papel assinado, qual é o prazo e o que pode ser cobrado.",
+  "metaDescription": "Trabalhou sem registro? Veja o que é vínculo de emprego, que provas servem (mensagens, Pix, testemunhas), o prazo para cobrar e o que pode ser pedido.",
   "keywords": [
    "trabalhei sem carteira assinada",
    "reconhecimento de vínculo empregatício",
@@ -470,6 +495,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "inss-negou-auxilio-doenca-o-que-fazer",
   "title": "INSS Negou ou Cortou o Auxílio-Doença: O Que Fazer",
   "excerpt": "Como ler o motivo da negativa, quais são os caminhos depois dela e que documentos pesam na hora de mostrar que a pessoa não tem condição de trabalhar.",
+  "metaDescription": "O INSS negou ou cortou o auxílio-doença? Veja como ler o motivo da negativa, os caminhos (novo pedido, recurso ou Justiça) e os documentos que ajudam.",
   "keywords": [
    "inss negou auxilio doença",
    "auxilio doença negado",
@@ -488,6 +514,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "bpc-loas-negado-o-que-fazer",
   "title": "BPC/LOAS Negado: Motivos Mais Comuns e o Que Fazer",
   "excerpt": "Os motivos mais comuns de negativa do BPC, o que conferir na decisão do INSS e quais são os caminhos: corrigir o cadastro, recorrer ou ir à Justiça.",
+  "metaDescription": "O INSS negou o BPC/LOAS? Veja os motivos mais comuns (renda, CadÚnico, avaliação da deficiência), o que conferir na decisão e os caminhos depois da negativa.",
   "keywords": [
    "bpc negado",
    "loas negado",
@@ -506,6 +533,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "empresa-nao-depositou-fgts-o-que-fazer",
   "title": "Empresa Não Depositou o FGTS: Como Conferir e o Que Fazer",
   "excerpt": "Como conferir os depósitos, o que pode ser cobrado quando faltam, como isso afeta a multa de 40% e em que situação a falta permite pedir a rescisão por culpa da empresa.",
+  "metaDescription": "A empresa não depositou o FGTS? Veja como conferir o extrato, o que pode ser cobrado, o efeito na multa de 40% e quando a falta permite sair do emprego.",
   "keywords": [
    "empresa não depositou fgts",
    "fgts não depositado o que fazer",
@@ -524,6 +552,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "atraso-cancelamento-voo-direitos",
   "title": "Atraso e Cancelamento de Voo: Todos os Seus Direitos",
   "excerpt": "Conheça todos os seus direitos quando um voo atrasa, é cancelado ou há overbooking. Saiba quanto você pode receber de indenização.",
+  "metaDescription": "Voo atrasou ou foi cancelado? Saiba seus direitos: assistência material, reacomodação e indenização. Veja o que a ANAC e o CDC garantem.",
   "keywords": [
    "atraso de voo indenização",
    "voo cancelado direitos",
@@ -542,6 +571,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "overbooking-extravio-bagagem",
   "title": "Overbooking e Extravio de Bagagem: Direitos do Passageiro",
   "excerpt": "Entenda seus direitos na preterição de embarque e no extravio, atraso ou dano da bagagem, os prazos da ANAC e como buscar ressarcimento e indenização.",
+  "metaDescription": "Foi impedido de embarcar por overbooking ou teve a mala extraviada? Entenda a Resolução ANAC 400, a compensação, a assistência material, os prazos e a indenização.",
   "keywords": [
    "overbooking",
    "preterição de embarque",
@@ -562,6 +592,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "negativacao-indevida-spc-serasa",
   "title": "Negativação Indevida no SPC e Serasa: Como Limpar o Nome e Buscar Indenização",
   "excerpt": "Entenda quando a inclusão no SPC, Serasa ou Boa Vista é indevida, o que dizem as súmulas do STJ, os prazos para retirada e como agir para limpar o nome.",
+  "metaDescription": "Nome sujo por dívida que você não tem ou já pagou? Entenda a negativação indevida, a Súmula 385 do STJ, os prazos de baixa e como pedir exclusão e indenização.",
   "keywords": [
    "negativação indevida",
    "nome sujo indevido",
@@ -582,6 +613,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "plano-saude-negativa-cobertura",
   "title": "Plano de Saúde Negou Cobertura ou Cirurgia? Direitos e Como Pedir Liminar",
   "excerpt": "Guia completo para quem teve cirurgia, exame ou tratamento negado: quando a negativa é abusiva, prazos da ANS, carência, rol, liminar e danos morais.",
+  "metaDescription": "O plano negou cirurgia, exame, internação ou tratamento? Entenda o rol da ANS após a Lei 14.454/2022, carência, prazos de autorização e como pedir liminar na urgência.",
   "keywords": [
    "plano de saúde negou cirurgia",
    "negativa de cobertura",
@@ -602,6 +634,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "simular-aposentadoria-meu-inss",
   "title": "Como Simular Sua Aposentadoria no Meu INSS",
   "excerpt": "Aprenda passo a passo como usar o Meu INSS para simular sua aposentadoria, verificar tempo de contribuição e planejar o futuro.",
+  "metaDescription": "Aprenda a fazer a simulação de aposentadoria no app Meu INSS. Veja quando pode se aposentar e quanto vai receber. Tutorial completo.",
   "keywords": [
    "simular aposentadoria",
    "Meu INSS",
@@ -620,6 +653,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "divorcio-litigioso",
   "title": "Divórcio Litigioso: Quando Não Há Acordo",
   "excerpt": "Saiba como funciona o divórcio quando não há acordo, os passos do processo, quanto tempo demora e como proteger seus interesses.",
+  "metaDescription": "Não consegue acordo com seu cônjuge? Entenda como funciona o divórcio litigioso, quanto tempo leva e como proteger seus direitos.",
   "keywords": [
    "divórcio litigioso",
    "divórcio sem acordo",
@@ -638,6 +672,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "revisao-pensao-alimenticia-2025",
   "title": "Revisão de Pensão Alimentícia 2025: Como Aumentar ou Diminuir",
   "excerpt": "Entenda quando e como pedir revisão do valor da pensão alimentícia, seja para aumentar ou diminuir, e o impacto do novo salário mínimo.",
+  "metaDescription": "Precisa revisar o valor da pensão? Saiba quando pode pedir aumento ou redução. Veja quando a mudança de renda justifica.",
   "keywords": [
    "revisão pensão",
    "aumentar pensão",
@@ -656,6 +691,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "juizado-especial-pequenas-causas",
   "title": "Juizado Especial (Pequenas Causas): Guia Completo",
   "excerpt": "Aprenda como funciona o Juizado Especial, quando você pode usar, se precisa de advogado e quanto tempo demora.",
+  "metaDescription": "Precisa processar alguém? Saiba como usar o Juizado Especial: causas até 40 salários mínimos, sem advogado até 20 e sem custas no 1º grau.",
   "keywords": [
    "pequenas causas",
    "juizado especial",
@@ -674,6 +710,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "crimes-transito-embriaguez-volante",
   "title": "Crimes de Trânsito: Embriaguez, Homicídio e Defesa",
   "excerpt": "Entenda os principais crimes de trânsito, as penas previstas, quando há prisão e como se defender adequadamente.",
+  "metaDescription": "Foi pego na Lei Seca ou envolvido em acidente grave? Saiba as penas, como se defender e quando pode haver prisão.",
   "keywords": [
    "embriaguez volante",
    "crime trânsito",
@@ -692,6 +729,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "intervalo-intrajornada-almoco",
   "title": "Intervalo Intrajornada: Seus Direitos ao Horário de Almoço",
   "excerpt": "Saiba quais são seus direitos em relação ao intervalo de almoço e o que fazer quando a empresa não concede o tempo mínimo.",
+  "metaDescription": "Não tem intervalo de almoço completo? Veja o que a CLT prevê para o intervalo não concedido e como conferir o seu caso.",
   "keywords": [
    "intervalo intrajornada",
    "horário almoço",
@@ -710,6 +748,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "estabilidade-provisoria-emprego",
   "title": "Estabilidade no Emprego: Gestante, CIPA, Acidente e Mais",
   "excerpt": "Conheça todas as situações que garantem estabilidade provisória no emprego e o que fazer se for demitido irregularmente.",
+  "metaDescription": "Saiba quem tem estabilidade no emprego: gestante, membro CIPA, acidentado, pré-aposentadoria. Não pode ser demitido!",
   "keywords": [
    "estabilidade emprego",
    "estabilidade gestante",
@@ -728,6 +767,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "home-office-teletrabalho-direitos",
   "title": "Home Office e Teletrabalho: Direitos e Deveres em 2025",
   "excerpt": "Entenda seus direitos no home office: quem deve fornecer equipamentos, controle de jornada, horas extras e ajuda de custo.",
+  "metaDescription": "Trabalha de casa? Conheça seus direitos no home office: equipamentos, jornada, horas extras, ajuda de custo e mais.",
   "keywords": [
    "home office",
    "teletrabalho",
@@ -746,6 +786,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "demissao-justa-causa",
   "title": "Demissão por Justa Causa: Quando é Válida e Como Reverter",
   "excerpt": "Entenda quando a demissão por justa causa é válida, quais seus direitos e como contestar se foi injusta.",
+  "metaDescription": "Foi demitido por justa causa? Saiba quando é válida, quais os motivos legais e como reverter na Justiça. Advogado explica.",
   "keywords": [
    "justa causa",
    "demissão por justa causa",
@@ -764,6 +805,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "uniao-estavel-direitos",
   "title": "União Estável: Direitos, Reconhecimento e Dissolução",
   "excerpt": "Entenda o que é união estável, quais são seus direitos, como formalizar e como proceder na dissolução.",
+  "metaDescription": "Vive em união estável? Conheça seus direitos: bens, herança, pensão. Saiba como formalizar e dissolver. Advogado de família.",
   "keywords": [
    "união estável",
    "direitos união estável",
@@ -782,6 +824,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "reconhecimento-paternidade",
   "title": "Reconhecimento de Paternidade: Voluntário e Judicial",
   "excerpt": "Saiba como funciona o reconhecimento de paternidade, seja voluntário ou por ação judicial com exame de DNA.",
+  "metaDescription": "Precisa reconhecer ou provar paternidade? Saiba como fazer: DNA, registro, pensão alimentícia. Advogado de família explica.",
   "keywords": [
    "reconhecimento paternidade",
    "teste DNA",
@@ -800,6 +843,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "inventario-heranca",
   "title": "Inventário e Herança: Como Funciona a Sucessão de Bens",
   "excerpt": "Entenda como funciona o inventário, quem são os herdeiros, prazos, custos e como é feita a divisão dos bens.",
+  "metaDescription": "Perdeu familiar e precisa fazer inventário? Saiba como funciona: prazos, custos, documentos e partilha de bens. Advogado explica.",
   "keywords": [
    "inventário",
    "herança",
@@ -819,6 +863,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "testamento-tipos-validade",
   "title": "Testamento: Tipos, Validade e Como Fazer",
   "excerpt": "Conheça os tipos de testamento, quando é válido, como fazer e quais são seus limites legais.",
+  "metaDescription": "Quer fazer testamento? Conheça os tipos, regras de validade e como proteger seus bens e herdeiros. Advogado explica.",
   "keywords": [
    "testamento",
    "tipos testamento",
@@ -837,6 +882,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "despejo-falta-pagamento",
   "title": "Ação de Despejo por Falta de Pagamento: Guia para Proprietários",
   "excerpt": "Guia completo para proprietários sobre como mover ação de despejo por falta de pagamento de aluguel.",
+  "metaDescription": "Inquilino não paga aluguel? Saiba como fazer despejo: procedimento, prazos, liminar e como receber valores atrasados.",
   "keywords": [
    "despejo",
    "falta pagamento",
@@ -855,6 +901,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "usucapiao-aquisicao-imovel",
   "title": "Usucapião em Cartório ou na Justiça: Como Adquirir Imóvel pela Posse",
   "excerpt": "Como funciona o usucapião, quantos anos de posse cada tipo exige e o passo a passo para fazer em cartório (extrajudicial) ou na Justiça.",
+  "metaDescription": "Usucapião: tipos e prazos, como fazer em cartório com ata notarial e planta, o que acontece se o vizinho não assinar e quando o caso vai à Justiça.",
   "keywords": [
    "usucapião",
    "usucapião extrajudicial",
@@ -875,6 +922,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "erro-medico-indenizacao",
   "title": "Erro Médico: Como Buscar Indenização",
   "excerpt": "Saiba como identificar erro médico, reunir provas e buscar indenização por danos causados por negligência ou imperícia.",
+  "metaDescription": "Sofreu erro médico ou negligência? Saiba como provar, quais indenizações pode receber e como processar hospital ou médico.",
   "keywords": [
    "erro médico",
    "negligência médica",
@@ -893,6 +941,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "acidente-transito-indenizacao",
   "title": "Acidente de Trânsito: Como Buscar Indenização",
   "excerpt": "Guia completo sobre direitos após acidente de trânsito: indenizações, seguros e como proceder.",
+  "metaDescription": "Sofreu acidente de trânsito? Saiba como buscar indenização: danos materiais, morais, lucros cessantes e seguros.",
   "keywords": [
    "acidente trânsito",
    "indenização acidente",
@@ -911,6 +960,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "contratos-distrato-rescisao",
   "title": "Contratos e Distrato: Direitos na Rescisão Contratual",
   "excerpt": "Entenda seus direitos ao rescindir contratos: quando pode sair, multas aplicáveis e como negociar o distrato.",
+  "metaDescription": "Quer rescindir contrato? Conheça seus direitos: distrato, multa, devolução de valores. Advogado explica como sair de contratos.",
   "keywords": [
    "distrato",
    "rescisão contrato",
@@ -929,6 +979,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "aposentadoria-por-invalidez-incapacidade-permanente",
   "title": "Aposentadoria por Invalidez: Direitos na Incapacidade Permanente",
   "excerpt": "Guia sobre a aposentadoria por incapacidade permanente: quem tem direito, carência, perícia, cálculo do valor, adicional de 25% e perícias de revisão.",
+  "metaDescription": "Não consegue mais trabalhar por doença ou acidente? Entenda os requisitos da aposentadoria por incapacidade permanente, a perícia, o valor e a revisão.",
   "keywords": [
    "aposentadoria por invalidez",
    "incapacidade permanente",
@@ -949,6 +1000,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "pensao-por-morte",
   "title": "Pensão por Morte: Quem Tem Direito, Valor e Duração",
   "excerpt": "Entenda as classes de dependentes, o cálculo da pensão após a reforma, a tabela de duração para cônjuges, os prazos para pedir e as regras de acumulação.",
+  "metaDescription": "Perdeu um familiar segurado do INSS? Entenda quem tem direito à pensão por morte, como é calculado o valor, quanto tempo dura e a acumulação com aposentadoria.",
   "keywords": [
    "pensão por morte",
    "dependentes INSS",
@@ -968,6 +1020,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "salario-maternidade",
   "title": "Salário-Maternidade: Quem Tem Direito e Como Pedir",
   "excerpt": "Guia completo sobre salário-maternidade: requisitos, valor, duração e como solicitar para CLT, autônoma ou desempregada.",
+  "metaDescription": "Vai ter filho? Conheça o salário-maternidade: quem tem direito, valor, duração e como solicitar. Vale para CLT, MEI e desempregada.",
   "keywords": [
    "salário maternidade",
    "licença maternidade",
@@ -986,6 +1039,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "revisao-aposentadoria",
   "title": "Revisão de Aposentadoria: Quando Vale a Pena Revisar",
   "excerpt": "Conheça as principais teses de revisão de aposentadoria e descubra se você pode aumentar seu benefício do INSS.",
+  "metaDescription": "Aposentadoria está baixa? Conheça as revisões ainda possíveis (erros no CNIS, tempo especial, teto) e saiba se vale a pena revisar.",
   "keywords": [
    "revisão aposentadoria",
    "revisão INSS",
@@ -1004,6 +1058,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "aposentadoria-rural",
   "title": "Aposentadoria Rural: Regras Especiais para Trabalhadores do Campo",
   "excerpt": "Entenda as regras especiais da aposentadoria rural: idade reduzida, documentos aceitos e como comprovar trabalho no campo.",
+  "metaDescription": "Trabalhou na roça? Conheça a aposentadoria rural: idade reduzida (55/60 anos), documentos aceitos e como provar atividade rural.",
   "keywords": [
    "aposentadoria rural",
    "trabalhador rural",
@@ -1022,6 +1077,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "direito-arrependimento-compras-online-7-dias",
   "title": "Direito de Arrependimento: Como Devolver Compras Online em 7 Dias",
   "excerpt": "Entenda como funciona o direito de arrependimento nas compras pela internet, telefone ou WhatsApp, como contar o prazo, o reembolso integral e as situações especiais.",
+  "metaDescription": "Comprou pela internet e se arrependeu? Entenda o art. 49 do CDC, como contar os 7 dias, quem paga o frete, prazos de estorno, marketplaces e exceções.",
   "keywords": [
    "direito de arrependimento",
    "7 dias para devolver",
@@ -1042,6 +1098,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "cobranca-indevida-restituicao-dobro",
   "title": "Cobrança Indevida: Quando Cabe a Devolução em Dobro (Art. 42 do CDC)",
   "excerpt": "Entenda a repetição do indébito em dobro, os requisitos do art. 42 do CDC, o entendimento atual do STJ, o engano justificável e como recuperar o valor.",
+  "metaDescription": "Pagou valor que não devia? Entenda quando o art. 42 do CDC garante a devolução em dobro, o que mudou com o STJ em 2021, o engano justificável e como pedir.",
   "keywords": [
    "cobrança indevida",
    "devolução em dobro",
@@ -1062,6 +1119,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "produto-defeito-troca-reembolso",
   "title": "Produto com Defeito: Troca, Reparo ou Reembolso",
   "excerpt": "Saiba o que fazer quando compra produto com defeito: prazos, direito a troca, reparo ou reembolso.",
+  "metaDescription": "Comprou produto com defeito? Conheça seus direitos: prazo para reclamar, opções de troca, reparo ou reembolso. CDC explica.",
   "keywords": [
    "produto defeito",
    "troca produto",
@@ -1080,6 +1138,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "tarifas-bancarias-abusivas",
   "title": "Tarifas Bancárias Abusivas: Como Identificar e Cobrar",
   "excerpt": "Aprenda a identificar tarifas bancárias abusivas e como pedir a restituição dos valores pagos indevidamente.",
+  "metaDescription": "Banco cobra tarifas indevidas? Saiba quais são ilegais, como identificar e pedir restituição. Direitos do cliente bancário.",
   "keywords": [
    "tarifas bancárias",
    "cobrança abusiva banco",
@@ -1098,6 +1157,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "telefonia-internet-problemas",
   "title": "Problemas com Telefonia e Internet: Seus Direitos",
   "excerpt": "Guia completo sobre direitos do consumidor em serviços de telefonia e internet: cobranças, qualidade e cancelamento.",
+  "metaDescription": "Problemas com operadora de celular ou internet? Conheça seus direitos: cobrança, velocidade, cancelamento e como reclamar.",
   "keywords": [
    "telefonia",
    "internet",
@@ -1116,6 +1176,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "calunia-difamacao-injuria",
   "title": "Calúnia, Difamação e Injúria: Crimes Contra a Honra",
   "excerpt": "Entenda a diferença entre calúnia, difamação e injúria, as penas previstas e como buscar responsabilização criminal.",
+  "metaDescription": "Foi ofendido ou acusado injustamente? Conheça os crimes contra a honra: diferenças, penas e como processar criminalmente.",
   "keywords": [
    "calúnia",
    "difamação",
@@ -1135,6 +1196,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "estelionato-golpes-fraudes",
   "title": "Estelionato e Golpes: Como se Defender e Denunciar",
   "excerpt": "Guia completo sobre estelionato e golpes: como identificar, denunciar e buscar recuperação do dinheiro.",
+  "metaDescription": "Caiu em golpe ou fraude? Saiba o que fazer: como denunciar, recuperar dinheiro e processar criminalmente. Pix, internet, WhatsApp.",
   "keywords": [
    "estelionato",
    "golpe",
@@ -1154,6 +1216,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "empresa-faliu-nao-pagou-o-que-fazer",
   "title": "Empresa Faliu e Não Pagou: O Que Fazer Para Receber Seus Direitos",
   "excerpt": "Descubra como receber seus direitos trabalhistas quando a empresa faliu ou está em recuperação judicial.",
+  "metaDescription": "Sua empresa faliu e não pagou seus direitos trabalhistas? Saiba como receber verbas rescisórias, FGTS e seguro-desemprego mesmo com a falência.",
   "keywords": [
    "empresa faliu não pagou trabalhador",
    "falência empresa direitos trabalhistas",
@@ -1171,6 +1234,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "aposentadoria-especial-motorista-onibus",
   "title": "Aposentadoria Especial do Motorista de Ônibus: Guia Completo",
   "excerpt": "Descubra se você como motorista de ônibus tem direito à aposentadoria especial e como conseguir esse benefício no INSS.",
+  "metaDescription": "Motorista de ônibus tem direito a aposentadoria especial? Saiba os requisitos, tempo de contribuição e como solicitar no INSS em 2025.",
   "keywords": [
    "aposentadoria especial motorista ônibus INSS",
    "motorista aposentadoria especial",
@@ -1188,6 +1252,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "avos-podem-pedir-guarda-netos",
   "title": "Avós Podem Pedir a Guarda dos Netos? Saiba Quando e Como",
   "excerpt": "Entenda quando e como avós podem pedir a guarda dos netos, quais os requisitos e o que a Justiça considera.",
+  "metaDescription": "Avós podem pedir a guarda dos netos? Descubra em quais situações é possível, requisitos e como fazer o pedido na Justiça.",
   "keywords": [
    "guarda netos avós direito",
    "avós podem ter guarda",
@@ -1205,6 +1270,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "processar-vizinho-barulho-danos-morais",
   "title": "Vizinho Barulhento: Como Processar por Danos Morais",
   "excerpt": "Aprenda como processar um vizinho barulhento, quais provas reunir e como conseguir indenização por danos morais.",
+  "metaDescription": "Vizinho faz muito barulho? Saiba como processar por danos morais, reunir provas e conseguir indenização. Guia completo com advogado.",
   "keywords": [
    "processar vizinho barulho danos morais",
    "vizinho barulhento processo",
@@ -1222,6 +1288,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "golpe-pix-como-recuperar-dinheiro",
   "title": "Golpe do PIX: Como Recuperar o Dinheiro em 2025",
   "excerpt": "Saiba como acionar o MED (Mecanismo Especial de Devolução) e recuperar seu dinheiro após cair em golpe do PIX. Guia completo com prazos e documentos.",
+  "metaDescription": "Caiu no golpe do PIX? Saiba como usar o MED (Mecanismo Especial de Devolução) para recuperar seu dinheiro. Entenda o passo a passo.",
   "keywords": [
    "golpe pix",
    "recuperar pix",
@@ -1241,6 +1308,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "cartao-clonado-responsabilidade-banco",
   "title": "Cartão Clonado: Quem é Responsável e Como Recuperar",
   "excerpt": "Entenda por que o banco é responsável pela clonagem do seu cartão e como recuperar os valores das compras não reconhecidas.",
+  "metaDescription": "Teve o cartão clonado? Saiba por que o banco é responsável e como recuperar seu dinheiro. Entenda seus direitos.",
   "keywords": [
    "cartão clonado",
    "fraude cartão crédito",
@@ -1259,6 +1327,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "revisao-da-vida-toda-como-aumentar-aposentadoria",
   "title": "Revisão da Vida Toda: o Que Decidiu o STF e Alternativas",
   "excerpt": "A Revisão da Vida Toda foi afastada pelo STF em 2024. Veja o que mudou, a situação de quem já tinha ação e quais revisões continuam possíveis.",
+  "metaDescription": "Entenda por que o STF afastou a Revisão da Vida Toda em 2024, o que acontece com quem já recebeu e quais revisões ainda podem caber no INSS.",
   "keywords": [
    "revisão da vida toda",
    "STF vida toda",
@@ -1277,6 +1346,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "aposentadoria-especial-atividades-insalubres",
   "title": "Aposentadoria Especial: Guia para Trabalhadores de Atividades Insalubres",
   "excerpt": "Conheça a aposentadoria especial para quem trabalhou exposto a agentes nocivos e como converter o tempo especial para antecipar sua aposentadoria.",
+  "metaDescription": "Trabalhou em atividade insalubre ou perigosa? Saiba como conseguir aposentadoria especial: requisitos, PPP, LTCAT e como converter tempo.",
   "keywords": [
    "aposentadoria especial",
    "insalubridade INSS",
@@ -1295,6 +1365,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "inss-negou-beneficio-o-que-fazer",
   "title": "INSS Negou Seu Benefício? Veja Como Recorrer",
   "excerpt": "Descubra o que fazer quando o INSS nega seu pedido de benefício: recurso administrativo, ação judicial e como aumentar suas chances.",
+  "metaDescription": "O INSS indeferiu seu pedido de aposentadoria, auxílio ou BPC? Saiba como recorrer administrativamente ou entrar com ação judicial.",
   "keywords": [
    "INSS negou",
    "recurso INSS",
@@ -1313,6 +1384,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "quanto-cobra-advogado-trabalhista",
   "title": "Quanto Cobra um Advogado Trabalhista na Bahia",
   "excerpt": "Como o advogado trabalhista calcula honorários, o que é a Tabela da OAB/BA, o que é cobrança por êxito e o que deve constar no contrato escrito antes de qualquer pagamento.",
+  "metaDescription": "Entenda como funciona a cobrança do advogado trabalhista: Tabela de Honorários OAB/BA, êxito, consulta e contrato. Veja o que considerar antes de contratar.",
   "keywords": [
    "quanto cobra advogado trabalhista",
    "honorários advocatícios trabalhista",
@@ -1331,6 +1403,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "quanto-tempo-demora-processo-trabalhista",
   "title": "Quanto Tempo Demora um Processo Trabalhista",
   "excerpt": "Da distribuição à sentença, dos recursos à execução: entenda em quanto tempo um processo trabalhista costuma caminhar e o que influencia cada fase.",
+  "metaDescription": "Entenda os prazos reais do processo trabalhista: rito sumaríssimo, rito ordinário, recursos, execução. Veja o que acelera e o que atrasa.",
   "keywords": [
    "quanto tempo demora processo trabalhista",
    "prazo reclamação trabalhista",
@@ -1349,6 +1422,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "audiencia-trabalhista-o-que-esperar",
   "title": "Audiência Trabalhista: O Que Esperar e Como se Preparar",
   "excerpt": "O que acontece numa audiência trabalhista: conciliação, defesa, depoimento e testemunhas. Veja como se preparar e o que evitar.",
+  "metaDescription": "Primeira audiência trabalhista: o que acontece, o que levar, como falar, o que não dizer. Guia prático para quem vai à Justiça do Trabalho.",
   "keywords": [
    "audiência trabalhista",
    "primeira audiência trabalho",
@@ -1367,6 +1441,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "falta-grave-no-trabalho-quando-configura",
   "title": "Falta Grave no Trabalho: Quando se Configura",
   "excerpt": "Faltas graves do empregado estão no art. 482 da CLT. Para a justa causa ser válida, não basta a conduta: é preciso prova, proporcionalidade e reação imediata.",
+  "metaDescription": "Entenda quando um comportamento vira falta grave no trabalho (art. 482 CLT), os requisitos da justa causa e como se defender da acusação.",
   "keywords": [
    "falta grave trabalho",
    "art 482 CLT",
@@ -1385,6 +1460,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "pedido-demissao-vs-rescisao-acordo",
   "title": "Pedido de Demissão vs Rescisão por Acordo (art. 484-A CLT)",
   "excerpt": "Pedido de demissão, acordo 484-A e dispensa sem justa causa são coisas diferentes. Veja o que cada uma paga, o que exige e qual pode ser a melhor saída.",
+  "metaDescription": "Comparação entre pedido de demissão, rescisão por acordo (art. 484-A CLT) e dispensa sem justa causa. Entenda o que você recebe em cada caso.",
   "keywords": [
    "pedido de demissão",
    "rescisão por acordo",
@@ -1403,6 +1479,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "aposentadoria-do-professor-regras",
   "title": "Aposentadoria do Professor: Regras Pós-EC 103/2019",
   "excerpt": "Como se aposentar como professor: idade mínima, tempo de magistério, regras de transição e comprovação da docência no INSS após a Reforma de 2019.",
+  "metaDescription": "Aposentadoria do professor após a EC 103/2019: idade mínima, tempo de contribuição, regras de transição e comprovação da docência.",
   "keywords": [
    "aposentadoria professor",
    "aposentadoria docente",
@@ -1421,6 +1498,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "como-processar-o-inss",
   "title": "Como Processar o INSS: Guia Prático",
   "excerpt": "Da negativa administrativa à ação no Juizado Especial Federal: passo a passo para processar o INSS, com prazos, documentos e o que esperar do processo.",
+  "metaDescription": "Guia prático para processar o INSS: requerimento administrativo, prazos, JEF, documentos e o que fazer depois da negativa do benefício.",
   "keywords": [
    "como processar o INSS",
    "ação contra INSS",
@@ -1439,6 +1517,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "revisao-fgts-correcao-ipca",
   "title": "Revisão do FGTS e a Correção pela TR (ADI 5090 STF)",
   "excerpt": "O STF julgou a ADI 5090 e definiu critérios para a correção do FGTS. Entenda o que isso significa, quem pode discutir diferenças e os limites da revisão.",
+  "metaDescription": "Entenda a tese da revisão do FGTS, o julgamento da ADI 5090 pelo STF e os efeitos sobre correção, saldo e direito a diferenças.",
   "keywords": [
    "revisão do FGTS",
    "FGTS correção IPCA",
@@ -1457,6 +1536,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "execucao-alimentos-prisao-penhora",
   "title": "Pensão Alimentícia Atrasada: Como Cobrar com Prisão, Penhora e Desconto em Folha",
   "excerpt": "Pensão atrasada se cobra pela prisão (até as 3 parcelas anteriores ao pedido e as que vencerem no processo) ou pela penhora (qualquer valor, inclusive parcelas antigas). Veja os passos, os documentos e quando a dívida prescreve.",
+  "metaDescription": "Pensão atrasada: como cobrar na Justiça, quando cabe prisão (3 últimas parcelas), penhora, desconto em folha, protesto e quando a dívida prescreve.",
   "keywords": [
    "pensão alimentícia atrasada",
    "pensão atrasada o que fazer",
@@ -1476,6 +1556,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "pensao-alimenticia-maior-de-18-anos",
   "title": "Pensão Alimentícia para Maior de 18 Anos",
   "excerpt": "Filho maior de 18 anos pode continuar recebendo pensão? Em que casos termina? Entenda a Súmula 358 do STJ e a ação de exoneração.",
+  "metaDescription": "Pensão alimentícia para filho maior de 18 anos: quando continua, quando cessa, Súmula 358 do STJ e ação de exoneração de alimentos.",
   "keywords": [
    "pensão maior de 18",
    "exoneração alimentos",
@@ -1494,6 +1575,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "atraso-entrega-imovel-direitos",
   "title": "Atraso na Entrega do Imóvel: Seus Direitos",
   "excerpt": "Construtora atrasou a obra? Entenda a carência de 180 dias, a multa aplicável, a possibilidade de rescisão e os valores devidos pela Lei 13.786/2018.",
+  "metaDescription": "O que fazer quando a construtora atrasa a entrega do imóvel: carência de 180 dias, multa, rescisão, lucros cessantes e Lei 13.786/2018.",
   "keywords": [
    "atraso entrega imóvel",
    "distrato imobiliário",
@@ -1512,6 +1594,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "sinal-pago-nao-devolvido-o-que-fazer",
   "title": "Sinal Pago e Não Devolvido: O Que Fazer",
   "excerpt": "Pagou sinal e desistiu? Comprou fora da loja e quer voltar atrás? Entenda o direito de arrependimento (CDC art. 49), as arras do Código Civil e quando há retenção.",
+  "metaDescription": "Paguei sinal e desisti: tenho direito à devolução? Entenda arras, CDC art. 49 e quando o comerciante pode reter o valor pago.",
   "keywords": [
    "sinal não devolvido",
    "arras confirmatórias",
@@ -1530,6 +1613,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "citacao-por-edital-o-que-fazer",
   "title": "Citação por Edital: O Que Fazer",
   "excerpt": "O que é citação por edital, quando ela cabe, quais são os requisitos legais (arts. 256 e 257 do CPC) e como pedir a nulidade quando feita de forma irregular.",
+  "metaDescription": "Fui citado por edital: o que significa, quais os requisitos (art. 256 CPC), prazo para resposta e como pedir nulidade quando mal feita.",
   "keywords": [
    "citação por edital",
    "art 256 CPC",
@@ -1548,6 +1632,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "revisional-contrato-bancario-juros-abusivos",
   "title": "Revisional de Contrato Bancário e Juros Abusivos",
   "excerpt": "O que é a ação revisional, quando os juros do banco podem ser considerados abusivos, o impacto da Lei 14.905/2024 no art. 406 do CC e como provar.",
+  "metaDescription": "Revisão de contrato bancário: entenda a Súmula 596 STF, a média do mercado, o art. 406 do CC pós-Lei 14.905/24 e quando os juros são abusivos.",
   "keywords": [
    "revisional contrato bancário",
    "juros abusivos",
@@ -1566,6 +1651,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "crime-hediondo-o-que-e",
   "title": "Crime Hediondo: O Que É e Quais as Consequências",
   "excerpt": "Quais são os crimes hediondos, o que mudou com o Pacote Anticrime (Lei 13.964/2019) e quais as consequências na pena, na progressão e no livramento.",
+  "metaDescription": "Lista de crimes hediondos, efeitos penais após a Lei 8.072/90 e o Pacote Anticrime: progressão, fiança, livramento, anistia e graça.",
   "keywords": [
    "crime hediondo",
    "Lei 8.072/90",
@@ -1584,6 +1670,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "desistencia-consorcio-como-receber-dinheiro-de-volta",
   "title": "Desistência de consórcio: como receber seu dinheiro de volta",
   "excerpt": "Quem desiste do consórcio ou é excluído não perde o que pagou ao fundo comum. A devolução tem regras de prazo e de cálculo que a lei e o STJ já definiram. Veja como funciona e o que exigir da administradora.",
+  "metaDescription": "Desistiu ou foi excluído do consórcio? Veja o que dizem a Lei 11.795/2008 e o STJ: quando o dinheiro volta, como é calculado e o que pode ser descontado.",
   "keywords": [
    "desistência de consórcio",
    "desisti do consórcio",
@@ -1604,6 +1691,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "parei-de-pagar-consorcio-e-agora",
   "title": "Parei de pagar o consórcio: e agora?",
   "excerpt": "Parar de pagar não faz o dinheiro sumir, mas pode sair mais caro do que pedir a saída por escrito. Veja o que acontece com a cota e quais são os caminhos.",
+  "metaDescription": "Parou de pagar o consórcio? Veja o que acontece com a sua cota, por que formalizar a saída evita custo extra e como receber de volta o que pagou.",
   "keywords": [
    "parei de pagar o consórcio",
    "parei de pagar consórcio",
@@ -1622,6 +1710,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "cancelamento-consorcio-como-fazer",
   "title": "Cancelamento de consórcio: como fazer o pedido",
   "excerpt": "Cancelar o consórcio é direito do consorciado antes da contemplação. Feito do jeito certo, o pedido protege o valor a receber e evita cobranças desnecessárias.",
+  "metaDescription": "Veja como pedir o cancelamento do consórcio, quando cabe o arrependimento em 7 dias, o que exigir por escrito e quando o dinheiro volta.",
   "keywords": [
    "cancelamento de consórcio",
    "cancelamento consórcio como fazer",
@@ -1640,6 +1729,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "nova-lei-consorcio-devolucao-2026",
   "title": "Nova lei do consórcio em 2026: o que mudou na devolução?",
   "excerpt": "Circulam mensagens sobre uma nova lei que obrigaria a devolução imediata do consórcio. Veja o que de fato está em vigor e como não cair em golpe.",
+  "metaDescription": "Existe nova lei do consórcio em 2026? Veja o que está em vigor sobre devolução a quem desiste, o que é boato e como evitar golpes de resgate rápido.",
   "keywords": [
    "nova lei do consórcio",
    "nova lei do consórcio devolução do dinheiro 2026",
@@ -1657,6 +1747,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "terminei-de-pagar-consorcio-e-agora",
   "title": "Terminei de pagar o consórcio: e agora?",
   "excerpt": "Pagar a última parcela encerra uma etapa, mas ainda há passos importantes. Veja o que fazer se você já está com o bem, se ainda não foi contemplado ou se saiu do grupo antes.",
+  "metaDescription": "Quitou o consórcio? Veja como pedir o termo de quitação e a baixa da garantia, o que acontece se você não foi contemplado e quando o crédito vira dinheiro.",
   "keywords": [
    "terminei de pagar o consórcio e agora",
    "quitar consórcio",
@@ -1675,6 +1766,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "aposentadoria-2026-regras",
   "title": "Aposentadoria em 2026 e 2027: Regras de Transição, Idade Mínima e Pontos",
   "excerpt": "Em 2026 valem as regras da Reforma da Previdência: 93 pontos para a mulher e 103 para o homem, idade mínima de 59 anos e 6 meses ou 64 anos e 6 meses, pedágios de 50% e 100% e a aposentadoria por idade aos 62 e 65 anos.",
+  "metaDescription": "Aposentadoria do INSS: 93 e 103 pontos em 2026, 94 e 104 em 2027; idade mínima de 59,5 e 64,5 anos em 2026, 60 e 65 em 2027; pedágios e cálculo do valor.",
   "keywords": [
    "aposentadoria 2026",
    "aposentadoria 2026 regras",
@@ -1696,6 +1788,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "auxilio-acidente",
   "title": "Auxílio-Acidente do INSS: Quem Tem Direito, Valor e Como Pedir",
   "excerpt": "O auxílio-acidente é uma indenização mensal do INSS para quem ficou com sequela permanente de um acidente que reduz a capacidade de trabalho. Paga 50% do salário de benefício, não exige carência e pode ser recebido junto com o salário.",
+  "metaDescription": "Auxílio-acidente do INSS: quem tem direito, valor (50% do salário de benefício), como pedir pelo Meu INSS e por que dá para continuar trabalhando.",
   "keywords": [
    "auxílio-acidente",
    "auxílio acidente como funciona",
@@ -1714,6 +1807,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "conta-de-luz-coelba-alta",
   "title": "Conta de Luz da Coelba Alta, com Erro ou Corte de Energia: Como Contestar",
   "excerpt": "Se a conta da Neoenergia Coelba veio muito acima do normal, reclame primeiro na distribuidora: ela tem 5 dias úteis para resolver (10 se precisar de visita). Veja como pedir a verificação do medidor, quando a devolução é em dobro e as regras para o corte.",
+  "metaDescription": "Conta da Coelba alta ou ameaça de corte de energia? Como reclamar, prazos de resposta, verificação do medidor, devolução em dobro e regras do corte.",
   "keywords": [
    "conta de luz coelba alta",
    "conta de luz coelba",
@@ -1734,6 +1828,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "inquerito-policial",
   "title": "Inquérito Policial: O Que É, Prazos e Direitos de Quem É Investigado",
   "excerpt": "O inquérito policial é a investigação feita pela polícia antes de existir processo. Veja como começa, quanto tempo dura, quais são os direitos de quem é investigado e como ele termina.",
+  "metaDescription": "Inquérito policial: como começa, prazos de 10 e 30 dias, direito ao silêncio, acesso do advogado, arquivamento e acordo de não persecução penal.",
   "keywords": [
    "inquérito policial",
    "inquérito policial o que é",
@@ -1753,6 +1848,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "lesao-corporal",
   "title": "Lesão Corporal: Leve, Grave e Gravíssima, Penas e Como Funciona o Processo",
   "excerpt": "O crime de lesão corporal (art. 129 do Código Penal) vai da lesão leve, com detenção de 3 meses a 1 ano, à gravíssima, com reclusão de 2 a 8 anos. Veja as diferenças, as regras de violência doméstica e como corre o processo.",
+  "metaDescription": "Lesão corporal (art. 129 do CP): leve, grave e gravíssima, penas atualizadas, violência doméstica, exame de corpo de delito e prazo de representação.",
   "keywords": [
    "lesão corporal",
    "lesão corporal leve",
@@ -1772,6 +1868,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "crime-de-ameaca",
   "title": "Crime de Ameaça: Pena, Representação e Medida Protetiva",
   "excerpt": "Ameaçar alguém de mal injusto e grave é crime (art. 147 do Código Penal), com pena de detenção de 1 a 6 meses ou multa. Contra a mulher, por razões de gênero, a pena dobra e o processo não depende de representação.",
+  "metaDescription": "Crime de ameaça (art. 147 do Código Penal): pena, quando depende de representação, ameaça contra a mulher, ameaça por WhatsApp, provas e medida protetiva.",
   "keywords": [
    "crime de ameaça",
    "ameaça pena",
@@ -1791,6 +1888,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "pericia-inss",
   "title": "Perícia do INSS: Como Funciona, o Que Levar e o Que Fazer se Negarem",
   "excerpt": "A perícia médica decide se a pessoa está incapaz para o trabalho. Veja como pedir pelo Meu INSS, o que o atestado precisa ter, quando o INSS decide só com documentos, o que levar e o que fazer se o benefício for negado.",
+  "metaDescription": "Perícia do INSS: como pedir, o que o atestado precisa ter, análise só por documentos (atestados de até 90 dias), o que levar, prorrogação e se negarem.",
   "keywords": [
    "perícia inss",
    "perícia inss como funciona",
@@ -1810,6 +1908,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "boletim-de-ocorrencia-online-bahia",
   "title": "Boletim de Ocorrência Online na Bahia: Como Registrar na Delegacia Virtual",
   "excerpt": "Na Bahia, o boletim de ocorrência pode ser feito pela internet na Delegacia Virtual do Ministério da Justiça, com a conta gov.br. Veja o passo a passo, o que não pode ser registrado online e como acompanhar.",
+  "metaDescription": "Boletim de ocorrência online na Bahia: como registrar na Delegacia Virtual com gov.br, o que não pode ser feito pela internet e como acompanhar.",
   "keywords": [
    "boletim de ocorrência online bahia",
    "boletim de ocorrência online salvador",
@@ -1827,6 +1926,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "reclamacao-procon-bahia-consumidor-gov",
   "title": "Reclamação no Procon da Bahia e no Consumidor.gov.br: Como Fazer",
   "excerpt": "Na Bahia, a reclamação de consumo pode ser feita no Procon-BA, pelo formulário on-line ou nos postos, ou no consumidor.gov.br, em que a empresa cadastrada tem até 10 dias para responder. Veja o passo a passo, os documentos e quando ir ao Juizado.",
+  "metaDescription": "Como reclamar no Procon da Bahia (formulário on-line ou posto) e no consumidor.gov.br: prazos de resposta, documentos e quando levar o caso ao Juizado.",
   "keywords": [
    "procon bahia reclamação online",
    "procon bahia",
@@ -1845,6 +1945,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "furto",
   "title": "Furto: Pena em 2026, Furto Qualificado, Furto de Celular e Diferença para Roubo",
   "excerpt": "Furto é pegar coisa alheia sem violência nem ameaça. Desde 4 de maio de 2026 a pena do furto simples é de 1 a 6 anos de reclusão, e furtar celular, computador ou tablet passou a ter pena de 4 a 10 anos.",
+  "metaDescription": "Furto (art. 155 do Código Penal) com as penas de 2026: simples, qualificado, de celular, privilegiado, diferença para roubo, fiança, acordo e o que fazer.",
   "keywords": [
    "furto",
    "furto pena",
@@ -1865,6 +1966,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "roubo",
   "title": "Roubo: Pena em 2026, Causas de Aumento, Latrocínio e Como Funciona o Processo",
   "excerpt": "Roubo é tirar algo de alguém com violência ou grave ameaça. Desde 4 de maio de 2026 a pena é de 6 a 10 anos de reclusão, com aumentos por arma, por duas ou mais pessoas e pelo roubo de celular; o latrocínio vai de 24 a 30 anos.",
+  "metaDescription": "Roubo (art. 157 do Código Penal) com as penas de 2026: 6 a 10 anos, aumentos por arma, celular e duas ou mais pessoas, latrocínio, crime hediondo e defesa.",
   "keywords": [
    "roubo",
    "roubo pena",
@@ -1885,6 +1987,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "receptacao",
   "title": "Receptação: O Que É, Pena em 2026, Receptação Culposa e Como se Defender",
   "excerpt": "Receptação é comprar, receber ou esconder coisa que se sabe ser produto de crime. Desde 4 de maio de 2026 a pena é de 2 a 6 anos de reclusão; quem compra sem saber, mas devia desconfiar pelo preço ou pela origem, responde por receptação culposa.",
+  "metaDescription": "Receptação (art. 180 do Código Penal) com as penas de 2026: dolosa, culposa e qualificada, compra de celular ou moto de origem duvidosa e como se defender.",
   "keywords": [
    "receptação",
    "receptação pena",
@@ -1904,6 +2007,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "saida-temporaria-saidinha",
   "title": "Saída Temporária (Saidinha): Quem Ainda Tem Direito Depois da Lei de 2024",
   "excerpt": "Desde a Lei 14.843/2024, a saída temporária do preso no semiaberto vale só para estudar. Quem cumpre pena por crime hediondo ou com violência ou grave ameaça não tem direito, mas o STJ decidiu que a restrição não alcança crimes anteriores à lei.",
+  "metaDescription": "Saída temporária depois da Lei 14.843/2024: só para estudo, requisitos de 1/6 ou 1/4 da pena, quem não tem direito, crimes anteriores e o que decidiu o STJ.",
   "keywords": [
    "saidinha",
    "saída temporária",
@@ -1923,6 +2027,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "regulamentacao-de-visitas",
   "title": "Regulamentação de Visitas: Como Funciona, Como Pedir e o Que Fazer se Descumprirem",
   "excerpt": "O pai ou a mãe que não mora com o filho tem direito de visitá-lo e tê-lo em sua companhia, conforme o acordo ou o que o juiz fixar (art. 1.589 do Código Civil). Veja como pedir, como montar a convivência e o que fazer se o outro descumprir.",
+  "metaDescription": "Regulamentação de visitas dos filhos: acordo ou ação na Justiça, como montar a convivência, avós, descumprimento, alienação parental e violência doméstica.",
   "keywords": [
    "regulamentação de visitas",
    "regulamentação de visitas como funciona",
@@ -1942,6 +2047,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "regime-de-bens",
   "title": "Regime de Bens no Casamento e na União Estável: Tipos, Escolha, Divórcio e Herança",
   "excerpt": "Sem pacto antenupcial, o casamento e a união estável seguem a comunhão parcial: divide-se o que foi comprado durante a união, e ficam de fora os bens anteriores, as heranças e as doações. Veja os outros regimes, a regra dos maiores de 70 anos e como mudar o regime.",
+  "metaDescription": "Regime de bens no casamento e na união estável: comunhão parcial, universal, separação e participação final, maiores de 70 anos, mudança de regime e herança.",
   "keywords": [
    "regime de bens",
    "regime de bens casamento",
@@ -1962,6 +2068,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "aposentadoria-pessoa-com-deficiencia",
   "title": "Aposentadoria da Pessoa com Deficiência: Tempo, Idade, Valor e Como Pedir",
   "excerpt": "A pessoa com deficiência se aposenta com menos tempo de contribuição: de 20 a 33 anos, conforme o grau, ou por idade aos 60 (homem) e 55 (mulher) com 15 anos de contribuição. A reforma de 2019 manteve essas regras e o cálculo próprio.",
+  "metaDescription": "Aposentadoria da pessoa com deficiência (LC 142/2013): por tempo conforme o grau da deficiência ou por idade, valor, perícia e como pedir no Meu INSS.",
   "keywords": [
    "aposentadoria pessoa com deficiência",
    "aposentadoria pcd",
@@ -1980,6 +2087,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "qualidade-de-segurado-carencia",
   "title": "Qualidade de Segurado e Carência no INSS: Período de Graça, Prazos e Como Não Perder o Direito",
   "excerpt": "Qualidade de segurado é estar protegido pelo INSS; carência é o número mínimo de contribuições de cada benefício. Quem para de contribuir mantém a proteção por 12 meses, que podem chegar a 36, e alguns benefícios não exigem carência.",
+  "metaDescription": "Qualidade de segurado e carência no INSS: período de graça de 12, 24 ou 36 meses, carência de cada benefício, doenças que dispensam carência e como recuperar.",
   "keywords": [
    "qualidade de segurado",
    "carência inss",
@@ -1999,6 +2107,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "atestado-medico-trabalho",
   "title": "Atestado Médico no Trabalho: O Que a Empresa Pode Exigir, CID, Prazos e Quando o INSS Paga",
   "excerpt": "A falta por doença comprovada por atestado é justificada e não pode ser descontada. A empresa paga os primeiros 15 dias; a partir do 16º, o INSS. Veja o que o atestado deve conter, quando a empresa pode recusar e o que vale para acompanhar filho.",
+  "metaDescription": "Atestado médico no trabalho: o que deve conter, se a empresa pode exigir CID, declaração de comparecimento, acompanhamento de filho e quando o INSS paga.",
   "keywords": [
    "atestado médico trabalho",
    "empresa pode recusar atestado",
@@ -2018,6 +2127,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "prisao-preventiva",
   "title": "Prisão Preventiva: Quando Cabe, Quanto Tempo Dura, Revisão a Cada 90 Dias e Como Revogar",
   "excerpt": "A prisão preventiva é a prisão antes da condenação, decretada pelo juiz quando há prova do crime, indício de autoria e perigo concreto na liberdade da pessoa. Não tem prazo fixo, mas precisa ser revista a cada 90 dias e só cabe se medidas mais leves não bastarem.",
+  "metaDescription": "Prisão preventiva: requisitos dos arts. 312 e 313 do CPP, critérios da Lei 15.272/2025, revisão a cada 90 dias, prisão domiciliar, cautelares e como pedir a revogação.",
   "keywords": [
    "prisão preventiva",
    "prisão preventiva quanto tempo dura",
@@ -2037,6 +2147,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "empregada-domestica-direitos",
   "title": "Empregada Doméstica: Direitos, Deveres, FGTS, Férias e o Que Muda na Demissão",
   "excerpt": "Quem trabalha numa casa de família mais de 2 dias por semana é empregada doméstica e tem carteira assinada, jornada de 8 horas, horas extras, férias de 30 dias, 13º, FGTS e seguro-desemprego (Lei Complementar 150/2015). Até 2 dias por semana, é diarista.",
+  "metaDescription": "Direitos da empregada doméstica (LC 150/2015): doméstica ou diarista, jornada, horas extras, férias, FGTS, aviso prévio, seguro-desemprego e justa causa.",
   "keywords": [
    "empregada doméstica direitos",
    "direitos da empregada doméstica",
@@ -2056,6 +2167,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "jovem-aprendiz-direitos",
   "title": "Jovem Aprendiz: Direitos, Salário, Jornada, Idade e Como Funciona o Contrato",
   "excerpt": "O jovem aprendiz tem contrato especial de até 2 anos, para quem tem de 14 a 24 anos, com carteira assinada, salário mínimo hora, jornada de até 6 horas (8 com as aulas, para quem concluiu o ensino fundamental), FGTS de 2%, férias e 13º.",
+  "metaDescription": "Jovem aprendiz: idade de 14 a 24 anos, contrato de até 2 anos, salário mínimo hora, jornada de 6 ou 8 horas, FGTS de 2%, férias e fim do contrato.",
   "keywords": [
    "jovem aprendiz direitos",
    "jovem aprendiz",
@@ -2075,6 +2187,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "antecedentes-criminais-bahia",
   "title": "Antecedentes Criminais na Bahia: Como Emitir o Atestado, a Certidão da PF e a do TJBA",
   "excerpt": "Na Bahia, o certificado de antecedentes da Polícia Civil sai na hora pelo ba.gov.br, para maiores de 18 anos com RG baiano. A Polícia Federal e o TJBA também emitem certidões online e gratuitas. Veja qual pedir e o que fazer se aparecer registro.",
+  "metaDescription": "Como tirar antecedentes criminais na Bahia: atestado da Polícia Civil pelo ba.gov.br, certidão da Polícia Federal, certidão do TJBA e o que fazer se constar algo.",
   "keywords": [
    "antecedentes criminais bahia",
    "atestado de antecedentes criminais bahia",
@@ -2094,6 +2207,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "fim-da-escala-6x1-jornada-40-horas",
   "title": "Fim da Escala 6x1: Jornada de 42 Horas desde 16/12/2026, 40 Horas em 2027 e Duas Folgas (EC 141/2026)",
   "excerpt": "Desde 16/12/2026, a jornada máxima é de 42 horas semanais, com 2 dias de descanso por semana e sem redução de salário (Emenda Constitucional 141/2026). O STF manteve a data e, sem acordo coletivo, admitiu 8h24 por dia em 5 dias; o Decreto 13.173/2026 fixou o divisor 210. Em 16/12/2027, o limite cai para 40 horas.",
+  "metaDescription": "A escala 6x1 acabou? Desde 16/12/2026 valem 42 horas e 2 folgas por semana, sem redução de salário; o STF admitiu 8h24 por dia. Em 2027, 40 horas.",
   "keywords": [
    "fim da escala 6x1",
    "escala 6x1",
@@ -2119,6 +2233,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "auxilio-reclusao",
   "title": "Auxílio-Reclusão em 2026: Quem Tem Direito, Limite de Renda, Valor e Como Pedir",
   "excerpt": "O auxílio-reclusão é pago pelo INSS à família do segurado de baixa renda preso em regime fechado. Em 2026, a média salarial do preso nos 12 meses antes da prisão deve ser de até R$ 1.980,38, e o benefício é de R$ 1.621,00.",
+  "metaDescription": "Auxílio-reclusão em 2026: limite de renda de R$ 1.980,38, valor de R$ 1.621,00, 24 contribuições, regime fechado e como pedir no Meu INSS.",
   "keywords": [
    "auxílio-reclusão",
    "auxílio reclusão 2026",
@@ -2138,6 +2253,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "empresa-nao-deu-baixa-na-carteira-o-que-fazer",
   "title": "Empresa Não Deu Baixa na Carteira: O Que Fazer",
   "excerpt": "A empresa tem dever de anotar a saída na carteira e prazo de 10 dias para entregar os documentos da rescisão. Veja o que a falta da baixa trava e como resolver.",
+  "metaDescription": "Saiu do emprego e a empresa não deu baixa na carteira? Veja o prazo de 10 dias da CLT, como isso trava FGTS e seguro-desemprego e como regularizar.",
   "keywords": [
    "empresa não deu baixa na carteira",
    "empresa não deu baixa na carteira o que fazer",
@@ -2155,6 +2271,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "alta-do-inss-empresa-nao-aceita-de-volta",
   "title": "INSS Deu Alta e a Empresa Não Aceita de Volta: O Que Fazer",
   "excerpt": "O INSS diz que a pessoa pode trabalhar, a empresa diz que não, e ela fica sem benefício e sem salário. Veja o que o TST decidiu e o que fazer nos primeiros dias.",
+  "metaDescription": "O INSS deu alta, mas o médico da empresa disse que você está inapto? Entenda o limbo previdenciário, o que o TST decidiu e o que guardar como prova.",
   "keywords": [
    "inss deu alta e empresa não aceita de volta",
    "limbo previdenciário",
@@ -2172,6 +2289,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "bpc-suspenso-bloqueado-ou-cortado-o-que-fazer",
   "title": "BPC Bloqueado, Suspenso ou Cortado: O Que Fazer e Quais os Prazos",
   "excerpt": "Bloqueio, suspensão e cessação do BPC são coisas diferentes e cada uma tem prazo próprio. Veja o que fazer em cada caso e o que levar ao INSS.",
+  "metaDescription": "O BPC foi bloqueado, suspenso ou cortado? Veja a diferença entre os três, os prazos de 30, 45 e 90 dias e como apresentar defesa ao INSS.",
   "keywords": [
    "bpc bloqueado",
    "bpc suspenso",
@@ -2190,6 +2308,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "rpv-precatorio-inss-falecido-quem-recebe",
   "title": "RPV ou Precatório do INSS de Quem Faleceu: Quem Recebe e Como a Família se Habilita",
   "excerpt": "Quando o segurado morre antes de receber a RPV ou o precatório do INSS, o valor passa aos dependentes habilitados à pensão por morte e, na falta deles, aos herdeiros, sem necessidade de inventário. A família precisa se habilitar no processo.",
+  "metaDescription": "O segurado morreu antes de receber a RPV ou o precatório do INSS? Veja quem recebe pelo art. 112 da Lei 8.213/91, como é a habilitação e como conferir no TRF1.",
   "keywords": [
    "rpv de pessoa falecida",
    "precatório inss falecido",
@@ -2210,6 +2329,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "precatorio-estado-da-bahia-servidor-falecido-herdeiros",
   "title": "Precatório do Estado da Bahia de Servidor Falecido: Como os Herdeiros se Habilitam",
   "excerpt": "O precatório do servidor que morreu passa aos herdeiros, que precisam se habilitar no processo. Herdeiro com 60 anos ou mais, com doença grave ou com deficiência pode ter preferência em parte do pagamento.",
+  "metaDescription": "O servidor morreu antes de receber o precatório do Estado da Bahia? Veja como os herdeiros se habilitam, a ordem cronológica, a preferência por idade ou doença e a Lista Unificada do TJBA.",
   "keywords": [
    "precatório estado da bahia falecido",
    "precatório de servidor falecido",

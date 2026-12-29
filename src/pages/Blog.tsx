@@ -12,7 +12,9 @@ import { NewsCard } from "@/components/NewsCard";
 import ArticleSearch from "@/components/blog/ArticleSearch";
 import FloatingCTA from "@/components/blog/FloatingCTA";
 import NewsletterSignup from "@/components/blog/NewsletterSignup";
-import { blogArticles, niches, getArticlesByNiche, getNicheInfo } from "@/data/blog-articles";
+// Índice leve dos artigos (sem o texto): a página não baixa o texto de todos os artigos.
+import { liveArticlesMeta } from "@/data/blog-articles-meta";
+import { niches, getNicheInfo } from "@/data/article-niches";
 import { useRecentNews } from "@/hooks/useNews";
 import { decodeHtmlEntities } from "@/utils/reading-time";
 
@@ -37,7 +39,10 @@ const Blog = () => {
   const selectedNiche = nicheId ? getNicheInfo(nicheId) : null;
   // Sem filtro, a página lista só trabalhista e INSS, as áreas do escritório.
   // As outras áreas continuam nas próprias páginas, pelos filtros do topo.
-  const articles = nicheId ? getArticlesByNiche(nicheId) : blogArticles.filter((a) => /trabalhista|previdenciario/.test(a.nicheId));
+  // Sem os endereços redirecionados (levavam a outro artigo).
+  const articles = nicheId
+    ? liveArticlesMeta.filter((a) => a.nicheId === nicheId)
+    : liveArticlesMeta.filter((a) => /trabalhista|previdenciario/.test(a.nicheId));
   
   const { data: recentNews, isLoading: isLoadingNews } = useRecentNews(6);
   

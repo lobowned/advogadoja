@@ -2,18 +2,21 @@ import { Link } from "react-router-dom";
 import { Card, CardContent, CardFooter, CardHeader } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { ArrowRight, Clock, FileText, Sparkles } from "lucide-react";
-import { BlogArticle, getNicheInfo } from "@/data/blog-articles";
+// Só tipos de blog-articles (somem no build): o cartão não puxa o texto de todos os artigos.
+import type { BlogArticle } from "@/data/blog-articles";
+import type { ArticleMeta } from "@/data/blog-articles-meta";
+import { getNicheInfo } from "@/data/article-niches";
 import { getArticleReadingTime } from "@/utils/reading-time";
 
 interface BlogCardProps {
-  article: BlogArticle;
+  article: ArticleMeta | BlogArticle;
   variant?: "default" | "compact" | "featured";
 }
 
 const BlogCard = ({ article, variant = "default" }: BlogCardProps) => {
   const nicheInfo = getNicheInfo(article.nicheId);
-  const readingTime = getArticleReadingTime(article.content);
-  const documentsCount = article.content.documents.length;
+  const readingTime = "readingTime" in article ? article.readingTime : getArticleReadingTime(article.content);
+  const documentsCount = "documentsCount" in article ? article.documentsCount : article.content.documents.length;
   
   // Check if article is "new" (updated within last 7 days)
   const isNew = new Date(article.updatedAt) > new Date(Date.now() - 7 * 24 * 60 * 60 * 1000);

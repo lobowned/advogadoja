@@ -10,7 +10,9 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import Navbar from "@/components/Navbar";
 import PageTransition from "@/components/motion/PageTransition";
-import { blogArticles, getNicheInfo } from "@/data/blog-articles";
+// Índice leve dos artigos (sem o texto): a página não baixa o texto de todos os artigos.
+import { liveArticlesMeta, type ArticleMeta } from "@/data/blog-articles-meta";
+import { getNicheInfo } from "@/data/article-niches";
 import { blogPosts } from "@/data/blog-posts";
 import { programmaticFAQs, areaLabels } from "@/data/programmatic-faqs";
 import { brazilianCities, isCityIndexable } from "@/data/cities";
@@ -27,7 +29,7 @@ import { LOCAL_PAGE_ROUTES, LOCAL_CITY_NAMES, LOCAL_NICHE_NAMES } from "@/data/l
 const Sitemap = () => {
   const canonicalUrl = "https://riccioadvocacia.online/sitemap";
 
-  const articles = blogArticles.filter((a) => !redirectedPaths.has(`/artigos/${a.nicheId}/${a.slug}`));
+  const articles = liveArticlesMeta;
   const posts = blogPosts.filter((p) => !redirectedPaths.has(`/blog/${p.slug}`));
   const localArticles = localSEOArticles.filter(isIndexableLocalSEOArticle);
   const cities = brazilianCities.filter((c) => isCityIndexable(c.slug));
@@ -35,7 +37,7 @@ const Sitemap = () => {
   const articlesByNiche = articles.reduce((acc, article) => {
     (acc[article.nicheId] ??= []).push(article);
     return acc;
-  }, {} as Record<string, typeof blogArticles>);
+  }, {} as Record<string, ArticleMeta[]>);
 
   const faqsByArea = programmaticFAQs.reduce((acc, faq) => {
     (acc[faq.area] ??= []).push(faq);

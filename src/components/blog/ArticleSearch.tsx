@@ -2,7 +2,8 @@ import { useState, useMemo } from "react";
 import { Search, X } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import { BlogArticle, blogArticles } from "@/data/blog-articles";
+// Índice leve (sem o texto dos artigos e sem os redirecionados): a lista /artigos não baixa o texto de todos.
+import { liveArticlesMeta } from "@/data/blog-articles-meta";
 import { Link } from "react-router-dom";
 
 interface ArticleSearchProps {
@@ -18,7 +19,7 @@ const ArticleSearch = ({ onResultSelect }: ArticleSearchProps) => {
     
     const searchTerms = query.toLowerCase().split(" ").filter(Boolean);
     
-    return blogArticles
+    return liveArticlesMeta
       .filter((article) => {
         const searchableText = [
           article.title,

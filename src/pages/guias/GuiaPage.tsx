@@ -5,7 +5,8 @@ import PageTransition from "@/components/motion/PageTransition";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import NotFound from "@/pages/NotFound";
 import { getGuia, ancora, contarPalavras } from "@/data/guias";
-import { blogArticles } from "@/data/blog-articles";
+// Índice leve dos artigos (sem o texto): a página não baixa o texto de todos os artigos.
+import { articlesMeta } from "@/data/blog-articles-meta";
 import { trackWhatsAppConversion } from "@/lib/trackWhatsApp";
 import { trackWhatsappClick } from "@/lib/whatsapp-track";
 import { triagemDoArtigo } from "@/lib/triagem-por-artigo";
@@ -15,7 +16,7 @@ const SITE = "https://riccioadvocacia.online";
 
 const tituloDoArtigo = (url: string) => {
   const [, , nicheId, slug] = url.split("/");
-  return blogArticles.find((a) => a.nicheId === nicheId && a.slug === slug)?.title;
+  return articlesMeta.find((a) => a.nicheId === nicheId && a.slug === slug)?.title;
 };
 
 const GuiaPage = () => {

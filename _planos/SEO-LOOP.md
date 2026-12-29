@@ -5,7 +5,7 @@ Objetivo: mais visitas do Google e do Bing para https://riccioadvocacia.online.
 ## Regras de cada volta
 - Nada de número inventado, depoimento, resultado, promessa, "especialista", "consulta gratuita", valor de honorário ou de indenização (Provimento OAB 205/2021). Só fatos verificáveis; lei citada com link do Planalto ou do órgão oficial.
 - Escritório digital: sem endereço físico, sem horário inventado.
-- Antes: `git fetch` e avançar `merge-publish` para `origin/main`. Depois: `npx tsc -p tsconfig.app.json --noEmit` e `npx vite build` sem erro.
+- Antes: `git fetch` e avançar `merge-publish` para `origin/main`. Depois: `npx tsc -p tsconfig.app.json --noEmit` e `npx vite build` sem erro, sempre pela fila do PC (desde 29/12): `python C:/Users/pichau/Desktop/code/_fila/pesado.py -- npx tsc -p tsconfig.app.json --noEmit` e `python C:/Users/pichau/Desktop/code/_fila/pesado.py -- npx vite build` (com `NODE_OPTIONS=--max-old-space-size=1536`). Saída 75 = não chegou a vez: seguir com trabalho leve (conferir lei, escrever) e tentar de novo; nunca rodar por fora. Juntar mudanças pequenas num build só quando a fila estiver cheia.
 - Se a volta criou ou mudou página: subir o `updatedAt`, rodar `npx tsx scripts/generate-sitemap.ts` (que também atualiza o índice leve src/data/blog-articles-meta.ts; o build avisa se ele ficar velho) e `npx tsx scripts/generate-rss.ts` e conferir no diff que a página entrou (em 14/12 nove páginas novas ficaram fora do sitemap publicado).
 - Gravar no GitHub em main + lovable-sync + riccio-live. Publicar é do Dr.: o loop só junta a lista do que subir.
 - Uma tarefa por volta, do começo ao fim, e anotar em "Feito".

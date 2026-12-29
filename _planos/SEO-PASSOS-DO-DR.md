@@ -3,6 +3,8 @@
 Tudo o que dependia do código já está no GitHub. Estes passos precisam da sua conta, assinatura ou pagamento.
 
 ## 2-A. Rodada de 28/12/2026 (loop do tráfego orgânico)
+**Resumo:** só falta publicar. O site no ar é o de 16/12; tudo desta lista está pronto no GitHub, e o Google não vê nada disso até a publicação. As páginas de 2027 (salário mínimo, licença-paternidade, perdão das dívidas do MEI, calendário do INSS e o que muda em 2027) precisam estar no ar antes de 1º/1/2027, quando a busca por esses assuntos sobe. Para publicar: no Lovable, Publicar no topo e depois Publicar alterações, ou me diga "publique".
+
 Diagnóstico: o Google conhece as 373 páginas, mas só tem 12 indexadas e deu 8 impressões em 28 dias. Não é defeito técnico (122 páginas do foco conferidas, nenhuma com problema). É domínio novo sem links de fora: o Google só visitou o que foi pedido à mão em novembro. Em 28/12 foram pedidas 9 páginas do foco, e a aposta está em APOSTAS.md (conferir em 04/01/2027).
 
 Medido em 29/12/2026 03h47: o Google rastreou /advogado-trabalhista na hora do pedido de indexação e recusou de novo ("Rastreada, mas não indexada"). Ele leu a versão que está no ar, de 16/12; as melhorias desta lista estão só no GitHub.

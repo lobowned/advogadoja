@@ -5,13 +5,22 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:46:46 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:58:38 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
       <title>Riccio Advocacia</title>
       <link>https://riccioadvocacia.online</link>
     </image>
+    <item>
+      <title>Demissão sem justa causa: verbas, FGTS e seguro-desemprego</title>
+      <link>https://riccioadvocacia.online/artigos/trabalhista/demissao-sem-justa-causa</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/trabalhista/demissao-sem-justa-causa</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>trabalhista</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Demitido sem justa causa? Veja as verbas da rescisão, o prazo de 10 dias para o pagamento, a multa de 40% do FGTS, o aviso prévio e o seguro-desemprego.</description>
+    </item>
     <item>
       <title>Aposentadoria INSS: Idade, Pontos e Regras de Transição</title>
       <link>https://riccioadvocacia.online/artigos/previdenciario/aposentadoria</link>
@@ -452,15 +461,6 @@
       <category>familia</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Regulamentação de visitas dos filhos: acordo ou ação na Justiça, como montar a convivência, avós, descumprimento, alienação parental e violência doméstica.</description>
-    </item>
-    <item>
-      <title>Regime de Bens: Comunhão Parcial, Universal e Separação</title>
-      <link>https://riccioadvocacia.online/artigos/familia/regime-de-bens</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/familia/regime-de-bens</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-      <category>familia</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Regime de bens no casamento e na união estável: comunhão parcial, universal, separação e participação final, maiores de 70 anos, mudança de regime e herança.</description>
     </item>
   </channel>
 </rss>

@@ -3,68 +3,6 @@
 const U = "2026-11-05";
 
 const expansions: Record<string, ArticleExpansion> = {
-  "trabalhista/demissao-sem-justa-causa": {
-    sections: [
-      {
-        title: "Passo a passo nos primeiros dias depois da demissão",
-        paragraphs: [
-          "Assim que receber o aviso, peça uma cópia por escrito, com a data e a forma do aviso prévio: trabalhado ou indenizado. Essa data define quando começa a contar o prazo de 10 dias para o pagamento da rescisão.",
-          "Em seguida, baixe o extrato do FGTS pelo aplicativo oficial e confira se todos os meses foram depositados. Falhas nos depósitos são comuns e muitas vezes só aparecem nesse momento. Guarde também os últimos holerites, porque eles mostram horas extras, adicionais e comissões que entram no cálculo.",
-          "Quando receber o Termo de Rescisão (TRCT), leia com calma antes de assinar. Assinar o termo não impede você de discutir depois valores que ficaram de fora. A Súmula 330 do TST limita a quitação às parcelas e aos valores que estão escritos no documento.",
-        ],
-      },
-      {
-        title: "Aviso prévio: o que muita gente não sabe",
-        paragraphs: [
-          "O aviso prévio não é sempre de 30 dias. Pela Lei 12.506/2011, quem tem mais de um ano na empresa ganha mais 3 dias por ano completo de serviço, até o limite de 90 dias. Quem trabalhou dez anos, por exemplo, tem direito a um aviso bem maior que o mínimo.",
-          "Se o aviso for trabalhado, a lei permite escolher entre sair 2 horas mais cedo todos os dias ou faltar 7 dias corridos no fim do aviso, sem desconto no salário (art. 488 da CLT). Essa folga existe para você procurar outro emprego.",
-          "Quando o aviso é indenizado, o tempo dele conta como tempo de serviço. Isso muda a data de saída na carteira e pode aumentar o 13º e as férias proporcionais. Vale conferir se a empresa fez essa projeção.",
-        ],
-      },
-      {
-        title: "Situações comuns que mudam o resultado",
-        paragraphs: [
-          "Quem aderiu ao saque-aniversário do FGTS não consegue sacar o saldo da conta ao ser demitido. Nesse caso, recebe apenas a multa de 40%. O saldo continua bloqueado conforme as regras dessa modalidade. Muitos trabalhadores só descobrem isso na hora da demissão.",
-          "Outra situação frequente é a demissão logo depois de o empregado revelar uma doença grave. A Súmula 443 do TST presume discriminatória a dispensa de quem tem doença que cause estigma ou preconceito. Nesses casos, a empresa precisa provar que teve outro motivo. A Lei 9.029/1995 permite pedir reintegração ou indenização.",
-          "Também é comum a pessoa ser demitida enquanto tinha alguma estabilidade, como gestação ou retorno de acidente de trabalho. Aí a demissão sem justa causa pode ser anulada. Se você estava em uma dessas situações, procure orientação antes de assinar qualquer acordo.",
-        ],
-      },
-      {
-        title: "Erros que fazem o trabalhador perder dinheiro",
-        paragraphs: [
-          "O primeiro erro é não conferir a base de cálculo. Horas extras habituais, adicional noturno, insalubridade e comissões devem refletir nas férias, no 13º, no aviso prévio e no FGTS. Quando a empresa calcula só sobre o salário-base, a rescisão sai menor.",
-          "O segundo erro é aceitar pedir demissão ou fazer um acordo quando, na verdade, a empresa queria demitir. Essas modalidades pagam menos e podem tirar o seguro-desemprego. O terceiro é deixar o prazo de 2 anos passar. Depois disso, o direito de cobrar se perde.",
-        ],
-      },
-      {
-        title: "Quando procurar um advogado trabalhista",
-        paragraphs: [
-          "Vale buscar orientação quando a rescisão não for paga em 10 dias, quando o FGTS tiver meses faltando, quando você fazia horas extras sem receber ou quando havia alguma estabilidade. Também é recomendável quando a empresa propõe um acordo e você não entende o que está abrindo mão.",
-          "Leve a carteira de trabalho, o TRCT, o extrato do FGTS e os holerites. Com esses documentos é possível conferir o cálculo e avaliar se há algo a cobrar. Cada caso depende das provas e da situação concreta.",
-        ],
-      },
-    ],
-    faq: [
-      {
-        question: "Posso trabalhar em outro lugar durante o aviso prévio?",
-        answer: "Sim. Se você conseguir outro emprego durante o aviso trabalhado, pode pedir dispensa do restante. Pela Súmula 276 do TST, a empresa só fica livre de pagar os dias restantes se você comprovar o novo emprego.",
-      },
-      {
-        question: "Quanto tempo a empresa tem para liberar as guias do seguro-desemprego?",
-        answer: "O mesmo prazo de 10 dias corridos da rescisão. A entrega dos documentos e o pagamento das verbas devem acontecer nesse período (art. 477, §6º, da CLT).",
-      },
-      {
-        question: "Fiz saque-aniversário. Recebo a multa de 40% se for demitido?",
-        answer: "Sim. A multa de 40% é paga normalmente. O que fica bloqueado é o saque do saldo da conta do FGTS, conforme as regras do saque-aniversário.",
-      },
-      {
-        question: "A empresa pode me demitir logo depois de eu voltar de licença médica?",
-        answer: "Depende. Se o afastamento foi por acidente ou doença do trabalho com auxílio acidentário, há estabilidade de 12 meses. Se a demissão foi motivada por doença grave, pode ser discriminatória. Cada caso precisa ser analisado.",
-      },
-    ],
-    updatedAt: U,
-  },
-
   "trabalhista/acidente-trabalho": {
     sections: [
       {

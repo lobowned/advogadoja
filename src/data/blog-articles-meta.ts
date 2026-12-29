@@ -24,7 +24,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "demissao-sem-justa-causa",
   "title": "Demissão sem Justa Causa: Conheça Todos os Seus Direitos",
   "excerpt": "Entenda quais são todos os seus direitos ao ser demitido sem justa causa, incluindo FGTS, multa de 40%, aviso prévio e seguro-desemprego.",
-  "metaDescription": "Saiba todos os seus direitos na demissão sem justa causa: verbas rescisórias, FGTS, multa 40%, seguro-desemprego. Guia completo com advogado trabalhista.",
+  "metaDescription": "Demitido sem justa causa? Veja as verbas da rescisão, o prazo de 10 dias para o pagamento, a multa de 40% do FGTS, o aviso prévio e o seguro-desemprego.",
   "keywords": [
    "demissão sem justa causa",
    "verbas rescisórias",
@@ -33,8 +33,8 @@ export const articlesMeta: ArticleMeta[] = [
    "seguro desemprego",
    "multa 40%"
   ],
-  "updatedAt": "2026-11-05",
-  "readingTime": 6,
+  "updatedAt": "2026-12-29",
+  "readingTime": 10,
   "documentsCount": 6
  },
  {

@@ -47,55 +47,151 @@ export type { NicheInfo };
 
 export const blogArticles: BlogArticle[] = [
   // TRABALHISTA
+  // Reescrito em 29/12/2026 (item 204 do SEO-LOOP), juntando a expansão de novembro (que saiu de
+  // article-expansions/trabalhista.ts). Saiu o "Não" seco sobre demissão durante as férias: a CLT não traz essa
+  // proibição. A quitação do termo de rescisão passou a ser explicada pelo art. 477, § 2º, da CLT, e não pela
+  // Súmula 330 do TST, que fala da assistência sindical. Título, palavras-chave e resumo ficaram iguais de propósito:
+  // escolhem os relacionados e as perguntas das outras páginas.
+  // Conferidos em 29/12/2026 no Planalto: CLT, arts. 146, 147, 477 (caput e §§ 2º, 6º e 8º), 484-A, 487 (§§ 1º e 5º)
+  // e 488; Lei 12.506/2011, art. 1º; Lei 8.036/1990, arts. 18, 20, I, 20-A, § 2º, 20-C, § 1º, e 20-D, § 7º;
+  // Lei 7.998/1990, arts. 3º e 4º; Lei 4.090/1962, arts. 1º e 3º; Lei 9.029/1995, arts. 1º e 4º. No TST: Súmulas
+  // 276 (reafirmada no IRR 227) e 443 (reafirmada no IRR 254). Antes, no mesmo dia: Constituição, art. 7º, XXIX, e
+  // ADCT, art. 10, II, b; Lei 8.213/1991, art. 118.
   {
     id: 'demissao-sem-justa-causa',
     nicheId: 'trabalhista',
     slug: 'demissao-sem-justa-causa',
     title: 'Demissão sem Justa Causa: Conheça Todos os Seus Direitos',
-    metaTitle: 'Demissão sem Justa Causa | Direitos e Verbas Rescisórias',
-    metaDescription: 'Saiba todos os seus direitos na demissão sem justa causa: verbas rescisórias, FGTS, multa 40%, seguro-desemprego. Guia completo com advogado trabalhista.',
+    metaTitle: "Demissão sem justa causa: verbas, FGTS e seguro-desemprego",
+    metaDescription:
+      "Demitido sem justa causa? Veja as verbas da rescisão, o prazo de 10 dias para o pagamento, a multa de 40% do FGTS, o aviso prévio e o seguro-desemprego.",
     keywords: ['demissão sem justa causa', 'verbas rescisórias', 'direitos trabalhistas', 'FGTS', 'seguro desemprego', 'multa 40%'],
     excerpt: 'Entenda quais são todos os seus direitos ao ser demitido sem justa causa, incluindo FGTS, multa de 40%, aviso prévio e seguro-desemprego.',
     content: {
-      intro: 'A demissão sem justa causa ocorre quando o empregador decide encerrar o contrato de trabalho sem que o empregado tenha cometido qualquer falta grave. Nesse caso, o trabalhador tem direito a uma série de verbas rescisórias garantidas pela CLT.',
-      whatIs: 'A demissão sem justa causa é a modalidade de rescisão contratual em que o empregador decide, por sua própria vontade e sem necessidade de justificativa, encerrar o vínculo empregatício. É diferente da demissão por justa causa, onde há uma falta grave cometida pelo empregado.',
+      intro:
+        "Em resumo: na demissão sem justa causa, o empregado recebe o saldo de salário, o aviso prévio (de 30 a 90 dias, trabalhado ou indenizado), as férias vencidas e proporcionais com o adicional de um terço, o 13º salário proporcional e a multa de 40% sobre os depósitos do FGTS, e pode sacar o saldo do FGTS se não tiver aderido ao saque-aniversário. A empresa tem 10 dias, contados do fim do contrato, para pagar a rescisão; se atrasar, deve ao empregado uma multa de um salário (CLT, art. 477, §§ 6º e 8º). Quem cumpre o tempo mínimo de trabalho pode pedir o seguro-desemprego (Lei 7.998/1990, art. 3º).",
+      whatIs:
+        "É o fim do contrato por decisão da empresa, sem que o empregado tenha cometido falta grave. A empresa não precisa dizer o motivo, mas paga a rescisão completa, deposita a multa de 40% do FGTS e comunica a dispensa aos órgãos competentes, o que permite ao trabalhador sacar o FGTS e pedir o seguro-desemprego. É diferente do pedido de demissão, em que a iniciativa é do empregado, e do acordo do art. 484-A da CLT, em que parte das verbas é paga pela metade.",
       whenYouHaveRight: [
-        'Quando o empregador decide encerrar o contrato sem motivo justificado',
-        'Quando não há falta grave cometida pelo empregado',
-        'Quando o contrato de trabalho é por prazo indeterminado',
-        'Mesmo em contratos de experiência, com regras específicas',
+        "Saldo de salário dos dias trabalhados no mês da saída",
+        "Aviso prévio de 30 dias, mais 3 dias por ano de serviço na mesma empresa, até 90 dias (Lei 12.506/2011)",
+        "Férias vencidas e proporcionais, com o adicional de um terço (CLT, arts. 146 e 147)",
+        "13º salário proporcional: um doze avos por mês trabalhado no ano, contando como mês a fração de 15 dias ou mais (Lei 4.090/1962, arts. 1º e 3º)",
+        "Multa de 40% sobre todos os depósitos do FGTS feitos durante o contrato, com correção e juros (Lei 8.036/1990, art. 18, § 1º)",
+        "Saque do saldo do FGTS, para quem está no saque-rescisão (Lei 8.036/1990, art. 20, I)",
+        "Seguro-desemprego, se cumprido o tempo mínimo de trabalho (Lei 7.998/1990, art. 3º)",
       ],
       documents: [
-        'Carteira de Trabalho (CTPS)',
-        'Termo de Rescisão do Contrato de Trabalho (TRCT)',
-        'Guias de FGTS e seguro-desemprego',
-        'Últimos holerites/contracheques',
-        'Extrato do FGTS',
-        'Comprovante de aviso prévio',
+        "Carteira de trabalho",
+        "Aviso prévio por escrito, com a data e a forma (trabalhado ou indenizado)",
+        "Termo de rescisão do contrato de trabalho (TRCT)",
+        "Extrato do FGTS, pelo aplicativo oficial",
+        "Últimos holerites e comprovantes de horas extras, adicionais e comissões",
+        "Comprovante do pagamento da rescisão",
       ],
-      deadlines: 'O empregador tem até 10 dias corridos após o término do contrato para pagar todas as verbas rescisórias. Caso não cumpra esse prazo, deverá pagar uma multa equivalente a um salário do empregado.',
+      deadlines:
+        "A empresa tem 10 dias, contados do fim do contrato, para pagar os valores da rescisão e entregar os documentos que comprovam a comunicação da dispensa aos órgãos competentes (CLT, art. 477, § 6º). Se atrasar, deve ao empregado uma multa no valor de um salário, salvo se o próprio trabalhador deu causa ao atraso (art. 477, § 8º). Para cobrar diferenças na Justiça do Trabalho, o prazo é de 2 anos depois do fim do contrato, e a cobrança alcança os últimos 5 anos (Constituição Federal, art. 7º, XXIX).",
       faq: [
         {
-          question: 'Quais verbas eu tenho direito a receber?',
-          answer: 'Na dispensa sem justa causa a lei prevê: saldo de salário, aviso prévio (trabalhado ou indenizado), férias vencidas e proporcionais + 1/3, 13º salário proporcional, multa de 40% sobre o FGTS e liberação do FGTS.',
+          question: "Quais verbas recebo na demissão sem justa causa?",
+          answer:
+            "Saldo de salário, aviso prévio trabalhado ou indenizado, férias vencidas e proporcionais com um terço, 13º salário proporcional e a multa de 40% sobre os depósitos do FGTS. Além disso, a empresa deve depositar o FGTS do mês da rescisão e do mês anterior, se ainda não tiver depositado (Lei 8.036/1990, art. 18). Com a dispensa, o trabalhador pode sacar o saldo do FGTS, salvo se estiver no saque-aniversário, e pedir o seguro-desemprego, se cumprir o tempo mínimo de trabalho.",
         },
         {
-          question: 'Posso receber seguro-desemprego?',
-          answer: 'Sim, desde que tenha trabalhado pelo menos 12 meses nos últimos 18 meses (primeira solicitação), 9 meses nos últimos 12 meses (segunda solicitação) ou 6 meses imediatamente anteriores (demais solicitações).',
+          question: "Qual é o prazo para a empresa pagar a rescisão?",
+          answer:
+            "Até 10 dias contados do fim do contrato (CLT, art. 477, § 6º). No aviso trabalhado, o contrato termina no último dia do aviso. Se a empresa atrasar, deve uma multa a favor do empregado no valor de um salário, salvo se o atraso foi causado pelo próprio trabalhador (art. 477, § 8º).",
         },
         {
-          question: 'A empresa pode me demitir durante as férias?',
-          answer: 'Não. A empresa não pode demitir o empregado durante o período de férias. A demissão só pode ocorrer após o retorno ao trabalho.',
+          question: "Quantos dias de aviso prévio eu tenho?",
+          answer:
+            "São 30 dias para quem tem até um ano na empresa, com mais 3 dias por ano de serviço, até o total de 90 dias (Lei 12.506/2011). O aviso indenizado conta como tempo de serviço (CLT, art. 487, § 1º), o que pode aumentar o 13º e as férias proporcionais, e as horas extras habituais entram no valor do aviso indenizado (art. 487, § 5º).",
         },
         {
-          question: 'E se a empresa não pagar as verbas rescisórias?',
-          answer: 'Você pode ingressar com uma reclamação trabalhista para cobrar as verbas devidas, acrescidas de multa por atraso e correção monetária.',
+          question: "Consegui outro emprego durante o aviso. Perco os dias que faltam?",
+          answer:
+            "O aviso prévio não pode ser renunciado pelo empregado. Se você pedir para sair antes, a empresa continua obrigada a pagar os dias restantes, salvo se você comprovar que conseguiu um novo emprego (Súmula 276 do TST, reafirmada pelo Tribunal Superior do Trabalho em 2025).",
+        },
+        {
+          question: "Estou no saque-aniversário. O que recebo do FGTS?",
+          answer:
+            "A multa de 40% é depositada e pode ser sacada normalmente (Lei 8.036/1990, art. 20-D, § 7º). O saldo da conta não é liberado na demissão para quem está no saque-aniversário (art. 20-A, § 2º, II). A volta para o saque-rescisão pode ser pedida, mas só vale a partir do primeiro dia do 25º mês depois do pedido, e só se os saques anuais não estiverem dados em garantia de empréstimo (art. 20-C, § 1º, I).",
+        },
+        {
+          question: "Tenho direito ao seguro-desemprego?",
+          answer:
+            "Tem quem foi dispensado sem justa causa e recebeu salários em pelo menos 12 dos últimos 18 meses, no primeiro pedido; em pelo menos 9 dos últimos 12 meses, no segundo; e em cada um dos 6 meses anteriores à dispensa, nos demais. Também é preciso não ter renda própria suficiente para o sustento e não estar recebendo benefício contínuo do INSS, salvo o auxílio-acidente (Lei 7.998/1990, art. 3º). São de 3 a 5 parcelas, conforme o tempo trabalhado nos 36 meses antes da dispensa e o número de pedidos já feitos (art. 4º).",
+        },
+        {
+          question: "Qual a diferença entre ser demitido e fazer acordo com a empresa?",
+          answer:
+            "No acordo do art. 484-A da CLT, o aviso prévio indenizado e a multa do FGTS são pagos pela metade (20% em vez de 40%), o saque do FGTS fica limitado a 80% do saldo e não há seguro-desemprego. No pedido de demissão, não há multa do FGTS, saque do saldo nem seguro-desemprego. Por isso, aceitar acordo ou assinar pedido de demissão quando a empresa é que queria dispensar reduz o que o trabalhador recebe.",
+        },
+        {
+          question: "Assinei o termo de rescisão. Ainda posso cobrar diferenças?",
+          answer:
+            "Sim. A quitação do termo só vale para as parcelas que estão discriminadas nele, com o valor de cada uma (CLT, art. 477, § 2º). Horas extras, adicionais ou depósitos de FGTS que ficaram de fora podem ser cobrados na Justiça do Trabalho em até 2 anos depois do fim do contrato, alcançando os últimos 5 anos (Constituição Federal, art. 7º, XXIX).",
+        },
+        {
+          question: "Fui demitido logo depois de contar que tenho uma doença grave. E agora?",
+          answer:
+            "O Tribunal Superior do Trabalho presume discriminatória a dispensa de quem tem o vírus HIV ou outra doença grave que cause estigma ou preconceito, e garante a reintegração (Súmula 443, reafirmada em 2025). A Lei 9.029/1995 proíbe práticas discriminatórias na manutenção do emprego e, na dispensa discriminatória, permite escolher entre a volta ao emprego com o pagamento do período de afastamento e o recebimento em dobro da remuneração desse período, além da reparação por dano moral (arts. 1º e 4º).",
+        },
+        {
+          question: "Eu tinha estabilidade. A empresa podia me demitir?",
+          answer:
+            "Sem justa causa, não durante a estabilidade. A gestante tem estabilidade da confirmação da gravidez até cinco meses depois do parto (Constituição Federal, ADCT, art. 10, II, b), e quem sofreu acidente do trabalho tem a manutenção do contrato por no mínimo 12 meses depois do fim do auxílio-doença acidentário (Lei 8.213/1991, art. 118). Nesses casos, a dispensa pode ser questionada, com pedido de volta ao emprego ou de indenização do período, conforme o caso.",
         },
       ],
+      sections: [
+        {
+          title: "O que fazer nos primeiros dias depois da demissão",
+          paragraphs: [
+            "Peça o aviso por escrito, com a data e a forma do aviso prévio: trabalhado ou indenizado. É essa data que define quando o contrato termina e quando começa a contar o prazo de 10 dias para o pagamento.",
+            "Baixe o extrato do FGTS pelo aplicativo oficial e confira se todos os meses foram depositados, porque a multa de 40% é calculada sobre todos os depósitos do contrato. Guarde também os últimos holerites: eles mostram horas extras, adicionais e comissões que entram no cálculo.",
+            "Leia o termo de rescisão (TRCT) antes de assinar. Assinar não impede cobrar depois o que ficou de fora, porque a quitação vale só para as parcelas discriminadas no documento (CLT, art. 477, § 2º).",
+          ],
+        },
+        {
+          title: "Aviso prévio: trabalhado ou indenizado",
+          paragraphs: [
+            "No aviso trabalhado, a jornada é reduzida em 2 horas por dia, sem desconto no salário. O empregado pode trocar essa redução por 7 dias corridos de folga, no caso de quem recebe por mês ou por quinzena ou tem mais de um ano na empresa (CLT, art. 488). A folga existe para a procura de outro emprego.",
+            "No aviso indenizado, a empresa paga os dias do aviso sem que o empregado trabalhe, e esse período conta como tempo de serviço (CLT, art. 487, § 1º). Na prática, a data de saída fica projetada para o fim do aviso, o que pode aumentar o 13º e as férias proporcionais.",
+          ],
+        },
+        {
+          title: "FGTS: multa de 40%, saque e saque-aniversário",
+          paragraphs: [
+            "Na dispensa sem justa causa, a empresa deposita na conta do FGTS 40% de todos os depósitos feitos durante o contrato, com correção e juros, e também os depósitos do mês da rescisão e do mês anterior que ainda faltarem (Lei 8.036/1990, art. 18). Com a dispensa, o saldo pode ser sacado (art. 20, I).",
+            "Quem aderiu ao saque-aniversário recebe a multa de 40%, mas o saldo da conta não é liberado na demissão (Lei 8.036/1990, arts. 20-A, § 2º, II, e 20-D, § 7º). A volta ao saque-rescisão pode ser pedida, mas só passa a valer no primeiro dia do 25º mês depois do pedido, e só se os saques anuais não estiverem dados em garantia de empréstimo (art. 20-C, § 1º, I). Vale conferir a modalidade no aplicativo do FGTS antes de contar com o saque.",
+          ],
+        },
+        {
+          title: "Quando a dispensa pode ser questionada",
+          paragraphs: [
+            "Quando o empregado tinha estabilidade, como a gestante e quem voltou de afastamento por acidente do trabalho, a demissão sem justa causa pode ser anulada ou convertida em indenização do período. Quem está nessa situação deve ter cuidado antes de assinar acordo.",
+            "A dispensa logo depois de o empregado revelar uma doença grave que cause estigma ou preconceito é presumida discriminatória pelo Tribunal Superior do Trabalho (Súmula 443). Nesse caso, cabe à empresa mostrar que teve outro motivo, e a Lei 9.029/1995 permite pedir a volta ao emprego ou a remuneração do período em dobro, além do dano moral.",
+          ],
+        },
+        {
+          title: "Erros que reduzem a rescisão",
+          paragraphs: [
+            "O primeiro é não conferir a base de cálculo. Horas extras habituais, adicional noturno, insalubridade e comissões devem refletir nas férias, no 13º, no aviso prévio e no FGTS. Quando a empresa calcula só sobre o salário-base, a rescisão sai menor.",
+            "O segundo é aceitar pedido de demissão ou acordo quando a iniciativa foi da empresa, porque essas formas pagam menos e podem tirar o seguro-desemprego. O terceiro é deixar passar os 2 anos depois do fim do contrato: depois desse prazo, não dá mais para cobrar na Justiça do Trabalho.",
+          ],
+        },
+        {
+          title: "Quando vale pedir uma análise",
+          paragraphs: [
+            "Vale conferir o caso quando a rescisão não for paga em 10 dias, quando o extrato do FGTS tiver meses sem depósito, quando havia horas extras sem pagamento, quando havia estabilidade ou quando a empresa propõe um acordo e não está claro do que você está abrindo mão. Leve a carteira de trabalho, o termo de rescisão, o extrato do FGTS e os holerites: com eles é possível refazer o cálculo e ver se há diferenças a cobrar. O resultado depende das provas de cada caso.",
+          ],
+        },
+      ],
+      titulos: { quando: "O que entra na rescisão", documentos: "Documentos para conferir a rescisão", prazos: "Prazos do pagamento e da cobrança" },
     },
     relatedActions: ['verbas-rescissorias', 'horas-extras'],
     relacionadosFixos: ['trabalhista/aviso-previo', 'trabalhista/pedido-demissao-vs-rescisao-acordo'],
-    updatedAt: '2025-01-01',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'acidente-trabalho',
@@ -421,7 +517,10 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['demissao-sem-justa-causa', 'horas-extras'],
-    relacionadosFixos: ['trabalhista/aviso-previo'],
+    // Item 204 (29/12/2026): a data nova do artigo demissao-sem-justa-causa ganhava o desempate e mudava esta lista,
+    // de página em aposta (aposta de 28/12, veredito em 04/01/2027; saía o link para pedido-demissao-vs-rescisao-acordo).
+    // Lista fixada igual à de antes; depois do veredito pode voltar a ter só aviso-previo fixado.
+    relacionadosFixos: ['trabalhista/aviso-previo', 'trabalhista/decimo-terceiro-salario', 'trabalhista/multa-477-atraso-rescisao', 'trabalhista/pedido-demissao-vs-rescisao-acordo'],
     updatedAt: '2026-01-12',
   },
   {

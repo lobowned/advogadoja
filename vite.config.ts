@@ -21,7 +21,7 @@ export default defineConfig(({ mode }) => ({
       output: {
         // O texto de todos os artigos (cerca de 950 KB) fica num pedaço só dele, baixado só pela página do
         // artigo. Sem isso o Rollup o juntava a componentes pequenos (ex.: NewsletterSignup) e outras páginas
-        // o baixavam junto (29/12/2026). As listas usam src/data/blog-articles-meta.ts, que fica fora daqui.
+        // o baixavam junto (28/12/2026). As listas usam src/data/blog-articles-meta.ts, que fica fora daqui.
         manualChunks(id: string) {
           // Os nomes das áreas e o índice leve têm pedaço próprio: senão o Rollup os põe junto do texto dos artigos.
           if (/[\\/]src[\\/]data[\\/]article-niches\.ts$/.test(id)) return "article-niches";

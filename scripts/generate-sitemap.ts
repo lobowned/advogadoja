@@ -437,7 +437,7 @@ fs.writeFileSync(path.resolve(process.cwd(), 'src/data/blog-articles-meta.ts'), 
 console.log(`🗂️  blog-articles-meta.ts: ${meta.length} artigos`);
 
 // Índice leve das perguntas (src/data/faqs-meta.ts): as calculadoras mostram 3 perguntas da área sem
-// baixar as respostas de todas (programmatic-faqs, 66 KB comprimidos em 29/12/2026).
+// baixar as respostas de todas (programmatic-faqs, 66 KB comprimidos em 28/12/2026).
 const faqsMeta = programmaticFAQs.map(f => ({
   id: f.id,
   slug: f.slug,

@@ -58,7 +58,7 @@ const RelatedContent = ({
   });
 
   // Get related FAQs
-  // Pela área da pergunta. Até 29/12/2026 comparava o começo do id ("trab", "prev", "cons") com a área
+  // Pela área da pergunta. Até 28/12/2026 comparava o começo do id ("trab", "prev", "cons") com a área
   // ("trabalhista"...), e as calculadoras de trabalho e INSS nunca mostravam perguntas.
   const relatedFaqs = faqsMeta
     .filter((faq) => faq.area === nicheId && !faq.noindex && faq.slug !== currentSlug)

@@ -1,4 +1,4 @@
-// Áreas dos artigos (nome, endereço, ícone). Separado de blog-articles.ts em 29/12/2026 para as telas que
+// Áreas dos artigos (nome, endereço, ícone). Separado de blog-articles.ts em 28/12/2026 para as telas que
 // só precisam do nome da área não baixarem o texto de todos os artigos.
 export interface NicheInfo {
   id: string;

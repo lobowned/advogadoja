@@ -38,7 +38,7 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     name: "Calculadora de Horas Extras",
     // Título e descrição usados também pela página React (item 123 do SEO-LOOP, 29/12/2026).
     seoTitle: "Calculadora de Horas Extras: valor com 50%, 100% e reflexos",
-    description: "Calcule horas extras não pagas com adicional de 50%, 100% em feriados e domingos, adicional noturno e todos os reflexos trabalhistas.",
+    description: "Calcule horas extras não pagas com adicional de 50%, domingos e feriados em dobro, adicional noturno e reflexos no descanso, férias, 13º e FGTS.",
     url: `${BASE_URL}/calculadora-horas-extras`,
     category: "trabalhista",
     features: ["Adicional 50%", "Feriados 100%", "Reflexos CLT", "Adicional Noturno"],

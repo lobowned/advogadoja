@@ -9,6 +9,8 @@ import { Switch } from "@/components/ui/switch";
 import CalculatorInput from "./CalculatorInput";
 import CalculatorResult from "./CalculatorResult";
 import CalculatorDisclaimer from "./CalculatorDisclaimer";
+import { brl } from "@/data/valores-vigentes";
+import { calcularHorasExtras } from "@/lib/calculo-horas-extras";
 
 interface CalculationResult {
   total: number;
@@ -36,50 +38,32 @@ const OvertimeCalculator = () => {
   const handleCalculate = () => {
     setIsCalculating(true);
 
-    const salarioBase = parseValue(salario);
-    const horasExtraSemana = parseNumber(horasSemana);
-    const periodoMeses = parseNumber(meses);
-    const horasFeriadoNum = parseNumber(horasFeriado);
-
-    // Valor da hora: divisor da jornada semanal da época das horas extras.
-    // 44 h -> 220 (limite até 15/12/2026); 42 h -> 210 e 40 h -> 200 (Decreto 13.173/2026, art. 5º)
-    const divisor = Number(jornada) * 5;
-    const valorHora = salarioBase / divisor;
-
-    // Horas extras normais (50% adicional)
-    const horasExtraMes = horasExtraSemana * 4.33; // Semanas por mês
-    const totalHorasExtras = horasExtraMes * periodoMeses;
-    const valorHoraExtra = valorHora * 1.5;
-    const totalHorasExtrasValor = totalHorasExtras * valorHoraExtra;
-
-    // Horas em feriados (100% adicional)
-    const valorHoraFeriado = valorHora * 2;
-    const totalFeriados = horasFeriadoNum * valorHoraFeriado;
-
-    // Adicional noturno (20% extra sobre hora extra)
-    let adicionalNoturnoValor = 0;
-    if (adicionalNoturno) {
-      adicionalNoturnoValor = totalHorasExtrasValor * 0.2;
-    }
-
-    // Reflexos (média sobre DSR, férias, 13º)
-    const mediaHorasExtras = totalHorasExtrasValor / periodoMeses;
-    const reflexoDSR = mediaHorasExtras * 0.1667 * periodoMeses; // 1/6 para DSR
-    const reflexoFerias = (mediaHorasExtras * periodoMeses) / 12 * 4 / 3; // 1/12 + 1/3
-    const reflexo13 = (mediaHorasExtras * periodoMeses) / 12;
-
-    const total = totalHorasExtrasValor + totalFeriados + adicionalNoturnoValor + reflexoDSR + reflexoFerias + reflexo13;
+    // Conta em src/lib/calculo-horas-extras.ts, conferida com a lei (item 150 do SEO-LOOP).
+    const r = calcularHorasExtras({
+      salario: parseValue(salario),
+      jornadaSemanal: Number(jornada),
+      horasPorSemana: parseNumber(horasSemana),
+      meses: parseNumber(meses),
+      horasFeriado: parseNumber(horasFeriado),
+      noturno: adicionalNoturno,
+    });
+    const limitado = r.mesesInformados > r.mesesConsiderados;
 
     setTimeout(() => {
       setResult({
-        total: total,
+        total: r.total,
         items: [
-          { label: "Horas Extras (50%)", value: totalHorasExtrasValor, description: `${totalHorasExtras.toFixed(0)} horas × R$ ${valorHoraExtra.toFixed(2)} (salário ÷ ${divisor})` },
-          { label: "Horas em Feriados (100%)", value: totalFeriados, description: `${horasFeriadoNum} horas × R$ ${valorHoraFeriado.toFixed(2)}` },
-          ...(adicionalNoturno ? [{ label: "Adicional Noturno (20%)", value: adicionalNoturnoValor, description: "Suposição: todas as horas extras foram à noite" }] : []),
-          { label: "Reflexo no DSR", value: reflexoDSR, description: "Descanso semanal remunerado" },
-          { label: "Reflexo nas Férias + 1/3", value: reflexoFerias, description: "Proporcional ao período" },
-          { label: "Reflexo no 13º", value: reflexo13, description: "Proporcional ao período" },
+          {
+            label: "Horas Extras (50%)",
+            value: r.horasExtras,
+            description: `${r.horas.toFixed(0)} horas × ${brl(r.valorHoraExtra)} (salário ÷ ${r.divisor}, mais 50%)${limitado ? `. Só os últimos 60 meses dos ${r.mesesInformados} informados, porque só 5 anos podem ser cobrados (Constituição, art. 7º, XXIX)` : ""}`,
+          },
+          { label: "Domingos e Feriados (em dobro)", value: r.feriados, description: `${brl(r.valorHoraFeriado)} por hora, sem folga no lugar (Súmula 146 do TST)` },
+          ...(adicionalNoturno ? [{ label: "Adicional Noturno (20%)", value: r.adicionalNoturno, description: "Suposição: todas as horas extras foram à noite (CLT, art. 73)" }] : []),
+          { label: "Reflexo no Descanso Semanal", value: r.reflexoDSR, description: "Suposição: 1 dia de descanso para 6 de trabalho (Lei 605/1949, art. 7º)" },
+          { label: "Reflexo nas Férias + 1/3", value: r.reflexoFerias, description: "1/12 por mês, com o terço (CLT, art. 142, § 5º)" },
+          { label: "Reflexo no 13º", value: r.reflexo13, description: "1/12 por mês (Lei 4.090/1962, art. 1º, § 1º)" },
+          { label: "FGTS (8%)", value: r.fgts, description: "Sobre horas extras, domingos e feriados, descanso semanal e 13º; é depositado na conta do FGTS (Lei 8.036/1990, art. 15)" },
           ...(bancodeHoras === "irregular" ? [{ label: "Banco de horas sem acordo", value: 0, format: "text" as const, description: "Não muda a soma acima. Se a jornada não passou do limite semanal, a lei prevê só o adicional, e não a hora inteira (CLT, art. 59-B): a conta pode ser menor" }] : []),
         ],
       });
@@ -155,19 +139,19 @@ const OvertimeCalculator = () => {
             value={meses}
             onChange={setMeses}
             placeholder="Ex: 24"
-            tooltip="Quantos meses você trabalhou horas extras"
+            tooltip="Quantos meses você fez horas extras. Só os últimos 5 anos podem ser cobrados: acima de 60 meses, a conta usa 60"
             type="number"
             min={1}
-            max={60}
+            max={600}
           />
 
           <CalculatorInput
             id="feriados"
-            label="Horas em Feriados (total)"
+            label="Horas em Domingos e Feriados (total)"
             value={horasFeriado}
             onChange={setHorasFeriado}
             placeholder="Ex: 16"
-            tooltip="Total de horas trabalhadas em feriados no período"
+            tooltip="Horas trabalhadas em domingos ou feriados sem outro dia de folga no lugar, no período todo"
             type="number"
             min={0}
             max={500}
@@ -246,9 +230,9 @@ const OvertimeCalculator = () => {
             <li>• Desde 16/12/2026 o limite é de 42 horas semanais, sem redução de salário (Emenda Constitucional 141/2026). Se o período passa dessa data, faça uma conta para cada parte</li>
             <li>• Até 15/12/2027, sem acordo coletivo, os 24 minutos da jornada de 8h24 em 5 dias não têm adicional de hora extra (STF, 15/12/2026)</li>
             <li>• Hora extra normal: adicional de 50%</li>
-            <li>• Hora extra em feriado: adicional de 100%</li>
+            <li>• Domingo ou feriado trabalhado sem folga no lugar: pago em dobro (Súmula 146 do TST)</li>
             <li>• Máximo: 2 horas extras por dia (CLT)</li>
-            <li>• Reflexos aumentam significativamente o valor total</li>
+            <li>• Só os últimos 5 anos podem ser cobrados, e a ação deve ser proposta até 2 anos depois da saída (Constituição, art. 7º, XXIX)</li>
           </ul>
         </Card>
       </Card>

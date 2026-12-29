@@ -1735,17 +1735,19 @@ export const articlesMeta: ArticleMeta[] = [
   "id": "consorcio-nova-lei-2026",
   "nicheId": "consumidor",
   "slug": "nova-lei-consorcio-devolucao-2026",
-  "title": "Nova lei do consórcio em 2026: o que mudou na devolução?",
+  "title": "Nova lei do consórcio em 2027: o que mudou na devolução?",
   "excerpt": "Circulam mensagens sobre uma nova lei que obrigaria a devolução imediata do consórcio. Veja o que de fato está em vigor e como não cair em golpe.",
-  "metaDescription": "Existe nova lei do consórcio em 2026? Veja o que está em vigor sobre devolução a quem desiste, o que é boato e como evitar golpes de resgate rápido.",
+  "metaDescription": "Existe nova lei do consórcio em 2027? Veja o que está em vigor sobre devolução a quem desiste, o que é boato e como evitar golpes de resgate rápido.",
   "keywords": [
    "nova lei do consórcio",
    "nova lei do consórcio devolução do dinheiro 2026",
    "lei do consórcio 2026",
    "consórcio nova lei devolução",
-   "golpe resgate consórcio"
+   "golpe resgate consórcio",
+   "nova lei do consórcio 2027",
+   "lei do consórcio 2027"
   ],
-  "updatedAt": "2026-11-06",
+  "updatedAt": "2026-12-29",
   "readingTime": 4,
   "documentsCount": 4
  },

@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:32:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:50:59 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -38,6 +38,15 @@
       <category>previdenciario</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Trabalhou na roça? Conheça a aposentadoria rural: idade reduzida (55/60 anos), documentos aceitos e como provar atividade rural.</description>
+    </item>
+    <item>
+      <title>Nova lei do consórcio em 2027: o que mudou? | Riccio</title>
+      <link>https://riccioadvocacia.online/artigos/consumidor/nova-lei-consorcio-devolucao-2026</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/consumidor/nova-lei-consorcio-devolucao-2026</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>consumidor</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Existe nova lei do consórcio em 2027? Veja o que está em vigor sobre devolução a quem desiste, o que é boato e como evitar golpes de resgate rápido.</description>
     </item>
     <item>
       <title>Furto (Art. 155): Pena em 2027, Qualificado e de Celular</title>
@@ -452,15 +461,6 @@
       <category>familia</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Divórcio consensual em cartório, inclusive online e, desde 2024, com filhos menores: requisitos, documentos, gratuidade, advogado e quando precisa de juiz.</description>
-    </item>
-    <item>
-      <title>Usucapião em Cartório e na Justiça | Prazos e Passo a Passo</title>
-      <link>https://riccioadvocacia.online/artigos/civil/usucapiao-aquisicao-imovel</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/civil/usucapiao-aquisicao-imovel</guid>
-      <pubDate>Sat, 07 Nov 2026 12:00:00 GMT</pubDate>
-      <category>civil</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Usucapião: tipos e prazos, como fazer em cartório com ata notarial e planta, o que acontece se o vizinho não assinar e quando o caso vai à Justiça.</description>
     </item>
   </channel>
 </rss>

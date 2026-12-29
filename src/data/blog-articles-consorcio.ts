@@ -389,26 +389,30 @@ export const consorcioArticles: BlogArticle[] = [
     updatedAt: UPDATED,
   },
 
+  // 29/12/2026 (item 118 do SEO-LOOP): Lei 11.795/2008 conferida no Planalto (só alterada em 2017, pela MP 784 e
+  // pela Lei 13.506; arts. 22, § 2º, e 30 como no texto). Ano do título passou a 2027; o endereço segue com 2026.
   {
     id: "consorcio-nova-lei-2026",
     nicheId: "consumidor",
     slug: "nova-lei-consorcio-devolucao-2026",
-    title: "Nova lei do consórcio em 2026: o que mudou na devolução?",
-    metaTitle: "Nova lei do consórcio em 2026: o que mudou? | Riccio",
+    title: "Nova lei do consórcio em 2027: o que mudou na devolução?",
+    metaTitle: "Nova lei do consórcio em 2027: o que mudou? | Riccio",
     metaDescription:
-      "Existe nova lei do consórcio em 2026? Veja o que está em vigor sobre devolução a quem desiste, o que é boato e como evitar golpes de resgate rápido.",
+      "Existe nova lei do consórcio em 2027? Veja o que está em vigor sobre devolução a quem desiste, o que é boato e como evitar golpes de resgate rápido.",
     keywords: [
       "nova lei do consórcio",
       "nova lei do consórcio devolução do dinheiro 2026",
       "lei do consórcio 2026",
       "consórcio nova lei devolução",
       "golpe resgate consórcio",
+      "nova lei do consórcio 2027",
+      "lei do consórcio 2027",
     ],
     excerpt:
       "Circulam mensagens sobre uma nova lei que obrigaria a devolução imediata do consórcio. Veja o que de fato está em vigor e como não cair em golpe.",
     content: {
       intro:
-        "De tempos em tempos circulam mensagens sobre uma nova lei que obrigaria a administradora a devolver o dinheiro do consórcio na hora. Até novembro de 2026, não foi publicada lei com essa regra. A devolução continua regida pela Lei 11.795/2008 e pelo entendimento do STJ. Saber o que está valendo evita duas perdas: esperar uma mudança que não veio e pagar a golpistas que prometem resgate rápido.",
+        "De tempos em tempos circulam mensagens sobre uma nova lei que obrigaria a administradora a devolver o dinheiro do consórcio na hora. Até 29 de dezembro de 2026, não foi publicada lei com essa regra: a Lei 11.795/2008, que rege os consórcios, não é alterada desde 2017. A devolução continua regida por ela e pelo entendimento do STJ. Saber o que está valendo evita duas perdas: esperar uma mudança que não veio e pagar a golpistas que prometem resgate rápido.",
       whatIs:
         "A Lei 11.795/2008 é a lei dos consórcios. Ela define como o grupo funciona, como são as contemplações e como o consorciado excluído recebe o que pagou. O excluído concorre aos sorteios de restituição (art. 22, § 2º) e, se não for sorteado, recebe em até 30 dias a contar do prazo previsto no contrato para o encerramento do grupo, conforme o Tema 312 do STJ. O Banco Central regula e fiscaliza as administradoras.",
       whenYouHaveRight: [
@@ -427,9 +431,9 @@ export const consorcioArticles: BlogArticle[] = [
         "A regra em vigor é a devolução por sorteio de excluídos ou em até 30 dias a contar do prazo contratual de encerramento do grupo. Esperar uma lei nova não altera esse prazo.",
       faq: [
         {
-          question: "Existe nova lei do consórcio em 2026?",
+          question: "Existe nova lei do consórcio em 2027?",
           answer:
-            "Até novembro de 2026, não foi publicada lei que obrigue a devolução imediata a quem desiste. Propostas e ideias legislativas surgem de tempos em tempos, mas só valem depois de aprovadas, sancionadas e publicadas no Diário Oficial.",
+            "Até 29 de dezembro de 2026, não foi publicada lei que obrigue a devolução imediata a quem desiste, e a Lei 11.795/2008, a lei dos consórcios, não é alterada desde 2017. Propostas e ideias legislativas surgem de tempos em tempos, mas só valem depois de aprovadas, sancionadas e publicadas no Diário Oficial.",
         },
         {
           question: "Então por que tanta gente fala em nova lei?",
@@ -485,7 +489,7 @@ export const consorcioArticles: BlogArticle[] = [
       "desistencia-consorcio-como-receber-dinheiro-de-volta",
       "cancelamento-consorcio-como-fazer",
     ],
-    updatedAt: UPDATED,
+    updatedAt: "2026-12-29",
   },
 
   {

@@ -2049,6 +2049,8 @@ O CPC (art. 611) manda abrir o inventário em até 2 meses do óbito. O atraso p
   // Revisto em 29/12/2026: Lei 8.212/1991, art. 21, §§ 2º, 3º e 5º; LC 123/2006, art. 18-A, § 3º, IV; Lei 8.213/1991, arts. 18,
   // §§ 1º e 3º, 25, 26 e 80; EC 103/2019, arts. 18 e 19; LC 238/2026, arts. 5º, 6º, 9º e 10; Lei 15.371/2026, arts. 8º (art. 73-E),
   // 11 e 14, conferidos no Planalto. STF, ADI 2.110 (decisão de 21/03/2024), lida no portal do STF.
+  // Perdão do DAS refeito em 29/12/2026 pela página de perguntas da PGFN e pela Secom: baixa automática a partir de
+  // 1º/1/2027 (Portaria Conjunta RFB/PGFN 740/2026) e DAS de janeiro a junho de 2027 em dia. Detalhes na prev-10.
   {
     id: 'prev-6',
     slug: 'mei-tem-direito-aposentadoria',
@@ -2078,10 +2080,10 @@ O CPC (art. 611) manda abrir o inventário em até 2 meses do óbito. O atraso p
 Para contar o período de MEI como tempo de contribuição nas regras de transição da aposentadoria por tempo ou levá-lo a outro regime (contagem recíproca), é preciso complementar cada mês com a diferença até 20%, ou seja, mais 15% sobre o salário mínimo daquele mês, com juros de mora (Lei 8.212/1991, art. 21, § 3º). A complementação pode ser feita a qualquer tempo, mas sem ela o benefício que depende desse tempo é indeferido (art. 21, § 5º).
 
 **Dívidas do DAS perdoadas em 2026:**
-- A Lei Complementar 238/2026 perdoou as dívidas de contribuição do MEI com a União, inscritas ou não em dívida ativa, até 13/10/2026, com juros e multas, inclusive as que estavam parceladas (art. 5º, § 1º)
-- Em troca, o MEI precisa pagar em dia as contribuições que vencerem nos 6 meses seguintes à entrada em vigor da lei, ou o perdão é cancelado (art. 5º, § 4º)
-- A baixa das dívidas depende de pedido do MEI, com desistência de eventuais ações judiciais sobre elas (art. 6º), conforme ato da Procuradoria-Geral da Fazenda Nacional (art. 9º); quem já pagou não recebe de volta (art. 5º, § 3º)
-- A lei não diz que os meses perdoados contam para o INSS: antes de pedir benefício, confira no extrato do CNIS (Meu INSS) quais meses aparecem pagos
+- A Lei Complementar 238/2026 perdoou as dívidas da contribuição do MEI ao INSS vencidas até 13/10/2026, inscritas ou não em dívida ativa, com juros e multas, inclusive as que estavam parceladas (art. 5º, § 1º); o ICMS e o ISS do mesmo DAS ficam de fora
+- Em troca, quem continua MEI precisa pagar em dia os DAS de janeiro a junho de 2027, que vencem de 20 de fevereiro a 20 de julho, ou o perdão é cancelado (art. 5º, § 4º)
+- A baixa é automática a partir de 1º/1/2027, sem pedido e sem taxa (Portaria Conjunta RFB/PGFN 740/2026); só quem discute a dívida na Justiça precisa desistir da ação (art. 6º). Quem já pagou não recebe de volta (art. 5º, § 3º)
+- A lei não diz que os meses perdoados contam para o INSS, e a PGFN informa que isso será definido pelo próprio INSS: antes de pedir benefício, confira no extrato do CNIS (Meu INSS) quais meses aparecem pagos
 
 **Importante:**
 - A complementação não aumenta o valor do benefício acima do mínimo, porque a base continua sendo o salário mínimo

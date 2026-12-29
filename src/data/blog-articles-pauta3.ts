@@ -1771,4 +1771,141 @@ export const pauta3Articles: BlogArticle[] = [
     foraDasSugestoes: true,
     updatedAt: "2026-12-29",
   },
+  // ============================================================
+  // TRABALHO NO FERIADO (29/12/2026, item 194 do SEO-LOOP): quando é pago em dobro, folga compensatória, comércio,
+  // doméstica, 12x36 e a lista dos feriados. Assunto que o site não tinha em nenhuma página.
+  // Conferido em 29/12/2026 no Planalto: Lei 605/1949, arts. 1º, 6º (caput e § 1º), 7º, §§ 1º e 2º, 8º e 9º (o art. 11 foi
+  // revogado pela Lei 9.093/1995); Lei 9.093/1995, arts. 1º e 2º; Lei 662/1949, art. 1º (redação da Lei 10.607/2002);
+  // Lei 6.802/1980 (12 de outubro); Lei 14.759/2023 (20 de novembro); CLT, arts. 59-A, 67, 68 e 70; Lei 10.101/2000,
+  // art. 6º-A; Lei Complementar 150/2015, arts. 2º, § 8º, 10, § 1º, e 16; Emenda Constitucional 141/2026 (não fala de
+  // feriado); Constituição, art. 7º, XXIX. No site do TST: Súmula 146. No DOU: Portaria MGI 11.460/2025 (calendário federal de
+  // 2026: Paixão de Cristo como feriado nacional; Carnaval, 24/12 e 31/12 como ponto facultativo). Por isso o texto não diz "9 feriados".
+  // Carnaval: só se diz que não está na lista federal e que vale conferir lei local e convenção (sem afirmar se é feriado na cidade).
+  // Até o veredito das apostas (15/01/2027, item 184): sem perguntas e fora dos relacionados automáticos, como o do item 188.
+  // ============================================================
+  {
+    id: "trabalho-no-feriado-pagamento-em-dobro",
+    nicheId: "trabalhista",
+    slug: "trabalho-no-feriado-pagamento-em-dobro",
+    title: "Trabalho no Feriado: Quando Recebe em Dobro e Quando Vale a Folga",
+    metaTitle: "Trabalhou no feriado? Quando recebe em dobro",
+    metaDescription:
+      "Trabalho no feriado é pago em dobro se a empresa não der folga em outro dia. Veja os feriados nacionais e as regras do comércio, da doméstica e da 12x36.",
+    keywords: [
+      "trabalho no feriado",
+      "trabalhar no feriado recebe em dobro",
+      "feriado trabalhado",
+      "feriado pago em dobro",
+      "folga compensatória feriado",
+      "feriados nacionais",
+      "trabalho no feriado comércio",
+      "feriado na escala 12x36",
+      "doméstica trabalho no feriado",
+      "súmula 146 tst",
+      "trabalhar no natal e no ano novo",
+      "carnaval é feriado",
+    ],
+    excerpt:
+      "Quem trabalha no feriado recebe o dia em dobro, salvo se a empresa der folga em outro dia. Veja quais dias são feriado, as regras do comércio, da doméstica e da escala 12x36 e como conferir o contracheque.",
+    content: {
+      intro:
+        "Em resumo: nos feriados, o trabalho é proibido, salvo nas atividades que não podem parar e nos casos que a lei permite, como o comércio com autorização em convenção coletiva (CLT, art. 70; Lei 605/1949, art. 8º; Lei 10.101/2000, art. 6º-A). Quem trabalha no feriado recebe o dia em dobro, a não ser que a empresa dê outra folga no lugar (Lei 605/1949, art. 9º). O dobro é pago sem prejuízo da remuneração do dia de descanso (Súmula 146 do TST): para quem recebe por mês, o feriado já está pago no salário, e o trabalho nele entra à parte, em dobro. Na escala 12x36, a CLT considera os feriados já compensados na remuneração do mês (art. 59-A, parágrafo único).",
+      whatIs:
+        "Feriado é o dia que a lei declara de descanso remunerado. São feriados os declarados em lei federal, a data magna do estado, os dias de início e de fim do ano do centenário da cidade e até 4 feriados religiosos fixados em lei municipal, contando a Sexta-Feira da Paixão (Lei 9.093/1995, arts. 1º e 2º). Pela lei federal, os feriados nacionais são 1º de janeiro, 21 de abril, 1º de maio, 7 de setembro, 12 de outubro, 2 de novembro, 15 de novembro, 20 de novembro e 25 de dezembro (Lei 662/1949, art. 1º; Lei 6.802/1980; Lei 14.759/2023); a Sexta-Feira da Paixão, que a Lei 9.093/1995 põe entre os feriados religiosos, aparece como feriado nacional no calendário do governo federal (Portaria MGI 11.460/2025). Nesses dias, o empregado tem direito ao descanso sem perder o salário, e quem precisa trabalhar recebe em dobro ou ganha outra folga.",
+      whenYouHaveRight: [
+        "Pagamento em dobro do feriado trabalhado, quando a empresa não dá outra folga no lugar (Lei 605/1949, art. 9º; Súmula 146 do TST)",
+        "O dobro vem além da remuneração do feriado, que para quem recebe por mês já está no salário (Súmula 146 do TST; Lei 605/1949, art. 7º, § 1º)",
+        "No comércio em geral, o trabalho no feriado depende de autorização em convenção coletiva e da lei do município (Lei 10.101/2000, art. 6º-A)",
+        "A empregada doméstica que trabalha no feriado sem compensação recebe em dobro (Lei Complementar 150/2015, art. 2º, § 8º)",
+        "Faltas justificadas, como doença comprovada, casamento ou acidente do trabalho, não tiram a remuneração do feriado (Lei 605/1949, art. 6º, § 1º)",
+      ],
+      documents: [
+        "Contracheques dos meses com feriado trabalhado",
+        "Cartão de ponto ou outro registro de jornada",
+        "Escala de trabalho do mês",
+        "Convenção coletiva da categoria",
+        "Mensagens ou avisos da empresa chamando para trabalhar no feriado",
+        "Registro da folga dada no lugar do feriado, se houve",
+      ],
+      deadlines:
+        "O feriado trabalhado e não pago pode ser cobrado na Justiça do Trabalho em até 5 anos, limitado a 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX). Quem ainda trabalha na empresa pode cobrar sem pedir demissão, dentro do mesmo prazo de 5 anos.",
+      faq: [
+        {
+          question: "Quem trabalha no feriado recebe em dobro?",
+          answer:
+            "Recebe, se a empresa não der outra folga no lugar. A Lei 605/1949 manda pagar o feriado trabalhado em dobro, salvo se o empregador determinar outro dia de folga (art. 9º), e o TST entende que o trabalho em domingo e feriado não compensado é pago em dobro, sem prejuízo da remuneração do repouso (Súmula 146).",
+        },
+        {
+          question: "A empresa pode dar folga em vez de pagar o feriado em dobro?",
+          answer:
+            "Pode. A lei permite que o empregador troque o pagamento em dobro por outro dia de folga (Lei 605/1949, art. 9º). Se a folga não foi dada, o feriado trabalhado deve aparecer pago em dobro no contracheque.",
+        },
+        {
+          question: "Quais são os feriados nacionais?",
+          answer:
+            "Pela lei federal: 1º de janeiro, 21 de abril, 1º de maio, 7 de setembro, 12 de outubro, 2 de novembro, 15 de novembro, 20 de novembro (Dia Nacional de Zumbi e da Consciência Negra, desde a Lei 14.759/2023) e 25 de dezembro (Lei 662/1949, art. 1º; Lei 6.802/1980). A Sexta-Feira da Paixão está entre os feriados religiosos da Lei 9.093/1995 e aparece como feriado nacional no calendário do governo federal (Portaria MGI 11.460/2025). Além deles, há a data magna do estado e os feriados religiosos de cada cidade, até 4 contando a Sexta-Feira da Paixão (Lei 9.093/1995).",
+        },
+        {
+          question: "Trabalhei no Natal e no Ano-Novo. O que recebo?",
+          answer:
+            "25 de dezembro e 1º de janeiro são feriados nacionais (Lei 662/1949, art. 1º). Sem outra folga no lugar, cada um desses dias trabalhados é pago em dobro, além do feriado que já está no salário (Lei 605/1949, art. 9º; Súmula 146 do TST). Os dias 24 e 31 de dezembro não estão na lista de feriados nacionais.",
+        },
+        {
+          question: "Carnaval é feriado?",
+          answer:
+            "O Carnaval não está na lista dos feriados nacionais da lei (Lei 662/1949, art. 1º), e no calendário do governo federal é ponto facultativo (Portaria MGI 11.460/2025). Para saber se quem trabalha nesses dias tem direito a folga ou a pagamento a mais, vale conferir a lei da cidade e a convenção coletiva da categoria.",
+        },
+        {
+          question: "A loja pode abrir e chamar o empregado no feriado?",
+          answer:
+            "No comércio em geral, o trabalho em feriado só é permitido com autorização em convenção coletiva de trabalho e respeitada a lei do município (Lei 10.101/2000, art. 6º-A). Quem trabalha recebe o dia em dobro ou ganha outra folga (Lei 605/1949, art. 9º; Súmula 146 do TST), além do que a convenção coletiva garantir.",
+        },
+        {
+          question: "Empregada doméstica que trabalha no feriado recebe em dobro?",
+          answer:
+            "Sim. A lei das domésticas garante descanso remunerado nos feriados (Lei Complementar 150/2015, art. 16) e manda pagar em dobro o trabalho em domingo ou feriado que não for compensado (art. 2º, § 8º). Na escala 12x36 combinada por escrito, os feriados são considerados compensados na remuneração do mês (art. 10, § 1º).",
+        },
+        {
+          question: "Quem trabalha na escala 12x36 recebe o feriado em dobro?",
+          answer:
+            "Pela CLT, não: na escala de 12 horas de trabalho por 36 de descanso, a remuneração do mês já abrange o descanso nos feriados, e eles são considerados compensados (art. 59-A, parágrafo único). A convenção coletiva da categoria pode ter regra própria, por isso vale conferir a sua.",
+        },
+      ],
+      sections: [
+        {
+          title: "Quando a remuneração do feriado pode ser perdida",
+          paragraphs: [
+            "A remuneração do feriado segue a mesma regra do repouso semanal: ela pode não ser devida a quem, sem motivo justificado, não trabalhou a semana anterior inteira, cumprindo todo o horário (Lei 605/1949, arts. 6º e 8º).",
+            "Faltas justificadas não tiram o feriado. A lei cita, entre outras, a doença comprovada por atestado, a ausência de até 3 dias pelo casamento, a falta por acidente do trabalho, os dias em que a própria empresa parou o serviço e as faltas permitidas no art. 473 da CLT (Lei 605/1949, art. 6º, § 1º).",
+          ],
+        },
+        {
+          title: "Como conferir se o feriado foi pago",
+          paragraphs: [
+            "No contracheque, procure o pagamento dos feriados trabalhados e compare com o cartão de ponto e com a escala: cada feriado trabalhado precisa ter sido pago em dobro ou trocado por uma folga em outro dia.",
+            "Se a empresa não pagou nem deu folga, o valor pode ser cobrado, e a convenção coletiva da categoria pode trazer regras próprias para o trabalho em feriados, que também valem.",
+          ],
+        },
+        {
+          title: "Quando vale pedir uma análise",
+          paragraphs: [
+            "Vale conferir quando os feriados trabalhados não aparecem no contracheque, quando a empresa diz que já deu folga e a folga não aparece no ponto, quando a loja abre nos feriados sem que a convenção coletiva autorize, ou quando a escala inclui muitos feriados e nenhum deles foi pago em dobro.",
+          ],
+        },
+      ],
+      titulos: { quando: "Seus direitos no feriado", documentos: "Documentos para conferir o feriado", prazos: "Prazo para cobrar" },
+    },
+    relatedActions: ["verbas-rescisorias"],
+    relacionadosFixos: [
+      "trabalhista/horas-extras",
+      "trabalhista/adicional-noturno-calcular-direitos",
+      "trabalhista/empregada-domestica-direitos",
+      "trabalhista/ferias-coletivas",
+    ],
+    perguntasFixas: ["o-que-e-justica-gratuita", "quanto-tempo-demora-processo-judicial"],
+    perguntasSoFixas: true,
+    // Fora dos relacionados automáticos até o veredito das apostas (15/01/2027, item 184), como o artigo do item 188.
+    foraDasSugestoes: true,
+    updatedAt: "2026-12-29",
+  },
 ];

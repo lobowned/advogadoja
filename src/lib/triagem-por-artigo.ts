@@ -36,6 +36,8 @@ const WHATSAPP_DIRETO: Record<string, { titulo: string; area: "trab" | "prev" }>
   "trabalhista/contrato-temporario-direitos": { titulo: "O contrato temporário acabou e ficou algo sem pagar?", area: "trab" },
   // Item 190: mesmo motivo do item 188 (o botão padrão levaria à página da aposta de 29/12).
   "trabalhista/ferias-coletivas": { titulo: "As férias coletivas foram pagas certo?", area: "trab" },
+  // Item 194: mesmo motivo do item 188.
+  "trabalhista/trabalho-no-feriado-pagamento-em-dobro": { titulo: "Trabalhou no feriado e não recebeu em dobro?", area: "trab" },
 };
 
 export function triagemDoArtigo(nicheId: string, slug: string): DestinoTriagem | null {

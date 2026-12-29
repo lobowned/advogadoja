@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 19:09:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 19:28:13 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -173,6 +173,15 @@
       <category>trabalhista</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Férias coletivas: até 2 períodos de 10 dias ou mais, aviso 15 dias antes, pagamento com o terço 2 dias antes e o que muda com menos de 1 ano de empresa.</description>
+    </item>
+    <item>
+      <title>Trabalhou no feriado? Quando recebe em dobro</title>
+      <link>https://riccioadvocacia.online/artigos/trabalhista/trabalho-no-feriado-pagamento-em-dobro</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/trabalhista/trabalho-no-feriado-pagamento-em-dobro</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>trabalhista</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Trabalho no feriado é pago em dobro se a empresa não der folga em outro dia. Veja os feriados nacionais e as regras do comércio, da doméstica e da 12x36.</description>
     </item>
     <item>
       <title>Horas Extras Não Pagas | Como Cobrar na Justiça</title>
@@ -452,15 +461,6 @@
       <category>trabalhista</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Atestado médico no trabalho: o que deve conter, se a empresa pode exigir CID, declaração de comparecimento, acompanhamento de filho e quando o INSS paga.</description>
-    </item>
-    <item>
-      <title>Prisão Preventiva: Quando Cabe, Prazo e Como Revogar</title>
-      <link>https://riccioadvocacia.online/artigos/penal/prisao-preventiva</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/penal/prisao-preventiva</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-      <category>penal</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Prisão preventiva: requisitos dos arts. 312 e 313 do CPP, critérios da Lei 15.272/2025, revisão a cada 90 dias, prisão domiciliar, cautelares e como pedir a revogação.</description>
     </item>
   </channel>
 </rss>

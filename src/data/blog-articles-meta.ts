@@ -2543,6 +2543,32 @@ export const articlesMeta: ArticleMeta[] = [
   "foraDasSugestoes": true
  },
  {
+  "id": "trabalho-no-feriado-pagamento-em-dobro",
+  "nicheId": "trabalhista",
+  "slug": "trabalho-no-feriado-pagamento-em-dobro",
+  "title": "Trabalho no Feriado: Quando Recebe em Dobro e Quando Vale a Folga",
+  "excerpt": "Quem trabalha no feriado recebe o dia em dobro, salvo se a empresa der folga em outro dia. Veja quais dias são feriado, as regras do comércio, da doméstica e da escala 12x36 e como conferir o contracheque.",
+  "metaDescription": "Trabalho no feriado é pago em dobro se a empresa não der folga em outro dia. Veja os feriados nacionais e as regras do comércio, da doméstica e da 12x36.",
+  "keywords": [
+   "trabalho no feriado",
+   "trabalhar no feriado recebe em dobro",
+   "feriado trabalhado",
+   "feriado pago em dobro",
+   "folga compensatória feriado",
+   "feriados nacionais",
+   "trabalho no feriado comércio",
+   "feriado na escala 12x36",
+   "doméstica trabalho no feriado",
+   "súmula 146 tst",
+   "trabalhar no natal e no ano novo",
+   "carnaval é feriado"
+  ],
+  "updatedAt": "2026-12-29",
+  "readingTime": 7,
+  "documentsCount": 6,
+  "foraDasSugestoes": true
+ },
+ {
   "id": "rpv-precatorio-inss-falecido-quem-recebe",
   "nicheId": "previdenciario",
   "slug": "rpv-precatorio-inss-falecido-quem-recebe",

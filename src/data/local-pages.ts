@@ -244,9 +244,17 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
           "A ação deve ser proposta em até 2 anos depois do fim do contrato, e alcança os direitos dos últimos 5 anos contados do ajuizamento (art. 7º, XXIX, da Constituição).",
       },
       {
-        h2: "Casos frequentes na capital",
+        // Item 175 (29/12/2026): endereço e unidades conferidos na página "Nova sede: Perguntas Frequentes" do TRT5.
+        h2: "Onde ficam as Varas do Trabalho de Salvador",
         body:
-          "Comércio, serviços, call center, condomínios, saúde e terceirizadas concentram pedidos de horas extras, intervalo não concedido, desvio de função, vínculo sem carteira assinada, verbas rescisórias não pagas e reversão de justa causa.",
+          "Desde 30 de junho de 2025, as 39 Varas do Trabalho de Salvador, o Centro de Conciliação de 1º Grau e o atendimento ao público funcionam no Fórum 2 de Julho, a sede nova do TRT5, na Rua Ivonne Silveira, 248, Narandiba (via local da Avenida Paralela, sentido Centro, perto do metrô do Imbuí). Antes, as varas ficavam no Fórum do Comércio. Na dúvida, confira no site do TRT5 a sala e o horário da sua vara antes de ir.",
+      },
+      {
+        // Até 29/12/2026 o título era "Casos frequentes na capital" e o texto dizia que certos setores "concentram" os
+        // pedidos, sem fonte; ficou só a lista de assuntos e de setores.
+        h2: "O que se costuma cobrar",
+        body:
+          "Horas extras, intervalo não concedido, desvio de função, vínculo sem carteira assinada, verbas rescisórias não pagas e reversão de justa causa, entre outros, de quem trabalhou no comércio, em serviços, call center, condomínio, saúde ou empresa terceirizada.",
       },
       {
         h2: "Como é o processo no TRT5",
@@ -263,6 +271,10 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         q: "Preciso ir pessoalmente às Varas do Trabalho?",
         a: "O processo é eletrônico. Audiências podem ser presenciais ou telepresenciais, conforme a vara designar.",
+      },
+      {
+        q: "Moro em outra cidade da região e trabalhei em Salvador. A ação é aqui?",
+        a: "Em regra, sim. A ação vai para a vara do lugar onde você trabalhou, mesmo que tenha sido contratado em outra cidade (CLT, art. 651). Se a empresa faz atividades fora do lugar do contrato, o trabalhador pode escolher entre a cidade da contratação e a da prestação do serviço (art. 651, § 3º).",
       },
       {
         q: "Conversas de WhatsApp servem de prova?",

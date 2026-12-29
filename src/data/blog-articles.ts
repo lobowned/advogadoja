@@ -525,6 +525,9 @@ export const blogArticles: BlogArticle[] = [
       "horas-extras",
       "intervalo-intrajornada"
     ],
+    // Item 195 (29/12/2026): a lista automática de hoje, com o artigo de trabalho no feriado no lugar do home office
+    // (que continua com links de outras 12 páginas).
+    "relacionadosFixos": ["trabalhista/trabalho-no-feriado-pagamento-em-dobro", "trabalhista/horas-extras", "trabalhista/decimo-terceiro-salario", "trabalhista/intervalo-intrajornada-almoco"],
     "updatedAt": "2026-12-28"
   },
   {

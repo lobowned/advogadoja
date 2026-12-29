@@ -1499,6 +1499,9 @@ export const pauta2Articles: BlogArticle[] = [
       ],
     },
     relatedActions: ["verbas-rescissorias", "demissao-sem-justa-causa"],
+    // Item 195 (29/12/2026): o artigo de trabalho no feriado em 1º (a doméstica que trabalha no feriado sem compensação recebe em dobro,
+    // LC 150/2015, art. 2º, § 8º); sai a rescisão indireta, que recebe links de outras 15 páginas, e fica a justa causa, que recebe de poucas.
+    relacionadosFixos: ["trabalhista/trabalho-no-feriado-pagamento-em-dobro", "trabalhista/demissao-sem-justa-causa", "trabalhista/abono-salarial-pis-pasep", "trabalhista/demissao-justa-causa"],
     updatedAt: "2026-11-08",
   },
 

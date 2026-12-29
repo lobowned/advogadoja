@@ -54,6 +54,7 @@ O que espera você:
   - artigo novo "O que muda em 2027 no INSS, no trabalho e para o MEI", com a data de cada mudança e links para os artigos e perguntas de cada assunto: a busca por isso é na primeira semana de janeiro.
   - página inicial com o artigo de 2027 e o do BPC com os valores de 2027 entre os artigos em destaque.
   - o botão verde dos artigos, perguntas e guias passa a dizer no WhatsApp qual página a pessoa leu ("Olá! Li no site a página ..."), para sabermos quais páginas da busca trazem contato.
+  - páginas de pergunta com "Artigos relacionados" também no HTML que o Google lê primeiro (antes só apareciam depois de carregar o site).
 - **Proposta (decisão sua): tirar este site do Lovable, como o do CT em 22/12.** Hoje cada melhoria só entra no ar quando você clica em Publicar; em 28/12 ficaram 27 envios esperando (o site no ar é o de 16/12). No Cloudflare grátis, ligado ao GitHub, cada envio já publica sozinho em cerca de 2 minutos, o selo "Edit with Lovable" sai e os redirecionamentos viram 301 de verdade (melhor para o Google). O domínio continua seu, no mesmo lugar. Precisa do seu OK e do seu login no Cloudflare e no Lovable; a troca é de madrugada, com até 1 hora de erro intermitente (lição do CT).
 - **Links de fora** (é o que mais faz o Google visitar um domínio novo; só você pode criar):
   - Instagram @advoga_prev: pôr https://riccioadvocacia.online no link da bio. A bio aparece no Google com "Análise gratuita do seu caso"; no site evitamos a palavra "gratuita" pela regra da OAB que você pediu.

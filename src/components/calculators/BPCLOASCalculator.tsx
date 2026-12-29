@@ -21,6 +21,8 @@ const BPCLOASCalculator = () => {
     rendaPerCapita: number;
     valorBeneficio: number;
     documentos: string[];
+    rendaAcima: boolean;
+    criterioPessoal: boolean;
   } | null>(null);
 
   const parseValue = (value: string): number => {
@@ -81,7 +83,9 @@ const BPCLOASCalculator = () => {
         motivo,
         rendaPerCapita,
         valorBeneficio: elegivel ? salarioMinimo : 0,
-        documentos
+        documentos,
+        rendaAcima: !atendeCriterioRenda,
+        criterioPessoal: atendeCriterioIdade || atendeCriterioDeficiencia
       });
       setIsCalculating(false);
     }, 800);
@@ -118,29 +122,35 @@ const BPCLOASCalculator = () => {
                 <SelectItem value="nao">Não</SelectItem>
               </SelectContent>
             </Select>
+            <p className="text-xs text-muted-foreground">Impedimento físico, mental, intelectual ou sensorial que dura ou deve durar 2 anos ou mais (Lei 8.742/1993, art. 20, §§ 2º e 10).</p>
           </div>
 
           <CalculatorInput
             id="rendaFamiliar"
-            label="Renda Familiar Total"
+            label="Renda da Família (por mês)"
             value={rendaFamiliar}
             onChange={setRendaFamiliar}
             placeholder="R$ 0,00"
-            tooltip="Soma de toda renda de quem mora na casa"
+            tooltip="Soma da renda mensal das pessoas da família que moram juntas; logo abaixo, quem conta e o que não entra"
             type="currency"
           />
 
           <CalculatorInput
             id="numPessoas"
-            label="Pessoas na Casa"
+            label="Pessoas da Família"
             value={numPessoas}
             onChange={setNumPessoas}
             placeholder="Ex: 3"
-            tooltip="Número total de pessoas que moram juntas"
+            tooltip="Quem pede o benefício e os parentes da lista abaixo que moram junto"
             type="number"
             min={1}
             max={20}
           />
+        </div>
+
+        <div className="mt-6 rounded-lg bg-muted/50 p-4 text-sm text-muted-foreground space-y-2">
+          <p><strong className="text-foreground">Quem conta na família:</strong> quem pede o benefício, o cônjuge ou companheiro, os pais (ou o padrasto e a madrasta), os irmãos solteiros, os filhos e enteados solteiros e os menores tutelados, desde que morem juntos (Lei 8.742/1993, art. 20, § 1º). Pela lei, tios, primos, avós, netos e filhos casados ficam fora dessa conta.</p>
+          <p><strong className="text-foreground">O que não entra na renda:</strong> o BPC ou outro benefício do INSS de até 1 salário mínimo, como aposentadoria ou pensão, recebido por outro idoso com mais de 65 anos ou outra pessoa com deficiência da família (§ 14); bolsa de estágio e salário de aprendiz (§ 9º).</p>
         </div>
 
         <Button
@@ -166,6 +176,9 @@ const BPCLOASCalculator = () => {
                 {result.elegivel ? "Pelos dados informados, os critérios de idade ou deficiência e de renda estão preenchidos" : "Pelos dados informados, algum critério não está preenchido"}
               </h3>
               <p className="text-muted-foreground">{result.motivo}</p>
+              {result.rendaAcima && result.criterioPessoal && (
+                <p className="text-muted-foreground mt-2">Mesmo com a renda acima desse limite, a lei permite provar a necessidade por outros meios, como os gastos com remédios, fraldas, alimentação especial e tratamento que o SUS não fornece (Lei 8.742/1993, art. 20, § 11, e art. 20-B). Esses casos pedem a análise dos documentos da família.</p>
+              )}
             </div>
           </div>
 
@@ -219,7 +232,8 @@ const BPCLOASCalculator = () => {
           <li>• <strong>BPC:</strong> Benefício de Prestação Continuada (1 salário mínimo/mês)</li>
           <li>• <strong>LOAS:</strong> Lei Orgânica de Assistência Social</li>
           <li>• <strong>Quem tem direito:</strong> Idosos 65+ OU pessoas com deficiência de longo prazo</li>
-          <li>• <strong>Requisito de renda:</strong> renda per capita de até 1/4 do salário mínimo</li>
+          <li>• <strong>Requisito de renda:</strong> renda por pessoa da família de até 1/4 do salário mínimo; acima disso, a necessidade pode ser provada por outros meios (art. 20, § 11)</li>
+          <li>• <strong>Mais de uma pessoa na família:</strong> o BPC pode ser pago a mais de um membro da mesma família (art. 20, § 15)</li>
           <li>• <strong>Não é aposentadoria:</strong> é benefício assistencial, não exige contribuição ao INSS</li>
           <li>• <strong>CadÚnico:</strong> é obrigatório estar inscrito</li>
         </ul>

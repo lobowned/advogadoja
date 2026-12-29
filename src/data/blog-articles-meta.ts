@@ -13,6 +13,8 @@ export type ArticleMeta = {
   documentsCount: number;
   /** Endereço redirecionado para outro artigo (src/data/article-redirects.ts). */
   redirected?: boolean;
+  /** Fora dos relacionados automáticos de outras páginas (BlogArticle.foraDasSugestoes). */
+  foraDasSugestoes?: boolean;
 };
 
 export const articlesMeta: ArticleMeta[] = [
@@ -2460,6 +2462,30 @@ export const articlesMeta: ArticleMeta[] = [
   "updatedAt": "2026-12-29",
   "readingTime": 8,
   "documentsCount": 6
+ },
+ {
+  "id": "contribuicao-inss-autonomo-mei",
+  "nicheId": "previdenciario",
+  "slug": "contribuicao-inss-autonomo-mei",
+  "title": "INSS do Autônomo e do MEI em 2027: Quanto Pagar, Prazos e os Planos de 20%, 11% e 5%",
+  "excerpt": "Quanto o autônomo, o MEI e quem contribui por conta própria pagam ao INSS em 2027, os prazos, o que acontece com a guia atrasada e o que os planos de 11% e de 5% não garantem.",
+  "metaDescription": "Autônomo paga 20% (mínimo de R$ 348,60 em 2027) ou 11% (R$ 191,73); MEI e dona de casa de baixa renda, 5% (R$ 87,15). Prazos e o que cada plano não dá.",
+  "keywords": [
+   "contribuição INSS autônomo 2027",
+   "quanto o autônomo paga de INSS",
+   "INSS do MEI 2027",
+   "valor do DAS MEI 2027",
+   "plano simplificado INSS 11%",
+   "contribuinte individual 20%",
+   "contribuição facultativa INSS",
+   "facultativo baixa renda 5%",
+   "complementação INSS de 11% para 20%",
+   "INSS atrasado conta para carência"
+  ],
+  "updatedAt": "2026-12-29",
+  "readingTime": 11,
+  "documentsCount": 5,
+  "foraDasSugestoes": true
  },
  {
   "id": "rpv-precatorio-inss-falecido-quem-recebe",

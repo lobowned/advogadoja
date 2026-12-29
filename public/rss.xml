@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:12:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:13:48 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -146,6 +146,15 @@
       <category>trabalhista</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>13º salário: 1/12 do salário por mês trabalhado, 1ª parcela até 30/11 e 2ª até 20/12. Veja o proporcional na demissão, a justa causa e o 13º do INSS.</description>
+    </item>
+    <item>
+      <title>INSS do autônomo e do MEI em 2027: valores e prazos</title>
+      <link>https://riccioadvocacia.online/artigos/previdenciario/contribuicao-inss-autonomo-mei</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/previdenciario/contribuicao-inss-autonomo-mei</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>previdenciario</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Autônomo paga 20% (mínimo de R$ 348,60 em 2027) ou 11% (R$ 191,73); MEI e dona de casa de baixa renda, 5% (R$ 87,15). Prazos e o que cada plano não dá.</description>
     </item>
     <item>
       <title>Horas Extras Não Pagas | Como Cobrar na Justiça</title>
@@ -452,15 +461,6 @@
       <category>trabalhista</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Jovem aprendiz: idade de 14 a 24 anos, contrato de até 2 anos, salário mínimo hora, jornada de 6 ou 8 horas, FGTS de 2%, férias e fim do contrato.</description>
-    </item>
-    <item>
-      <title>Antecedentes Criminais na Bahia: Como Emitir Online</title>
-      <link>https://riccioadvocacia.online/artigos/penal/antecedentes-criminais-bahia</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/penal/antecedentes-criminais-bahia</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-      <category>penal</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Como tirar antecedentes criminais na Bahia: atestado da Polícia Civil pelo ba.gov.br, certidão da Polícia Federal, certidão do TJBA e o que fazer se constar algo.</description>
     </item>
   </channel>
 </rss>

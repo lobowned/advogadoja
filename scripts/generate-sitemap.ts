@@ -411,6 +411,7 @@ const meta = blogArticles.map(a => ({
   readingTime: getArticleReadingTime(a.content),
   documentsCount: a.content.documents.length,
   ...(redirectedPaths.has(`/artigos/${a.nicheId}/${a.slug}`) ? { redirected: true } : {}),
+  ...(a.foraDasSugestoes ? { foraDasSugestoes: true } : {}),
 }));
 const metaTs = `// GERADO por scripts/generate-sitemap.ts (npx tsx scripts/generate-sitemap.ts). Não editar à mão.
 // Índice leve dos artigos, sem o texto, para as telas que só mostram título, resumo e link.
@@ -427,6 +428,8 @@ export type ArticleMeta = {
   documentsCount: number;
   /** Endereço redirecionado para outro artigo (src/data/article-redirects.ts). */
   redirected?: boolean;
+  /** Fora dos relacionados automáticos de outras páginas (BlogArticle.foraDasSugestoes). */
+  foraDasSugestoes?: boolean;
 };
 
 export const articlesMeta: ArticleMeta[] = ${JSON.stringify(meta, null, 1)};

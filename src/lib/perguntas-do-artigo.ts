@@ -32,7 +32,7 @@ function palavras(texto: string): Set<string> {
 }
 
 export function perguntasDoArtigo<T extends Pergunta>(
-  artigo: { nicheId: string; title: string; slug: string; perguntasFixas?: string[] },
+  artigo: { nicheId: string; title: string; slug: string; perguntasFixas?: string[]; perguntasSoFixas?: boolean },
   perguntas: readonly T[],
   limite = 4,
 ): T[] {
@@ -40,6 +40,8 @@ export function perguntasDoArtigo<T extends Pergunta>(
   const fixas = (artigo.perguntasFixas ?? [])
     .map((s) => perguntas.find((p) => p.slug === s && !p.noindex))
     .filter((p): p is T => p !== undefined);
+  // Artigo que pediu só as suas (perguntasSoFixas): não completa com as da área.
+  if (artigo.perguntasSoFixas) return fixas;
   const doArtigo = palavras(`${artigo.title} ${artigo.slug.replace(/-/g, " ")}`);
   const daArea = perguntas.filter((p) => p.area === artigo.nicheId && !p.noindex && !fixas.includes(p));
   const parecidas = daArea

@@ -33,6 +33,11 @@ export interface BlogArticle {
   relacionadosFixos?: string[];
   /** Perguntas (endereço depois de /perguntas/) mostradas primeiro em "Perguntas relacionadas", de qualquer área. */
   perguntasFixas?: string[];
+  /** Mostra só as perguntasFixas, sem completar com as da área (ex.: artigo novo durante a aposta das 27 perguntas, até 15/01/2027). */
+  perguntasSoFixas?: boolean;
+  /** Não entra nos relacionados automáticos de outros artigos e das perguntas, só onde for escolhido à mão: artigo novo
+   * enquanto há aposta aberta, para as páginas das apostas não mudarem (item 182; tirar no veredito de 15/01/2027, item 174). */
+  foraDasSugestoes?: boolean;
   updatedAt: string;
 }
 
@@ -4750,7 +4755,7 @@ export function getRelatedArticles(article: BlogArticle, limite = 3): BlogArticl
     .filter((a): a is BlogArticle => a !== undefined && a.id !== article.id);
   const base = palavrasDoArtigo(article);
   const porAssunto = blogArticles
-    .filter((a) => a.nicheId === article.nicheId && a.id !== article.id && !fixos.includes(a))
+    .filter((a) => a.nicheId === article.nicheId && a.id !== article.id && !fixos.includes(a) && !a.foraDasSugestoes)
     .map((a) => {
       let comuns = 0;
       for (const w of palavrasDoArtigo(a)) if (base.has(w)) comuns++;

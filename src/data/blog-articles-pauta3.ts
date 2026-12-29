@@ -1303,4 +1303,159 @@ export const pauta3Articles: BlogArticle[] = [
     perguntasFixas: ["o-que-sao-verbas-rescisorias", "como-calcular-rescisao-trabalhista"],
     updatedAt: "2026-12-29",
   },
+  // ============================================================
+  // INSS DO AUTÔNOMO E DO MEI (29/12/2026, item 182 do SEO-LOOP): quanto pagar em 2027, prazos, atraso e os planos de 11% e 5%.
+  // Conferido em 29/12/2026 no Planalto: Lei 8.212/1991, arts. 21, 22, III, 28, III e IV e §§ 3º e 5º, 30, II e § 4º, e 45-A;
+  // Lei 8.213/1991, arts. 15, 25, 27, II, e 55, § 4º; Lei 10.666/2003, art. 4º; Lei Complementar 123/2006, arts. 18-A
+  // (§§ 1º, 3º, V, 11, 12, 15 e 15-B) e 18-C; Lei Complementar 238/2026, arts. 1º, 2º, 5º e 10; Lei Complementar 214/2025,
+  // arts. 517 e 544, III, e o Anexo VII que ela dá à LC 123 (valores fixos do MEI em 2027 e 2028); Decreto 3.048/1999,
+  // arts. 11 e 199-A. Na Receita Federal: Resolução CGSN 140/2018, arts. 40 e 104, § 2º (DAS até o dia 20).
+  // Salário mínimo de 2027 (Decreto 13.219/2026) e teto de 2026 (Portaria Interministerial MPS/MF 13/2026): valores-vigentes.ts.
+  // Só as perguntas fixas (perguntasSoFixas): as 27 perguntas da aposta do item 72 não ganham link novo até 15/01/2027.
+  // ============================================================
+  {
+    id: "contribuicao-inss-autonomo-mei",
+    nicheId: "previdenciario",
+    slug: "contribuicao-inss-autonomo-mei",
+    title: "INSS do Autônomo e do MEI em 2027: Quanto Pagar, Prazos e os Planos de 20%, 11% e 5%",
+    metaTitle: "INSS do autônomo e do MEI em 2027: valores e prazos",
+    metaDescription:
+      "Autônomo paga 20% (mínimo de R$ 348,60 em 2027) ou 11% (R$ 191,73); MEI e dona de casa de baixa renda, 5% (R$ 87,15). Prazos e o que cada plano não dá.",
+    keywords: [
+      "contribuição INSS autônomo 2027",
+      "quanto o autônomo paga de INSS",
+      "INSS do MEI 2027",
+      "valor do DAS MEI 2027",
+      "plano simplificado INSS 11%",
+      "contribuinte individual 20%",
+      "contribuição facultativa INSS",
+      "facultativo baixa renda 5%",
+      "complementação INSS de 11% para 20%",
+      "INSS atrasado conta para carência",
+    ],
+    excerpt:
+      "Quanto o autônomo, o MEI e quem contribui por conta própria pagam ao INSS em 2027, os prazos, o que acontece com a guia atrasada e o que os planos de 11% e de 5% não garantem.",
+    content: {
+      intro:
+        "Em resumo: o autônomo (contribuinte individual) e quem contribui sem trabalhar (segurado facultativo) pagam 20% sobre o que receberam ou declararam no mês, do salário mínimo ao teto do INSS, até o dia 15 do mês seguinte (Lei 8.212/1991, arts. 21 e 30, II). Quem trabalha por conta própria sem prestar serviço a empresa e o facultativo podem optar por 11% do salário mínimo; o MEI paga 5% do salário mínimo dentro do DAS; e quem não tem renda própria e cuida só da casa, em família de baixa renda inscrita no CadÚnico, também pode pagar 5% (art. 21, § 2º). Com o salário mínimo de R$ 1.743,00 (Decreto 13.219/2026), as contribuições de janeiro de 2027 em diante ficam em R$ 348,60 (20%), R$ 191,73 (11%) e R$ 87,15 (5%). Os planos de 11% e de 5% não contam para a aposentadoria por tempo de contribuição, a não ser que a pessoa pague a diferença até 20%, com juros.",
+      whatIs:
+        "Quem paga o INSS por conta própria está em um de dois grupos. O contribuinte individual é quem trabalha sem carteira assinada, por conta própria ou prestando serviço a empresas sem vínculo de emprego, e o MEI também faz parte dele: para esse grupo, contribuir é obrigação que vem do trabalho. O segurado facultativo é quem tem mais de 16 anos e não exerce atividade que o obrigue a contribuir, como a pessoa que cuida só da própria casa, o estudante, o síndico não remunerado e quem deixou de trabalhar, e escolhe pagar para ter proteção e contar tempo (Decreto 3.048/1999, art. 11). A contribuição é calculada sobre o salário de contribuição: para o contribuinte individual, o que ele recebeu no mês; para o facultativo, o valor que declarar; nos dois casos, entre o salário mínimo e o teto do INSS (Lei 8.212/1991, art. 28, III e IV, e §§ 3º e 5º).",
+      whenYouHaveRight: [
+        "Autônomo que trabalha por conta própria: 20% sobre o que recebeu no mês ou, no plano simplificado, 11% do salário mínimo (Lei 8.212/1991, art. 21, caput e § 2º, I)",
+        "Autônomo que presta serviço a empresa: a empresa desconta 11% do pagamento e recolhe até o dia 20 do mês seguinte, porque ele pode abater dos 20% parte do que a empresa já paga, até 9% (Lei 10.666/2003, art. 4º; Lei 8.212/1991, arts. 22, III, e 30, § 4º)",
+        "MEI: 5% do salário mínimo, pagos no DAS até o dia 20 do mês seguinte (Lei 8.212/1991, art. 21, § 2º, II, a; Resolução CGSN 140/2018, arts. 40 e 104, § 2º)",
+        "Facultativo, como o estudante, quem cuida da casa ou quem deixou de trabalhar: 20% sobre o valor que declarar ou, no plano simplificado, 11% do salário mínimo",
+        "Facultativo sem renda própria que cuida só da própria casa, em família inscrita no CadÚnico com renda de até 2 salários mínimos por mês: 5% do salário mínimo (Lei 8.212/1991, art. 21, § 2º, II, b, e § 4º)",
+      ],
+      documents: [
+        "Extrato do CNIS, no Meu INSS, para ver quais meses aparecem pagos e quais têm pendência",
+        "Guias pagas e comprovantes: a GPS do autônomo e do facultativo e o DAS do MEI",
+        "Recibos e notas fiscais de serviços prestados a empresas, que mostram o desconto de 11%",
+        "Para quem paga 5% como facultativo de baixa renda: o comprovante da inscrição da família no CadÚnico",
+        "Para o MEI: o certificado do MEI (CCMEI) e o extrato de pagamentos do DAS no PGMEI",
+      ],
+      deadlines:
+        "O autônomo e o facultativo pagam até o dia 15 do mês seguinte ao da contribuição (Lei 8.212/1991, art. 30, II). Quando o autônomo presta serviço a empresa, quem recolhe é a empresa, até o dia 20 do mês seguinte (Lei 10.666/2003, art. 4º). O DAS do MEI vence no dia 20 do mês seguinte e, se não houver expediente bancário nesse dia, no dia útil seguinte (Resolução CGSN 140/2018, arts. 40 e 104, § 2º). Quem para de contribuir não fica sem proteção na hora: o contribuinte individual que deixa de trabalhar mantém a qualidade de segurado por 12 meses, ou por 24 se já pagou mais de 120 contribuições sem perder essa qualidade, e o facultativo mantém por 6 meses (Lei 8.213/1991, art. 15, II, VI e § 1º).",
+      faq: [
+        {
+          question: "Quanto o autônomo paga de INSS em 2027?",
+          answer:
+            "No plano comum, 20% do que recebeu no mês, a partir de R$ 348,60 (20% do salário mínimo de R$ 1.743,00) e até 20% do teto, que sai em janeiro. Quem trabalha por conta própria sem prestar serviço a empresa pode optar pelo plano simplificado, de 11% do salário mínimo (R$ 191,73), que não conta para a aposentadoria por tempo de contribuição sem complementação (Lei 8.212/1991, art. 21). Os valores novos começam na contribuição de janeiro de 2027.",
+        },
+        {
+          question: "Quanto o MEI paga de INSS em 2027?",
+          answer:
+            "5% do salário mínimo, dentro do DAS: R$ 87,15 a partir da contribuição de janeiro de 2027, que vence em fevereiro. A de dezembro de 2026, paga em janeiro, ainda é de R$ 81,05 (Lei 8.212/1991, art. 21, § 2º, II, a; Lei Complementar 123/2006, art. 18-A, § 11).",
+        },
+        {
+          question: "Quem paga 11% ou 5% pode se aposentar?",
+          answer:
+            "Pode se aposentar por idade e tem os outros benefícios do INSS, em regra no valor de um salário mínimo. Esses meses não contam para a aposentadoria por tempo de contribuição das regras de transição nem para a contagem em regime de servidor público, a não ser que a pessoa pague a diferença até 20%, com juros (Lei 8.213/1991, art. 55, § 4º; Lei 8.212/1991, art. 21, § 3º).",
+        },
+        {
+          question: "Dona de casa pode pagar 5% de INSS?",
+          answer:
+            "Pode, se não tiver renda própria, cuidar só da própria casa e a família estiver inscrita no CadÚnico com renda de até 2 salários mínimos por mês (R$ 3.486,00 em 2027). Receber Bolsa Família não impede (Lei 8.212/1991, art. 21, § 2º, II, b, e § 4º; Decreto 3.048/1999, art. 199-A, § 6º). Fora dessas condições, a contribuição do facultativo é de 11% ou de 20%.",
+        },
+        {
+          question: "Paguei o INSS atrasado. Conta para a carência?",
+          answer:
+            "Depende. Para o autônomo e o facultativo, só contam para a carência as contribuições pagas a partir da primeira feita em dia; as atrasadas de meses anteriores a ela ficam de fora (Lei 8.213/1991, art. 27, II). O facultativo também não pode pagar meses anteriores à inscrição (Decreto 3.048/1999, art. 11, § 3º). Antes de pagar guias antigas para completar tempo, confira o extrato do CNIS e as regras do benefício que vai pedir.",
+        },
+        {
+          question: "Se eu parar de pagar, perco o INSS na hora?",
+          answer:
+            "Não. O autônomo que deixa de trabalhar mantém a qualidade de segurado por 12 meses, ou por 24 se já tinha pago mais de 120 contribuições sem perder essa qualidade; o facultativo, por 6 meses. Nesse período, conserva todos os direitos perante o INSS (Lei 8.213/1991, art. 15, II, VI e §§ 1º e 3º).",
+        },
+        {
+          question: "O MEI pode ter empregado em 2027?",
+          answer:
+            "Pode ter até 2 empregados a partir de 1º de janeiro de 2027, desde que recebam um salário mínimo ou o piso da categoria; até 2026, o limite é de 1 empregado (Lei Complementar 123/2006, art. 18-C, na redação da Lei Complementar 238/2026).",
+        },
+      ],
+      sections: [
+        {
+          title: "Quanto cada um paga em 2027",
+          paragraphs: [
+            "Os valores acompanham o salário mínimo, que passa a R$ 1.743,00 em 1º de janeiro de 2027 (Decreto 13.219/2026). Como a contribuição é do mês a que se refere, a de dezembro de 2026, paga até 15 de janeiro, ainda usa o salário mínimo de R$ 1.621,00: R$ 324,20 nos 20%, R$ 178,31 nos 11% e R$ 81,05 nos 5%. Os novos valores começam na contribuição de janeiro de 2027, que vence em fevereiro.",
+            "O autônomo paga sobre o que de fato recebeu no mês, até o teto; o facultativo escolhe o valor, dentro dos mesmos limites. O teto de 2027 sai em janeiro, em portaria do governo; o de 2026 é de R$ 8.475,55, o que dá contribuição máxima de R$ 1.695,11 por mês no plano de 20% (Portaria Interministerial MPS/MF 13/2026).",
+          ],
+          tabela: {
+            colunas: ["Quem paga", "Alíquota", "Sobre quanto", "Valor de janeiro de 2027 em diante"],
+            linhas: [
+              ["Autônomo ou facultativo, plano comum", "20%", "O que recebeu ou declarou, do salário mínimo ao teto", "A partir de R$ 348,60"],
+              ["Autônomo sem serviço a empresa ou facultativo, plano simplificado", "11%", "Salário mínimo", "R$ 191,73"],
+              ["Autônomo que presta serviço a empresa", "11%, descontados pela empresa", "O valor pago pelo serviço, até o teto", "11% do valor recebido"],
+              ["MEI", "5%", "Salário mínimo, dentro do DAS", "R$ 87,15"],
+              ["Facultativo de baixa renda que cuida só da casa", "5%", "Salário mínimo", "R$ 87,15"],
+            ],
+          },
+        },
+        {
+          title: "O que os planos de 11% e de 5% não garantem",
+          paragraphs: [
+            "Quem paga 11% ou 5% contribui sobre o salário mínimo e tem os benefícios do INSS, como aposentadoria por idade, auxílio-doença, salário-maternidade e pensão para a família, em regra no valor de um salário mínimo.",
+            "Esses meses não contam para a aposentadoria por tempo de contribuição, que hoje só existe nas regras de transição da reforma de 2019, nem para levar o tempo a um regime próprio de servidor público (contagem recíproca). Para usá-los nesses casos, é preciso complementar cada mês, pagando a diferença até 20% do salário mínimo da época, com juros: 9% para quem pagou 11% e 15% para quem pagou 5% (Lei 8.212/1991, art. 21, §§ 3º e 5º; Lei 8.213/1991, art. 55, § 4º; Decreto 3.048/1999, art. 199-A, §§ 2º e 3º). A regra vale também para o MEI (Lei Complementar 123/2006, art. 18-A, § 12).",
+            "Os 5% do facultativo de baixa renda têm condições: não ter renda própria, se dedicar só ao trabalho doméstico na própria casa e a família estar inscrita no CadÚnico, com renda mensal de até 2 salários mínimos, R$ 3.486,00 em 2027 (Lei 8.212/1991, art. 21, § 2º, II, b, e § 4º). O facultativo que tem renda própria não pode usar os 5%, a não ser que essa renda venha só de auxílio assistencial eventual e temporário ou de programa social de transferência de renda, como o Bolsa Família (Decreto 3.048/1999, art. 199-A, § 6º).",
+          ],
+        },
+        {
+          title: "Guia atrasada e meses sem pagamento",
+          paragraphs: [
+            "O autônomo e o facultativo podem pagar a guia vencida com juros e multa, mas ela pode não contar para a carência, que é o número mínimo de contribuições exigido para cada benefício: 12 para o auxílio-doença e 180 para a aposentadoria por idade, por exemplo. Para a carência, só valem as contribuições pagas a partir da primeira feita em dia; as atrasadas de meses anteriores a ela ficam de fora (Lei 8.213/1991, arts. 25 e 27, II). Para o MEI, a lei diz que o mês com o DAS em atraso não conta para a carência (Lei Complementar 123/2006, art. 18-A, § 15). E o facultativo só fica protegido a partir da inscrição e do primeiro pagamento, sem poder pagar meses anteriores à inscrição (Decreto 3.048/1999, art. 11, § 3º).",
+            "Quem trabalhou por conta própria e não pagou pode regularizar. Os períodos mais recentes são cobrados como contribuição em atraso; os antigos, já alcançados pela decadência, só contam como tempo de contribuição se o autônomo provar o trabalho e indenizar o INSS, com valor de 20% sobre a média dos 80% maiores salários de contribuição desde julho de 1994, mais juros de 0,5% ao mês, limitados a 50%, e multa de 10% (Lei 8.212/1991, art. 45-A).",
+            "O MEI que fica 12 meses seguidos sem recolhimentos ou declarações pode ter a inscrição cancelada automaticamente (Lei Complementar 123/2006, art. 18-A, § 15-B).",
+          ],
+        },
+        {
+          title: "O que muda para o MEI em 2027",
+          paragraphs: [
+            "A parte do INSS no DAS sobe de R$ 81,05 para R$ 87,15 a partir da contribuição de janeiro de 2027, que vence em fevereiro, porque acompanha o salário mínimo (Lei Complementar 123/2006, art. 18-A, § 11). O limite de faturamento do MEI passa de R$ 81 mil para R$ 110 mil em 2027 e para R$ 140 mil a partir de 2028, e o MEI pode ter até 2 empregados, que recebam um salário mínimo ou o piso da categoria (Lei Complementar 238/2026, arts. 1º, 2º e 10).",
+            "Com a reforma tributária, o DAS passa a ter também a CBS e o IBS, que somam R$ 1,00 por mês em 2027 e 2028; o ICMS (R$ 1,00) e o ISS (R$ 5,00) mantêm os valores (Lei Complementar 123/2006, art. 18-A, § 3º, V, e Anexo VII, na redação da Lei Complementar 214/2025).",
+            "A mesma Lei Complementar 238/2026 perdoou as contribuições do MEI ao INSS vencidas até 13 de outubro de 2026, desde que o MEI mantenha em dia os DAS dos 6 meses seguintes (art. 5º). Os detalhes estão na pergunta sobre o perdão das dívidas do MEI, nas perguntas relacionadas, logo abaixo.",
+          ],
+        },
+        {
+          title: "Quando vale pedir uma análise",
+          paragraphs: [
+            "Vale conferir quando o CNIS mostra como pendentes meses que foram pagos, quando o INSS recusa os 5% de quem cuida da casa, quando há anos de trabalho por conta própria sem contribuição ou quando a pessoa pagou 11% ou 5% e quer se aposentar por tempo de contribuição. A equipe do escritório pode analisar os documentos pelo WhatsApp e explicar os caminhos possíveis.",
+          ],
+        },
+      ],
+      titulos: { quando: "Quem paga e quanto", documentos: "Documentos para conferir as contribuições", prazos: "Prazos de pagamento e de proteção" },
+    },
+    relatedActions: ["aposentadoria", "auxilio-doenca"],
+    relacionadosFixos: [
+      "previdenciario/qualidade-de-segurado-carencia",
+      "previdenciario/o-que-muda-em-2027-inss-e-trabalho",
+      "previdenciario/aposentadoria-2026-regras",
+      "previdenciario/salario-maternidade",
+    ],
+    perguntasFixas: ["perdao-das-dividas-do-mei", "posso-trabalhar-recebendo-aposentadoria"],
+    perguntasSoFixas: true,
+    // Fora dos relacionados automáticos até o veredito das apostas (15/01/2027): sem isso entrava em bpc-loas-negado-o-que-fazer
+    // (aposta de 29/12, no lugar da pericia-inss) e na pergunta inss-juazeiro-bahia (aposta do item 72).
+    foraDasSugestoes: true,
+    updatedAt: "2026-12-29",
+  },
 ];

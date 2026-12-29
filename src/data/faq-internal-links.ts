@@ -135,7 +135,7 @@ export function getRelatedArticlesForFAQ(faq: ProgrammaticFAQ): RelatedArticle[]
       penal: 'penal',
       geral: ''
     };
-    return article.nicheId === areaToNiche[faq.area] && !fixos.includes(article);
+    return article.nicheId === areaToNiche[faq.area] && !fixos.includes(article) && !article.foraDasSugestoes;
   });
   
   // Score articles by keyword matches

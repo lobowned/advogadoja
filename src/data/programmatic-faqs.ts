@@ -604,46 +604,60 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
     metaDescription: 'Aposentado pode trabalhar? Por idade e por tempo, sim, e segue contribuindo (Lei 8.213/1991, art. 11, § 3º). Por incapacidade, especial e BPC têm limites.',
     updatedAt: '2026-12-29',
   },
+  // Revisto em 29/12/2026: Lei 8.213/1991, arts. 11, § 1º, 25, II, 38-A, §§ 4º a 6º, 38-B, §§ 1º, 2º e 4º, 39, I, 48, §§ 1º a 3º,
+  // 55, § 3º, e 106 (inciso III revogado pela Lei 13.846/2019); Decreto 9.064/2017, art. 6º, conferidos no Planalto.
+  // As Súmulas 149 e 577 do STJ e a regra do documento em nome de familiar ficaram do texto anterior: o site do STJ pediu
+  // verificação anti-robô em 29/12 e elas não foram relidas.
   {
     id: 'prev-4',
     slug: 'como-comprovar-tempo-trabalho-rural',
     question: 'Como comprovar tempo de trabalho rural?',
-    answer: `Comprovar trabalho rural pode ser desafiador, mas existem várias formas aceitas:
+    answer: `**A prova depende do tipo de trabalhador rural.** O empregado rural com carteira assinada comprova pelo contrato ou pela carteira de trabalho (Lei 8.213/1991, art. 106, I). Para o agricultor familiar, o pescador artesanal e os demais segurados especiais, a regra mudou com a Lei 13.846/2019:
 
-**Documentos aceitos (início de prova material):**
-- Certidão de casamento ou de nascimento com profissão "lavrador/agricultor"
-- Contratos de arrendamento, parceria ou comodato rural
-- Notas fiscais de venda de produtos agrícolas
-- Bloco de notas de produtor rural
-- Documentos do imóvel rural (ITR, CCIR, escritura)
-- Histórico escolar de zona rural
-- Comprovantes de financiamento rural (Pronaf)
-- DAP ou CAF (Cadastro Nacional da Agricultura Familiar, que substituiu a DAP)
+**Segurado especial (regime de economia familiar):**
+- Economia familiar é o trabalho da família indispensável ao próprio sustento e ao desenvolvimento do grupo, feito em mútua dependência e colaboração, sem empregados permanentes (Lei 8.213/1991, art. 11, § 1º)
+- A partir de 1º de janeiro de 2023, a lei determina que a atividade seja comprovada exclusivamente pelas informações do cadastro do segurado especial no CNIS (art. 38-B, § 1º)
+- Para o período anterior a 2023, vale a autodeclaração ratificada por entidades públicas credenciadas e outros órgãos públicos (art. 38-B, § 2º), com os documentos da lista abaixo como complemento (art. 106)
+- O cadastro deve ser atualizado todo ano, até 30 de junho do ano seguinte; passados 5 anos desse prazo, a atualização não é mais aceita e o período só conta se a venda da produção e a contribuição tiverem sido feitas na época (art. 38-A, §§ 4º a 6º)
+- Se o cadastro divergir de outras bases de dados, o INSS pode pedir os documentos (art. 38-B, § 4º)
+
+**Documentos citados na lei (a lista é aberta: art. 106):**
+- Contrato de trabalho ou carteira de trabalho
+- Contrato de arrendamento, parceria ou comodato rural
+- DAP ou o CAF, que a substitui (art. 106, IV; Decreto 9.064/2017, art. 6º)
+- Bloco de notas do produtor rural
+- Notas fiscais de entrada emitidas pela empresa que comprou a produção, com o nome do segurado como vendedor
+- Documentos de entrega da produção a cooperativa ou entreposto
+- Comprovantes de contribuição ao INSS sobre a venda da produção
+- Declaração de Imposto de Renda com renda da venda de produção rural
+- Licença de ocupação ou permissão do Incra
+
+**Outros documentos da época:**
+- Certidão de casamento ou de nascimento com a profissão de lavrador ou agricultor, documentos do imóvel (ITR, CCIR, escritura), histórico escolar de escola rural e comprovantes de financiamento rural (Pronaf) podem servir de início de prova, junto com os demais
 - Ficha de filiação a sindicato rural, como indício, junto com outros documentos
-
-**Mudança importante:**
-Desde a Lei 13.846/2019, a declaração do sindicato deixou de ser documento suficiente por si só. O segurado especial preenche uma autodeclaração, que o INSS confere com bases oficiais (como o CNIS) e com os documentos apresentados.
+- A declaração do sindicato saiu da lista da lei em 2019 (a Lei 13.846/2019 revogou o inciso III do art. 106)
 
 **Testemunhas:**
-- Vizinhos, ex-patrões, compradores de produtos
-- Devem conhecer o trabalho realizado
+- Vizinhos, ex-patrões e compradores da produção que conheçam o trabalho
 - Servem para completar os documentos (no processo judicial, são ouvidas em audiência)
+- Sozinhas não bastam: a lei exige início de prova material da época dos fatos, salvo força maior ou caso fortuito (Lei 8.213/1991, art. 55, § 3º; Súmula 149 do STJ)
 
 **Início de prova material:**
-- O INSS e a Justiça exigem ao menos um documento da época
-- Testemunhas sozinhas não bastam (Súmula 149 do STJ)
-- Documento pode ser de familiar (pai, cônjuge), no regime de economia familiar
 - O tempo anterior ao documento mais antigo pode ser reconhecido se houver prova testemunhal convincente (Súmula 577 do STJ)
+- Documento em nome de familiar do mesmo grupo (pai, mãe, cônjuge) também pode servir, no regime de economia familiar
 
 **Aposentadoria rural por idade:**
-- 15 anos (180 meses) de atividade rural, mesmo que descontínua, no período imediatamente anterior ao pedido
-- Homem: 60 anos / Mulher: 55 anos
+- Idade: 60 anos (homem) e 55 anos (mulher) (Lei 8.213/1991, art. 48, § 1º)
+- 180 meses de atividade rural, mesmo descontínua, no período imediatamente anterior ao pedido (arts. 25, II, e 48, § 2º)
+- Para o segurado especial, o valor é de 1 salário mínimo (art. 39, I)
+- Quem não completa o tempo só no campo pode somar períodos de outras categorias na aposentadoria por idade híbrida, com idade maior que a rural (art. 48, § 3º)
 
-**Dica:** Quanto mais documentos diversos, de anos diferentes, maior a chance de aprovação.`,
+**Dica:** Quanto mais documentos diversos, de anos diferentes, maior a chance de aprovação. Confira também se o seu cadastro de segurado especial está atualizado.`,
     area: 'previdenciario',
-    keywords: ['comprovar trabalho rural', 'aposentadoria rural', 'documentos trabalho rural', 'tempo rural INSS'],
+    keywords: ['comprovar trabalho rural', 'aposentadoria rural', 'documentos trabalho rural', 'tempo rural INSS', 'segurado especial', 'autodeclaração segurado especial', 'cadastro segurado especial CNIS', 'aposentadoria híbrida'],
     relatedQuestions: ['prev-1', 'prev-2', 'prev-3'],
-    metaDescription: 'Saiba como comprovar tempo de trabalho rural para aposentadoria: documentos aceitos, testemunhas e dicas para aprovação no INSS.'
+    metaDescription: 'Como comprovar tempo rural no INSS: cadastro do segurado especial no CNIS desde 2023, autodeclaração para antes disso e documentos da Lei 8.213/1991, art. 106.',
+    updatedAt: '2026-12-29',
   },
   // Reescrita em 29/12/2026. Conferidos no Planalto: Lei 8.742/1993, art. 20 (caput, §§ 1º, 2º, 2º-A, 3º, 4º, 10, 11,
   // 12, 12-A e 14) e art. 21; Decreto 6.214/2007, arts. 16, 22 e 23. Salário mínimo de 2027: R$ 1.743,00 (1/4 = R$ 435,75),

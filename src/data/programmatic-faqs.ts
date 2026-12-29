@@ -455,24 +455,33 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
   },
 
   // PREVIDENCIÁRIO
+  // Revisto em 29/12/2026: Lei 8.213/1991, art. 41-A, § 5º, e Lei 9.784/1999, arts. 48 e 49, conferidos no Planalto.
+  // Acordo do RE 1.171.152: andamento no portal do STF (homologado e processo extinto na sessão virtual de 18/12/2020 a
+  // 05/02/2021; Tema 1.066 cancelado em 22/02/2021) e notícias oficiais do STF de 09/12/2020 e 09/02/2021 (prazos).
+  // A lista de prazos por benefício não foi lida: o texto fica no teto de 90 dias. STF, Tema 350: tese lida no item 77.
   {
     id: 'prev-1',
     slug: 'quanto-tempo-demora-aposentadoria-inss',
     question: 'Quanto tempo demora para sair a aposentadoria do INSS?',
-    answer: `Não existe um prazo único: depende do tipo de benefício, da documentação e da fila de análise do INSS. O que a lei e as normas fixam é o seguinte:
+    answer: `**Não existe um prazo único:** depende do tipo de benefício, da documentação e da fila de análise do INSS. O que a lei e o acordo homologado pelo STF fixam é o seguinte:
 
 **Via administrativa (INSS):**
-- A Lei 8.213/1991 (art. 41-A, §5º) prevê o primeiro pagamento em até 45 dias depois de entregue toda a documentação necessária
-- Em 2021, o STF homologou acordo entre o INSS e o Ministério Público Federal que fixou prazos máximos de análise, de 30 a 90 dias conforme o benefício (RE 1.171.152, Tema 1.066); pelo acordo, o prazo fica suspenso enquanto o segurado não cumpre uma exigência
-- Acompanhe o pedido e responda às exigências pelo Meu INSS
+- O primeiro pagamento deve sair em até 45 dias depois de entregue toda a documentação necessária (Lei 8.213/1991, art. 41-A, § 5º)
+- Terminada a instrução do pedido, o INSS tem até 30 dias para decidir, prorrogáveis por mais 30 com justificativa expressa (Lei 9.784/1999, art. 49)
+- Em fevereiro de 2021, o Plenário do STF confirmou a homologação de um acordo entre o Ministério Público Federal e o INSS, assinado também pela AGU e pela Defensoria Pública da União, com prazos máximos de análise que variam conforme o benefício e não passam de 90 dias (RE 1.171.152)
+- Pelo mesmo acordo, a perícia médica inicial deve ser feita em até 45 dias depois de agendada, ou em até 90 dias nas unidades de perícia com dificuldade de preencher as vagas de servidores
+- Se o prazo do acordo for descumprido, o pedido deve ser analisado em 10 dias pela Central Unificada de Cumprimento Emergencial de Prazos
+- Exigência sem resposta atrasa a análise: acompanhe o pedido e responda pelo Meu INSS
 
 **Se o INSS demorar demais:**
 - Reclame pelo Meu INSS ou pela Central 135 e guarde o número do protocolo
-- A demora excessiva pode ser levada à Justiça (por exemplo, mandado de segurança para obrigar a análise)
+- Passado o prazo legal sem decisão, já é possível pedir o benefício na Justiça, sem esperar a resposta (STF, Tema 350, RE 631.240)
+- A demora também pode ser levada à Justiça só para obrigar o INSS a analisar o pedido (por exemplo, por mandado de segurança)
 
 **Via judicial:**
 - Necessária quando o INSS nega indevidamente
 - O tempo varia conforme a vara, a necessidade de perícia e os recursos; não há prazo garantido
+- Quando o juiz manda conceder o benefício, o acordo homologado pelo STF recomenda que o INSS cumpra em até 90 dias depois de intimado, e em até 15 dias se for decisão de urgência
 - Em caso de vitória, os atrasados são pagos com correção monetária e juros
 
 **Fatores que aceleram:**
@@ -489,9 +498,10 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
 
 **Dica:** Antes de pedir, confira o seu CNIS (extrato de contribuições) no Meu INSS e corrija vínculos e salários que estiverem faltando. Em caso de dúvida, peça orientação a um advogado que atue em Direito Previdenciário ou à Defensoria Pública da União.`,
     area: 'previdenciario',
-    keywords: ['tempo aposentadoria INSS', 'demora aposentadoria', 'prazo aposentadoria', 'quanto tempo INSS'],
+    keywords: ['tempo aposentadoria INSS', 'demora aposentadoria', 'prazo aposentadoria', 'quanto tempo INSS', 'prazo INSS 90 dias', 'acordo STF prazo INSS', 'prazo perícia INSS'],
     relatedQuestions: ['prev-2', 'prev-3', 'prev-4'],
-    metaDescription: 'Quanto tempo demora a aposentadoria do INSS? Veja o que a lei prevê (45 dias para o primeiro pagamento), os prazos de análise e o que fazer se houver demora.'
+    metaDescription: 'Quanto tempo demora a aposentadoria do INSS? 1º pagamento em até 45 dias da documentação completa (Lei 8.213/1991) e análise em até 90 dias (acordo do STF).',
+    updatedAt: '2026-12-29',
   },
   // Revisto em 29/12/2026: Decreto 3.048/1999, art. 305, § 1º; Lei 8.213/1991, arts. 49, 54, 103, parágrafo único,
   // e 126, § 3º; Lei 10.259/2001, arts. 3º e 10, conferidos no Planalto. STF, Tema 350 (RE 631.240): tese lida no

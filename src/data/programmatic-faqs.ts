@@ -2084,6 +2084,8 @@ Vale quando a pensão deixada por cônjuge ou companheiro é acumulada com apose
     metaDescription: 'Posso receber dois benefícios do INSS? Aposentadoria e pensão, sim, com redução por faixas (EC 103/2019); duas aposentadorias, não (Lei 8.213/1991, art. 124).',
     updatedAt: '2026-12-29',
   },
+  // Revisto em 29/12/2026: Lei 8.213/1991, arts. 29, § 10, 42, 45, 46, 61 e 101, § 1º (redação da Lei 15.157/2025), e
+  // EC 103/2019, art. 26, §§ 2º, III, 3º, II, e 5º, conferidos no Planalto.
   {
     id: 'prev-9',
     slug: 'auxilio-doenca-pode-virar-aposentadoria-invalidez',
@@ -2091,9 +2093,9 @@ Vale quando a pensão deixada por cônjuge ou companheiro é acumulada com apose
     answer: `**Sim.** Se a incapacidade que gerou o auxílio-doença (hoje chamado de auxílio por incapacidade temporária) se tornar permanente, o benefício pode ser convertido em aposentadoria por incapacidade permanente (antiga aposentadoria por invalidez).
 
 **Quando ocorre a conversão:**
-- Quando a perícia constata incapacidade total e permanente
+- Quando a perícia constata que a incapacidade é total e permanente
 - Quando os tratamentos não surtiram efeito
-- Quando a reabilitação profissional é impossível
+- Quando não há reabilitação possível para outro trabalho que garanta o sustento (Lei 8.213/1991, art. 42)
 
 **Como funciona:**
 1. Durante o auxílio-doença, o INSS faz perícias periódicas
@@ -2109,20 +2111,23 @@ Vale quando a pensão deixada por cônjuge ou companheiro é acumulada com apose
 | Cessa com a recuperação | Cancelada se voltar a trabalhar |
 
 **Valor:**
-- Auxílio-doença: 91% do salário de benefício (Lei 8.213/1991, art. 61)
-- Aposentadoria por incapacidade permanente: 60% da média + 2% por ano de contribuição acima de 20 anos (homens) ou de 15 anos (mulheres) (EC 103/2019, art. 26)
-- Se a incapacidade decorre de acidente de trabalho, doença profissional ou do trabalho: 100% da média
+- Auxílio-doença: 91% do salário de benefício, sem passar da média dos últimos 12 salários de contribuição (Lei 8.213/1991, arts. 61 e 29, § 10)
+- Aposentadoria por incapacidade permanente: 60% da média + 2% por ano de contribuição acima de 20 anos (homens) ou de 15 anos (mulheres) (EC 103/2019, art. 26, §§ 2º e 5º)
+- Se a incapacidade decorre de acidente de trabalho, doença profissional ou do trabalho: 100% da média (EC 103/2019, art. 26, § 3º, II)
+- Quem precisa da ajuda permanente de outra pessoa recebe 25% a mais, mesmo acima do teto; o acréscimo não passa para a pensão (Lei 8.213/1991, art. 45)
 
-**Revisões periódicas:**
+**Revisões periódicas e volta ao trabalho:**
 - O aposentado por incapacidade pode ser chamado para nova perícia
-- Quem tem 60 anos ou mais, em regra, fica dispensado dessas revisões (Lei 8.213/1991, art. 101, §1º)
+- Em regra, fica dispensado dessas revisões quem tem 60 anos ou mais, ou 55 anos e 15 anos de benefício, contando o auxílio-doença que veio antes (Lei 8.213/1991, art. 101, § 1º)
+- Quem volta a trabalhar por vontade própria tem a aposentadoria cancelada a partir da data do retorno (Lei 8.213/1991, art. 46)
 
 **Importante:**
 Se você recebe auxílio-doença há muito tempo e sua doença é permanente, peça a conversão com laudos atualizados.`,
     area: 'previdenciario',
-    keywords: ['auxílio-doença aposentadoria invalidez', 'converter auxílio aposentadoria', 'incapacidade permanente INSS'],
+    keywords: ['auxílio-doença aposentadoria invalidez', 'converter auxílio aposentadoria', 'incapacidade permanente INSS', 'acréscimo de 25% aposentadoria', 'valor aposentadoria por incapacidade permanente', 'revisão aposentadoria por invalidez'],
     relatedQuestions: ['prev-2', 'prev-4'],
-    metaDescription: 'Auxílio-doença pode virar aposentadoria por invalidez? Sim, quando a incapacidade se torna permanente. Veja como funciona.'
+    metaDescription: 'Auxílio-doença vira aposentadoria por invalidez quando a incapacidade fica permanente e sem reabilitação (Lei 8.213/1991, art. 42). Veja valor, 25% e revisões.',
+    updatedAt: '2026-12-29',
   },
 
   // CONSUMIDOR (4 novas)

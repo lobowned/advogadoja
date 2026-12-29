@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 19:48:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:05:06 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -191,6 +191,15 @@
       <category>trabalhista</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Burnout pode ser doença do trabalho: veja quem paga o afastamento, como fica a CAT, quando há garantia de 12 meses no emprego e quando a empresa responde.</description>
+    </item>
+    <item>
+      <title>Salário atrasado: o que fazer, prazo e rescisão indireta</title>
+      <link>https://riccioadvocacia.online/artigos/trabalhista/salario-atrasado-o-que-fazer</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/trabalhista/salario-atrasado-o-que-fazer</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>trabalhista</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>O salário deve ser pago até o 5º dia útil do mês seguinte. Veja o que fazer quando ele atrasa, a correção, a mora contumaz e quando cabe rescisão indireta.</description>
     </item>
     <item>
       <title>Horas Extras Não Pagas | Como Cobrar na Justiça</title>
@@ -452,15 +461,6 @@
       <category>familia</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Regime de bens no casamento e na união estável: comunhão parcial, universal, separação e participação final, maiores de 70 anos, mudança de regime e herança.</description>
-    </item>
-    <item>
-      <title>Aposentadoria da Pessoa com Deficiência: Regras e Valor</title>
-      <link>https://riccioadvocacia.online/artigos/previdenciario/aposentadoria-pessoa-com-deficiencia</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/previdenciario/aposentadoria-pessoa-com-deficiencia</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-      <category>previdenciario</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Aposentadoria da pessoa com deficiência (LC 142/2013): por tempo conforme o grau da deficiência ou por idade, valor, perícia e como pedir no Meu INSS.</description>
     </item>
   </channel>
 </rss>

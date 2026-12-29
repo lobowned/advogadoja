@@ -2045,4 +2045,139 @@ export const pauta3Articles: BlogArticle[] = [
     foraDasSugestoes: true,
     updatedAt: "2026-12-29",
   },
+  // ============================================================
+  // SALÁRIO ATRASADO (29/12/2026, item 198 do SEO-LOOP): prazo do pagamento, correção, débito salarial, mora contumaz,
+  // rescisão indireta e prazo para cobrar. O site só tratava do assunto de passagem.
+  // Conferido em 29/12/2026 no Planalto: CLT, arts. 459 (caput e § 1º), 465 e 483 (d e § 3º); Decreto-Lei 368/1968,
+  // arts. 1º (I a III e parágrafo único), 2º (caput e § 1º), 3º (caput e § 2º) e 4º; Lei Complementar 150/2015, arts. 19
+  // e 35 (remuneração do doméstico até o dia 7 do mês seguinte); Constituição, art. 7º, X e XXIX.
+  // No site do TST: Súmulas 13 e 381.
+  // Até o veredito das apostas (15/01/2027, item 184): sem perguntas e fora dos relacionados automáticos, como o do item 188.
+  // ============================================================
+  {
+    id: "salario-atrasado-o-que-fazer",
+    nicheId: "trabalhista",
+    slug: "salario-atrasado-o-que-fazer",
+    title: "Salário Atrasado: Prazo de Pagamento, Correção e Quando Cabe Rescisão Indireta",
+    metaTitle: "Salário atrasado: o que fazer, prazo e rescisão indireta",
+    metaDescription:
+      "O salário deve ser pago até o 5º dia útil do mês seguinte. Veja o que fazer quando ele atrasa, a correção, a mora contumaz e quando cabe rescisão indireta.",
+    keywords: [
+      "salário atrasado",
+      "salário atrasado o que fazer",
+      "empresa atrasando salário",
+      "prazo para pagamento de salário",
+      "quinto dia útil salário",
+      "salário atrasado rescisão indireta",
+      "salário atrasado correção monetária",
+      "mora contumaz",
+      "empresa não pagou o salário",
+      "salário atrasado empregada doméstica",
+      "denunciar empresa salário atrasado",
+    ],
+    excerpt:
+      "A empresa deve pagar o salário mensal até o 5º dia útil do mês seguinte. Veja o que fazer quando o salário atrasa, como fica a correção, o que é mora contumaz e quando o atraso permite a rescisão indireta.",
+    content: {
+      intro:
+        "Em resumo: quem recebe por mês deve receber o salário até o quinto dia útil do mês seguinte ao trabalhado (CLT, art. 459, § 1º); no trabalho doméstico, o prazo vai até o dia 7 (Lei Complementar 150/2015, art. 35). Depois disso, o valor deve ser pago com correção monetária (Súmula 381 do TST). Atrasar o salário é descumprir o contrato, o que pode justificar a rescisão indireta, em que o trabalhador sai com os direitos de quem foi demitido sem justa causa (CLT, art. 483, d). Abaixo estão os prazos, as regras da mora contumaz e o que fazer em cada situação.",
+      whatIs:
+        "A lei não permite combinar o salário por período maior que um mês, salvo comissões, percentagens e gratificações, e manda pagar o salário mensal, o mais tardar, até o quinto dia útil do mês seguinte ao vencido (CLT, art. 459). O pagamento deve ser feito em dia útil, no local de trabalho, durante o expediente ou logo depois dele, ou por depósito em conta bancária (CLT, art. 465). A Constituição garante a proteção do salário, na forma da lei, e afirma que a sua retenção dolosa constitui crime (art. 7º, X). A empresa que não paga o salário no prazo e nas condições da lei ou do contrato está em débito salarial (Decreto-Lei 368/1968, art. 1º, parágrafo único).",
+      whenYouHaveRight: [
+        "Receber o salário mensal até o quinto dia útil do mês seguinte ao trabalhado (CLT, art. 459, § 1º)",
+        "Receber o valor pago fora do prazo com correção monetária, contada a partir do dia 1º do mês seguinte ao trabalhado (Súmula 381 do TST)",
+        "No trabalho doméstico, receber a remuneração até o dia 7 do mês seguinte (Lei Complementar 150/2015, art. 35)",
+        "Pedir a rescisão indireta quando a empresa não cumpre as obrigações do contrato, podendo continuar trabalhando até a decisão (CLT, art. 483, d e § 3º)",
+        "Denunciar o débito salarial e a mora contumaz, pessoalmente ou pelo sindicato, ao Ministério do Trabalho (Decreto-Lei 368/1968, art. 3º)",
+        "Cobrar os salários atrasados na Justiça do Trabalho, mesmo sem sair do emprego, dentro do prazo da Constituição (art. 7º, XXIX)",
+      ],
+      documents: [
+        "Contracheques e extratos bancários com as datas em que o salário caiu",
+        "Carteira de trabalho e contrato de trabalho",
+        "Mensagens, e-mails ou comunicados da empresa sobre o atraso",
+        "Extrato do FGTS, para saber se os depósitos estão em dia",
+        "Cartões de ponto ou escalas, para mostrar que o trabalho continuou",
+        "Nomes de colegas que passaram pela mesma situação",
+      ],
+      deadlines:
+        "O salário mensal vence no quinto dia útil do mês seguinte ao trabalhado (CLT, art. 459, § 1º) e, no trabalho doméstico, no dia 7 do mês seguinte (Lei Complementar 150/2015, art. 35). Os salários atrasados podem ser cobrados na Justiça do Trabalho em até 5 anos, limitado a 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX).",
+      faq: [
+        {
+          question: "Qual é o prazo para a empresa pagar o salário?",
+          answer:
+            "Para quem recebe por mês, até o quinto dia útil do mês seguinte ao trabalhado (CLT, art. 459, § 1º). A lei não permite combinar o salário por período maior que um mês, salvo comissões, percentagens e gratificações (art. 459). No trabalho doméstico, a remuneração deve ser paga até o dia 7 do mês seguinte (Lei Complementar 150/2015, art. 35).",
+        },
+        {
+          question: "O salário atrasado tem correção?",
+          answer:
+            "Tem. Pago até o quinto dia útil, o salário não tem correção monetária; passado esse prazo, incide a correção do mês seguinte ao trabalhado, a partir do dia 1º (Súmula 381 do TST).",
+        },
+        {
+          question: "Salário atrasado dá direito a rescisão indireta?",
+          answer:
+            "Pode dar. A CLT permite ao empregado considerar o contrato rescindido quando o empregador não cumpre as obrigações do contrato (art. 483, d), e pagar o salário no prazo é uma delas. Para o TST, pagar os salários atrasados só na audiência não apaga a mora que justifica a rescisão (Súmula 13). Reconhecida a rescisão indireta, o trabalhador recebe o mesmo que receberia numa dispensa sem justa causa.",
+        },
+        {
+          question: "Preciso sair do emprego para pedir a rescisão indireta?",
+          answer:
+            "Não. Quando a falta é o descumprimento do contrato, como o atraso de salário, o empregado pode pedir a rescisão e as indenizações permanecendo ou não no serviço até a decisão final do processo (CLT, art. 483, § 3º). Como a decisão depende da prova da falta da empresa, vale avaliar o caso antes de deixar o trabalho.",
+        },
+        {
+          question: "O que é mora contumaz?",
+          answer:
+            "É o atraso ou a falta de pagamento de salários por 3 meses ou mais, sem motivo grave e relevante; as dificuldades que fazem parte do risco do negócio não servem de justificativa (Decreto-Lei 368/1968, art. 2º, § 1º). A empresa em mora contumaz não pode receber benefício fiscal, tributário ou financeiro de órgãos da União, dos estados ou dos municípios (art. 2º).",
+        },
+        {
+          question: "Onde denunciar a empresa que atrasa salário?",
+          answer:
+            "O débito salarial e a mora contumaz podem ser denunciados pelo próprio empregado ou pelo sindicato da categoria ao Ministério do Trabalho, que apura o caso em processo sumário, com direito de defesa para a empresa (Decreto-Lei 368/1968, art. 3º). A denúncia serve para apurar a conduta da empresa; a cobrança dos valores em atraso é feita na Justiça do Trabalho.",
+        },
+        {
+          question: "A empresa pode distribuir lucros enquanto deve salários?",
+          answer:
+            "Não. Enquanto estiver em débito salarial, a empresa não pode pagar retiradas, honorários ou gratificações a diretores, sócios e gerentes, nem distribuir lucros e dividendos, nem ser dissolvida (Decreto-Lei 368/1968, art. 1º). Os dirigentes responsáveis por pagar retiradas ou distribuir lucros nessa situação ficam sujeitos a pena de detenção de um mês a um ano (art. 4º).",
+        },
+        {
+          question: "Até quando posso cobrar os salários atrasados?",
+          answer:
+            "O prazo para cobrar na Justiça do Trabalho é de 5 anos, com o limite de 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX). Quem continua trabalhando não precisa esperar a saída para cobrar.",
+        },
+      ],
+      sections: [
+        {
+          title: "O que fazer quando o salário atrasa",
+          paragraphs: [
+            "O primeiro passo é guardar a prova das datas: contracheques, extratos bancários e mensagens da empresa sobre o atraso. Vale também consultar o extrato do FGTS, para saber se os depósitos estão em dia.",
+            "Cobrar o pagamento por escrito, por mensagem ou e-mail, deixa registrado que o atraso foi comunicado à empresa. O sindicato da categoria pode orientar e também pode denunciar o débito salarial ao Ministério do Trabalho (Decreto-Lei 368/1968, art. 3º).",
+            "Se o atraso se repete ou se prolonga, é possível cobrar na Justiça do Trabalho os valores devidos, com correção, e, conforme o caso, pedir a rescisão indireta do contrato (CLT, art. 483, d).",
+          ],
+        },
+        {
+          title: "Débito salarial e mora contumaz",
+          paragraphs: [
+            "A lei chama de débito salarial a situação da empresa que não paga o salário no prazo e nas condições da lei ou do contrato (Decreto-Lei 368/1968, art. 1º, parágrafo único). Enquanto estiver nessa situação, ela não pode pagar retiradas a diretores e sócios, distribuir lucros nem ser dissolvida (art. 1º).",
+            "Quando o atraso chega a 3 meses ou mais, sem motivo grave e relevante, a lei fala em mora contumaz, e a empresa fica impedida de receber benefícios fiscais, tributários ou financeiros do poder público (art. 2º). A decisão que reconhece a mora contumaz é comunicada às autoridades da Fazenda (art. 3º, § 2º).",
+          ],
+        },
+        {
+          title: "Quando vale pedir uma análise",
+          paragraphs: [
+            "Vale conferir quando o atraso se repete, quando o FGTS também não está sendo depositado, quando a empresa dá sinais de que vai fechar, ou antes de deixar o emprego por causa do atraso, para avaliar se a rescisão indireta é o caminho e quais provas já existem.",
+          ],
+        },
+      ],
+      titulos: { quando: "Direitos de quem está com o salário atrasado", documentos: "Documentos que ajudam a provar o atraso", prazos: "Prazos do pagamento e da cobrança" },
+    },
+    relatedActions: ["verbas-rescisorias"],
+    relacionadosFixos: [
+      "trabalhista/rescisao-indireta",
+      "trabalhista/empresa-nao-depositou-fgts-o-que-fazer",
+      "trabalhista/empresa-faliu-nao-pagou-o-que-fazer",
+      "trabalhista/multa-477-atraso-rescisao",
+    ],
+    perguntasFixas: ["o-que-e-justica-gratuita", "quanto-tempo-demora-processo-judicial"],
+    perguntasSoFixas: true,
+    // Fora dos relacionados automáticos até o veredito das apostas (15/01/2027, item 184), como o artigo do item 188.
+    foraDasSugestoes: true,
+    updatedAt: "2026-12-29",
+  },
 ];

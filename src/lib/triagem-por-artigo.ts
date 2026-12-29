@@ -40,6 +40,8 @@ const WHATSAPP_DIRETO: Record<string, { titulo: string; area: "trab" | "prev" }>
   "trabalhista/trabalho-no-feriado-pagamento-em-dobro": { titulo: "Trabalhou no feriado e não recebeu em dobro?", area: "trab" },
   // Item 196: mesmo motivo do item 188.
   "trabalhista/burnout-no-trabalho-direitos": { titulo: "O burnout tem relação com o seu trabalho?", area: "trab" },
+  // Item 198: mesmo motivo do item 188.
+  "trabalhista/salario-atrasado-o-que-fazer": { titulo: "A empresa está atrasando o seu salário?", area: "trab" },
 };
 
 export function triagemDoArtigo(nicheId: string, slug: string): DestinoTriagem | null {

@@ -2594,6 +2594,31 @@ export const articlesMeta: ArticleMeta[] = [
   "foraDasSugestoes": true
  },
  {
+  "id": "salario-atrasado-o-que-fazer",
+  "nicheId": "trabalhista",
+  "slug": "salario-atrasado-o-que-fazer",
+  "title": "Salário Atrasado: Prazo de Pagamento, Correção e Quando Cabe Rescisão Indireta",
+  "excerpt": "A empresa deve pagar o salário mensal até o 5º dia útil do mês seguinte. Veja o que fazer quando o salário atrasa, como fica a correção, o que é mora contumaz e quando o atraso permite a rescisão indireta.",
+  "metaDescription": "O salário deve ser pago até o 5º dia útil do mês seguinte. Veja o que fazer quando ele atrasa, a correção, a mora contumaz e quando cabe rescisão indireta.",
+  "keywords": [
+   "salário atrasado",
+   "salário atrasado o que fazer",
+   "empresa atrasando salário",
+   "prazo para pagamento de salário",
+   "quinto dia útil salário",
+   "salário atrasado rescisão indireta",
+   "salário atrasado correção monetária",
+   "mora contumaz",
+   "empresa não pagou o salário",
+   "salário atrasado empregada doméstica",
+   "denunciar empresa salário atrasado"
+  ],
+  "updatedAt": "2026-12-29",
+  "readingTime": 7,
+  "documentsCount": 6,
+  "foraDasSugestoes": true
+ },
+ {
   "id": "rpv-precatorio-inss-falecido-quem-recebe",
   "nicheId": "previdenciario",
   "slug": "rpv-precatorio-inss-falecido-quem-recebe",

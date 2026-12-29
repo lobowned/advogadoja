@@ -160,30 +160,48 @@ No entanto, é importante considerar:
     relatedQuestions: ['trab-1', 'trab-4'],
     metaDescription: 'Descubra se você pode processar a empresa enquanto ainda trabalha nela. Entenda os riscos, vantagens e quando vale a pena.'
   },
+  // Reescrita em 29/12/2026. Conferidos no Planalto: CLT, arts. 59 (caput, §§ 1º, 2º, 3º e 5º), 73 e 74, § 2º
+  // (redação da Lei 13.874/2019); Constituição, art. 7º, XXIX. No site do TST: Súmulas 146, 172, 308, 338 e 376.
+  // A Súmula 85, IV, ficou de fora de propósito: o art. 59-B, parágrafo único, da CLT (Lei 13.467/2017) diz o contrário.
   {
     id: 'trab-4',
     slug: 'empresa-nao-pagou-horas-extras',
     question: 'O que fazer se a empresa não pagou horas extras?',
-    answer: `Se a empresa não pagou suas horas extras, você pode cobrar judicialmente. Veja como:
+    answer: `Hora extra é o tempo trabalhado além da jornada, e deve ser paga com acréscimo de **pelo menos 50%** sobre a hora normal (CLT, art. 59, § 1º). Se a empresa não pagou, a cobrança pode ser feita na Justiça do Trabalho, mesmo por quem ainda trabalha nela.
 
-**Passo a passo:**
-1. **Reúna provas:** registros de ponto, e-mails com horários, mensagens, testemunhas
-2. **Calcule o valor:** horas extras têm acréscimo de 50% (dias úteis) ou 100% (domingos/feriados)
-3. **Tente acordo:** converse com RH ou faça denúncia no Ministério do Trabalho
-4. **Ação judicial:** se não resolver, procure um advogado trabalhista
+**Quanto vale cada hora extra**
+- Adicional mínimo de 50%; a convenção coletiva da categoria pode prever percentual maior
+- Domingo e feriado trabalhados e não compensados com folga são pagos em dobro, sem prejuízo do repouso semanal (Súmula 146 do TST)
+- Hora extra feita entre 22h e 5h leva também o adicional noturno de pelo menos 20% (CLT, art. 73)
+- A hora normal é o salário dividido pelo divisor da jornada: 220 para horas feitas até 15/12/2026, com jornada de 44 horas semanais, e 210 desde 16/12/2026, com o limite de 42 horas da Emenda Constitucional 141/2026
 
-**Acréscimos legais:**
-- Dias úteis: +50% sobre o valor da hora normal
-- Domingos e feriados: +100%
-- Horas noturnas (22h às 5h): +20% adicional
+**Reflexos em outras verbas**
+- Horas extras habituais entram no cálculo do repouso semanal remunerado (Súmula 172 do TST) e das demais verbas, como férias com 1/3, 13º salário, FGTS e aviso prévio (Súmula 376, II, do TST)
+- A lei limita as horas extras a 2 por dia (CLT, art. 59), mas isso não autoriza a empresa a deixar de pagar as que passaram do limite (Súmula 376, I)
 
-**Prazo:** Você pode cobrar horas extras dos últimos 5 anos.
+**Como provar a jornada**
+- Estabelecimentos com mais de 20 trabalhadores são obrigados a registrar a entrada e a saída, em ponto manual, mecânico ou eletrônico (CLT, art. 74, § 2º)
+- Se a empresa obrigada a ter o ponto não o apresenta no processo sem justificativa, presume-se verdadeira a jornada informada pelo trabalhador, salvo prova em contrário (Súmula 338, I, do TST, que ainda menciona o limite antigo de 10 empregados)
+- Cartões de ponto com horários de entrada e saída sempre iguais não valem como prova, e a empresa passa a ter de provar a jornada (Súmula 338, III)
+- Também ajudam: mensagens e e-mails com horário, registros de acesso a sistemas, escalas, fotos do ponto e testemunhas
 
-**Dica:** Mantenha um registro pessoal dos horários trabalhados, mesmo que informal.`,
+**Banco de horas**
+- A empresa só deixa de pagar a hora extra se ela for compensada dentro das regras: banco de horas por acordo individual escrito, com compensação em até 6 meses, ou por acordo ou convenção coletiva, em até 1 ano e sem passar de 10 horas por dia (CLT, art. 59, §§ 2º e 5º)
+- Se o contrato termina antes de compensar todas as horas do banco, as que sobraram são pagas como extras, pelo salário da data da rescisão (CLT, art. 59, § 3º)
+
+**Passo a passo**
+1. Reúna as provas e anote, desde já, os horários de entrada e saída de cada dia
+2. Se ainda trabalha na empresa, converse com o RH ou procure o sindicato; também é possível denunciar ao Ministério do Trabalho
+3. Se não resolver, a cobrança é feita por ação na Justiça do Trabalho
+
+**Prazo**
+- Até 2 anos depois do fim do contrato, cobrando os últimos 5 anos contados da data da ação (Constituição, art. 7º, XXIX; Súmula 308, I, do TST)
+- Como os 5 anos contam para trás a partir da ação, cada mês de espera tira da conta o mês mais antigo`,
     area: 'trabalhista',
-    keywords: ['horas extras não pagas', 'cobrar horas extras', 'direito horas extras', 'empresa não paga hora extra'],
-    relatedQuestions: ['trab-1', 'trab-2', 'trab-5'],
-    metaDescription: 'Saiba o que fazer se a empresa não pagou suas horas extras: como reunir provas, calcular valores e cobrar judicialmente.'
+    keywords: ['empresa não pagou horas extras', 'como cobrar horas extras', 'horas extras não pagas', 'prova de horas extras', 'cartão de ponto britânico', 'empresa não apresentou cartão de ponto', 'reflexos horas extras', 'banco de horas vencido'],
+    relatedQuestions: ['trab-1', 'trab-5', 'trab-10'],
+    metaDescription: 'Horas extras não pagas: adicional de 50%, domingo e feriado em dobro, reflexos, como provar a jornada (Súmula 338 do TST), banco de horas e prazo para cobrar.',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'trab-5',

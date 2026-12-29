@@ -12,6 +12,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { Plugin, ResolvedConfig } from "vite";
+import { linksFixosQuebrados } from "./links-fixos";
 
 const SITE = "https://riccioadvocacia.online";
 const OG_IMAGE = `${SITE}/og-image.png`;
@@ -699,6 +700,14 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
 
   const articles: any[] = d.articles?.blogArticles || [];
   const niches: any[] = d.articles?.niches || [];
+  // Link fixo com endereço errado some calado da página: avisar no build.
+  for (const aviso of linksFixosQuebrados({
+    artigos: articles,
+    perguntas: d.faqs?.programmaticFAQs || [],
+    artigosNoAr: d.articlesMeta?.liveArticlesMeta || [],
+    perguntasNoAr: d.faqsMeta?.faqsMeta || [],
+  }))
+    console.warn(`[static-seo] AVISO: link fixo quebrado em ${aviso}.`);
   // Cartões dos relacionados para o React: do índice leve; se ele estiver velho (o build avisa), o artigo inteiro
   const metaPorChave = new Map<string, any>(
     ((d.articlesMeta?.articlesMeta || []) as any[]).map((m) => [`${m.nicheId}/${m.slug}`, m]),

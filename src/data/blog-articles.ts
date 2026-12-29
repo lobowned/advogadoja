@@ -27,6 +27,10 @@ export interface BlogArticle {
     sections?: { title: string; paragraphs: string[] }[];
   };
   relatedActions: string[];
+  /** Artigos mostrados primeiro em "Artigos relacionados", mesmo de outra área ("área/endereço", ex.: "trabalhista/licenca-paternidade"). */
+  relacionadosFixos?: string[];
+  /** Perguntas (endereço depois de /perguntas/) mostradas primeiro em "Perguntas relacionadas", de qualquer área. */
+  perguntasFixas?: string[];
   updatedAt: string;
 }
 
@@ -4634,15 +4638,20 @@ const palavrasDoArtigo = (a: BlogArticle): Set<string> =>
   );
 
 export function getRelatedArticles(article: BlogArticle, limite = 3): BlogArticle[] {
+  // Os escolhidos no próprio artigo (relacionadosFixos, que podem ser de outra área) vêm primeiro e aparecem
+  // todos, mesmo passando do limite, para a página React e o HTML pronto mostrarem a mesma lista.
+  const fixos = (article.relacionadosFixos ?? [])
+    .map((chave) => blogArticles.find((a) => `${a.nicheId}/${a.slug}` === chave))
+    .filter((a): a is BlogArticle => a !== undefined && a.id !== article.id);
   const base = palavrasDoArtigo(article);
-  return blogArticles
-    .filter((a) => a.nicheId === article.nicheId && a.id !== article.id)
+  const porAssunto = blogArticles
+    .filter((a) => a.nicheId === article.nicheId && a.id !== article.id && !fixos.includes(a))
     .map((a) => {
       let comuns = 0;
       for (const w of palavrasDoArtigo(a)) if (base.has(w)) comuns++;
       return { a, comuns };
     })
     .sort((x, y) => y.comuns - x.comuns || (y.a.updatedAt || "").localeCompare(x.a.updatedAt || ""))
-    .slice(0, limite)
     .map((x) => x.a);
+  return [...fixos, ...porAssunto].slice(0, Math.max(limite, fixos.length));
 }

@@ -32,12 +32,16 @@ function palavras(texto: string): Set<string> {
 }
 
 export function perguntasDoArtigo<T extends Pergunta>(
-  artigo: { nicheId: string; title: string; slug: string },
+  artigo: { nicheId: string; title: string; slug: string; perguntasFixas?: string[] },
   perguntas: readonly T[],
   limite = 4,
 ): T[] {
+  // As escolhidas no próprio artigo (perguntasFixas, de qualquer área) vêm primeiro e aparecem todas.
+  const fixas = (artigo.perguntasFixas ?? [])
+    .map((s) => perguntas.find((p) => p.slug === s && !p.noindex))
+    .filter((p): p is T => p !== undefined);
   const doArtigo = palavras(`${artigo.title} ${artigo.slug.replace(/-/g, " ")}`);
-  const daArea = perguntas.filter((p) => p.area === artigo.nicheId && !p.noindex);
+  const daArea = perguntas.filter((p) => p.area === artigo.nicheId && !p.noindex && !fixas.includes(p));
   const parecidas = daArea
     .map((p, i) => {
       let n = 0;
@@ -48,5 +52,5 @@ export function perguntasDoArtigo<T extends Pergunta>(
     .sort((a, b) => b.n - a.n || a.i - b.i)
     .map((x) => x.p);
   const resto = daArea.filter((p) => !parecidas.includes(p));
-  return [...parecidas, ...resto].slice(0, limite);
+  return [...fixas, ...parecidas, ...resto].slice(0, Math.max(limite, fixas.length));
 }

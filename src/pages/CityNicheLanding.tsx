@@ -11,6 +11,9 @@ import {
 
 import { trackWhatsappClick } from "@/lib/whatsapp-track";
 import { isNoindexPath } from "@/data/noindex-paths";
+// Índice leve das perguntas (sem as respostas) e as perguntas de cada cidade
+import { faqsMeta } from "@/data/faqs-meta";
+import { PERGUNTAS_DA_CIDADE } from "@/data/perguntas-da-cidade";
 
 const WHATSAPP_NUMBER = "5571997036269";
 
@@ -72,6 +75,10 @@ function LocalNichePage({
   const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(local.whatsappText)}`;
   const triagem = TRIAGEM[areaSlug];
   const contarClique = () => { if (triagem) trackWhatsappClick(triagem.evento, `cidade_${areaSlug}_${citySlug}`); };
+  // Perguntas sobre esta cidade na mesma área (também no HTML pronto, vite-plugin-static-seo)
+  const perguntasDaCidade = (PERGUNTAS_DA_CIDADE[citySlug]?.[areaSlug] ?? [])
+    .map((slug) => faqsMeta.find((f) => f.slug === slug && !f.noindex))
+    .filter((f): f is (typeof faqsMeta)[number] => Boolean(f));
 
   const legalServiceSchema = {
     "@context": "https://schema.org",
@@ -196,6 +203,22 @@ function LocalNichePage({
               ))}
             </Accordion>
           </section>
+
+          {perguntasDaCidade.length > 0 && (
+            <section className="mb-10">
+              <h2 className="text-lg font-semibold mb-3">Perguntas sobre {cityName}</h2>
+              <ul className="space-y-2">
+                {perguntasDaCidade.map((p) => (
+                  <li key={p.slug}>
+                    <Link to={`/perguntas/${p.slug}`} className="flex items-center gap-2 text-primary hover:underline">
+                      <ChevronRight className="h-4 w-4 flex-shrink-0" />
+                      {p.question}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           <section>
             <h2 className="text-lg font-semibold mb-3">Saiba mais</h2>

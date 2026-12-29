@@ -464,6 +464,7 @@ async function loadData(root: string) {
       noindex: await load("src/data/noindex-paths.ts"),
       articlesMeta: await load("src/data/blog-articles-meta.ts"),
       faqsMeta: await load("src/data/faqs-meta.ts"),
+      perguntasDaCidade: await load("src/data/perguntas-da-cidade.ts"),
       perguntasDoArtigo: await load("src/lib/perguntas-do-artigo.ts"),
       componentSources: Object.fromEntries(
         COMPONENT_PAGES.map((c) => {
@@ -582,6 +583,15 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       intro: g.intro,
       sections: (g.secoes || []).map((s: any) => ({ h2: s.h2, paragraphs: s.paragrafos || [] })),
       faq,
+      // As mesmas perguntas da caixa "Perguntas sobre a área" da página React (GuiaPage)
+      linkGroups: [
+        {
+          h2: `Perguntas sobre ${String(g.area || "a área").toLowerCase()}`,
+          links: ((d.faqsMeta?.faqsMeta || []) as any[])
+            .filter((f) => f.area === (d.guias?.areaDasPerguntas?.(g.slug) ?? g.slug) && !f.noindex)
+            .map((f) => ({ href: `/perguntas/${f.slug}`, label: f.question })),
+        },
+      ],
       links: [
         ...(g.artigosRelacionados || []).map((href: string) => ({ href, label: href.split("/").pop()!.replace(/-/g, " ") })),
         ...(g.paginasLocais || []),
@@ -600,6 +610,12 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
     const route = `/advogado-${r.key}`;
     const faq: Faq[] = p.faq || [];
     const city = cityNames[r.citySlug] || r.citySlug;
+    // Perguntas sobre a cidade na mesma área, como na página React (CityNicheLanding)
+    const perguntasCidade = ((d.perguntasDaCidade?.PERGUNTAS_DA_CIDADE?.[r.citySlug]?.[r.nicheSlug] || []) as string[]).flatMap((slug) => {
+      const f = ((d.faqsMeta?.faqsMeta || []) as any[]).find((x) => x.slug === slug);
+      if (!f) console.warn(`[static-seo] AVISO: a pergunta ${slug} de PERGUNTAS_DA_CIDADE não existe`);
+      return f && !f.noindex ? [{ href: `/perguntas/${f.slug}`, label: f.question }] : [];
+    });
     pages.push({
       route,
       title: p.title,
@@ -608,6 +624,7 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       intro: p.intro,
       sections: (p.sections || []).map((s: any) => ({ h2: s.h2, paragraphs: [s.body] })),
       faq,
+      linkGroups: perguntasCidade.length ? [{ h2: `Perguntas sobre ${city}`, links: perguntasCidade }] : [],
       links: [p.areaLink, { href: "/guias", label: "Guias jurídicos por área" }].filter(Boolean),
       jsonLd: [
         {

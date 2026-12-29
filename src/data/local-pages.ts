@@ -292,7 +292,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Vara do Trabalho de Camaçari",
         body:
-          "Quem trabalhou no município ajuíza a ação na Justiça do Trabalho em Camaçari, que pertence ao TRT da 5ª Região. Recursos são julgados pelo TRT5 em Salvador. O processo é eletrônico (PJe).",
+          "Quem trabalhou no município ajuíza a ação na Justiça do Trabalho em Camaçari, que pertence ao TRT da 5ª Região. As Varas do Trabalho de Camaçari funcionam no Fórum Barachísio Lisboa, Av. do Contorno, s/nº, 2 de Julho, Centro, CEP 42.800-915, telefone 0800 071 0404 (endereço conferido no site do TRT5 em 29/12/2026). Recursos são julgados pelo TRT5 em Salvador. O processo é eletrônico (PJe).",
       },
       {
         h2: "Insalubridade e periculosidade no polo",
@@ -910,7 +910,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Vara do Trabalho de Feira de Santana",
         body:
-          "Quem trabalhou na cidade ajuíza a ação na Justiça do Trabalho em Feira de Santana, que integra o TRT da 5ª Região. Recursos são julgados pelo TRT5, em Salvador. Todo o trâmite é eletrônico, pelo PJe.",
+          "Quem trabalhou na cidade ajuíza a ação na Justiça do Trabalho em Feira de Santana, que integra o TRT da 5ª Região. As seis Varas do Trabalho da cidade funcionam no Fórum José Martins Catharino, Av. João Durval Carneiro, 2768, Ponto Central, CEP 44.075-196, telefone 0800 071 0429 (endereço conferido no site do TRT5 em 29/12/2026). Recursos são julgados pelo TRT5, em Salvador. Todo o trâmite é eletrônico, pelo PJe.",
       },
       {
         h2: "Motorista profissional e transporte",
@@ -1116,7 +1116,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Vara do Trabalho de Vitória da Conquista",
         body:
-          "Quem trabalhou no município ajuíza na Justiça do Trabalho em Vitória da Conquista, que integra o TRT da 5ª Região. Recursos são julgados pelo TRT5, em Salvador. O processo é eletrônico, pelo PJe.",
+          "Quem trabalhou no município ajuíza na Justiça do Trabalho em Vitória da Conquista, que integra o TRT da 5ª Região. As Varas do Trabalho da cidade funcionam no Fórum Crésio Dantas Alves, Rua Hormindo Barros, 325, Candeias, CEP 45.029-900, telefone 0800 071 0428 (endereço conferido no site do TRT5 em 29/12/2026). Recursos são julgados pelo TRT5, em Salvador. O processo é eletrônico, pelo PJe.",
       },
       {
         h2: "Enfermagem: jornada e insalubridade",
@@ -1322,7 +1322,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Vara do Trabalho de Ilhéus",
         body:
-          "Quem trabalhou no município ajuíza na Justiça do Trabalho em Ilhéus, que integra o TRT da 5ª Região. Recursos vão ao TRT5, em Salvador. O processo é eletrônico, pelo PJe.",
+          "Quem trabalhou no município ajuíza na Justiça do Trabalho em Ilhéus, que integra o TRT da 5ª Região. As Varas do Trabalho de Ilhéus funcionam no Fórum João Mangabeira, Rua Severino Vieira, 154, Malhado, CEP 45.651-510, telefone 0800 071 0411 (endereço conferido no site do TRT5 em 29/12/2026). Recursos vão ao TRT5, em Salvador. O processo é eletrônico, pelo PJe.",
       },
       {
         h2: "Trabalhador rural do cacau",
@@ -1528,7 +1528,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Vara do Trabalho de Itabuna",
         body:
-          "Quem trabalhou no município ajuíza na Justiça do Trabalho em Itabuna, que integra o TRT da 5ª Região. Recursos vão ao TRT5, em Salvador. O processo é eletrônico, pelo PJe.",
+          "Quem trabalhou no município ajuíza na Justiça do Trabalho em Itabuna, que integra o TRT da 5ª Região. As Varas do Trabalho de Itabuna funcionam no Fórum Desembargador Humberto Machado, Rua Dr. Érito Francisco Machado, s/nº, São Caetano, CEP 45.607-290, telefone 0800 071 0414 (endereço conferido no site do TRT5 em 29/12/2026). Recursos vão ao TRT5, em Salvador. O processo é eletrônico, pelo PJe.",
       },
       {
         h2: "Comércio e saúde",
@@ -1734,7 +1734,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Vara do Trabalho de Juazeiro",
         body:
-          "Quem trabalhou no município ou nas cidades da região sob sua jurisdição ajuíza na Vara do Trabalho em Juazeiro, que integra o TRT da 5ª Região. Recursos vão ao TRT5, em Salvador. O processo é eletrônico, pelo PJe.",
+          "Quem trabalhou no município ou nas cidades da região sob sua jurisdição ajuíza na Justiça do Trabalho em Juazeiro, que integra o TRT da 5ª Região. As Varas do Trabalho de Juazeiro funcionam no Fórum Orlando Gomes, Travessa José Guerra de Santana, 165, Alagadiço, CEP 48.903-351, telefone 0800 071 0419 (endereço conferido no site do TRT5 em 29/12/2026). Recursos vão ao TRT5, em Salvador. O processo é eletrônico, pelo PJe.",
       },
       {
         h2: "Trabalhador rural, contrato de safra e insalubridade",
@@ -1940,7 +1940,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Vara do Trabalho de Porto Seguro",
         body:
-          "Quem trabalhou no município ajuíza na Justiça do Trabalho em Porto Seguro, que integra o TRT da 5ª Região. Recursos vão ao TRT5, em Salvador. O processo é eletrônico, pelo PJe.",
+          "Quem trabalhou no município ajuíza na Justiça do Trabalho em Porto Seguro, que integra o TRT da 5ª Região. A Vara do Trabalho de Porto Seguro funciona no Fórum Professor Gilberto Gomes, Praça Água de Coco, s/nº, Tabapiri, CEP 45.810-000, telefone 0800 071 0421 (endereço conferido no site do TRT5 em 29/12/2026). Recursos vão ao TRT5, em Salvador. O processo é eletrônico, pelo PJe.",
       },
       {
         h2: "Gorjeta, 12×36 e trabalho em feriado",
@@ -2146,7 +2146,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Vara do Trabalho de Barreiras",
         body:
-          "Quem trabalhou no município ajuíza na Justiça do Trabalho em Barreiras, que integra o TRT da 5ª Região. Recursos vão ao TRT5, em Salvador. O processo é eletrônico, pelo PJe.",
+          "Quem trabalhou no município ajuíza na Justiça do Trabalho em Barreiras, que integra o TRT da 5ª Região. A Vara do Trabalho de Barreiras funciona no Fórum Antônio Balbino, Rua Padre Hasler, s/nº, Morada da Lua, Loteamento Aratú, CEP 47.806-245, telefone 0800 071 0401 (endereço conferido no site do TRT5 em 29/12/2026). Recursos vão ao TRT5, em Salvador. O processo é eletrônico, pelo PJe.",
       },
       {
         h2: "Contrato de safra e trabalhador rural",

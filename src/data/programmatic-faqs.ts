@@ -3685,13 +3685,14 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
 - Alô Trabalho: 158
 
 3. **Justiça do Trabalho:**
-- Varas do Trabalho de Feira de Santana (endereço atualizado em trt5.jus.br)
+- Varas do Trabalho de Feira de Santana: Fórum José Martins Catharino, Av. João Durval Carneiro, 2768, Ponto Central, telefone 0800 071 0429 (site do TRT5, consultado em 29/12/2026)
 
 **Prazo para reclamar:** 2 anos após sair do emprego, cobrando os últimos 5 anos.`,
     area: 'trabalhista',
     keywords: ['direitos trabalhadores feira santana', 'clt feira de santana', 'sindicato feira santana', 'trabalhador feira de santana'],
     relatedQuestions: ['bahia-15', 'trab-2', 'trab-6'],
-    metaDescription: 'Direitos dos trabalhadores em Feira de Santana: CLT, convenções coletivas, sindicatos e como reclamar na Justiça do Trabalho.'
+    metaDescription: 'Direitos dos trabalhadores em Feira de Santana: CLT, convenções coletivas, sindicatos e como reclamar na Justiça do Trabalho.',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'bahia-17',
@@ -4165,13 +4166,14 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
 - Agendar perícia pelo 135 ou pelo Meu INSS
 
 **Onde buscar seus direitos:**
-- Indenização contra a empresa: Varas do Trabalho de Camaçari (endereço atualizado em trt5.jus.br)
+- Indenização contra a empresa: Varas do Trabalho de Camaçari, no Fórum Barachísio Lisboa, Av. do Contorno, s/nº, Centro, telefone 0800 071 0404 (site do TRT5, consultado em 29/12/2026)
 - Benefícios acidentários contra o INSS: Justiça Estadual (Comarca de Camaçari)
 - Pensão mensal pode ser pedida se houver incapacidade permanente`,
     area: 'trabalhista',
     keywords: ['acidente trabalho camaçari', 'cat camaçari', 'indenização acidente bahia', 'estabilidade acidente trabalho'],
     relatedQuestions: ['bahia-25', 'trab-11', 'prev-3'],
-    metaDescription: 'Acidente de trabalho em Camaçari? Direito a estabilidade 12 meses, auxílio-doença, indenização. CAT e como buscar seus direitos.'
+    metaDescription: 'Acidente de trabalho em Camaçari? Direito a estabilidade 12 meses, auxílio-doença, indenização. CAT e como buscar seus direitos.',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'bahia-27',
@@ -4444,14 +4446,15 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
 - Denúncia online: denuncia.sit.trabalho.gov.br
 
 **3. Justiça do Trabalho:**
-- Varas do Trabalho de Ilhéus (endereço atualizado em trt5.jus.br)
+- Varas do Trabalho de Ilhéus: Fórum João Mangabeira, Rua Severino Vieira, 154, Malhado, telefone 0800 071 0411 (site do TRT5, consultado em 29/12/2026)
 - Prazo: 2 anos após sair, cobrando os últimos 5 anos
 
 **Importante:** Trabalhador de alta temporada também tem direitos!`,
     area: 'trabalhista',
     keywords: ['trabalhadores turismo ilhéus', 'direitos garçom ilhéus', 'hotel ilhéus trabalhista', 'gorjeta ilhéus'],
     relatedQuestions: ['bahia-31', 'trab-2', 'trab-6'],
-    metaDescription: 'Direitos dos trabalhadores de turismo em Ilhéus: hotéis, restaurantes, gorjetas, adicional noturno. Como reclamar.'
+    metaDescription: 'Direitos dos trabalhadores de turismo em Ilhéus: hotéis, restaurantes, gorjetas, adicional noturno. Como reclamar.',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'bahia-33',

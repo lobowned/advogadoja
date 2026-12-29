@@ -43,7 +43,9 @@ const DebtUpdateCalculator = () => {
     };
 
     const taxaCorrecao = taxasIndice[indice] || 0.004;
-    const jurosMoratorios = 0.01; // 1% ao mês (padrão legal)
+    // 1% ao mês: suposição de taxa de contrato. Sem taxa no contrato, vale a taxa legal do Código Civil
+    // (Selic menos IPCA, art. 406 na redação da Lei 14.905/2024; item 131 do SEO-LOOP).
+    const jurosMoratorios = 0.01;
     const multaMora = 0.02; // 2% (multa única)
 
     // Cálculo da correção monetária (juros compostos)
@@ -63,7 +65,7 @@ const DebtUpdateCalculator = () => {
         items: [
           { label: "Valor Original", value: valor, description: "Dívida na data de vencimento" },
           { label: "Correção Monetária", value: correcaoMonetaria, description: `Suposição: ${(taxaCorrecao * 100).toFixed(2).replace(".", ",")}% ao mês como aproximação do ${indice.toUpperCase()}; o índice real muda a cada mês` },
-          { label: "Juros de Mora (1% a.m.)", value: juros, description: `Suposição: 1% ao mês por ${meses} meses; o contrato ou a sentença podem fixar outra taxa` },
+          { label: "Juros de Mora (1% a.m.)", value: juros, description: `Suposição: 1% ao mês por ${meses} meses. Se o contrato não fixar a taxa, vale a taxa legal do Código Civil (Selic menos IPCA)` },
           { label: "Multa de Mora (2%)", value: multa, description: "Suposição: multa de 2%; vale a que estiver no contrato" },
         ],
       });

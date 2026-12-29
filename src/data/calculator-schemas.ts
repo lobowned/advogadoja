@@ -218,10 +218,11 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     description: "Atualize uma dívida em atraso com correção monetária (INPC, IPCA, IGP-M ou SELIC), juros de mora e multa, e veja o valor total aproximado.",
     url: `${BASE_URL}/calculadora-atualizacao-divida`,
     category: "civil",
-    features: ["INPC/IPCA", "IGP-M/SELIC", "Juros 1% a.m.", "Multa 2%"],
+    features: ["INPC/IPCA", "IGP-M/SELIC", "Juros de mora", "Multa 2%"],
+    // Respostas sobre índice e juros conferidas no Planalto em 29/12/2026 (Lei 14.905/2024; item 131 do SEO-LOOP).
     faqs: [
-      { question: "Qual índice usar para corrigir uma dívida?", answer: "Depende do tipo de dívida. Dívidas judiciais geralmente usam INPC. Aluguéis costumam usar IGP-M. Dívidas bancárias podem usar Taxa SELIC. Contratos podem estipular índice específico." },
-      { question: "Qual o limite de juros de mora?", answer: "Para pessoas físicas e relações civis, o limite legal é 1% ao mês. Já instituições financeiras podem cobrar juros maiores conforme regulamentação do Banco Central." },
+      { question: "Qual índice usar para corrigir uma dívida?", answer: "Vale o índice escrito no contrato. Se o contrato não fixar índice e não houver lei específica para aquele tipo de dívida, o Código Civil manda usar o IPCA (art. 389, parágrafo único, na redação da Lei 14.905/2024). Contratos de aluguel costumam trazer o índice de reajuste escrito, como o IGP-M ou o IPCA." },
+      { question: "Quais juros de mora se aplicam a uma dívida?", answer: "Vale a taxa combinada no contrato. Se não houver taxa combinada, os juros seguem a taxa legal do Código Civil, que é a Selic menos o IPCA e fica em zero se der negativa (art. 406, na redação da Lei 14.905/2024); o Banco Central oferece um simulador público dessa taxa. A taxa combinada precisa respeitar a Lei de Usura (Decreto 22.626/1933), que não vale para bancos e outras instituições autorizadas pelo Banco Central, contratos entre empresas e títulos de crédito (Lei 14.905/2024, art. 3º)." },
       { question: "A multa pode ser maior que 2%?", answer: "Em relações de consumo, a multa é limitada a 2%. Em contratos civis entre pessoas ou empresas, pode ser estipulado percentual maior, desde que não seja abusivo." }
     ]
   },
@@ -234,9 +235,10 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     url: `${BASE_URL}/calculadora-aluguel-atrasado`,
     category: "civil",
     features: ["Aluguéis", "Multa 10%", "IPTU/Condomínio", "Correção IGP-M"],
+    // Respostas sobre índice e juros conferidas no Planalto em 29/12/2026 (Lei 14.905/2024; item 131 do SEO-LOOP).
     faqs: [
       { question: "Qual a multa por atraso no aluguel?", answer: "A multa por atraso é geralmente 10% sobre o valor do aluguel, conforme estipulado no contrato. Alguns contratos podem prever percentual menor." },
-      { question: "O proprietário pode cobrar juros sobre aluguel atrasado?", answer: "Sim. Além da multa, pode ser cobrado juros de mora de até 1% ao mês, pro rata die (proporcional aos dias de atraso), conforme o contrato." },
+      { question: "O proprietário pode cobrar juros sobre aluguel atrasado?", answer: "Sim. Vale a taxa de juros escrita no contrato de locação. Se o contrato não fixar a taxa, os juros de mora seguem a taxa legal do Código Civil, que é a Selic menos o IPCA (art. 406, na redação da Lei 14.905/2024). A taxa combinada precisa respeitar a Lei de Usura (Decreto 22.626/1933), salvo nos casos que a Lei 14.905/2024 exclui, como contratos entre empresas." },
       { question: "Posso ser despejado por falta de pagamento?", answer: "Sim. O proprietário pode entrar com ação de despejo por falta de pagamento. O inquilino tem 15 dias para pagar o débito e evitar o despejo (purgar a mora), mas essa opção só pode ser usada uma vez a cada 24 meses." }
     ]
   },

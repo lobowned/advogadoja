@@ -49,7 +49,7 @@ const RentArrearsCalculator = () => {
         items: [
           { label: "Aluguéis em Atraso", value: totalAlugueis, description: `${meses} meses × R$ ${aluguel.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}` },
           { label: "Multa Contratual", value: multa, description: "Multa por atraso prevista no contrato" },
-          { label: "Juros de Mora (1% a.m.)", value: jurosMora, description: "Suposição: 1% ao mês; vale a taxa do contrato" },
+          { label: "Juros de Mora (1% a.m.)", value: jurosMora, description: "Suposição: 1% ao mês; vale a taxa do contrato e, sem ela, a taxa legal do Código Civil (Selic menos IPCA)" },
           { label: "Correção Monetária", value: correcaoMonetaria, description: "Atualização do valor" },
           { label: "Encargos (IPTU, Cond.)", value: totalExtras, description: "Despesas acessórias em atraso" },
         ],
@@ -144,7 +144,7 @@ const RentArrearsCalculator = () => {
           <ul className="text-xs text-muted-foreground space-y-1">
             <li>• O atraso no aluguel pode levar a ação de despejo, conforme a Lei do Inquilinato</li>
             <li>• A multa por atraso é a que estiver escrita no contrato</li>
-            <li>• Os juros são os do contrato; esta calculadora supõe 1% ao mês</li>
+            <li>• Os juros são os do contrato; sem taxa no contrato, vale a taxa legal do Código Civil (Selic menos IPCA). Esta calculadora supõe 1% ao mês</li>
             <li>• A garantia (fiador, caução ou seguro) é a prevista no contrato</li>
           </ul>
         </Card>

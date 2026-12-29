@@ -4,9 +4,8 @@ import { ShieldAlert } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import HazardPayCalculator from "@/components/calculators/HazardPayCalculator";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
-import { getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
+import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema, tituloDaCalculadora } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
-import { ANO_SALARIO_MINIMO } from "@/data/valores-vigentes";
 
 const CalculadoraInsalubridade = () => {
   const scrollToChat = () => {
@@ -20,8 +19,8 @@ const CalculadoraInsalubridade = () => {
   return (
     <>
       <Helmet>
-        <title>{`Calculadora de Insalubridade e Periculosidade ${ANO_SALARIO_MINIMO}`}</title>
-        <meta name="description" content="Calcule o adicional de insalubridade ou periculosidade. Simulador com todos os graus e reflexos trabalhistas." />
+        <title>{tituloDaCalculadora(calculatorSchemas.insalubridade)}</title>
+        <meta name="description" content={calculatorSchemas.insalubridade.description} />
         <meta name="keywords" content="calculadora insalubridade, calculadora periculosidade, adicional insalubridade, adicional periculosidade, graus insalubridade" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-insalubridade" />
         {webAppSchema && <script type="application/ld+json">{JSON.stringify(webAppSchema)}</script>}

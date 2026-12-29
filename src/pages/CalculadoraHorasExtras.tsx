@@ -6,7 +6,7 @@ import OvertimeCalculator from "@/components/calculators/OvertimeCalculator";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
-import { getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
+import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema, tituloDaCalculadora } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
 
 const CalculadoraHorasExtras = () => {
@@ -21,10 +21,10 @@ const CalculadoraHorasExtras = () => {
   return (
     <>
       <Helmet>
-        <title>Calculadora de Horas Extras | Calcule seus Direitos Trabalhistas</title>
+        <title>{tituloDaCalculadora(calculatorSchemas["horas-extras"])}</title>
         <meta 
           name="description" 
-          content="Calculadora de horas extras. Calcule o valor com adicional de 50%, 100% em feriados, reflexos em férias, 13º e DSR. Banco de horas irregular." 
+          content={calculatorSchemas["horas-extras"].description}
         />
         <meta name="keywords" content="calculadora horas extras, direitos trabalhistas, adicional noturno, banco de horas, reflexos CLT" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-horas-extras" />

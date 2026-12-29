@@ -5,6 +5,8 @@ export interface CalculatorSchemaData {
   id: string;
   name: string;
   description: string;
+  /** Título da página, quando não for "nome | Riccio Advocacia"; ver tituloDaCalculadora. */
+  seoTitle?: string;
   url: string;
   category: 'trabalhista' | 'familia' | 'previdenciario' | 'civil';
   features: string[];
@@ -17,6 +19,8 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
   trabalhista: {
     id: "trabalhista",
     name: "Calculadora de Rescisão Trabalhista",
+    // Título e descrição usados também pela página React (item 123 do SEO-LOOP, 29/12/2026).
+    seoTitle: "Calculadora de Rescisão Trabalhista: simule as verbas",
     description: "Simule as verbas rescisórias: aviso prévio, FGTS com multa de 40%, 13º salário e férias proporcionais. É uma simulação, não o valor do seu caso.",
     url: `${BASE_URL}/calculadora-trabalhista`,
     category: "trabalhista",
@@ -30,6 +34,8 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
   "horas-extras": {
     id: "horas-extras",
     name: "Calculadora de Horas Extras",
+    // Título e descrição usados também pela página React (item 123 do SEO-LOOP, 29/12/2026).
+    seoTitle: "Calculadora de Horas Extras: valor com 50%, 100% e reflexos",
     description: "Calcule horas extras não pagas com adicional de 50%, 100% em feriados e domingos, adicional noturno e todos os reflexos trabalhistas.",
     url: `${BASE_URL}/calculadora-horas-extras`,
     category: "trabalhista",
@@ -43,7 +49,9 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
   "seguro-desemprego": {
     id: "seguro-desemprego",
     name: "Calculadora de Seguro-Desemprego",
-    description: `Calcule o valor e a quantidade de parcelas do seguro-desemprego com a tabela oficial de ${ANO_SEGURO_DESEMPREGO} e os requisitos da Lei 7.998/1990.`,
+    // Título e descrição usados também pela página React (item 123 do SEO-LOOP, 29/12/2026).
+    seoTitle: `Calculadora de Seguro-Desemprego ${ANO_SEGURO_DESEMPREGO}: valor e parcelas`,
+    description: `Quanto vou receber de seguro-desemprego? Simule o valor e as parcelas com a tabela oficial de ${ANO_SEGURO_DESEMPREGO}, a partir dos 3 últimos salários e do tempo trabalhado.`,
     url: `${BASE_URL}/calculadora-seguro-desemprego`,
     category: "trabalhista",
     features: ["Valor da Parcela", "Número de Parcelas", `Faixas ${ANO_SEGURO_DESEMPREGO}`, "Requisitos"],
@@ -56,6 +64,8 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
   fgts: {
     id: "fgts",
     name: "Calculadora de FGTS",
+    // Título e descrição usados também pela página React (item 123 do SEO-LOOP, 29/12/2026).
+    seoTitle: "Calculadora de FGTS: saldo, multa de 40% e saque",
     // Mesma descrição na página React (item 122 do SEO-LOOP, 29/12/2026).
     description: "Calcule o saldo do FGTS e a multa de 40% da demissão sem justa causa e compare o saque-rescisão com o saque-aniversário antes de escolher.",
     url: `${BASE_URL}/calculadora-fgts`,
@@ -70,6 +80,8 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
   insalubridade: {
     id: "insalubridade",
     name: "Calculadora de Insalubridade e Periculosidade",
+    // Título e descrição usados também pela página React (item 123 do SEO-LOOP, 29/12/2026).
+    seoTitle: `Calculadora de Insalubridade e Periculosidade ${ANO_SALARIO_MINIMO}`,
     description: "Calcule o adicional de insalubridade (10%, 20% ou 40%) ou periculosidade (30%) e todos os reflexos trabalhistas.",
     url: `${BASE_URL}/calculadora-insalubridade`,
     category: "trabalhista",
@@ -228,6 +240,17 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
 };
 
 // Generate WebApplication JSON-LD schema
+/**
+ * Título da página (<title>) de uma calculadora, o mesmo na página React e no HTML pronto
+ * (scripts/vite-plugin-static-seo.ts): o seoTitle, se houver, senão o nome com a marca, e só " | Riccio" quando a
+ * marca inteira passaria de 60 caracteres (item 123 do SEO-LOOP, 29/12/2026).
+ */
+export function tituloDaCalculadora(s: CalculatorSchemaData): string {
+  if (s.seoTitle) return s.seoTitle;
+  const completo = `${s.name} | Riccio Advocacia`;
+  return completo.length > 60 ? `${s.name} | Riccio` : completo;
+}
+
 export function getWebApplicationSchema(calculatorId: string) {
   const data = calculatorSchemas[calculatorId];
   if (!data) return null;

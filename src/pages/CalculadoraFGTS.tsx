@@ -4,7 +4,7 @@ import { Wallet } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import FGTSCalculator from "@/components/calculators/FGTSCalculator";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
-import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
+import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema, tituloDaCalculadora } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
 
 const CalculadoraFGTS = () => {
@@ -19,7 +19,7 @@ const CalculadoraFGTS = () => {
   return (
     <>
       <Helmet>
-        <title>Calculadora de FGTS: saldo, multa de 40% e saque</title>
+        <title>{tituloDaCalculadora(calculatorSchemas.fgts)}</title>
         <meta 
           name="description" 
           content={calculatorSchemas.fgts.description}

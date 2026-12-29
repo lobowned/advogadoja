@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import Navbar from "@/components/Navbar";
 import LaborCalculator from "@/components/calculators/LaborCalculator";
-import { getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
+import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema, tituloDaCalculadora } from "@/data/calculator-schemas";
 import { whatsappLink } from "@/lib/prev-config";
 import { trackWhatsappClick } from "@/lib/whatsapp-track";
 import RelatedContent from "@/components/RelatedContent";
@@ -23,10 +23,10 @@ const CalculadoraTrabalhista = () => {
   return (
     <>
       <Helmet>
-        <title>Calculadora de Rescisão Trabalhista | Simule as verbas rescisórias</title>
+        <title>{tituloDaCalculadora(calculatorSchemas.trabalhista)}</title>
         <meta 
           name="description" 
-          content="Simule as verbas rescisórias: aviso prévio, FGTS com multa de 40%, 13º salário e férias proporcionais. Estimativa para conferir com o que a empresa pagou." 
+          content={calculatorSchemas.trabalhista.description}
         />
         <meta name="keywords" content="calculadora rescisão trabalhista, calcular verbas rescisórias, FGTS multa 40%, aviso prévio, demissão sem justa causa, 13º salário, férias proporcionais" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-trabalhista" />

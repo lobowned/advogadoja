@@ -1045,7 +1045,10 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
     const area = s.category || info?.area;
     pages.push({
       route,
-      title: `${s.name} | ${BRAND}`.length > 60 ? `${s.name} | Riccio` : `${s.name} | ${BRAND}`,
+      // Mesmo título da página React: tituloDaCalculadora em src/data/calculator-schemas.ts (item 123 do SEO-LOOP).
+      title: d.calcSchemas?.tituloDaCalculadora
+        ? d.calcSchemas.tituloDaCalculadora(s)
+        : `${s.name} | ${BRAND}`.length > 60 ? `${s.name} | Riccio` : `${s.name} | ${BRAND}`,
       description: s.description,
       h1: s.name,
       intro: s.description,

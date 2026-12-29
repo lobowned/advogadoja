@@ -742,7 +742,7 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
         { h2: "Perguntas relacionadas", links: perguntasRel.map((f) => ({ href: `/perguntas/${f.slug}`, label: f.question })) },
       ],
       links: [
-        ...(triagemArt ? [{ href: triagemArt.href, label: triagemArt.titulo }] : []),
+        ...(triagemArt?.href ? [{ href: triagemArt.href, label: triagemArt.titulo }] : []),
         ...relacionados.map((r) => ({ href: `/artigos/${r.nicheId}/${r.slug}`, label: r.title })),
         { href: `/artigos/${a.nicheId}`, label: niche?.name || "Artigos" },
         { href: "/guias", label: "Guias jurídicos por área" },

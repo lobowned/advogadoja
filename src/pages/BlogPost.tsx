@@ -58,6 +58,8 @@ interface BlogPostProps {
 }
 
 import { triagemDoArtigo } from "@/lib/triagem-por-artigo";
+import { mensagemDaPagina, linkDoWhatsapp } from "@/lib/mensagem-da-pagina";
+import { trackWhatsappClick } from "@/lib/whatsapp-track";
 import { perguntasDoArtigo } from "@/lib/perguntas-do-artigo";
 // Índice leve das perguntas (sem as respostas), para o bloco "Perguntas relacionadas".
 import { faqsMeta } from "@/data/faqs-meta";
@@ -110,6 +112,17 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
   const readingTime = getArticleReadingTime(article.content);
   const articleUrl = `https://riccioadvocacia.online/artigos/${nicheId}/${slug}`;
   const triagem = triagemDoArtigo(nicheId, slug);
+  // Artigo sem questionário do mesmo assunto: o botão abre o WhatsApp com a página na mensagem, como o botão verde.
+  const whatsappDoArtigo = triagem?.whatsappDireto
+    ? linkDoWhatsapp(
+        mensagemDaPagina(
+          article.metaTitle || article.title,
+          triagem.whatsappDireto === "trab"
+            ? "preciso de orientação sobre um problema trabalhista."
+            : "preciso de orientação sobre um benefício do INSS.",
+        ),
+      )
+    : "";
 
   const tocItems = [
     { id: "introducao", title: "Introdução" },
@@ -412,11 +425,26 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
                   <CardContent className="space-y-4">
                     <p className="text-muted-foreground">
                       {triagem
-                        ? "Três perguntas rápidas e a conversa segue pelo WhatsApp com o escritório do Dr. Gilberto Riccio, OAB/BA 46.638. Não precisa mandar documento agora."
+                        ? triagem.whatsappDireto
+                          ? "A conversa segue pelo WhatsApp com a equipe do escritório do Dr. Gilberto Riccio, OAB/BA 46.638. Não precisa mandar documento agora."
+                          : "Três perguntas rápidas e a conversa segue pelo WhatsApp com o escritório do Dr. Gilberto Riccio, OAB/BA 46.638. Não precisa mandar documento agora."
                         : `Fale com um advogado que atua em ${nicheInfo.name}. Atendimento online, com sigilo profissional.`}
                     </p>
                     <Button asChild size="lg" className="bg-[#1faa59] hover:bg-[#1b9750] text-white">
-                      <Link to={triagem ? triagem.href : "/"}>{triagem ? triagem.botao : "Falar com advogado"}</Link>
+                      {triagem?.whatsappDireto && whatsappDoArtigo ? (
+                        <a
+                          href={whatsappDoArtigo}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={() =>
+                            trackWhatsappClick(triagem.whatsappDireto === "trab" ? "whatsapp_click_trab" : "whatsapp_click_prev", "artigo")
+                          }
+                        >
+                          {triagem.botao}
+                        </a>
+                      ) : (
+                        <Link to={triagem?.href || "/"}>{triagem ? triagem.botao : "Falar com advogado"}</Link>
+                      )}
                     </Button>
                   </CardContent>
                 </Card>

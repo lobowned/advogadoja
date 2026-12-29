@@ -23,6 +23,7 @@ import { legalNiches } from '../src/data/legal-niches';
 import { localSEOArticles, isIndexableLocalSEOArticle } from '../src/data/local-seo-articles';
 import { NOINDEX_PATHS } from '../src/data/noindex-paths';
 import { redirectedPaths } from '../src/data/article-redirects';
+import { getArticleReadingTime } from '../src/utils/reading-time';
 import * as fs from 'fs';
 import * as path from 'path';
 import { pathToFileURL } from 'url';
@@ -391,6 +392,47 @@ fs.writeFileSync(outputPath, sitemap, 'utf-8');
 const foco = focusSitemap(sitemap);
 fs.writeFileSync(path.resolve(process.cwd(), 'public/sitemap-foco.xml'), foco.xml, 'utf-8');
 console.log(`🎯 sitemap-foco.xml: ${foco.total} páginas de trabalhista e INSS`);
+
+// ============================================
+// ÍNDICE LEVE DOS ARTIGOS (src/data/blog-articles-meta.ts)
+// ============================================
+// Título, resumo e números já calculados, sem o texto: as telas que só listam artigos (calculadoras,
+// perguntas, páginas de área) deixam de baixar o texto de todos eles. O build avisa se ficar desatualizado.
+const meta = blogArticles.map(a => ({
+  id: a.id,
+  nicheId: a.nicheId,
+  slug: a.slug,
+  title: a.title,
+  excerpt: a.excerpt,
+  keywords: a.keywords,
+  updatedAt: a.updatedAt,
+  readingTime: getArticleReadingTime(a.content),
+  documentsCount: a.content.documents.length,
+  ...(redirectedPaths.has(`/artigos/${a.nicheId}/${a.slug}`) ? { redirected: true } : {}),
+}));
+const metaTs = `// GERADO por scripts/generate-sitemap.ts (npx tsx scripts/generate-sitemap.ts). Não editar à mão.
+// Índice leve dos artigos, sem o texto, para as telas que só mostram título, resumo e link.
+export type ArticleMeta = {
+  id: string;
+  nicheId: string;
+  slug: string;
+  title: string;
+  excerpt: string;
+  keywords: string[];
+  updatedAt: string;
+  readingTime: number;
+  documentsCount: number;
+  /** Endereço redirecionado para outro artigo (src/data/article-redirects.ts). */
+  redirected?: boolean;
+};
+
+export const articlesMeta: ArticleMeta[] = ${JSON.stringify(meta, null, 1)};
+
+/** Artigos com página própria (sem os redirecionados). */
+export const liveArticlesMeta: ArticleMeta[] = articlesMeta.filter((a) => !a.redirected);
+`;
+fs.writeFileSync(path.resolve(process.cwd(), 'src/data/blog-articles-meta.ts'), metaTs, 'utf-8');
+console.log(`🗂️  blog-articles-meta.ts: ${meta.length} artigos`);
 
 console.log(`✅ Sitemap gerado com sucesso!`);
 console.log(`📁 Arquivo: ${outputPath}`);

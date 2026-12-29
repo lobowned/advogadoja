@@ -2,8 +2,8 @@ import { Link } from "react-router-dom";
 import { Calculator, FileText, HelpCircle, ArrowRight } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { blogArticles } from "@/data/blog-articles";
-import { redirectedPaths } from "@/data/article-redirects";
+// Índice leve (sem o texto dos artigos): a calculadora não baixa o texto de todos os artigos.
+import { liveArticlesMeta } from "@/data/blog-articles-meta";
 import { programmaticFAQs } from "@/data/programmatic-faqs";
 import { calculatorInfo, CalculatorType, CalculatorInfo } from "@/data/calculator-config";
 
@@ -21,8 +21,8 @@ const RelatedContent = ({
   limit = 3,
 }: RelatedContentProps) => {
   // Get related articles
-  const relatedArticles = blogArticles
-    .filter((a) => a.nicheId === nicheId && a.slug !== currentSlug && !redirectedPaths.has(`/artigos/${a.nicheId}/${a.slug}`))
+  const relatedArticles = liveArticlesMeta
+    .filter((a) => a.nicheId === nicheId && a.slug !== currentSlug)
     .slice(0, limit);
 
   // Get related calculators

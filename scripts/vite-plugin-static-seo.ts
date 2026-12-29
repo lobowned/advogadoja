@@ -456,6 +456,7 @@ async function loadData(root: string) {
       redirects: await load("src/data/article-redirects.ts"),
       routeRedirects: await load("src/data/route-redirects.ts"),
       noindex: await load("src/data/noindex-paths.ts"),
+      articlesMeta: await load("src/data/blog-articles-meta.ts"),
       componentSources: Object.fromEntries(
         COMPONENT_PAGES.map((c) => {
           try {
@@ -1091,6 +1092,21 @@ export default function staticSeo(): Plugin {
         const baseDesc = unent(base.match(/<meta\s+name="description"\s+content="([^"]*)"/i)?.[1] || "");
         const data = await loadData(config.root);
         const pages = buildPages(data, baseTitle, baseDesc);
+        // Índice leve dos artigos (src/data/blog-articles-meta.ts, gerado por scripts/generate-sitemap.ts):
+        // avisa se ficou para trás dos artigos (as calculadoras mostrariam título ou link velho).
+        {
+          const full: any[] = data.articles?.blogArticles || [];
+          const lite: any[] = data.articlesMeta?.articlesMeta || [];
+          const key = (a: any) => `${a.nicheId}/${a.slug}|${a.title}|${a.updatedAt}`;
+          const liteKeys = new Set(lite.map(key));
+          const stale = full.filter((a) => !liteKeys.has(key(a)));
+          if (stale.length || lite.length !== full.length) {
+            console.warn(
+              `[static-seo] AVISO: src/data/blog-articles-meta.ts desatualizado (${stale.length} artigo(s) diferentes, ${lite.length} no índice e ${full.length} nos dados). ` +
+                `Rode: npx tsx scripts/generate-sitemap.ts`,
+            );
+          }
+        }
         // Páginas fora do foco e com pouco texto (src/data/noindex-paths.ts): noindex, follow
         const noindexPaths: ReadonlySet<string> = data.noindex?.NOINDEX_PATHS || new Set();
         for (const p of pages) if (noindexPaths.has(p.route)) p.robots = "noindex, follow";

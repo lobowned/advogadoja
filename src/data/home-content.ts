@@ -76,11 +76,17 @@ export const HOME_PASSOS: { titulo: string; texto: string }[] = [
 
 /** Artigos mais procurados das duas áreas, linkados da página inicial (a página mais forte do site). */
 export const HOME_DESTAQUES: { href: string; area: string; label: string }[] = [
-  // 29/12/2026: o artigo que junta as mudanças de 2027 e o BPC com os valores de 2027 (16 itens: a grade tem 2 colunas).
+  // 29/12/2026: o artigo que junta as mudanças de 2027, o calendário de pagamentos do INSS de 2027 e o BPC com os
+  // valores de 2027. São 18 itens (a grade tem 2 colunas: manter a conta par); nenhum dos de antes saiu.
   {
     href: "/artigos/previdenciario/o-que-muda-em-2027-inss-e-trabalho",
     area: "INSS e trabalho",
     label: "O que muda em 2027: salário mínimo, licença-paternidade, MEI, aposentadoria e jornada",
+  },
+  {
+    href: "/artigos/previdenciario/calendario-inss-2027",
+    area: "INSS",
+    label: "Calendário do INSS 2027: datas de pagamento de cada mês pelo final do benefício",
   },
   {
     href: "/artigos/trabalhista/fim-da-escala-6x1-jornada-40-horas",
@@ -157,6 +163,11 @@ export const HOME_DESTAQUES: { href: string; area: string; label: string }[] = [
     href: "/artigos/previdenciario/aposentadoria-2026-regras",
     area: "INSS",
     label: "Aposentadoria em 2027: regras de transição, idade mínima e pontos (e o que valia em 2026)",
+  },
+  {
+    href: "/artigos/previdenciario/auxilio-acidente",
+    area: "INSS",
+    label: "Auxílio-acidente do INSS: quem tem direito, valor e como receber junto com o salário",
   },
 ];
 

@@ -1783,7 +1783,10 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       },
       {
         q: "O ônibus da fazenda contava como hora trabalhada?",
-        a: "Até a Reforma de 2017, muitas horas de percurso contavam como jornada (Súmula 90 do TST). Depois da Reforma, o tempo de percurso, em regra, não é mais jornada, salvo em determinadas situações. Cada contrato precisa ser analisado pela data.",
+        // Revisto em 29/12/2026 (item 212): Súmula 90 do TST cancelada por perda de eficácia a partir de
+        // 11/11/2017 (Res. 225/2025, conferido em jurisprudencia.tst.jus.br); CLT, art. 58, § 2º, na redação
+        // da Lei 13.467/2017, conferido no Planalto.
+        a: "Até a Reforma Trabalhista, que vale desde 11/11/2017, o tempo na condução fornecida pela empresa até local de difícil acesso ou sem transporte público regular contava na jornada (Súmula 90 do TST). Depois dela, a CLT diz que o trajeto de casa até o posto de trabalho e a volta, inclusive no transporte da empresa, não conta na jornada (art. 58, § 2º), e o TST cancelou a Súmula 90 em 2025.",
       },
       {
         q: "Qual o prazo para entrar com a ação?",

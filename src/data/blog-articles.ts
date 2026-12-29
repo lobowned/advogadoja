@@ -588,6 +588,9 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['verbas-rescisorias', 'rescisao-indireta'],
+    // Item 191 (29/12/2026): a lista automática de hoje, com o artigo de férias coletivas no lugar do adicional noturno;
+    // a página da aposta de 29/12 (trabalhei-sem-carteira) continua em 4º no HTML pronto (veredito em 05/01/2027).
+    relacionadosFixos: ['trabalhista/ferias-coletivas', 'trabalhista/horas-extras', 'trabalhista/decimo-terceiro-salario', 'trabalhista/trabalhei-sem-carteira-assinada-como-provar'],
     updatedAt: '2026-11-08',
   },
   {

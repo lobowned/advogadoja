@@ -6,7 +6,7 @@ import RentArrearsCalculator from "@/components/calculators/RentArrearsCalculato
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
-import { getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
+import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema, tituloDaCalculadora } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
 
 const CalculadoraAluguelAtrasado = () => {
@@ -21,11 +21,8 @@ const CalculadoraAluguelAtrasado = () => {
   return (
     <>
       <Helmet>
-        <title>Calculadora de Aluguel Atrasado | Calcule o Débito Total</title>
-        <meta 
-          name="description" 
-          content="Calculadora de aluguel atrasado. Calcule multa, juros, correção e encargos. Ideal para locadores que precisam cobrar inquilinos inadimplentes." 
-        />
+        <title>{tituloDaCalculadora(calculatorSchemas["aluguel-atrasado"])}</title>
+        <meta name="description" content={calculatorSchemas["aluguel-atrasado"].description} />
         <meta name="keywords" content="calculadora aluguel atrasado, inquilino devedor, despejo, multa aluguel, cobrança aluguel" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-aluguel-atrasado" />
         {webAppSchema && (

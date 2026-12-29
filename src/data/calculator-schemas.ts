@@ -95,7 +95,9 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
   pensao: {
     id: "pensao",
     name: "Calculadora de Pensão Alimentícia",
-    description: "Calcule o valor estimado da pensão alimentícia baseado na renda do alimentante e necessidades dos dependentes.",
+    // Título e descrição usados também pela página React (item 128 do SEO-LOOP, 29/12/2026).
+    seoTitle: "Calculadora de Pensão Alimentícia: simule o valor",
+    description: "Simule uma estimativa da pensão alimentícia pela renda de quem paga, o tipo de trabalho e o número de filhos, com custos especiais e a parcela do 13º.",
     url: `${BASE_URL}/calculadora-pensao`,
     category: "familia",
     features: ["Percentual sobre Renda", "Custos Especiais", "Múltiplos Filhos", "Valor Anual"],
@@ -108,7 +110,9 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
   "partilha-bens": {
     id: "partilha-bens",
     name: "Calculadora de Partilha de Bens",
-    description: "Estime a divisão de bens no divórcio conforme seu regime de casamento: comunhão parcial, universal ou separação total.",
+    // Título e descrição usados também pela página React (item 128 do SEO-LOOP, 29/12/2026).
+    seoTitle: "Calculadora de Partilha de Bens: divórcio e regime de bens",
+    description: "Estime a divisão dos bens no divórcio pelo regime de casamento (comunhão parcial, universal, separação total ou participação final), descontando dívidas.",
     url: `${BASE_URL}/calculadora-partilha-bens`,
     category: "familia",
     features: ["Comunhão Parcial", "Comunhão Universal", "Separação Total", "Dívidas"],
@@ -209,7 +213,9 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
   "atualizacao-divida": {
     id: "atualizacao-divida",
     name: "Calculadora de Atualização de Dívida",
-    description: "Atualize dívidas com correção monetária (INPC, IPCA, IGP-M, SELIC), juros de mora e multa contratual.",
+    // Título e descrição usados também pela página React (item 128 do SEO-LOOP, 29/12/2026).
+    seoTitle: "Calculadora de Atualização de Dívida: correção e juros",
+    description: "Atualize uma dívida em atraso com correção monetária (INPC, IPCA, IGP-M ou SELIC), juros de mora e multa, e veja o valor total aproximado.",
     url: `${BASE_URL}/calculadora-atualizacao-divida`,
     category: "civil",
     features: ["INPC/IPCA", "IGP-M/SELIC", "Juros 1% a.m.", "Multa 2%"],
@@ -222,7 +228,9 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
   "aluguel-atrasado": {
     id: "aluguel-atrasado",
     name: "Calculadora de Aluguel Atrasado",
-    description: "Calcule o débito total do inquilino incluindo aluguéis atrasados, multa, juros, IPTU, condomínio e correção monetária.",
+    // Título e descrição usados também pela página React (item 128 do SEO-LOOP, 29/12/2026).
+    seoTitle: "Calculadora de Aluguel Atrasado: multa, juros e correção",
+    description: "Calcule o débito de aluguel atrasado com a multa do contrato, juros de mora, correção monetária e o IPTU e o condomínio que ficaram sem pagar.",
     url: `${BASE_URL}/calculadora-aluguel-atrasado`,
     category: "civil",
     features: ["Aluguéis", "Multa 10%", "IPTU/Condomínio", "Correção IGP-M"],

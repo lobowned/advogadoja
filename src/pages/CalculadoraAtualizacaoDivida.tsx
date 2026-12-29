@@ -6,7 +6,7 @@ import DebtUpdateCalculator from "@/components/calculators/DebtUpdateCalculator"
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
-import { getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
+import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema, tituloDaCalculadora } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
 
 const CalculadoraAtualizacaoDivida = () => {
@@ -21,11 +21,8 @@ const CalculadoraAtualizacaoDivida = () => {
   return (
     <>
       <Helmet>
-        <title>Calculadora de Atualização de Dívida | Correção Monetária</title>
-        <meta 
-          name="description" 
-          content="Calculadora para atualizar dívidas. Correção monetária por INPC, IPCA, IGP-M ou SELIC + juros de mora. Calcule o valor atualizado." 
-        />
+        <title>{tituloDaCalculadora(calculatorSchemas["atualizacao-divida"])}</title>
+        <meta name="description" content={calculatorSchemas["atualizacao-divida"].description} />
         <meta name="keywords" content="calculadora atualização dívida, correção monetária, INPC, IPCA, IGP-M, SELIC, juros mora" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-atualizacao-divida" />
         {webAppSchema && (

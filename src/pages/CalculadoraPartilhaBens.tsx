@@ -6,7 +6,7 @@ import AssetDivisionCalculator from "@/components/calculators/AssetDivisionCalcu
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
-import { getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
+import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema, tituloDaCalculadora } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
 
 const CalculadoraPartilhaBens = () => {
@@ -21,11 +21,8 @@ const CalculadoraPartilhaBens = () => {
   return (
     <>
       <Helmet>
-        <title>Calculadora de Partilha de Bens | Divórcio e Separação</title>
-        <meta 
-          name="description" 
-          content="Calculadora de partilha de bens para divórcio. Estime a divisão conforme seu regime de casamento: comunhão parcial, universal ou separação total." 
-        />
+        <title>{tituloDaCalculadora(calculatorSchemas["partilha-bens"])}</title>
+        <meta name="description" content={calculatorSchemas["partilha-bens"].description} />
         <meta name="keywords" content="calculadora partilha bens, divórcio, separação, comunhão parcial, comunhão universal, regime de bens" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-partilha-bens" />
         {webAppSchema && (

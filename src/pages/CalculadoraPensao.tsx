@@ -6,7 +6,7 @@ import { Card } from "@/components/ui/card";
 import Navbar from "@/components/Navbar";
 import AlimonyCalculator from "@/components/calculators/AlimonyCalculator";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
-import { getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
+import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema, tituloDaCalculadora } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
 
 const CalculadoraPensao = () => {
@@ -21,11 +21,8 @@ const CalculadoraPensao = () => {
   return (
     <>
       <Helmet>
-        <title>Calculadora de Pensão Alimentícia | Quanto Devo Receber?</title>
-        <meta 
-          name="description" 
-          content="Calcule o valor estimado de pensão alimentícia, com base na renda de quem paga e nas necessidades dos filhos." 
-        />
+        <title>{tituloDaCalculadora(calculatorSchemas["pensao"])}</title>
+        <meta name="description" content={calculatorSchemas["pensao"].description} />
         <meta name="keywords" content="calculadora pensão alimentícia, calcular pensão filhos, valor pensão, direito família, alimentos" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-pensao" />
         

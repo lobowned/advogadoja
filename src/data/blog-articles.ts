@@ -1340,7 +1340,7 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['auxilio-doenca', 'pensao-morte'],
-    relacionadosFixos: ["previdenciario/o-que-muda-em-2027-inss-e-trabalho"],
+    relacionadosFixos: ["previdenciario/o-que-muda-em-2027-inss-e-trabalho", "previdenciario/calendario-inss-2027"],
     updatedAt: '2026-12-28',
   },
 

@@ -707,6 +707,7 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
     relatedQuestions: ['prev-2', 'prev-3', 'prev-4'],
     metaDescription: 'BPC/LOAS em 2027: R$ 1.743 por mês para idoso de 65 anos ou mais e pessoa com deficiência, com renda por pessoa de até R$ 435,75. Quem tem direito e como pedir.',
     updatedAt: '2026-12-29',
+    artigosFixos: ['previdenciario/calendario-inss-2027'],
   },
 
   // CIVIL

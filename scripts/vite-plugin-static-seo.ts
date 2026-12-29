@@ -682,6 +682,8 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
         { h2: "Prazos que você precisa conhecer", paragraphs: [], list: (n.stats || []).map((s: any) => `${s.value}: ${s.label}`) },
         { h2: "Casos atendidos", paragraphs: [], list: (n.commonCases || []).map((c: any) => `${c.title}: ${c.description}`) },
         { h2: "Como funciona o atendimento", paragraphs: [], list: n.benefits || [] },
+        // Texto próprio da área (item 147 do SEO-LOOP)
+        ...((n.explicacoes || []) as any[]).map((e) => ({ h2: e.h2, paragraphs: e.paragraphs || [], list: e.list || [] })),
       ],
       links: [
         // Artigos em destaque da área (os mesmos que a página mostra), para levar link aos novos
@@ -689,6 +691,8 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
           const a = (d.articles?.blogArticles || []).find((x: any) => x.nicheId === n.id && x.slug === slug);
           return a ? [{ href: `/artigos/${a.nicheId}/${a.slug}`, label: a.title }] : [];
         }),
+        // Calculadoras do assunto
+        ...((n.calculadoras || []) as { href: string; label: string }[]),
         ...(n.guideSlug ? [{ href: `/guia/${n.guideSlug}`, label: "Guia completo da área" }] : []),
         ...cityLinks,
         { href: "/guias", label: "Guias jurídicos por área" },

@@ -217,6 +217,45 @@ const NicheLanding = () => {
           </div>
         </section>
 
+        {/* Texto próprio da área (item 147 do SEO-LOOP) */}
+        {data.explicacoes?.map((secao, i) => (
+          <section key={secao.h2} className={i % 2 === 0 ? "py-12" : "py-12 bg-muted/30"}>
+            <div className="container mx-auto px-4 max-w-3xl">
+              <h2 className="text-2xl font-bold mb-4">{secao.h2}</h2>
+              {secao.paragraphs.map((p, j) => (
+                <p key={j} className="text-muted-foreground mb-3 leading-relaxed">{p}</p>
+              ))}
+              {secao.list && secao.list.length > 0 && (secao.ordenada ? (
+                <ol className="list-decimal pl-5 space-y-2 text-muted-foreground">
+                  {secao.list.map((item, j) => <li key={j}>{item}</li>)}
+                </ol>
+              ) : (
+                <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
+                  {secao.list.map((item, j) => <li key={j}>{item}</li>)}
+                </ul>
+              ))}
+            </div>
+          </section>
+        ))}
+
+        {data.calculadoras && data.calculadoras.length > 0 && (
+          <section className="py-12 border-t">
+            <div className="container mx-auto px-4 max-w-3xl">
+              <h2 className="text-2xl font-bold mb-4">Calcule antes de conversar</h2>
+              <ul className="grid sm:grid-cols-2 gap-3">
+                {data.calculadoras.map((c) => (
+                  <li key={c.href}>
+                    <Link to={c.href} className="inline-flex items-center gap-1 font-semibold text-primary hover:underline">
+                      {c.label}
+                      <ArrowRight className="w-4 h-4" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
+
         {/* Articles */}
         {articles.length > 0 && (
           <section className="py-16">

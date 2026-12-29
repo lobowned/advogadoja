@@ -25,6 +25,13 @@ export interface NicheData {
    * Sem isso a página mostrava sempre os 3 primeiros da lista, e artigo novo nunca aparecia.
    */
   destaques?: string[];
+  /**
+   * Seções de texto próprias da página, com a lei citada (item 147 do SEO-LOOP). Não repetem o guia da área,
+   * que já tem prazos, como funciona a ação e documentos.
+   */
+  explicacoes?: { h2: string; paragraphs: string[]; list?: string[]; ordenada?: boolean }[];
+  /** Calculadoras do assunto: link na página e no HTML pronto. */
+  calculadoras?: { href: string; label: string }[];
 }
 
 // Conteúdo revisado em 06/11/2026: sem estatística inventada, sem "especialista",
@@ -101,6 +108,47 @@ export const nicheData: Record<string, NicheData> = {
     localNiche: "trabalhista",
     whatsappText: "Olá, Dr. Gilberto. Preciso de orientação trabalhista.",
     destaques: ["fim-da-escala-6x1-jornada-40-horas", "atestado-medico-trabalho", "empregada-domestica-direitos"],
+    // Leis conferidas no Planalto em 29/12/2026, sem o texto riscado: CLT arts. 651 (caput e § 3º), 843 (caput e
+    // § 2º), 844 (caput) e 855-B a 855-E (item 147 do SEO-LOOP).
+    explicacoes: [
+      {
+        h2: "Passo a passo do atendimento online",
+        paragraphs: [],
+        ordenada: true,
+        list: [
+          "Você conta o caso pelo WhatsApp: quando entrou, quando saiu, quanto ganhava e o que ficou sem pagar.",
+          "Envia fotos ou arquivos do que tiver: carteira de trabalho, termo de rescisão, contracheques, extrato do FGTS e mensagens com a empresa.",
+          "O escritório confere os cálculos e explica direitos, prazos e riscos antes de qualquer decisão.",
+          "Se você decidir seguir, os honorários são combinados por escrito, em contrato.",
+          "A ação é proposta pelo processo eletrônico (PJe) na Vara do Trabalho responsável, e as dúvidas sobre o andamento são respondidas pelo WhatsApp.",
+        ],
+      },
+      {
+        h2: "Em que cidade a ação é proposta",
+        paragraphs: [
+          "A ação corre na Vara do Trabalho responsável pela cidade onde você trabalhou, mesmo que o contrato tenha sido assinado em outro lugar (CLT, art. 651). Se a empresa faz atividades fora do lugar do contrato, como obras em outras cidades, você pode escolher entre a cidade onde assinou o contrato e a cidade onde trabalhou (CLT, art. 651, § 3º). Como o processo é eletrônico, o atendimento online vale para qualquer cidade da Bahia.",
+        ],
+      },
+      {
+        h2: "A audiência é com você presente",
+        paragraphs: [
+          "Na audiência, a presença do trabalhador é obrigatória, mesmo tendo advogado (CLT, art. 843). Se você faltar sem motivo, a ação é arquivada (CLT, art. 844). Se uma doença ou outro motivo sério, comprovado, impedir você de ir, a lei permite que outro empregado da mesma profissão ou o sindicato represente você (CLT, art. 843, § 2º). O escritório avisa a data, o horário e se a audiência será presencial ou por vídeo, conforme a Vara marcar.",
+        ],
+      },
+      {
+        h2: "Acordo com a empresa fora da Justiça",
+        paragraphs: [
+          "Quando trabalhador e empresa fazem um acordo e pedem ao juiz que o aprove, cada lado precisa ter o próprio advogado: o mesmo advogado não pode representar os dois (CLT, art. 855-B, § 1º). O trabalhador também pode ser assistido pelo advogado do sindicato da categoria (art. 855-B, § 2º). A lei dá ao juiz 15 dias, contados da distribuição do pedido, para analisar o acordo, marcar audiência se achar necessário e decidir (art. 855-D). Esse acordo não muda o prazo de 10 dias para pagar a rescisão nem afasta a multa pelo atraso (art. 855-C).",
+        ],
+      },
+    ],
+    calculadoras: [
+      { href: "/calculadora-trabalhista", label: "Calculadora de Rescisão Trabalhista" },
+      { href: "/calculadora-horas-extras", label: "Calculadora de Horas Extras" },
+      { href: "/calculadora-fgts", label: "Calculadora de FGTS" },
+      { href: "/calculadora-seguro-desemprego", label: "Calculadora de Seguro-Desemprego" },
+      { href: "/calculadora-insalubridade", label: "Calculadora de Insalubridade e Periculosidade" },
+    ],
   },
   familia: {
     id: "familia",

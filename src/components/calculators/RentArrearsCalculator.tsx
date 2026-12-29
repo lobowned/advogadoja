@@ -37,8 +37,11 @@ const RentArrearsCalculator = () => {
 
     // Cálculos
     const totalAlugueis = aluguel * meses;
-    const jurosMora = totalAlugueis * 0.01 * meses; // 1% ao mês
-    const correcaoMonetaria = totalAlugueis * 0.004 * meses; // ~0.4% ao mês (IGPM médio)
+    // Cada aluguel atrasa um número diferente de meses: o mais antigo, `meses`; o mais recente, 1. Antes a conta
+    // aplicava todos os meses sobre a soma de todos os aluguéis (item 133 do SEO-LOOP, 29/12/2026).
+    const mesesDeAtrasoSomados = (meses * (meses + 1)) / 2;
+    const jurosMora = aluguel * 0.01 * mesesDeAtrasoSomados; // 1% ao mês, juros simples, por aluguel
+    const correcaoMonetaria = aluguel * 0.004 * mesesDeAtrasoSomados; // ~0,4% ao mês por aluguel (aproximação)
     const totalExtras = extrasValor * meses; // IPTU, condomínio por mês
 
     const total = totalAlugueis + multa + jurosMora + correcaoMonetaria + totalExtras;
@@ -49,8 +52,8 @@ const RentArrearsCalculator = () => {
         items: [
           { label: "Aluguéis em Atraso", value: totalAlugueis, description: `${meses} meses × R$ ${aluguel.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}` },
           { label: "Multa Contratual", value: multa, description: "Multa por atraso prevista no contrato" },
-          { label: "Juros de Mora (1% a.m.)", value: jurosMora, description: "Suposição: 1% ao mês; vale a taxa do contrato e, sem ela, a taxa legal do Código Civil (Selic menos IPCA)" },
-          { label: "Correção Monetária", value: correcaoMonetaria, description: "Atualização do valor" },
+          { label: "Juros de Mora (1% a.m.)", value: jurosMora, description: `Suposição: 1% ao mês sobre cada aluguel, pelo atraso de cada um (${mesesDeAtrasoSomados} meses de atraso somados); vale a taxa do contrato e, sem ela, a taxa legal do Código Civil (Selic menos IPCA)` },
+          { label: "Correção Monetária", value: correcaoMonetaria, description: "Suposição: 0,4% ao mês sobre cada aluguel, pelo atraso de cada um; vale o índice do contrato" },
           { label: "Encargos (IPTU, Cond.)", value: totalExtras, description: "Despesas acessórias em atraso" },
         ],
       });

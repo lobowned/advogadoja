@@ -608,42 +608,46 @@ Desde a Lei 13.846/2019, a declaração do sindicato deixou de ser documento suf
     relatedQuestions: ['prev-1', 'prev-2', 'prev-3'],
     metaDescription: 'Saiba como comprovar tempo de trabalho rural para aposentadoria: documentos aceitos, testemunhas e dicas para aprovação no INSS.'
   },
+  // Reescrita em 29/12/2026. Conferidos no Planalto: Lei 8.742/1993, art. 20 (caput, §§ 1º, 2º, 2º-A, 3º, 4º, 10, 11,
+  // 12, 12-A e 14) e art. 21; Decreto 6.214/2007, arts. 16, 22 e 23. Salário mínimo de 2027: R$ 1.743,00 (1/4 = R$ 435,75),
+  // os mesmos números do artigo /artigos/previdenciario/bpc-loas (item 58 do loop).
   {
     id: 'prev-5',
     slug: 'o-que-e-bpc-loas-quem-tem-direito',
     question: 'O que é BPC/LOAS e quem tem direito?',
-    answer: `O BPC (Benefício de Prestação Continuada) é garantido pela LOAS (Lei Orgânica da Assistência Social).
+    answer: `O BPC (Benefício de Prestação Continuada) é a garantia de **um salário mínimo por mês** à pessoa com deficiência e ao idoso com 65 anos ou mais que não têm meios de se manter nem de ser mantidos pela família (Lei 8.742/1993, a LOAS, art. 20). Em 2027, o valor é de **R$ 1.743,00**.
 
-**O que é:**
-- Benefício de 1 salário mínimo
-- Não é aposentadoria (não deixa pensão)
-- Não paga 13º salário
-- Revisado a cada 2 anos
+**BPC não é aposentadoria**
+- É benefício da assistência social: não exige contribuição ao INSS
+- Não paga 13º (abono anual) e não gera pensão por morte (Decreto 6.214/2007, arts. 22 e 23)
+- O valor que o beneficiário deixou de receber em vida é pago aos herdeiros (Decreto 6.214/2007, art. 23, parágrafo único)
+- É revisto a cada 2 anos (Lei 8.742/1993, art. 21)
 
-**Quem tem direito:**
-1. **Idosos** com 65 anos ou mais
-2. **Pessoas com deficiência** de qualquer idade
+**Quem tem direito**
+- Idoso com 65 anos ou mais
+- Pessoa com deficiência, de qualquer idade: impedimento de longo prazo, de pelo menos 2 anos, de natureza física, mental, intelectual ou sensorial, que, em interação com barreiras, pode obstruir a participação plena na sociedade (art. 20, §§ 2º e 10)
+- A deficiência passa por avaliação social e avaliação médica do INSS (art. 20, § 2º-A; Decreto 6.214/2007, art. 16, § 1º)
 
-**Requisitos:**
-- Renda familiar per capita até 1/4 do salário mínimo
-- Não receber outro benefício previdenciário
-- Estar inscrito no CadÚnico
+**Limite de renda em 2027**
+- Renda por pessoa da família igual ou inferior a 1/4 do salário mínimo, ou seja, **R$ 435,75** em 2027 (art. 20, § 3º)
+- Família, para essa conta: o requerente, o cônjuge ou companheiro, os pais (ou, na falta de um deles, a madrasta ou o padrasto), os irmãos solteiros, os filhos e enteados solteiros e os menores tutelados, desde que morem na mesma casa (§ 1º)
+- Exemplo: família de 4 pessoas com renda total de R$ 1.700,00 tem renda de R$ 425,00 por pessoa, abaixo do limite
+- O BPC ou a aposentadoria de até um salário mínimo de outro idoso ou pessoa com deficiência da mesma família não entra na conta (§ 14)
+- Além da renda, outros elementos podem comprovar a miserabilidade e a vulnerabilidade da família (§ 11)
 
-**Cálculo da renda:**
-- Soma-se a renda de todos que moram na casa
-- Divide-se pelo número de pessoas
-- Algumas rendas são desconsideradas (ex: BPC de outro membro)
+**Acúmulo com outros benefícios**
+- O BPC não pode ser acumulado com outro benefício da seguridade social ou de outro regime, salvo assistência médica, pensão especial de natureza indenizatória e as transferências de renda previstas na Constituição e na Lei 10.835/2004, como o Bolsa Família (art. 20, § 4º)
 
-**Deficiência:**
-- Deve impedir participação plena na sociedade
-- Avaliada por perícia médica e social
-- Inclui deficiências física, mental, intelectual e sensorial
-
-**Como solicitar:** Pelo Meu INSS ou agência, após inscrição no CadÚnico.`,
+**Como pedir**
+- Inscrição atualizada no CadÚnico e CPF de todos da família (art. 20, § 12)
+- Cadastro biométrico (art. 20, § 12-A)
+- Pedido pelo Meu INSS ou em agência do INSS
+- Se o pedido for negado, cabe recurso ao próprio INSS ou ação na Justiça Federal`,
     area: 'previdenciario',
-    keywords: ['BPC LOAS', 'benefício assistencial', 'BPC idoso', 'BPC deficiente', 'quem tem direito BPC'],
+    keywords: ['BPC LOAS', 'o que é BPC', 'quem tem direito ao BPC', 'BPC 2027 valor', 'limite de renda BPC 2027', 'BPC idoso', 'BPC pessoa com deficiência', 'BPC deixa pensão'],
     relatedQuestions: ['prev-2', 'prev-3', 'prev-4'],
-    metaDescription: 'Entenda o que é BPC/LOAS: benefício de 1 salário mínimo para idosos 65+ e pessoas com deficiência. Veja requisitos e como solicitar.'
+    metaDescription: 'BPC/LOAS em 2027: R$ 1.743 por mês para idoso de 65 anos ou mais e pessoa com deficiência, com renda por pessoa de até R$ 435,75. Quem tem direito e como pedir.',
+    updatedAt: '2026-12-29',
   },
 
   // CIVIL

@@ -110,7 +110,7 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
 - Não há férias proporcionais (Súmula 171 do TST) nem 13º proporcional (Decreto 10.854/2021, art. 82)
 
 **Rescisão indireta (falta grave da empresa)**
-- Quando a empresa descumpre o contrato (por exemplo, atrasa salários ou não deposita o FGTS), trata o empregado com rigor excessivo, o expõe a perigo ou o ofende, o empregado pode pedir na Justiça do Trabalho o fim do contrato (CLT, art. 483)
+- Quando a empresa descumpre o contrato (por exemplo, atrasa salários, que devem ser pagos até o 5º dia útil do mês seguinte, pelo art. 459, § 1º, da CLT), trata o empregado com rigor excessivo, o expõe a perigo ou o ofende, o empregado pode pedir na Justiça do Trabalho o fim do contrato (CLT, art. 483)
 - Reconhecida a falta, recebe como na dispensa sem justa causa: aviso prévio (CLT, art. 487, § 4º), multa de 40% e saque do FGTS (Decreto 99.684/1990, art. 9º, § 1º; Lei 8.036/1990, art. 20, I) e as demais verbas
 - Se o motivo for o descumprimento do contrato ou a redução do trabalho pago por peça ou tarefa, o empregado pode continuar trabalhando até a decisão (CLT, art. 483, § 3º)
 
@@ -131,34 +131,40 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
     metaDescription: 'Verbas rescisórias em cada tipo de saída: sem justa causa, pedido de demissão, acordo, justa causa e rescisão indireta. Prazo de 10 dias e multa do art. 477.',
     updatedAt: '2026-12-29',
   },
+  // Reescrita em 29/12/2026. Conferidos no Planalto: Constituição, art. 5º, XXXV, e art. 7º, XXIX; ADCT, art. 10, II;
+  // CLT, arts. 459, § 1º, 482 e 483; Lei 8.213/1991, art. 118. No site do TST: Súmulas 308 e 357.
   {
     id: 'trab-3',
     slug: 'posso-processar-empresa-ainda-trabalhando',
     question: 'Posso processar a empresa mesmo ainda trabalhando nela?',
-    answer: `**Sim, é legalmente possível** processar a empresa enquanto ainda trabalha nela. A lei não proíbe isso.
+    answer: `**Sim.** Nenhuma lei proíbe o empregado de entrar com ação contra a empresa enquanto o contrato continua, e a Constituição garante a todos o acesso à Justiça (art. 5º, XXXV).
 
-No entanto, é importante considerar:
+**Esperar sair pode custar caro**
+- O prazo de cobrança corre durante o contrato: só os direitos dos últimos 5 anos, contados da data da ação, podem ser cobrados (Constituição, art. 7º, XXIX; Súmula 308, I, do TST)
+- Quem espera sair para processar perde, a cada mês, uma parcela antiga. Exemplo: com a ação ajuizada em janeiro de 2027, cobram-se direitos desde janeiro de 2022; se a ação ficar para janeiro de 2028, só desde janeiro de 2023
 
-**Riscos:**
-- Possível retaliação (embora ilegal)
-- Ambiente de trabalho pode ficar tenso
-- Dificuldade de coletar provas enquanto trabalha
+**Duas formas de processar trabalhando**
+- **Ação de cobrança:** o empregado cobra o que não foi pago (horas extras, adicional de insalubridade ou periculosidade, diferenças salariais) e o contrato segue normalmente
+- **Rescisão indireta:** quando a empresa comete falta grave, como atrasar salários (que devem ser pagos até o 5º dia útil do mês seguinte, pela CLT, art. 459, § 1º), tratar o empregado com rigor excessivo ou expô-lo a perigo, o empregado pede na Justiça o fim do contrato com as verbas da dispensa sem justa causa (CLT, art. 483). Se o motivo for o descumprimento do contrato, ele pode continuar trabalhando até a decisão (art. 483, § 3º)
 
-**Quando vale a pena:**
-- Situações urgentes (assédio, condições insalubres)
-- Quando há provas documentadas
-- Se pretende sair em breve
+**E se a empresa quiser dispensar?**
+- Entrar com ação não está entre as faltas que permitem a justa causa, todas listadas no art. 482 da CLT
+- Processar não dá estabilidade: a empresa pode dispensar sem justa causa, pagando todas as verbas rescisórias
+- Quem tem estabilidade não pode ser dispensado sem justa causa no período: a gestante, desde a confirmação da gravidez até 5 meses após o parto; o eleito para a direção da CIPA, desde o registro da candidatura até 1 ano após o mandato (ADCT, art. 10, II); e quem sofreu acidente do trabalho, por 12 meses após o fim do auxílio por incapacidade temporária acidentário, o antigo auxílio-doença acidentário (Lei 8.213/1991, art. 118)
 
-**Alternativas:**
-- Aguardar a saída para ajuizar
-- Buscar acordo extrajudicial
-- Denunciar ao Ministério do Trabalho
+**Provas e testemunhas**
+- Enquanto ainda trabalha, guarde contracheques, cartões de ponto, escalas, mensagens e e-mails; depois da saída, o acesso a esses documentos fica mais difícil
+- O colega que também processa ou já processou a empresa pode ser testemunha: isso, por si só, não o torna suspeito (Súmula 357 do TST)
 
-**Recomendação:** Consulte um advogado trabalhista para avaliar a melhor estratégia para seu caso específico.`,
+**Outros caminhos**
+- O sindicato da categoria pode orientar e, em alguns casos, agir em nome do grupo
+- Irregularidades como falta de registro ou de pagamento podem ser denunciadas ao Ministério do Trabalho, que fiscaliza a empresa
+- A equipe analisa o caso e indica o caminho, com a escolha final sempre do trabalhador`,
     area: 'trabalhista',
-    keywords: ['processar empresa trabalhando', 'ação trabalhista empregado', 'processo contra empregador'],
-    relatedQuestions: ['trab-1', 'trab-4'],
-    metaDescription: 'Descubra se você pode processar a empresa enquanto ainda trabalha nela. Entenda os riscos, vantagens e quando vale a pena.'
+    keywords: ['processar empresa trabalhando', 'posso processar a empresa e continuar trabalhando', 'ação trabalhista sem sair da empresa', 'rescisão indireta continuar trabalhando', 'empresa pode demitir quem processa', 'testemunha que processa a mesma empresa'],
+    relatedQuestions: ['trab-1', 'trab-2', 'trab-4'],
+    metaDescription: 'Pode processar a empresa ainda trabalhando: o prazo de 5 anos corre durante o contrato. Ação de cobrança, rescisão indireta, estabilidade e provas.',
+    updatedAt: '2026-12-29',
   },
   // Reescrita em 29/12/2026. Conferidos no Planalto: CLT, arts. 59 (caput, §§ 1º, 2º, 3º e 5º), 73 e 74, § 2º
   // (redação da Lei 13.874/2019); Constituição, art. 7º, XXIX. No site do TST: Súmulas 146, 172, 308, 338 e 376.

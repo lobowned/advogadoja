@@ -532,13 +532,18 @@ const PRERENDER_CSS =
   ".pre-render li{margin:.25rem 0}" +
   ".pre-render a{text-decoration:underline;text-underline-offset:2px}";
 
+// Endereço do site escrito no texto ("riccioadvocacia.online/rota") vira link, como o linkifyInterno do
+// BlogPost.tsx faz na página React (item 164). Recebe o texto já escapado.
+const linkInterno = (t: string) =>
+  t.replace(/riccioadvocacia\.online(\/[a-z0-9\-/]+)/g, (m, rota) => `<a href="${rota}">${m}</a>`);
+
 function renderBody(p: Page): string {
   const parts: string[] = [`<main class="pre-render">`, `<h1>${esc(p.h1)}</h1>`];
   if (p.intro) parts.push(`<p>${esc(p.intro)}</p>`);
   if (p.html) parts.push(p.html);
   for (const s of p.sections || []) {
     if (s.h2) parts.push(`<h2>${esc(s.h2)}</h2>`);
-    for (const para of s.paragraphs) parts.push(`<p>${esc(para)}</p>`);
+    for (const para of s.paragraphs) parts.push(`<p>${linkInterno(esc(para))}</p>`);
     if (s.list?.length) {
       // lista numerada na página (passo a passo) sai numerada também no HTML pronto (item 161)
       const tag = s.ordenada ? "ol" : "ul";
@@ -566,8 +571,10 @@ function renderBody(p: Page): string {
     for (const l of p.links) parts.push(`<li><a href="${esc(l.href)}">${esc(l.label)}</a></li>`);
     parts.push(`</ul></nav>`);
   }
+  // O nome do advogado leva à página dele, como o AuthorBox dos artigos na página React (item 164)
+  const autor = p.route === AUTHOR_ROUTE ? `Dr. ${esc(LAWYER)}` : `<a href="${AUTHOR_ROUTE}">Dr. ${esc(LAWYER)}</a>`;
   parts.push(
-    `<p>${esc(BRAND)} · Dr. ${esc(LAWYER)} · ${esc(OAB)} · <a href="https://wa.me/${WHATSAPP}">WhatsApp</a></p>`,
+    `<p>${esc(BRAND)} · ${autor} · ${esc(OAB)} · <a href="https://wa.me/${WHATSAPP}">WhatsApp</a></p>`,
     `</main>`,
   );
   return parts.join("\n");

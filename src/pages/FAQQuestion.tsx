@@ -42,6 +42,8 @@ const FAQQuestion = () => {
   }
 
   const relatedFAQs = getRelatedFAQs(faq.id);
+  // Data da última revisão: a da própria pergunta, se houver; senão, a revisão geral das perguntas
+  const revisadaEm = faq.updatedAt ?? FAQS_REVISADAS_EM;
   const otherFAQs = programmaticFAQs
     .filter(f => f.area === faq.area && f.id !== faq.id)
     .slice(0, 4);
@@ -68,7 +70,7 @@ const FAQQuestion = () => {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "datePublished": FAQS_PUBLICADAS_EM,
-    "dateModified": FAQS_REVISADAS_EM,
+    "dateModified": revisadaEm,
     "author": {
       "@type": "Organization",
       "name": "Riccio Advocacia",
@@ -93,7 +95,7 @@ const FAQQuestion = () => {
     "headline": faq.question,
     "description": description,
     "datePublished": FAQS_PUBLICADAS_EM,
-    "dateModified": FAQS_REVISADAS_EM,
+    "dateModified": revisadaEm,
     "author": authorSchema,
     "publisher": {
       "@type": "Organization",
@@ -347,7 +349,7 @@ const FAQQuestion = () => {
                   </div>
 
                   <p className="mt-8 pt-6 border-t text-sm text-muted-foreground">
-                    Atualizado em {dataBr(FAQS_REVISADAS_EM)} · Riccio Advocacia, <Link to={AUTHOR_PATH} className="underline underline-offset-4 hover:text-foreground">Dr. Gilberto Riccio</Link> (OAB/BA 46.638).
+                    Atualizado em {dataBr(revisadaEm)} · Riccio Advocacia, <Link to={AUTHOR_PATH} className="underline underline-offset-4 hover:text-foreground">Dr. Gilberto Riccio</Link> (OAB/BA 46.638).
                     Resposta informativa: cada caso depende dos documentos e dos fatos.
                   </p>
                 </CardContent>

@@ -22,6 +22,7 @@ O que espera você:
   - artigo novo da licença-paternidade de 10 dias, que começa a valer em 1º/1/2027 (Lei 15.371/2026): quanto mais cedo no ar, melhor, porque a busca por esse assunto cresce na virada do ano.
   - auxílio-acidente reforçado: sequela pequena também dá direito (tese do STJ), CAT quando a empresa se recusa, estabilidade de 12 meses no acidente do trabalho e onde entrar com a ação na Bahia;
   - artigos abrem mais rápido: quem chega pelo Google não baixa mais o texto de todos os 120 artigos.
+  - pergunta "Posso me recusar a fazer hora extra?" reescrita só com o que a CLT diz, com os limites da jornada de 2027.
 - **Proposta (decisão sua): tirar este site do Lovable, como o do CT em 22/12.** Hoje cada melhoria só entra no ar quando você clica em Publicar; em 28/12 ficaram 19 envios esperando (o site no ar é o de 16/12). No Cloudflare grátis, ligado ao GitHub, cada envio já publica sozinho em cerca de 2 minutos, o selo "Edit with Lovable" sai e os redirecionamentos viram 301 de verdade (melhor para o Google). O domínio continua seu, no mesmo lugar. Precisa do seu OK e do seu login no Cloudflare e no Lovable; a troca é de madrugada, com até 1 hora de erro intermitente (lição do CT).
 - **Links de fora** (é o que mais faz o Google visitar um domínio novo; só você pode criar):
   - Instagram @advoga_prev: pôr https://riccioadvocacia.online no link da bio. A bio aparece no Google com "Análise gratuita do seu caso"; no site evitamos a palavra "gratuita" pela regra da OAB que você pediu.

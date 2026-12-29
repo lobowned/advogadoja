@@ -201,7 +201,8 @@ function generateArticleUrls(): SitemapURL[] {
 function generateFAQUrls(): SitemapURL[] {
   return programmaticFAQs.map(faq => ({
     loc: `/perguntas/${faq.slug}`,
-    lastmod: UNKNOWN,
+    // Pergunta revisada sozinha (updatedAt) leva a data; as demais seguem sem lastmod
+    lastmod: faq.updatedAt ?? UNKNOWN,
     changefreq: 'monthly' as const,
     priority: 0.65,
   }));

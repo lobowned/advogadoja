@@ -804,7 +804,7 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
           "@type": "FAQPage",
           mainEntity: [{ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: faqText(f.answer) } }],
         },
-        articleLd({ route, title: f.question, description, date: faqReviewed, published: faqPublished }),
+        articleLd({ route, title: f.question, description, date: f.updatedAt || faqReviewed, published: faqPublished }),
         breadcrumb([home, { name: "Perguntas Frequentes", path: "/perguntas" }, { name: f.question, path: route }]),
       ],
     });

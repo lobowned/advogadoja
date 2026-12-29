@@ -9,6 +9,8 @@ export interface ProgrammaticFAQ {
   keywords: string[];
   relatedQuestions?: string[]; // IDs of related FAQs
   metaDescription?: string;
+  /** AAAA-MM-DD da última revisão desta pergunta; sem ela vale FAQS_REVISADAS_EM. */
+  updatedAt?: string;
 }
 
 /** Primeira publicação das perguntas (criação deste arquivo no git) e última revisão completa do texto. */
@@ -1705,38 +1707,45 @@ A empresa deposita a multa de 40% na conta do FGTS, e ela é liberada junto com 
     metaDescription: 'Quanto tempo tenho para sacar o FGTS após demissão? O saque é liberado em até 10 dias após a rescisão. Veja como sacar.'
   },
   {
+    // Reescrita em 28/12/2026 (item 55 do SEO-LOOP): CLT, arts. 59 (caput e §§ 1º, 2º, 3º, 5º e 6º), 61
+    // (caput e §§ 1º e 3º), 413, 482, h, e 483, a e d; Constituição, art. 7º, XIII, XVI e XXIX (EC 141/2026),
+    // conferidos no Planalto. Transição do STF (8h24 até 15/12/2027) como no artigo da escala 6x1.
     id: 'trab-10',
     slug: 'posso-recusar-fazer-hora-extra',
     question: 'Posso me recusar a fazer hora extra?',
-    answer: `**Depende da situação.** Veja quando você pode e quando não pode recusar:
+    answer: `**Em regra, a hora extra depende de acordo.** A CLT permite acrescentar no máximo 2 horas extras por dia, e só por acordo individual, convenção coletiva ou acordo coletivo de trabalho (art. 59). Sem acordo, a empresa só pode exigir trabalho além do horário em caso de necessidade imperiosa: força maior ou serviço inadiável (art. 61).
 
-**Você PODE recusar quando:**
-- Não há previsão em contrato ou convenção coletiva
-- Ultrapassa 2 horas extras diárias
-- Prejudica sua saúde ou segurança
-- Você tem compromisso inadiável comprovado
-- Está em tratamento médico
+**Quando a recusa é um direito:**
+- Não há acordo individual nem convenção ou acordo coletivo prevendo hora extra, e não há força maior nem serviço inadiável (arts. 59 e 61)
+- A empresa quer mais de 2 horas extras no dia sem necessidade imperiosa (art. 59)
+- Quem trabalha tem menos de 18 anos: a prorrogação é proibida, salvo compensação prevista em convenção ou acordo coletivo ou força maior em que o trabalho seja imprescindível (art. 413)
+- O serviço exigido é superior às forças de quem trabalha, proibido por lei ou alheio ao contrato (art. 483, a)
 
-**Você NÃO pode recusar quando:**
-- Há necessidade imperiosa (força maior)
-- Está previsto em contrato ou convenção
-- É serviço inadiável que causará prejuízo manifesto
-- Há acordo de compensação (banco de horas)
+**Quando a empresa pode exigir:**
+- Há acordo individual, convenção ou acordo coletivo prevendo a hora extra, dentro do limite de 2 horas por dia (art. 59)
+- Força maior, ou serviço inadiável cuja falta possa causar prejuízo manifesto: aí o excesso pode ser exigido mesmo sem norma coletiva (art. 61, caput e § 1º)
+- Recuperação de horas paradas por acidente ou força maior: até 2 horas por dia, pelo tempo indispensável para recuperar o tempo perdido (art. 61, § 3º)
 
-**Limites legais:**
-- Máximo de 2 horas extras por dia
-- Total máximo de 10 horas diárias
-- Pode haver exceções em convenção coletiva
+Nesses casos, recusar sem motivo pode ser tratado como ato de indisciplina (art. 482, h).
 
-**Se for obrigado ilegalmente:**
-- Faça por escrito sua recusa
-- Guarde provas
-- Pode caracterizar rescisão indireta
-- Procure o sindicato ou advogado`,
+**Quanto vale a hora extra:**
+- Pelo menos 50% a mais que a hora normal (Constituição, art. 7º, XVI; CLT, art. 59, § 1º)
+- No banco de horas, a hora extra vira folga em vez de pagamento: por convenção ou acordo coletivo, com compensação em até 1 ano e no máximo 10 horas de trabalho por dia (art. 59, § 2º); por acordo individual escrito, em até 6 meses (art. 59, § 5º); por acordo individual, até tácito, quando a compensação é no mesmo mês (art. 59, § 6º)
+- Se o contrato acabar com horas não compensadas, elas são pagas como extras (art. 59, § 3º)
+
+**Limites da jornada em 2027:**
+A jornada normal tem limite de 8 horas por dia e, desde 16/12/2026, de 42 horas por semana; o limite semanal cai para 40 horas em 16/12/2027 (Constituição, art. 7º, XIII, na redação da Emenda Constitucional 141/2026). Na transição, o STF admitiu até 15/12/2027 a jornada de até 8 horas e 24 minutos em 5 dias, sem adicional pelos 24 minutos, nas empresas sem autorização em acordo ou convenção coletiva até 15/12/2026. Fora disso e da compensação, o que passa dos limites é hora extra.
+
+**Se a empresa obrigar fora da lei:**
+- Registre o pedido da empresa e a sua resposta por escrito, em mensagem ou e-mail
+- Guarde o controle de ponto, as escalas e as mensagens com ordem de ficar além do horário
+- Hora extra feita e não paga pode ser cobrada na Justiça do Trabalho, em até 2 anos depois do fim do contrato, alcançando os últimos 5 anos (Constituição, art. 7º, XXIX)
+- Exigência repetida de serviço proibido por lei, ou falta de pagamento, pode levar à rescisão indireta (art. 483, a e d)`,
     area: 'trabalhista',
-    keywords: ['recusar hora extra', 'obrigado fazer hora extra', 'pode negar hora extra', 'hora extra obrigatória'],
+    keywords: ['recusar hora extra', 'obrigado fazer hora extra', 'pode negar hora extra', 'hora extra obrigatória', 'limite de horas extras por dia', 'banco de horas', 'menor pode fazer hora extra'],
     relatedQuestions: ['trab-4', 'trab-1'],
-    metaDescription: 'Posso me recusar a fazer hora extra? Depende: veja quando é seu direito recusar e quando a empresa pode exigir.'
+    metaDescription: 'Posso recusar hora extra? Sem acordo, a empresa só pode exigir em força maior ou serviço inadiável (CLT, arts. 59 e 61). Limites, valor e banco de horas.',
+    updatedAt: '2026-12-28',
   },
 
   // FAMÍLIA (4 novas)

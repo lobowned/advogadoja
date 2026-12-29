@@ -657,6 +657,8 @@ export const pauta3Articles: BlogArticle[] = [
   // Decreto 13.219/2026 (item 53), Lei 15.371/2026 e Decreto 13.213/2026 (artigo da licença-paternidade), LC 238/2026
   // e a página da PGFN (item 90), Emenda 103/2019, arts. 15, 16 e 18 (itens 5 e 54), Emenda 141/2026 (artigo da 6x1)
   // e o calendário do abono do MTE de 09/12/2026 (artigo do abono).
+  // Item 183 (29/12/2026): seção do MEI em 2027 conferida no Planalto no item 182: LC 238/2026, arts. 1º, 2º e 10;
+  // LC 123/2006, arts. 18-A, § 11, e 18-C; LC 214/2025, arts. 517 e 544, III, e o Anexo VII dos valores fixos do MEI.
   // ============================================================
   {
     id: "o-que-muda-em-2027",
@@ -678,6 +680,8 @@ export const pauta3Articles: BlogArticle[] = [
       "jornada 40 horas 2027",
       "abono pis 2027",
       "bpc 2027",
+      "limite mei 2027",
+      "das mei 2027",
     ],
     excerpt:
       "Em 1º de janeiro de 2027 entram o salário mínimo de R$ 1.743,00, a licença-paternidade de 10 dias paga como salário-paternidade, o perdão das dívidas do MEI com o INSS e as novas exigências das regras de transição da aposentadoria. Em 16 de dezembro, a jornada máxima cai para 40 horas por semana.",
@@ -692,6 +696,7 @@ export const pauta3Articles: BlogArticle[] = [
         "Pai com carteira assinada: licença-paternidade de 10 dias a partir de 1º/1/2027",
         "Pai segurado do INSS, inclusive o aposentado que voltou a trabalhar: salário-paternidade a partir de 1º/1/2027",
         "MEI com contribuição ao INSS vencida até 13/10/2026: perdão automático, desde que pague em dia os DAS de janeiro a junho de 2027",
+        "MEI: limite de faturamento de R$ 110 mil em 2027 e até 2 empregados; a contribuição ao INSS passa a R$ 87,15",
         "Quem já contribuía antes de 13/11/2019: na regra de pontos, 94 (mulher) e 104 (homem); na regra da idade mínima, 60 e 65 anos; nas duas, 30 e 35 anos de contribuição",
         "Quem trabalhou com carteira assinada em 2025 e ganhou em média até R$ 2.874,00 por mês: abono PIS/Pasep a partir de 15/2/2027",
         "Empregados em geral: jornada de até 42 horas por semana, e de até 40 horas a partir de 16/12/2027",
@@ -704,7 +709,7 @@ export const pauta3Articles: BlogArticle[] = [
         "Carteira de Trabalho Digital, para conferir os meses de 2025 que contam para o abono",
       ],
       deadlines:
-        "1º/1/2027: salário mínimo de R$ 1.743,00, licença-paternidade de 10 dias, perdão das dívidas do MEI e novas exigências das regras de transição. Até 10/1/2027: data que a PGFN indica para o extrato do MEI aparecer zerado no Regularize. Janeiro: portaria com o teto do INSS e as faixas de contribuição de 2027. De 25/1 a 5/2/2027: pagamento do benefício de janeiro do INSS, o primeiro com os valores de 2027 (de 1º a 5/2 para quem recebe acima do salário mínimo). 15/2/2027: começa o pagamento do abono PIS/Pasep, para os nascidos em janeiro. De 20/2 a 20/7/2027: vencem os DAS de janeiro a junho, que o MEI precisa pagar em dia para manter o perdão. 16/12/2027: a jornada máxima passa a 40 horas por semana.",
+        "1º/1/2027: salário mínimo de R$ 1.743,00, licença-paternidade de 10 dias, perdão das dívidas do MEI, limite do MEI de R$ 110 mil e novas exigências das regras de transição. Até 10/1/2027: data que a PGFN indica para o extrato do MEI aparecer zerado no Regularize. Janeiro: portaria com o teto do INSS e as faixas de contribuição de 2027. De 25/1 a 5/2/2027: pagamento do benefício de janeiro do INSS, o primeiro com os valores de 2027 (de 1º a 5/2 para quem recebe acima do salário mínimo). 15/2/2027: começa o pagamento do abono PIS/Pasep, para os nascidos em janeiro. De 20/2 a 20/7/2027: vencem os DAS de janeiro a junho, que o MEI precisa pagar em dia para manter o perdão. 16/12/2027: a jornada máxima passa a 40 horas por semana.",
       faq: [
         {
           question: "Qual é o salário mínimo de 2027?",
@@ -720,6 +725,11 @@ export const pauta3Articles: BlogArticle[] = [
           question: "O MEI precisa pedir o perdão das dívidas?",
           answer:
             "Não. Segundo a PGFN, a baixa das contribuições do MEI ao INSS vencidas até 13/10/2026 é automática a partir de 1º/1/2027, sem pedido e sem taxa (Lei Complementar 238/2026). Para não perder o perdão, quem continua MEI precisa pagar em dia os DAS de janeiro a junho de 2027.",
+        },
+        {
+          question: "Qual é o limite de faturamento do MEI em 2027?",
+          answer:
+            "R$ 110 mil por ano em 2027 e R$ 140 mil a partir de 2028; em 2026, R$ 81 mil. Quem abrir o MEI em 2027 tem limite de R$ 9.166,67 por mês de atividade no ano. O MEI também pode ter até 2 empregados a partir de 1º/1/2027 (Lei Complementar 238/2026, arts. 1º, 2º e 10).",
         },
         {
           question: "Quantos pontos são necessários para se aposentar em 2027?",
@@ -760,6 +770,13 @@ export const pauta3Articles: BlogArticle[] = [
           ],
         },
         {
+          title: "1º de janeiro: limite de R$ 110 mil, 2 empregados e DAS novo para o MEI",
+          paragraphs: [
+            "Em 2027, o limite de faturamento do MEI sobe de R$ 81 mil para R$ 110 mil por ano, e para R$ 140 mil a partir de 2028; quem abrir o MEI em 2027 tem limite de R$ 9.166,67 por mês de atividade no ano (Lei Complementar 238/2026, arts. 1º, 2º e 10). O MEI também pode ter até 2 empregados, que recebam um salário mínimo ou o piso da categoria; até 2026, o limite é de 1 (Lei Complementar 123/2006, art. 18-C, na redação da Lei Complementar 238/2026).",
+            "A contribuição do MEI ao INSS, de 5% do salário mínimo, passa de R$ 81,05 para R$ 87,15 a partir da contribuição de janeiro, que vence em fevereiro (Lei Complementar 123/2006, art. 18-A, § 11). Com a reforma tributária, o DAS passa a ter também a CBS e o IBS, que somam R$ 1,00 por mês em 2027 e 2028; o ICMS (R$ 1,00) e o ISS (R$ 5,00) mantêm os valores (Lei Complementar 214/2025, art. 517 e Anexo VII). Os valores de cada plano de contribuição do autônomo e do MEI estão no artigo sobre o INSS do autônomo e do MEI em 2027, entre os artigos relacionados.",
+          ],
+        },
+        {
           title: "1º de janeiro: regras de transição da aposentadoria",
           paragraphs: [
             "Para quem já contribuía antes de 13/11/2019, a regra de pontos, que soma a idade e o tempo de contribuição, passa a exigir 94 pontos da mulher e 104 do homem, com pelo menos 30 e 35 anos de contribuição (Emenda Constitucional 103/2019, art. 15). Na regra da idade mínima, a idade sobe para 60 anos (mulher) e 65 anos (homem), também com 30 e 35 anos de contribuição (art. 16). Em 2026 eram 93 e 103 pontos e 59 anos e 6 meses ou 64 anos e 6 meses. Com os 65 anos de 2027, a idade mínima do homem para de subir; a da mulher continua subindo 6 meses por ano até chegar a 62 anos.",
@@ -792,6 +809,7 @@ export const pauta3Articles: BlogArticle[] = [
     relacionadosFixos: [
       "trabalhista/licenca-paternidade",
       "previdenciario/calendario-inss-2027",
+      "previdenciario/contribuicao-inss-autonomo-mei",
       "previdenciario/aposentadoria-2026-regras",
       "previdenciario/bpc-loas",
       "trabalhista/abono-salarial-pis-pasep",

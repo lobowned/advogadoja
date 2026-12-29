@@ -2388,10 +2388,12 @@ export const articlesMeta: ArticleMeta[] = [
    "aposentadoria 2027 pontos",
    "jornada 40 horas 2027",
    "abono pis 2027",
-   "bpc 2027"
+   "bpc 2027",
+   "limite mei 2027",
+   "das mei 2027"
   ],
   "updatedAt": "2026-12-29",
-  "readingTime": 10,
+  "readingTime": 12,
   "documentsCount": 5
  },
  {

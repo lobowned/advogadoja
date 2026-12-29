@@ -163,7 +163,7 @@ const HazardPayCalculator = () => {
             value={mesesDevidos}
             onChange={setMesesDevidos}
             placeholder="Ex: 24"
-            tooltip="Se não recebeu, informe quantos meses"
+            tooltip="Se não recebeu, informe quantos meses. Só os últimos 5 anos (60 meses) podem ser cobrados (Constituição, art. 7º, XXIX)"
             type="number"
             min={1}
             max={60}

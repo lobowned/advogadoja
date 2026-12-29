@@ -154,7 +154,7 @@ const OvertimeCalculator = () => {
             tooltip="Horas trabalhadas em domingos ou feriados sem outro dia de folga no lugar, no período todo"
             type="number"
             min={0}
-            max={500}
+            max={3000}
           />
 
           <div className="flex items-center justify-between">

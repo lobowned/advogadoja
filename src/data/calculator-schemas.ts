@@ -90,7 +90,7 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     name: "Calculadora de Insalubridade e Periculosidade",
     // Título e descrição usados também pela página React (item 123 do SEO-LOOP, 29/12/2026).
     seoTitle: `Calculadora de Insalubridade e Periculosidade ${ANO_SALARIO_MINIMO}`,
-    description: "Calcule o adicional de insalubridade (10%, 20% ou 40%) ou periculosidade (30%) e todos os reflexos trabalhistas.",
+    description: "Calcule o adicional de insalubridade (10%, 20% ou 40%) ou periculosidade (30%) e os reflexos nas férias, no 13º e no FGTS.",
     url: `${BASE_URL}/calculadora-insalubridade`,
     category: "trabalhista",
     features: ["Insalubridade", "Periculosidade", "Reflexos", "FGTS"],

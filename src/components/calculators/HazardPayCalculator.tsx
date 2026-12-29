@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { SALARIO_MINIMO } from "@/data/valores-vigentes";
+import { ANO_SALARIO_MINIMO, SALARIO_MINIMO, brl } from "@/data/valores-vigentes";
+import { calcularAdicional, type GrauInsalubridade } from "@/lib/calculo-adicional";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
@@ -34,76 +35,53 @@ const HazardPayCalculator = () => {
     setIsCalculating(true);
     
     setTimeout(() => {
-      const salario = parseValue(salarioBase);
-      const meses = parseNumber(mesesDevidos) || 1;
-      const salarioMinimo = SALARIO_MINIMO;
-      
-      let adicionalMensal = 0;
-      let percentual = 0;
-      let descricaoAdicional = "";
-      
-      if (tipoAdicional === "periculosidade") {
-        // Periculosidade: 30% sobre o salário base
-        percentual = 30;
-        adicionalMensal = salario * 0.30;
-        descricaoAdicional = "30% sobre salário base";
-      } else {
-        // Insalubridade: % sobre o salário mínimo
-        switch (grauInsalubridade) {
-          case "minimo":
-            percentual = 10;
-            adicionalMensal = salarioMinimo * 0.10;
-            descricaoAdicional = "10% sobre salário mínimo (grau mínimo)";
-            break;
-          case "medio":
-            percentual = 20;
-            adicionalMensal = salarioMinimo * 0.20;
-            descricaoAdicional = "20% sobre salário mínimo (grau médio)";
-            break;
-          case "maximo":
-            percentual = 40;
-            adicionalMensal = salarioMinimo * 0.40;
-            descricaoAdicional = "40% sobre salário mínimo (grau máximo)";
-            break;
-        }
-      }
-      
-      // Total não pago
-      const totalDevido = adicionalMensal * meses;
-      
-      // Reflexos (férias + 1/3, 13º)
-      const reflexoFerias = (adicionalMensal * meses / 12) * 4 / 3; // férias + 1/3
-      const reflexo13 = (adicionalMensal * meses / 12);
-      const totalReflexos = reflexoFerias + reflexo13;
-      
-      // FGTS sobre adicional
-      const fgtsAdicional = totalDevido * 0.08;
+      // Conta em src/lib/calculo-adicional.ts, conferida na CLT e na Lei 8.036/1990 (item 152 do SEO-LOOP).
+      const mesesInformados = parseNumber(mesesDevidos);
+      const periculosidade = tipoAdicional === "periculosidade";
+      const grau = grauInsalubridade as GrauInsalubridade;
+      const r = calcularAdicional({
+        tipo: periculosidade ? "periculosidade" : "insalubridade",
+        grau,
+        salario: parseValue(salarioBase),
+        salarioMinimo: SALARIO_MINIMO,
+        meses: mesesInformados,
+      });
+      const nomeGrau = { minimo: "mínimo", medio: "médio", maximo: "máximo" }[grau] ?? "";
 
-      const items = [
+      const items: CalculationResult["items"] = [
         {
           label: "Adicional Mensal",
-          value: adicionalMensal,
-          description: descricaoAdicional
+          value: r.mensal,
+          description: periculosidade
+            ? "30% do salário, sem gratificações, prêmios e participação nos lucros (CLT, art. 193, § 1º)"
+            : `${Math.round(r.percentual * 100)}% do salário mínimo de ${ANO_SALARIO_MINIMO} (${brl(SALARIO_MINIMO)}), grau ${nomeGrau} (CLT, art. 192). Convenção coletiva pode prever base maior`
         },
         {
-          label: `Total (${meses} meses)`,
-          value: totalDevido,
-          description: "Adicional não pago"
+          label: `Adicional Atrasado (${r.meses} ${r.meses === 1 ? "mês" : "meses"})`,
+          value: r.atrasado,
+          description: mesesInformados > 0
+            ? "Adicional não pago no período"
+            : "Suposição: 1 mês, porque o campo de meses ficou vazio"
         },
         {
-          label: "Reflexos (Férias + 13º)",
-          value: totalReflexos,
-          description: "Incidência em férias +1/3 e 13º salário"
+          label: "Reflexo nas Férias + 1/3",
+          value: r.reflexoFerias,
+          description: "O adicional entra na remuneração das férias (CLT, art. 142, § 5º)"
         },
         {
-          label: "FGTS sobre Adicional",
-          value: fgtsAdicional,
-          description: "8% sobre o adicional"
+          label: "Reflexo no 13º",
+          value: r.reflexo13,
+          description: "1/12 do adicional por mês trabalhado (Lei 4.090/1962)"
+        },
+        {
+          label: "FGTS (8%)",
+          value: r.fgts,
+          description: "Sobre o adicional e o 13º (Lei 8.036/1990, art. 15)"
         }
       ];
 
       setResult({
-        total: totalDevido + totalReflexos + fgtsAdicional,
+        total: r.total,
         items
       });
       setIsCalculating(false);

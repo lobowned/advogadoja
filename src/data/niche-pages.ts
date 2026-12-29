@@ -252,6 +252,41 @@ export const nicheData: Record<string, NicheData> = {
     localNiche: "previdenciario",
     whatsappText: "Olá, Dr. Gilberto. Preciso de orientação sobre benefício do INSS.",
     destaques: ["aposentadoria-2026-regras", "pericia-inss", "qualidade-de-segurado-carencia"],
+    // Texto próprio da área (item 160, 29/12/2026). Conferido em 29/12: Decreto 3.048/1999, arts. 303 e 305
+    // no Planalto; Lei 10.259/2001, art. 3º, no Planalto; RE 631.240 (Tema 350) na pesquisa de jurisprudência do STF.
+    explicacoes: [
+      {
+        h2: "Passo a passo do atendimento online",
+        paragraphs: [],
+        ordenada: true,
+        list: [
+          "Você conta o caso pelo WhatsApp: qual benefício pediu ou quer pedir, quando fez o pedido e o que o INSS respondeu.",
+          "Envia fotos ou arquivos do que tiver: a carta do INSS com a decisão, o extrato do CNIS (tirado no Meu INSS), a carteira de trabalho, carnês de contribuição e, nos benefícios por incapacidade, laudos e atestados médicos.",
+          "O escritório confere o tempo de contribuição, a carência e os prazos, e explica direitos e riscos antes de qualquer decisão.",
+          "Se você decidir seguir, os honorários são combinados por escrito, em contrato.",
+          "O recurso ou a ação é apresentado pelos sistemas eletrônicos do INSS e da Justiça, e as dúvidas sobre o andamento são respondidas pelo WhatsApp.",
+        ],
+      },
+      {
+        h2: "Antes da Justiça, o pedido no INSS",
+        paragraphs: [
+          "Em regra, a ação para conseguir um benefício só pode ser proposta depois que o INSS nega o pedido ou deixa passar o prazo legal para analisá-lo. Isso não obriga a esperar o fim de todos os recursos dentro do INSS: basta o pedido negado. Para revisar, restabelecer ou manter um benefício já concedido, a ação pode ser proposta direto, salvo se depender de fato que o INSS ainda não conheceu. O pedido prévio também deixa de ser exigido quando o entendimento do INSS é notória e reiteradamente contrário ao que o segurado pede. Foi o que decidiu o Supremo Tribunal Federal no Tema 350 da repercussão geral (RE 631.240, julgado em 03/09/2014).",
+        ],
+      },
+      {
+        h2: "Recurso no INSS ou ação na Justiça",
+        paragraphs: [
+          "Contra a decisão do INSS que nega, corta ou suspende um benefício cabe recurso ao Conselho de Recursos da Previdência Social (CRPS), o órgão colegiado que julga esses recursos (Decreto 3.048/1999, art. 303 e art. 305, I). O prazo é de 30 dias, contados da data em que você tomou ciência da decisão (art. 305, § 1º, II).",
+          "O outro caminho é a ação na Justiça, que contra o INSS corre, em regra, na Justiça Federal. Nas causas de até 60 salários mínimos, a ação corre no Juizado Especial Federal, e onde houver vara do Juizado ela tem de ser proposta nele (Lei 10.259/2001, art. 3º, caput e § 3º). O escritório lê a carta do INSS e o CNIS para indicar o caminho que faz mais sentido em cada caso.",
+        ],
+      },
+    ],
+    calculadoras: [
+      { href: "/calculadora-aposentadoria", label: "Calculadora de Aposentadoria" },
+      { href: "/calculadora-auxilio-doenca", label: "Calculadora de Auxílio-Doença" },
+      { href: "/calculadora-bpc-loas", label: "Calculadora BPC/LOAS" },
+      { href: "/calculadora-pensao-morte", label: "Calculadora de Pensão por Morte" },
+    ],
   },
   penal: {
     id: "penal",

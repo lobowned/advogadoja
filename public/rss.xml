@@ -5,13 +5,22 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:53:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:22:58 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
       <title>Riccio Advocacia</title>
       <link>https://riccioadvocacia.online</link>
     </image>
+    <item>
+      <title>Home office em 2027: direitos, equipamentos e horas extras</title>
+      <link>https://riccioadvocacia.online/artigos/trabalhista/home-office-teletrabalho-direitos</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/trabalhista/home-office-teletrabalho-direitos</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>trabalhista</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Home office na CLT: contrato escrito define equipamentos e despesas, quem trabalha por jornada tem hora extra e a volta ao presencial tem 15 dias de transição.</description>
+    </item>
     <item>
       <title>Salário-Maternidade | Licença Maternidade INSS</title>
       <link>https://riccioadvocacia.online/artigos/previdenciario/salario-maternidade</link>
@@ -452,15 +461,6 @@
       <category>civil</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Usucapião: tipos e prazos, como fazer em cartório com ata notarial e planta, o que acontece se o vizinho não assinar e quando o caso vai à Justiça.</description>
-    </item>
-    <item>
-      <title>Pensão Alimentícia Atrasada: Como Cobrar | Prisão e Penhora</title>
-      <link>https://riccioadvocacia.online/artigos/familia/execucao-alimentos-prisao-penhora</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/familia/execucao-alimentos-prisao-penhora</guid>
-      <pubDate>Sat, 07 Nov 2026 12:00:00 GMT</pubDate>
-      <category>familia</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Pensão atrasada: como cobrar na Justiça, quando cabe prisão (3 últimas parcelas), penhora, desconto em folha, protesto e quando a dívida prescreve.</description>
     </item>
   </channel>
 </rss>

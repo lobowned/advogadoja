@@ -769,19 +769,23 @@ export const articlesMeta: ArticleMeta[] = [
   "id": "home-office-teletrabalho",
   "nicheId": "trabalhista",
   "slug": "home-office-teletrabalho-direitos",
-  "title": "Home Office e Teletrabalho: Direitos e Deveres em 2025",
-  "excerpt": "Entenda seus direitos no home office: quem deve fornecer equipamentos, controle de jornada, horas extras e ajuda de custo.",
-  "metaDescription": "Trabalha de casa? Conheça seus direitos no home office: equipamentos, jornada, horas extras, ajuda de custo e mais.",
+  "title": "Home Office e Teletrabalho em 2027: Direitos, Equipamentos, Hora Extra e Volta ao Presencial",
+  "excerpt": "O que a CLT diz sobre home office: contrato escrito, equipamentos e despesas, jornada e hora extra, volta ao presencial com 15 dias de transição, acidente em casa e quem tem prioridade para o teletrabalho.",
+  "metaDescription": "Home office na CLT: contrato escrito define equipamentos e despesas, quem trabalha por jornada tem hora extra e a volta ao presencial tem 15 dias de transição.",
   "keywords": [
    "home office",
    "teletrabalho",
+   "home office clt",
+   "direitos home office",
+   "hora extra home office",
+   "empresa paga internet home office",
+   "volta ao presencial",
    "trabalho remoto",
-   "CLT home office",
-   "direitos teletrabalho",
-   "equipamentos home office"
+   "teletrabalho 2027",
+   "acidente home office"
   ],
-  "updatedAt": "2026-11-05",
-  "readingTime": 5,
+  "updatedAt": "2026-12-29",
+  "readingTime": 9,
   "documentsCount": 6
  },
  {

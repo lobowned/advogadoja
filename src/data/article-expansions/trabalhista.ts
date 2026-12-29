@@ -605,65 +605,6 @@ const expansions: Record<string, ArticleExpansion> = {
     updatedAt: "2026-11-08",
   },
 
-  "trabalhista/home-office-teletrabalho-direitos": {
-    sections: [
-      {
-        title: "O que a lei diz depois de 2022",
-        paragraphs: [
-          "A Lei 14.442/2022 mudou as regras do teletrabalho na CLT (arts. 75-A a 75-F). Ela separa dois tipos: o teletrabalho por jornada, em que há horário controlado, e o teletrabalho por produção ou tarefa, em que o empregado é cobrado por entregas.",
-          "Só o teletrabalho por produção ou tarefa fica fora do controle de jornada (art. 62, III, da CLT). Quem trabalha em home office com horário controlado tem direito a horas extras como qualquer empregado. Ir à empresa de vez em quando, mesmo com frequência, não descaracteriza o teletrabalho.",
-        ],
-      },
-      {
-        title: "Equipamentos e despesas: como funciona de verdade",
-        paragraphs: [
-          "A lei não obriga, de forma automática, a empresa a pagar internet e energia. O art. 75-D da CLT diz que a responsabilidade pelos equipamentos e o reembolso de despesas devem estar previstos em contrato escrito. O que a empresa fornecer ou reembolsar não integra o salário.",
-          "Se o contrato for omisso e você arcou com custos que eram da atividade da empresa, é possível discutir o ressarcimento, já que o risco do negócio é do empregador (art. 2º da CLT). Guarde notas e comprovantes e verifique se a convenção coletiva da sua categoria prevê ajuda de custo.",
-        ],
-      },
-      {
-        title: "Mudança entre home office e presencial",
-        paragraphs: [
-          "Passar do presencial para o teletrabalho depende de acordo entre as partes, registrado em aditivo. Já a volta ao presencial pode ser determinada pela empresa, com prazo de transição de pelo menos 15 dias (art. 75-C da CLT).",
-          "Se você se mudou para outra cidade por vontade própria, a empresa não é obrigada a pagar as despesas da volta ao presencial, salvo se houver acordo diferente (art. 75-C, §3º). Pais com filhos de até 4 anos e pessoas com deficiência têm prioridade nas vagas de teletrabalho (art. 75-F).",
-        ],
-      },
-      {
-        title: "Direito de desconexão e privacidade",
-        paragraphs: [
-          "O uso de aplicativos e ferramentas fora do horário não é, por si só, tempo à disposição, salvo se houver previsão em acordo (art. 75-B, §5º, da CLT). Mas, quando a empresa exige respostas imediatas à noite ou nos fins de semana, de forma habitual, isso pode gerar horas extras ou sobreaviso.",
-          "O controle da empresa deve respeitar a intimidade. Monitoramento excessivo, como câmera ligada o dia inteiro ou acesso a dados pessoais do computador, pode violar a Lei Geral de Proteção de Dados e a dignidade do trabalhador.",
-        ],
-      },
-      {
-        title: "Saúde, acidentes e quando procurar ajuda",
-        paragraphs: [
-          "A empresa deve orientar o empregado sobre as precauções para evitar doenças e acidentes (art. 75-E da CLT). Problemas de coluna, tendinite e esgotamento ligados ao trabalho remoto podem ser reconhecidos como doença ocupacional.",
-          "Procure orientação se você faz horas extras sem receber, se paga do próprio bolso equipamentos que a empresa deveria fornecer, se recebeu ordem de volta ao presencial sem prazo ou se sofre controle invasivo. O primeiro passo é ler seu contrato e o aditivo de teletrabalho.",
-        ],
-      },
-    ],
-    faq: [
-      {
-        question: "A empresa pode me chamar de volta para o escritório?",
-        answer: "Sim. A volta ao presencial pode ser determinada pelo empregador, desde que com prazo de transição de pelo menos 15 dias e registro em aditivo contratual (art. 75-C, §2º, da CLT).",
-      },
-      {
-        question: "Tenho direito a vale-alimentação e vale-transporte no home office?",
-        answer: "O vale-transporte é para deslocamento casa-trabalho, então, em regra, não é devido nos dias de teletrabalho. Vale-alimentação depende da política da empresa e da convenção coletiva.",
-      },
-      {
-        question: "Qual lei vale se eu trabalho remoto de outra cidade?",
-        answer: "Aplicam-se a legislação e as normas coletivas da base territorial do estabelecimento ao qual você está vinculado, salvo acordo diferente (art. 75-B, §7º, da CLT).",
-      },
-      {
-        question: "Responder mensagem fora do horário dá hora extra?",
-        answer: "Pode dar, quando a empresa exige resposta de forma habitual e você fica à disposição. Mensagens ocasionais, sem cobrança, em regra não geram.",
-      },
-    ],
-    updatedAt: U,
-  },
-
   "trabalhista/demissao-justa-causa": {
     sections: [
       {

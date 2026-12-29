@@ -2690,55 +2690,150 @@ export const blogArticles: BlogArticle[] = [
     relatedActions: ['demissao-sem-justa-causa', 'acidente-trabalho'],
     updatedAt: '2025-01-01',
   },
+  // Reescrito em 29/12/2026 (item 114 do SEO-LOOP). Conferidos no Planalto: CLT, arts. 62, III, e 75-A a 75-F (redação
+  // da Lei 14.442/2022); Lei 14.457/2022, art. 7º; Lei 8.213/1991, arts. 19 e 21, § 1º. Jornada de 42 e 40 horas: os
+  // mesmos dados da EC 141/2026 do artigo do fim da escala 6x1, conferidos antes. Também conferidos: CLT, art. 2º; Lei
+  // 7.418/1985, art. 1º; Lei 8.213/1991, art. 20; Constituição, art. 5º, X. A expansão de novembro deste artigo saiu
+  // de article-expansions/trabalhista.ts: o que ela tinha de próprio está aqui.
   {
     id: 'home-office-teletrabalho',
     nicheId: 'trabalhista',
     slug: 'home-office-teletrabalho-direitos',
-    title: 'Home Office e Teletrabalho: Direitos e Deveres em 2025',
-    metaTitle: 'Home Office | Teletrabalho Direitos CLT',
-    metaDescription: 'Trabalha de casa? Conheça seus direitos no home office: equipamentos, jornada, horas extras, ajuda de custo e mais.',
-    keywords: ['home office', 'teletrabalho', 'trabalho remoto', 'CLT home office', 'direitos teletrabalho', 'equipamentos home office'],
-    excerpt: 'Entenda seus direitos no home office: quem deve fornecer equipamentos, controle de jornada, horas extras e ajuda de custo.',
+    title: "Home Office e Teletrabalho em 2027: Direitos, Equipamentos, Hora Extra e Volta ao Presencial",
+    metaTitle: "Home office em 2027: direitos, equipamentos e horas extras",
+    metaDescription:
+      "Home office na CLT: contrato escrito define equipamentos e despesas, quem trabalha por jornada tem hora extra e a volta ao presencial tem 15 dias de transição.",
+    keywords: [
+      "home office",
+      "teletrabalho",
+      "home office clt",
+      "direitos home office",
+      "hora extra home office",
+      "empresa paga internet home office",
+      "volta ao presencial",
+      "trabalho remoto",
+      "teletrabalho 2027",
+      "acidente home office",
+    ],
+    excerpt:
+      "O que a CLT diz sobre home office: contrato escrito, equipamentos e despesas, jornada e hora extra, volta ao presencial com 15 dias de transição, acidente em casa e quem tem prioridade para o teletrabalho.",
     content: {
-      intro: 'O teletrabalho cresceu muito no Brasil e a legislação foi atualizada. Conheça seus direitos e deveres ao trabalhar de casa, incluindo questões sobre equipamentos, jornada e custos.',
-      whatIs: 'Teletrabalho ou home office é a prestação de serviços fora das dependências da empresa, utilizando tecnologias de informação e comunicação. Pode ser integral ou híbrido.',
+      intro:
+        "Em resumo: no home office com carteira assinada, o teletrabalho precisa estar escrito no contrato, e é o contrato escrito que diz quem compra e mantém o computador e a internet e como as despesas são reembolsadas (CLT, arts. 75-C e 75-D). Quem trabalha por jornada tem direito a hora extra como no escritório; quem trabalha por produção ou tarefa fica fora das regras de jornada (art. 75-B, §§ 2º e 3º). A empresa pode determinar a volta ao presencial, com transição mínima de 15 dias e aditivo ao contrato (art. 75-C, § 2º).",
+      whatIs:
+        "Teletrabalho, ou trabalho remoto, é o trabalho feito fora das dependências da empresa, de maneira preponderante ou não, com uso de tecnologias de informação e de comunicação, desde que não seja trabalho externo (CLT, art. 75-B). Ir à empresa para atividades específicas, mesmo com frequência, não tira o regime de teletrabalho (art. 75-B, § 1º). Por isso, o home office integral e o modelo híbrido entram na regra, e estagiários e aprendizes também podem trabalhar assim (art. 75-B, § 6º).",
       whenYouHaveRight: [
-        'Quando há previsão no contrato de trabalho',
-        'Quando a empresa fornece equipamentos ou ajuda de custo',
-        'Quando há controle de jornada (mesmo remoto)',
-        'Quando trabalha além do horário estabelecido',
-        'Quando sofre acidente em casa durante o trabalho',
+        "Contrato ou aditivo dizendo que o trabalho é remoto: a CLT exige que isso conste por escrito (art. 75-C)",
+        "Equipamentos, infraestrutura e reembolso de despesas como o contrato escrito previr; o que a empresa fornece para o trabalho não é salário (art. 75-D)",
+        "Hora extra, com pelo menos 50% a mais, quando o trabalho remoto é por jornada (art. 75-B, § 2º); por produção ou tarefa, não há controle de jornada (art. 62, III)",
+        "No trabalho por jornada, o limite geral: até 42 horas por semana desde 16/12/2026 e até 40 horas a partir de 16/12/2027, com 2 dias de descanso semanal (Emenda Constitucional 141/2026)",
+        "Transição de pelo menos 15 dias, com aditivo, quando a empresa determina a volta ao presencial (art. 75-C, § 2º)",
+        "Prioridade nas vagas de teletrabalho para empregados com deficiência e para quem tem filho ou criança sob guarda judicial de até 4 anos (art. 75-F) e, pela Lei 14.457/2022, de até 6 anos ou com deficiência",
+        "Proteção de acidente do trabalho quando o acidente acontece pelo exercício do trabalho, mesmo em casa (Lei 8.213/1991, art. 19)",
       ],
       documents: [
-        'Contrato de trabalho ou aditivo',
-        'Políticas internas de teletrabalho',
-        'Registro de equipamentos fornecidos',
-        'E-mails e mensagens fora do horário',
-        'Controle de ponto remoto',
-        'Recibos de gastos (internet, energia)',
+        "Contrato de trabalho e aditivos que tratam do teletrabalho",
+        "Política interna de home office e o termo de responsabilidade sobre saúde e segurança (CLT, art. 75-E)",
+        "Comprovantes de gastos com internet, energia e equipamentos, se o contrato prevê reembolso",
+        "Registros de jornada: ponto eletrônico, horários de acesso aos sistemas, e-mails e mensagens fora do horário",
+        "A comunicação da empresa mandando voltar ao presencial, com a data",
+        "Em acidente ou doença: atestados, a CAT e o relato de como aconteceu durante o trabalho",
       ],
-      deadlines: 'A empresa deve comunicar com 15 dias de antecedência sobre retorno ao presencial. Demais prazos seguem regras da CLT.',
+      deadlines:
+        "Volta ao presencial por decisão da empresa: transição de pelo menos 15 dias, com registro em aditivo (CLT, art. 75-C, § 2º). Jornada de quem trabalha por jornada: até 42 horas semanais desde 16/12/2026 e até 40 horas a partir de 16/12/2027 (Emenda Constitucional 141/2026). Para cobrar na Justiça do Trabalho, o prazo é de 2 anos depois do fim do contrato, alcançando os últimos 5 anos (Constituição, art. 7º, XXIX).",
+      titulos: { quando: "O que a lei garante no home office", documentos: "Documentos para guardar", prazos: "Prazos e limites" },
+      sections: [
+        {
+          title: "Equipamentos, internet e energia: quem paga",
+          paragraphs: [
+            "A CLT não diz que a empresa sempre paga o computador e a internet. Ela manda que o contrato escrito defina quem compra, mantém ou fornece os equipamentos e a infraestrutura do trabalho remoto e como fica o reembolso das despesas do empregado (art. 75-D). O que a empresa fornece para o trabalho não integra o salário (art. 75-D, parágrafo único).",
+            "Se o contrato não trata do assunto e o empregado pagou gastos que eram da atividade da empresa, é possível discutir o reembolso, porque é o empregador quem assume os riscos da atividade econômica (CLT, art. 2º). Confira também a convenção ou o acordo coletivo da categoria, que valem para quem está em teletrabalho conforme a base territorial do estabelecimento de lotação (art. 75-B, § 7º), e guarde os comprovantes dos gastos feitos para o trabalho.",
+          ],
+        },
+        {
+          title: "Jornada, hora extra e mensagens fora do horário",
+          paragraphs: [
+            "No home office por jornada, valem as regras de duração do trabalho da CLT, e o que passar da jornada normal é hora extra, paga com pelo menos 50% a mais (Constituição, art. 7º, XVI). No trabalho por produção ou tarefa, essas regras não se aplicam (CLT, art. 75-B, §§ 2º e 3º, e art. 62, III). Controle de horário, de acesso aos sistemas e de pausas ajuda a mostrar que o trabalho é por jornada.",
+            "Desde 16/12/2026, a jornada normal tem limite de 42 horas semanais e 2 dias de descanso por semana; a partir de 16/12/2027, o limite é de 40 horas (Emenda Constitucional 141/2026). Isso vale também para quem trabalha em casa por jornada.",
+            "Ficar com o celular ou os aplicativos da empresa disponíveis fora do horário não é, por si só, tempo à disposição, prontidão ou sobreaviso, salvo previsão em acordo individual ou em acordo ou convenção coletiva (art. 75-B, § 5º). Um acordo individual pode definir horários e meios de comunicação, desde que respeitados os descansos legais (art. 75-B, § 9º). Já o tempo em que a pessoa de fato trabalha fora do horário, no regime por jornada, conta como jornada e pode gerar hora extra.",
+            "A CLT não trata de câmera ligada no home office. Qualquer controle da empresa tem de respeitar a intimidade e a vida privada do empregado, que a Constituição protege (art. 5º, X).",
+          ],
+        },
+        {
+          title: "Volta ao presencial e mudança de cidade",
+          paragraphs: [
+            "A passagem do presencial para o home office depende de acordo entre empregado e empresa, registrado em aditivo (CLT, art. 75-C, § 1º). O caminho inverso pode ser decidido pela empresa, com transição mínima de 15 dias e aditivo ao contrato (art. 75-C, § 2º).",
+            "Se o empregado escolheu trabalhar remoto fora da localidade prevista no contrato, a empresa não responde pelas despesas da volta ao presencial, salvo combinação diferente (art. 75-C, § 3º). Para quem foi contratado no Brasil e escolhe trabalhar do exterior, aplica-se a lei brasileira, salvo combinação diferente entre as partes (art. 75-B, § 8º).",
+          ],
+        },
+        {
+          title: "Acidente ou doença trabalhando em casa",
+          paragraphs: [
+            "A empresa tem de orientar o empregado, de forma expressa e ostensiva, sobre os cuidados para evitar doenças e acidentes de trabalho, e o empregado assina um termo se comprometendo a seguir essas instruções (CLT, art. 75-E).",
+            "Acidente do trabalho é o que acontece pelo exercício do trabalho a serviço da empresa (Lei 8.213/1991, art. 19): o que conta é a ligação com o trabalho, não o endereço. As pausas para refeição, descanso e necessidades fisiológicas durante o trabalho também são consideradas exercício do trabalho (art. 21, § 1º). Em cada caso, é preciso mostrar que o fato aconteceu durante o trabalho e por causa dele.",
+            "Doença adquirida ou desencadeada pelas condições em que o trabalho é feito, e diretamente ligada a ele, também é considerada acidente do trabalho (Lei 8.213/1991, art. 20, II). Doença degenerativa, a própria da idade e a que não causa incapacidade para o trabalho não entram nessa regra (art. 20, § 1º).",
+          ],
+        },
+        {
+          title: "Quem tem prioridade para o home office",
+          paragraphs: [
+            "Nas vagas para atividades que podem ser feitas em teletrabalho, a empresa deve dar prioridade a empregados com deficiência e a quem tem filho ou criança sob guarda judicial de até 4 anos (CLT, art. 75-F). A Lei 14.457/2022, do Programa Emprega + Mulheres, manda priorizar também quem tem filho, enteado ou criança sob guarda judicial de até 6 anos e quem tem filho, enteado ou pessoa sob guarda judicial com deficiência, sem limite de idade (art. 7º).",
+            "A prioridade vale para as atividades que podem ser feitas a distância. Se o pedido for recusado, vale guardar a resposta da empresa por escrito.",
+          ],
+        },
+      ],
       faq: [
         {
-          question: 'A empresa deve fornecer computador e internet?',
-          answer: 'Sim, os equipamentos e infraestrutura devem ser fornecidos pela empresa ou ressarcidos. Isso deve estar no contrato.',
+          question: "A empresa é obrigada a pagar internet e energia no home office?",
+          answer:
+            "A CLT manda que o contrato escrito defina quem fornece os equipamentos e a infraestrutura e como funciona o reembolso das despesas do empregado (art. 75-D). A lei não fixa um valor de ajuda de custo. Se o contrato não fala nada, confira a convenção ou o acordo coletivo da categoria e guarde os comprovantes dos gastos com o trabalho.",
         },
         {
-          question: 'Tenho direito a horas extras no home office?',
-          answer: 'Depende do controle de jornada. Se há controle (ponto eletrônico, horário fixo), pode haver direito a horas extras.',
+          question: "Quem trabalha em home office tem direito a hora extra?",
+          answer:
+            "Tem, se o trabalho remoto é por jornada: valem as regras de duração do trabalho, e a hora extra é paga com pelo menos 50% a mais. Se o trabalho é por produção ou tarefa, essas regras não se aplicam (CLT, art. 75-B, §§ 2º e 3º, e art. 62, III).",
         },
         {
-          question: 'A empresa pode exigir câmera ligada o dia todo?',
-          answer: 'Isso pode ser considerado abusivo e invasão de privacidade. O controle deve ser por resultados, não por vigilância constante.',
+          question: "A empresa pode mandar voltar para o presencial?",
+          answer:
+            "Pode, com transição mínima de 15 dias e registro em aditivo ao contrato (CLT, art. 75-C, § 2º). Se o empregado escolheu trabalhar de outra cidade, fora da localidade prevista no contrato, as despesas da volta ficam com ele, salvo combinação diferente (art. 75-C, § 3º).",
         },
         {
-          question: 'Acidente em casa durante trabalho conta?',
-          answer: 'Sim, acidentes durante a jornada de teletrabalho são considerados acidentes de trabalho.',
+          question: "Responder mensagem fora do horário conta como hora extra?",
+          answer:
+            "Ficar com o celular ou os aplicativos disponíveis fora da jornada não é, sozinho, tempo à disposição nem sobreaviso, salvo previsão em acordo individual ou coletivo (CLT, art. 75-B, § 5º). Quando há trabalho de fato fora do horário, no regime por jornada, esse tempo pode ser cobrado como hora extra, com prova como e-mails, mensagens e registros de acesso.",
+        },
+        {
+          question: "Acidente em casa durante o home office é acidente de trabalho?",
+          answer:
+            "Pode ser. Acidente do trabalho é o que acontece pelo exercício do trabalho a serviço da empresa (Lei 8.213/1991, art. 19), inclusive nas pausas para refeição e descanso durante o trabalho (art. 21, § 1º). É preciso mostrar que o acidente aconteceu durante o trabalho e por causa dele.",
+        },
+        {
+          question: "Home office híbrido também é teletrabalho?",
+          answer:
+            "É. Teletrabalho é o trabalho feito fora da empresa de maneira preponderante ou não, e ir à empresa para atividades específicas, mesmo com frequência, não descaracteriza o regime (CLT, art. 75-B, caput e § 1º).",
+        },
+        {
+          question: "Tenho direito a vale-transporte no home office?",
+          answer:
+            "O vale-transporte serve para o deslocamento entre a casa e o trabalho (Lei 7.418/1985, art. 1º). Nos dias de home office, sem esse deslocamento, em regra não é devido; nos dias em que o empregado vai à empresa, continua valendo. Vale-refeição e vale-alimentação dependem da convenção coletiva e da política da empresa.",
+        },
+        {
+          question: "Qual convenção coletiva vale se eu trabalho remoto de outra cidade?",
+          answer:
+            "Valem a legislação local e a convenção ou o acordo coletivo da base territorial do estabelecimento a que o empregado está vinculado, o de lotação (CLT, art. 75-B, § 7º).",
+        },
+        {
+          question: "A empresa pode exigir câmera ligada o dia todo?",
+          answer:
+            "A CLT não trata do assunto. O controle da empresa tem de respeitar a intimidade e a vida privada do empregado, protegidas pela Constituição (art. 5º, X), e exigências que exponham a casa e a família o tempo todo podem ser questionadas. Cada caso depende de como o controle é feito.",
         },
       ],
     },
     relatedActions: ['horas-extras', 'assedio-moral'],
-    updatedAt: '2025-01-01',
+    relacionadosFixos: ["trabalhista/fim-da-escala-6x1-jornada-40-horas", "trabalhista/horas-extras"],
+    perguntasFixas: ["posso-recusar-fazer-hora-extra", "empresa-nao-pagou-horas-extras"],
+    updatedAt: "2026-12-29",
   },
   {
     id: 'justa-causa',

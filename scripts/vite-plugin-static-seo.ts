@@ -464,6 +464,7 @@ async function loadData(root: string) {
       noindex: await load("src/data/noindex-paths.ts"),
       articlesMeta: await load("src/data/blog-articles-meta.ts"),
       faqsMeta: await load("src/data/faqs-meta.ts"),
+      faqLinks: await load("src/data/faq-internal-links.ts"),
       perguntasDaCidade: await load("src/data/perguntas-da-cidade.ts"),
       triagemDaCidade: await load("src/data/triagem-cidade.ts"),
       triagemDoArtigo: await load("src/lib/triagem-por-artigo.ts"),
@@ -838,6 +839,8 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
     ]
       .filter((o: any) => !seen.has(o.slug) && seen.add(o.slug))
       .slice(0, 6);
+    // Os mesmos "Artigos relacionados" que a página React mostra (getRelatedArticlesForFAQ).
+    const artigosRel: any[] = d.faqLinks?.getRelatedArticlesForFAQ ? d.faqLinks.getRelatedArticlesForFAQ(f) : [];
     pages.push({
       route,
       ogType: "article",
@@ -845,7 +848,12 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       description,
       h1: f.question,
       html: mdToHtml(f.answer),
-      linkGroups: [{ h2: "Perguntas relacionadas", links: related.map((o: any) => ({ href: `/perguntas/${o.slug}`, label: o.question })) }],
+      linkGroups: [
+        { h2: "Perguntas relacionadas", links: related.map((o: any) => ({ href: `/perguntas/${o.slug}`, label: o.question })) },
+        ...(artigosRel.length
+          ? [{ h2: "Artigos relacionados", links: artigosRel.map((a: any) => ({ href: `/artigos/${a.nicheId}/${a.slug}`, label: a.title })) }]
+          : []),
+      ],
       links: [{ href: "/perguntas", label: "Todas as perguntas" }, { href: "/guias", label: "Guias jurídicos por área" }],
       jsonLd: [
         {

@@ -13,6 +13,8 @@ export interface ProgrammaticFAQ {
   updatedAt?: string;
   /** AAAA-MM-DD em que a pergunta entrou no site; sem ela vale FAQS_PUBLICADAS_EM. */
   publishedAt?: string;
+  /** Artigos mostrados primeiro em "Artigos relacionados", mesmo de outra área ("área/endereço"). */
+  artigosFixos?: string[];
 }
 
 /** Primeira publicação das perguntas (criação deste arquivo no git) e última revisão completa do texto. */
@@ -608,6 +610,7 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
     relatedQuestions: ['prev-1', 'prev-4', 'prev-5'],
     metaDescription: 'Aposentado pode trabalhar? Por idade e por tempo, sim, e segue contribuindo (Lei 8.213/1991, art. 11, § 3º). Por incapacidade, especial e BPC têm limites.',
     updatedAt: '2026-12-29',
+    artigosFixos: ['previdenciario/o-que-muda-em-2027-inss-e-trabalho'],
   },
   // Revisto em 29/12/2026: Lei 8.213/1991, arts. 11, § 1º, 25, II, 38-A, §§ 4º a 6º, 38-B, §§ 1º, 2º e 4º, 39, I, 48, §§ 1º a 3º,
   // 55, § 3º, e 106 (inciso III revogado pela Lei 13.846/2019); Decreto 9.064/2017, art. 6º, conferidos no Planalto.
@@ -2099,6 +2102,7 @@ Para contar o período de MEI como tempo de contribuição nas regras de transi�
     relatedQuestions: ['prev-1', 'prev-3', 'prev-10'],
     metaDescription: 'MEI tem direito a aposentadoria? Sim: por idade, de 1 salário mínimo, além de auxílio-doença, salário-maternidade e pensão. Veja carências e o perdão do DAS.',
     updatedAt: '2026-12-29',
+    artigosFixos: ['previdenciario/o-que-muda-em-2027-inss-e-trabalho'],
   },
   // Revisto em 29/12/2026: Lei 8.213/1991, arts. 65, parágrafo único, 66, 86, §§ 2º e 3º, e 124; EC 103/2019, arts. 24 e 27;
   // Decreto 3.048/1999, art. 167-A; Lei 8.742/1993, art. 20, § 4º (redação da Lei 14.601/2023); Lei 14.601/2023, art. 1º, § 1º,
@@ -2233,6 +2237,7 @@ Se você recebe auxílio-doença há muito tempo e sua doença é permanente, pe
     metaDescription: 'Perdão das dívidas do MEI: automático a partir de 1º/1/2027, sem pedido nem taxa. O que entra, os DAS de 2027 que precisam ficar em dia e o que muda no INSS.',
     updatedAt: '2026-12-29',
     publishedAt: '2026-12-29',
+    artigosFixos: ['previdenciario/o-que-muda-em-2027-inss-e-trabalho'],
   },
 
   // CONSUMIDOR (4 novas)

@@ -116,6 +116,10 @@ export function getRelatedCalculatorsForFAQ(faq: ProgrammaticFAQ): RelatedCalcul
 
 // Get related articles for a FAQ
 export function getRelatedArticlesForFAQ(faq: ProgrammaticFAQ): RelatedArticle[] {
+  // Os artigos escolhidos na própria pergunta (artigosFixos, que podem ser de outra área) vêm primeiro e aparecem todos.
+  const fixos = (faq.artigosFixos ?? [])
+    .map((chave) => liveArticlesMeta.find((a) => `${a.nicheId}/${a.slug}` === chave))
+    .filter((a): a is (typeof liveArticlesMeta)[number] => a !== undefined);
   const results: RelatedArticle[] = [];
   const textToCheck = `${faq.question} ${faq.answer} ${faq.keywords.join(' ')}`.toLowerCase();
   
@@ -131,7 +135,7 @@ export function getRelatedArticlesForFAQ(faq: ProgrammaticFAQ): RelatedArticle[]
       penal: 'penal',
       geral: ''
     };
-    return article.nicheId === areaToNiche[faq.area];
+    return article.nicheId === areaToNiche[faq.area] && !fixos.includes(article);
   });
   
   // Score articles by keyword matches
@@ -158,11 +162,10 @@ export function getRelatedArticlesForFAQ(faq: ProgrammaticFAQ): RelatedArticle[]
     return { article, score };
   });
   
-  // Sort by score and take top 4
-  const topArticles = scoredArticles
-    .sort((a, b) => b.score - a.score)
-    .slice(0, 4)
-    .map(({ article }) => ({
+  // Os fixos primeiro, depois os da mesma área por pontuação; os fixos aparecem todos, mesmo passando de 4.
+  const topArticles = [...fixos, ...scoredArticles.sort((a, b) => b.score - a.score).map(({ article }) => article)]
+    .slice(0, Math.max(4, fixos.length))
+    .map((article) => ({
       id: article.id,
       title: article.title,
       slug: article.slug,

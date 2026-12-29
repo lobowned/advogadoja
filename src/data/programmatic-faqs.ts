@@ -286,7 +286,9 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
 - 2ª solicitação: 3 parcelas com 9 a 11 meses; 4 com 12 a 23; 5 com 24 ou mais
 - 3ª solicitação em diante: 3 parcelas com 6 a 11 meses; 4 com 12 a 23; 5 com 24 ou mais
 
-**Prazo para solicitar:** 7 a 120 dias após a demissão
+**Prazo para solicitar:** do 7º ao 120º dia, contados do dia seguinte à dispensa (Resolução CODEFAT nº 957/2022, art. 41).
+
+**Empregado doméstico:** a regra é própria. É preciso ter trabalhado como doméstico pelo menos 15 dos 24 meses antes da dispensa (Resolução CODEFAT nº 957/2022, art. 44); são até 3 parcelas de um salário mínimo, e o pedido vai de 7 a 90 dias depois da dispensa (Lei Complementar 150/2015, arts. 26 e 29).
 
 **Onde solicitar:** na dispensa, a empresa entrega o documento com o número do requerimento. O pedido é feito pelo aplicativo Carteira de Trabalho Digital, pelo portal gov.br, pelo telefone 158 ou em atendimento presencial agendado.`,
     area: 'trabalhista',
@@ -297,7 +299,8 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
     // 29/12/2026: parcelas por solicitação conferidas na Lei 7.998/1990, arts. 3º e 4º (Planalto); antes a tabela
     // de parcelas não dizia que 6 a 11 meses só valem da 3ª solicitação em diante. Item 170 (29/12): pedido de demissão,
     // justa causa, acordo (CLT art. 484-A, § 2º) e rescisão indireta (Lei 7.998, art. 2º, I), exceção da Lei 8.213, art. 124,
-    // parágrafo único (Planalto) e canais de pedido do gov.br. O prazo de 7 a 120 dias ainda não foi conferido (item 171).
+    // parágrafo único (Planalto) e canais de pedido do gov.br. Item 171 (29/12): prazo e regra do doméstico conferidos na
+    // Resolução CODEFAT nº 957/2022, arts. 41, 44 e 46 (PDF oficial do Portal FAT), e na Lei Complementar 150/2015, arts. 26 e 29.
     updatedAt: '2026-12-29',
   },
 

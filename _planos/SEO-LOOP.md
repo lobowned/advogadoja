@@ -10,6 +10,7 @@ Objetivo: mais visitas do Google e do Bing para https://riccioadvocacia.online.
 - Gravar no GitHub em main + lovable-sync + riccio-live. Publicar é do Dr.: o loop só junta a lista do que subir.
 - Uma tarefa por volta, do começo ao fim, e anotar em "Feito".
 - Antes de reescrever um artigo, procurar a chave dele (`"area/slug"`) em src/data/article-expansions/: as seções e perguntas de lá entram no fim do artigo, e o texto novo fica repetido ou contraditório. Trazer para o artigo o que a expansão tiver de próprio, depois de conferido, e tirar a expansão (aprendido no item 114, 29/12/2026).
+- Aposta nova ("medir tal coisa até tal data") entra na mesma volta em APOSTAS.md, com hipótese, número esperado, grupos e data, e o veredito vira item com data na fila. Antes de mexer numa página, num link da home ou num pedido de indexação, ver se a página está em grupo de aposta aberta: mexer num grupo só estraga a comparação. (Regra de 29/12/2026: a aposta do item 72 ficou sem linha em APOSTAS.md e quase perdeu o grupo de comparação; ver item 173.)
 
 ## 0. Do Dr. (trava o resto)
 - [x] Publicar no Lovable (feito em 07/11, à tarde e às 17h57; questionário e avaliação do chat consertados no ar).

@@ -24,6 +24,7 @@ import PageTransition from '@/components/motion/PageTransition';
 import { mensagemDaPagina, linkDoWhatsapp } from '@/lib/mensagem-da-pagina';
 import { trackWhatsappClick, type WhatsappEvent } from '@/lib/whatsapp-track';
 import { isNoindexPath } from '@/data/noindex-paths';
+import { tituloDaPergunta } from '@/lib/seo/titulo-pergunta';
 
 const FAQQuestion = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -295,7 +296,7 @@ const FAQQuestion = () => {
     <PageTransition>
       <div className="min-h-screen bg-background">
         <Helmet>
-          <title>{`${faq.question} | Riccio Advocacia`}</title>
+          <title>{tituloDaPergunta(faq.question)}</title>
           <meta name="description" content={description} />
           <meta name="keywords" content={faq.keywords.join(', ')} />
           {isNoindexPath(`/perguntas/${faq.slug}`) && <meta name="robots" content="noindex, follow" />}

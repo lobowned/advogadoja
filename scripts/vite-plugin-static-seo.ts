@@ -476,6 +476,7 @@ async function loadData(root: string) {
       triagemDaCidade: await load("src/data/triagem-cidade.ts"),
       triagemDoArtigo: await load("src/lib/triagem-por-artigo.ts"),
       perguntasDoArtigo: await load("src/lib/perguntas-do-artigo.ts"),
+      tituloPergunta: await load("src/lib/seo/titulo-pergunta.ts"),
       componentSources: Object.fromEntries(
         COMPONENT_PAGES.map((c) => {
           try {
@@ -863,7 +864,8 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
     pages.push({
       route,
       ogType: "article",
-      title: `${f.question} | ${BRAND}`,
+      // O mesmo título da página React (src/lib/seo/titulo-pergunta.ts, item 121 do SEO-LOOP).
+      title: d.tituloPergunta?.tituloDaPergunta ? d.tituloPergunta.tituloDaPergunta(f.question) : `${f.question} | ${BRAND}`,
       description,
       h1: f.question,
       html: mdToHtml(f.answer),

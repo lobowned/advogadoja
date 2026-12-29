@@ -43,7 +43,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "acidente-trabalho",
   "title": "Acidente de Trabalho: Direitos e Como Proceder",
   "excerpt": "Conheça seus direitos após um acidente de trabalho: estabilidade de 12 meses, auxílio-doença acidentário, e como buscar indenização.",
-  "metaDescription": "Sofreu acidente de trabalho? Saiba seus direitos: estabilidade, CAT, auxílio-doença acidentário, indenização. Fale com um advogado.",
+  "metaDescription": "Sofreu acidente de trabalho ou tem doença ocupacional? Veja como registrar a CAT, o benefício acidentário, a estabilidade de 12 meses e a indenização.",
   "keywords": [
    "acidente de trabalho",
    "CAT",
@@ -52,8 +52,8 @@ export const articlesMeta: ArticleMeta[] = [
    "indenização acidente trabalho",
    "doença ocupacional"
   ],
-  "updatedAt": "2026-11-05",
-  "readingTime": 5,
+  "updatedAt": "2026-12-29",
+  "readingTime": 10,
   "documentsCount": 6
  },
  {

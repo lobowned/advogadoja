@@ -193,58 +193,149 @@ export const blogArticles: BlogArticle[] = [
     relacionadosFixos: ['trabalhista/aviso-previo', 'trabalhista/pedido-demissao-vs-rescisao-acordo'],
     updatedAt: '2026-12-29',
   },
+  // Reescrito em 29/12/2026 (item 205 do SEO-LOOP), juntando a expansão de novembro (que saiu de
+  // article-expansions/trabalhista.ts). Corrigidos "O prazo para ação judicial é de 5 anos após a ciência do dano"
+  // (a Constituição limita a 2 anos depois do fim do contrato) e "o próprio INSS" entre quem pode registrar a CAT
+  // (a lei fala em qualquer autoridade pública). Saíram as frases de frequência sem fonte. Título, palavras-chave,
+  // resumo e a lista fixada do item 197 ficaram iguais de propósito.
+  // Conferidos em 29/12/2026 no Planalto: Lei 8.213/1991, arts. 19, 20, 21, 21-A, 22, 23, 26, II, 60 (caput e § 3º),
+  // 86 e 118; Lei 8.036/1990, art. 15, § 5º; Constituição, art. 7º, XXVIII e XXIX; Código Civil, arts. 186, 927,
+  // 949 e 950. No TST: Súmulas 378 e 396. No STF: Tema 932 (RE 828.040, tese fixada em 12/03/2020).
   {
     id: 'acidente-trabalho',
     nicheId: 'trabalhista',
     slug: 'acidente-trabalho',
     title: 'Acidente de Trabalho: Direitos e Como Proceder',
-    metaTitle: 'Acidente de Trabalho | Direitos, CAT e Indenização',
-    metaDescription: 'Sofreu acidente de trabalho? Saiba seus direitos: estabilidade, CAT, auxílio-doença acidentário, indenização. Fale com um advogado.',
+    metaTitle: "Acidente de trabalho: CAT, estabilidade e indenização",
+    metaDescription:
+      "Sofreu acidente de trabalho ou tem doença ocupacional? Veja como registrar a CAT, o benefício acidentário, a estabilidade de 12 meses e a indenização.",
     keywords: ['acidente de trabalho', 'CAT', 'estabilidade acidentária', 'auxílio-doença acidentário', 'indenização acidente trabalho', 'doença ocupacional'],
     excerpt: 'Conheça seus direitos após um acidente de trabalho: estabilidade de 12 meses, auxílio-doença acidentário, e como buscar indenização.',
     content: {
-      intro: 'O acidente de trabalho é aquele que ocorre durante o exercício das atividades profissionais ou em decorrência delas, causando lesão corporal, perturbação funcional ou morte. A legislação brasileira protege o trabalhador acidentado com diversos direitos.',
-      whatIs: 'Considera-se acidente de trabalho aquele que ocorre pelo exercício do trabalho a serviço da empresa, provocando lesão corporal ou perturbação funcional. Também são considerados acidentes de trabalho as doenças ocupacionais e os acidentes de trajeto.',
+      intro:
+        "Em resumo: acidente do trabalho é o que acontece pelo exercício do trabalho e provoca lesão ou perturbação funcional que cause a morte ou a perda ou redução da capacidade para o trabalho (Lei 8.213/1991, art. 19). A lei equipara a ele as doenças profissionais e do trabalho, o acidente de trajeto e o que ocorre nos intervalos de refeição e descanso (arts. 20 e 21). A empresa deve comunicar o acidente ao INSS pela CAT até o primeiro dia útil seguinte (art. 22). Com o auxílio-doença acidentário, o empregado tem a manutenção do contrato por no mínimo 12 meses depois do fim do benefício (art. 118), e a empresa continua depositando o FGTS durante o afastamento (Lei 8.036/1990, art. 15, § 5º).",
+      whatIs:
+        "É o acidente que acontece pelo exercício do trabalho a serviço da empresa ou do empregador doméstico e provoca lesão corporal ou perturbação funcional que cause a morte ou a perda ou redução, permanente ou temporária, da capacidade para o trabalho (Lei 8.213/1991, art. 19). Também contam como acidente do trabalho a doença profissional, própria de determinada atividade, e a doença do trabalho, adquirida pelas condições em que o trabalho é feito (art. 20). A lei não considera doença do trabalho a doença degenerativa, a inerente à idade e a que não produz incapacidade (art. 20, § 1º).",
       whenYouHaveRight: [
-        'Acidente durante a jornada de trabalho',
-        'Acidente no trajeto entre casa e trabalho',
-        'Doenças ocupacionais causadas pelo trabalho',
-        'Doenças desencadeadas por condições de trabalho',
-        'Acidentes durante intervalos (almoço, café)',
+        "Acidente no exercício do trabalho que cause lesão ou perturbação funcional, com morte ou perda ou redução da capacidade para o trabalho (Lei 8.213/1991, art. 19)",
+        "Doença profissional e doença do trabalho ligadas à atividade ou às condições em que ela é feita (art. 20)",
+        "Acidente ligado ao trabalho que contribuiu para a lesão, mesmo sem ser a causa única (art. 21, I)",
+        "Agressão, ato de colega ou de terceiro e desastres sofridos no local e no horário de trabalho (art. 21, II)",
+        "Acidente fora do local e do horário de trabalho, cumprindo ordem da empresa ou em viagem a serviço (art. 21, IV, a a c)",
+        "Acidente de trajeto entre a casa e o trabalho, qualquer que seja o meio de locomoção (art. 21, IV, d)",
+        "Acidente nos intervalos de refeição ou descanso, no local de trabalho ou durante ele (art. 21, § 1º)",
       ],
       documents: [
-        'CAT (Comunicação de Acidente de Trabalho)',
-        'Laudos médicos e atestados',
-        'Exames e relatórios de tratamento',
-        'Fotos do local do acidente',
-        'Testemunhos de colegas de trabalho',
-        'Prontuário médico',
+        "CAT (Comunicação de Acidente de Trabalho)",
+        "Atestados, laudos e exames com a descrição da lesão ou da doença",
+        "Prontuário do atendimento médico",
+        "Fotos do local e nomes de quem viu o acidente",
+        "Comprovantes de gastos com tratamento e remédios",
+        "Carta de concessão do benefício do INSS, que mostra se ele é acidentário ou comum",
       ],
-      deadlines: 'A empresa deve emitir a CAT até o primeiro dia útil após o acidente. Se a empresa não emitir, o próprio trabalhador, sindicato, médico ou familiares podem fazer a comunicação. O prazo para ação judicial é de 5 anos após a ciência do dano.',
+      deadlines:
+        "A empresa deve comunicar o acidente ao INSS até o primeiro dia útil seguinte e, em caso de morte, de imediato à autoridade competente (Lei 8.213/1991, art. 22). Se ela não comunicar, a CAT pode ser feita pelo próprio acidentado, pelos dependentes, pelo sindicato, pelo médico que atendeu ou por qualquer autoridade pública, sem esse prazo (art. 22, § 2º). Para pedir indenização da empresa na Justiça do Trabalho, o prazo é de 5 anos, limitado a 2 anos depois do fim do contrato (Constituição Federal, art. 7º, XXIX).",
       faq: [
         {
-          question: 'A empresa não quer emitir a CAT. O que fazer?',
-          answer: 'Você mesmo pode emitir a CAT pelo site ou app Meu INSS. Também podem emitir: sindicato, médico, familiar ou o próprio INSS.',
+          question: "A empresa não quer emitir a CAT. O que fazer?",
+          answer:
+            "Se a empresa não comunicar o acidente, a CAT pode ser registrada pelo próprio acidentado, pelos dependentes, pelo sindicato, pelo médico que atendeu ou por qualquer autoridade pública, sem o prazo do primeiro dia útil (Lei 8.213/1991, art. 22, § 2º). O trabalhador pode fazer o registro pelo Meu INSS. Isso não livra a empresa da responsabilidade por não ter comunicado (art. 22, § 3º).",
         },
         {
-          question: 'Tenho estabilidade após acidente de trabalho?',
-          answer: 'Sim. A lei prevê 12 meses de estabilidade no emprego após receber alta do INSS, desde que tenha recebido auxílio-doença acidentário (B91).',
+          question: "Tenho estabilidade depois do acidente?",
+          answer:
+            "Quem recebeu o auxílio-doença acidentário tem a manutenção do contrato por no mínimo 12 meses depois do fim do benefício (Lei 8.213/1991, art. 118). Para o Tribunal Superior do Trabalho, isso exige afastamento de mais de 15 dias com o benefício acidentário, salvo se depois da demissão for constatada doença profissional ligada ao trabalho, e vale também no contrato por prazo determinado (Súmula 378, II e III).",
         },
         {
-          question: 'Posso pedir indenização da empresa?',
-          answer: 'Sim, se a empresa teve culpa no acidente (negligência, imprudência ou imperícia), você pode pedir indenização por danos morais, materiais e estéticos.',
+          question: "Fui demitido durante a estabilidade. O que fazer?",
+          answer:
+            "A dispensa sem justa causa nesse período pode ser questionada na Justiça do Trabalho, com pedido de volta ao emprego. Se o período de 12 meses já tiver terminado, o que se cobra são os salários do período entre a demissão e o fim da estabilidade (Súmula 396, I, do TST).",
         },
         {
-          question: 'Doença ocupacional também dá direito à estabilidade?',
-          answer: 'Sim, a doença ocupacional é equiparada ao acidente de trabalho e garante os mesmos direitos, incluindo a estabilidade de 12 meses.',
+          question: "Doença causada pelo trabalho também conta como acidente?",
+          answer:
+            "Sim. A doença profissional e a doença do trabalho são consideradas acidente do trabalho (Lei 8.213/1991, art. 20), com os mesmos direitos, inclusive a estabilidade. A perícia do INSS reconhece a natureza acidentária quando há nexo técnico epidemiológico entre a atividade e a doença, conforme o regulamento, e a empresa pode contestar (art. 21-A).",
+        },
+        {
+          question: "Quem paga os primeiros dias de afastamento?",
+          answer:
+            "A empresa paga os primeiros 15 dias, e o INSS paga a partir do 16º (Lei 8.213/1991, art. 60, caput e § 3º). No benefício acidentário, não há carência (art. 26, II). Na perícia, leve a CAT e os documentos médicos, para que o benefício seja concedido como acidentário (espécie B91), e não como comum (B31).",
+        },
+        {
+          question: "O INSS concedeu o benefício comum, e não o acidentário. E agora?",
+          answer:
+            "Dá para pedir a revisão ao INSS ou discutir a ligação com o trabalho na Justiça, com a CAT e os laudos. A diferença importa: no acidentário, a empresa deposita o FGTS durante o afastamento (Lei 8.036/1990, art. 15, § 5º) e há estabilidade de 12 meses depois do benefício (Lei 8.213/1991, art. 118).",
+        },
+        {
+          question: "Fiquei com sequela. Tenho direito a algum benefício?",
+          answer:
+            "Se a sequela reduziu a capacidade para o trabalho que você fazia, cabe o auxílio-acidente: uma indenização mensal de 50% do salário de benefício, paga a partir do dia seguinte ao fim do auxílio-doença e até a aposentadoria (Lei 8.213/1991, art. 86, caput e §§ 1º e 2º). Ele pode ser recebido junto com o salário, mas não com aposentadoria (art. 86, §§ 2º e 3º).",
+        },
+        {
+          question: "Posso pedir indenização da empresa?",
+          answer:
+            "Sim, quando a empresa teve dolo ou culpa, por exemplo ao não fornecer equipamento de proteção ou treinamento (Constituição Federal, art. 7º, XXVIII). Em atividades que expõem o trabalhador a risco especial, o Supremo Tribunal Federal admite a responsabilidade da empresa mesmo sem culpa (Tema 932). A indenização pode cobrir despesas de tratamento, lucros cessantes, pensão pela perda da capacidade de trabalho (Código Civil, arts. 949 e 950), dano moral e dano estético.",
+        },
+        {
+          question: "Acidente no caminho para o trabalho conta?",
+          answer:
+            "Para o INSS, sim: o acidente no percurso entre a casa e o trabalho, qualquer que seja o meio de locomoção, é equiparado ao acidente do trabalho (Lei 8.213/1991, art. 21, IV, d). Já a indenização paga pela empresa depende de culpa dela ou de atividade de risco e precisa ser analisada caso a caso.",
+        },
+        {
+          question: "Quanto tempo tenho para pedir indenização?",
+          answer:
+            "O prazo é de 5 anos, limitado a 2 anos depois do fim do contrato (Constituição Federal, art. 7º, XXIX). Em doença ocupacional, o momento em que a contagem começa pode ser discutido, por isso convém não deixar para depois.",
         },
       ],
+      sections: [
+        {
+          title: "O que fazer logo depois do acidente",
+          paragraphs: [
+            "Primeiro, cuide da saúde. Procure atendimento médico e diga ao profissional que a lesão aconteceu no trabalho ou no trajeto, para que isso conste do prontuário e do atestado.",
+            "Depois, avise a empresa por escrito, por e-mail ou mensagem, e peça a emissão da CAT. Se ela se recusar, você mesmo pode registrar pelo Meu INSS (Lei 8.213/1991, art. 22, § 2º). Tire fotos do local, anote o nome de quem viu e guarde cópias de todos os exames.",
+          ],
+        },
+        {
+          title: "Benefício acidentário ou comum: o que muda",
+          paragraphs: [
+            "Os primeiros 15 dias de afastamento são pagos pela empresa, e a partir do 16º o pagamento é do INSS. Se o benefício sair como acidentário (B91), a empresa continua depositando o FGTS durante o afastamento (Lei 8.036/1990, art. 15, § 5º), o empregado tem a manutenção do contrato por no mínimo 12 meses depois do fim do benefício (Lei 8.213/1991, art. 118) e não se exige carência (art. 26, II). No benefício comum (B31), não há esse depósito do FGTS nem essa estabilidade.",
+            "Se o INSS concedeu o benefício comum, mas a doença ou lesão tem ligação com o trabalho, é possível pedir a revisão. A Súmula 378 do TST também admite a estabilidade quando a doença profissional só é constatada depois da demissão, desde que fique provada a ligação com o trabalho.",
+          ],
+        },
+        {
+          title: "Exemplos de doença ocupacional",
+          paragraphs: [
+            "Tendinite e LER em quem faz movimentos repetitivos, como digitadores, operadores de caixa e trabalhadores de linha de produção; problemas de coluna em quem carrega peso; perda auditiva em ambientes com muito ruído; doenças de pele ou respiratórias por contato com produtos químicos.",
+            "Também podem entrar transtornos mentais ligados ao trabalho, como depressão e esgotamento profissional, quando causados por pressão excessiva, metas abusivas ou assédio. Nesses casos, laudos de psiquiatra ou psicólogo e a descrição da rotina de trabalho são provas importantes. Na doença, a data do acidente é a do início da incapacidade, a da segregação compulsória ou a do diagnóstico, a que vier primeiro (Lei 8.213/1991, art. 23).",
+          ],
+        },
+        {
+          title: "Sequela e auxílio-acidente",
+          paragraphs: [
+            "Quando a lesão se consolida e deixa sequela que reduz a capacidade para o trabalho habitual, o INSS deve conceder o auxílio-acidente, de 50% do salário de benefício, a partir do dia seguinte ao fim do auxílio-doença (Lei 8.213/1991, art. 86). Ele é uma indenização: pode ser recebido junto com o salário e vai até a aposentadoria. Na perda auditiva, é preciso provar a ligação com o trabalho e a redução da capacidade (art. 86, § 4º).",
+          ],
+        },
+        {
+          title: "Indenização: como ela é avaliada",
+          paragraphs: [
+            "A indenização pode ter três partes. O dano material cobre gastos com tratamento, lucros cessantes e a perda da capacidade de trabalhar, que pode virar uma pensão mensal ou ser paga de uma só vez, se o trabalhador preferir (Código Civil, arts. 949 e 950). O dano moral compensa a dor e o sofrimento. O dano estético cobre cicatrizes, amputações e deformidades.",
+            "Em regra, é preciso mostrar que a empresa teve culpa, por exemplo por não fornecer equipamento de proteção ou treinamento (Constituição Federal, art. 7º, XXVIII; Código Civil, art. 186). Em atividades com exposição habitual a risco especial, o Supremo Tribunal Federal admite a responsabilidade da empresa mesmo sem culpa (Tema 932, com base no art. 927, parágrafo único, do Código Civil). Não há valor fixo: o juiz considera a gravidade da lesão, as consequências e as circunstâncias do caso.",
+          ],
+        },
+        {
+          title: "Quando vale pedir uma análise",
+          paragraphs: [
+            "Vale conferir o caso quando a empresa negar a CAT, quando o INSS não reconhecer a ligação com o trabalho, quando houver sequela permanente ou quando a demissão vier nos 12 meses depois do fim do benefício. Evite assinar documentos de demissão ou de acordo durante a estabilidade sem entender do que está abrindo mão, e procure orientação se o INSS der alta sem que você tenha condições de voltar ao trabalho. Quanto antes os documentos forem organizados, mais fácil fica mostrar o que aconteceu.",
+          ],
+        },
+      ],
+      titulos: { quando: "O que conta como acidente do trabalho", documentos: "Documentos que ajudam a provar", prazos: "Prazos da CAT e da indenização" },
     },
     relatedActions: ['demissao-sem-justa-causa', 'assedio-moral'],
     // Item 197 (29/12/2026): o artigo de burnout em 1º; a página da aposta de 29/12 (trabalhei-sem-carteira) continua em 3º,
     // como na lista automática de hoje (veredito em 05/01/2027); sai horas extras, que segue com links de muitas outras páginas.
     relacionadosFixos: ['trabalhista/burnout-no-trabalho-direitos', 'trabalhista/home-office-teletrabalho-direitos', 'trabalhista/trabalhei-sem-carteira-assinada-como-provar', 'trabalhista/estabilidade-provisoria-emprego'],
-    updatedAt: '2025-01-01',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'horas-extras',
@@ -1974,6 +2065,9 @@ export const blogArticles: BlogArticle[] = [
         },
       ],
     },
+    // Item 205 (29/12/2026): a data nova do artigo acidente-trabalho ganhava o desempate e mudava esta lista, de página em
+    // aposta (aposta de 29/12, veredito em 05/01/2027; saía o link para quanto-tempo-demora-processo-trabalhista). Lista fixada igual à de antes; pode voltar a ser automática depois do veredito.
+    relacionadosFixos: ['trabalhista/pejotizacao-vinculo-empregaticio', 'trabalhista/horas-extras', 'trabalhista/empresa-nao-deu-baixa-na-carteira-o-que-fazer', 'trabalhista/quanto-tempo-demora-processo-trabalhista'],
     relatedActions: ['demissao-sem-justa-causa', 'verbas-rescissorias', 'horas-extras'],
     updatedAt: '2026-12-14',
   },

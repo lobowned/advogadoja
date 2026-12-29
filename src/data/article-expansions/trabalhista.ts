@@ -3,66 +3,6 @@
 const U = "2026-11-05";
 
 const expansions: Record<string, ArticleExpansion> = {
-  "trabalhista/acidente-trabalho": {
-    sections: [
-      {
-        title: "O que fazer logo depois do acidente",
-        paragraphs: [
-          "Primeiro, cuide da saúde. Procure atendimento médico e diga ao profissional que a lesão aconteceu no trabalho ou no trajeto. Isso precisa constar no prontuário e no atestado.",
-          "Depois, avise a empresa por escrito, por e-mail ou mensagem, e peça a emissão da CAT. Se ela se recusar, você mesmo pode registrar pelo Meu INSS. Tire fotos do local, anote o nome de quem viu e guarde cópias de todos os exames.",
-          "Os primeiros 15 dias de afastamento são pagos pela empresa. A partir do 16º dia, o pagamento passa a ser do INSS. Na perícia, leve todos os documentos médicos e a CAT, para que o benefício seja concedido como acidentário (espécie B91), e não como comum (B31).",
-        ],
-      },
-      {
-        title: "Por que o tipo de benefício faz tanta diferença",
-        paragraphs: [
-          "O benefício acidentário garante estabilidade de 12 meses após a alta (art. 118 da Lei 8.213/1991). Além disso, durante o afastamento por acidente, a empresa continua obrigada a depositar o FGTS. No benefício comum, esses direitos não existem.",
-          "Se o INSS concedeu o benefício comum, mas a doença ou lesão tem ligação com o trabalho, é possível pedir a conversão. A Súmula 378 do TST também admite a estabilidade quando a doença ocupacional só é descoberta depois da demissão, desde que fique provado o nexo com o trabalho.",
-        ],
-      },
-      {
-        title: "Exemplos típicos de doença ocupacional",
-        paragraphs: [
-          "Tendinite e LER em quem faz movimentos repetitivos, como digitadores, operadores de caixa e trabalhadores de linha de produção. Problemas de coluna em quem carrega peso. Perda auditiva em ambientes com muito ruído. Doenças de pele ou respiratórias por contato com produtos químicos.",
-          "Também entram aqui transtornos mentais ligados ao trabalho, como depressão e esgotamento profissional, quando causados por pressão excessiva, metas abusivas ou assédio. Nesses casos, laudos de psiquiatra ou psicólogo e a descrição da rotina de trabalho são provas importantes.",
-        ],
-      },
-      {
-        title: "Indenização: como ela é avaliada",
-        paragraphs: [
-          "A indenização pode ter três partes. O dano material cobre gastos com tratamento e a perda da capacidade de trabalhar, que pode virar uma pensão mensal (art. 950 do Código Civil). O dano moral compensa a dor e o sofrimento. O dano estético cobre cicatrizes, amputações e deformidades.",
-          "Em regra, é preciso mostrar que a empresa teve culpa, por exemplo, por não fornecer equipamento de proteção ou treinamento. Mas em atividades de risco, o STF admitiu a responsabilidade da empresa mesmo sem culpa (Tema 932). Não há valor fixo: o juiz considera a gravidade da lesão, as consequências e as circunstâncias do caso.",
-        ],
-      },
-      {
-        title: "Erros comuns e quando buscar ajuda",
-        paragraphs: [
-          "Erros frequentes: não registrar a CAT, aceitar o benefício comum sem questionar, voltar ao trabalho sem condições por medo de perder o emprego e assinar documentos de demissão durante a estabilidade.",
-          "Procure um advogado quando a empresa negar a CAT, quando o INSS não reconhecer o nexo com o trabalho, quando houver sequela permanente ou quando você for demitido nos 12 meses após a alta. Quanto antes os documentos forem organizados, mais fácil fica demonstrar o que aconteceu.",
-        ],
-      },
-    ],
-    faq: [
-      {
-        question: "Quanto tempo tenho para pedir indenização por acidente de trabalho?",
-        answer: "Durante o contrato, podem ser cobrados os últimos 5 anos. Depois da saída, o prazo é de 2 anos. Em doenças ocupacionais, a contagem costuma partir de quando você teve ciência clara da incapacidade.",
-      },
-      {
-        question: "Posso ser demitido depois de voltar do afastamento por acidente?",
-        answer: "Não sem justa causa durante os 12 meses seguintes à alta, se você recebeu o benefício acidentário. Se for demitido nesse período, pode pedir reintegração ou indenização.",
-      },
-      {
-        question: "Acidente no caminho para o trabalho dá direito a indenização da empresa?",
-        answer: "Para o INSS, o acidente de trajeto continua equiparado ao acidente de trabalho. Já a indenização paga pela empresa depende de culpa dela, o que raramente ocorre no trajeto, salvo, por exemplo, em transporte fornecido pela própria empresa.",
-      },
-      {
-        question: "O que fazer se o INSS deu benefício comum em vez de acidentário?",
-        answer: "Você pode pedir a revisão no INSS ou discutir o nexo com o trabalho na Justiça, com laudos e a CAT. A conversão garante estabilidade e depósitos de FGTS no afastamento.",
-      },
-    ],
-    updatedAt: U,
-  },
-
   "trabalhista/horas-extras": {
     sections: [
       {

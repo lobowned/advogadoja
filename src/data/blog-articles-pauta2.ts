@@ -1631,6 +1631,9 @@ export const pauta2Articles: BlogArticle[] = [
         },
       ],
     },
+    // Item 205 (29/12/2026): a data nova do artigo acidente-trabalho ganhava o desempate e tirava desta lista o link para
+    // trabalhei-sem-carteira-assinada-como-provar, página da aposta de 29/12 (veredito em 05/01/2027). Lista fixada igual à de antes; pode voltar a ser automática depois do veredito.
+    relacionadosFixos: ["trabalhista/horas-extras", "trabalhista/decimo-terceiro-salario", "trabalhista/adicional-noturno-calcular-direitos", "trabalhista/trabalhei-sem-carteira-assinada-como-provar"],
     relatedActions: ["verbas-rescissorias", "demissao-sem-justa-causa"],
     updatedAt: "2026-11-08",
   },

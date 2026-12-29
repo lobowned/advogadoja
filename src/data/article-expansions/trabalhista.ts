@@ -64,67 +64,6 @@ const expansions: Record<string, ArticleExpansion> = {
     updatedAt: "2026-12-28",
   },
 
-  "trabalhista/assedio-moral": {
-    sections: [
-      {
-        title: "O que é e o que não é assédio moral",
-        paragraphs: [
-          "Nem todo conflito no trabalho é assédio. Uma cobrança de meta feita com respeito, uma advertência fundamentada ou uma discussão isolada, em regra, não configuram assédio moral. O que caracteriza o assédio é a repetição, a intenção de humilhar ou excluir e o dano à dignidade da pessoa.",
-          "Existe também o assédio organizacional. Ele acontece quando a própria forma de gestão da empresa humilha os empregados, como rankings públicos de “piores vendedores”, castigos por não bater meta ou ameaças coletivas de demissão. Nesses casos, a responsabilidade é da empresa, mesmo que não haja um único chefe agressor.",
-        ],
-      },
-      {
-        title: "Como reunir provas de forma segura",
-        paragraphs: [
-          "Faça um diário com datas, horários, o que foi dito e quem estava presente. Anotações feitas na época dos fatos ajudam a dar consistência ao seu relato. Salve prints de mensagens com a data visível e encaminhe e-mails importantes para um endereço pessoal, desde que não contenham dados sigilosos da empresa.",
-          "A gravação de conversa da qual você participa é aceita como prova (o STF reconheceu essa licitude no Tema 237). Evite gravar conversas de outras pessoas sem estar presente. Registre também reclamações formais ao RH, à ouvidoria ou ao canal de denúncias, porque isso mostra que a empresa sabia.",
-          "Se o assédio afetou sua saúde, procure médico ou psicólogo e relate a origem do problema. Laudos que relacionam o adoecimento ao trabalho reforçam o pedido de indenização e podem gerar direitos de doença ocupacional.",
-        ],
-      },
-      {
-        title: "O dever da empresa de prevenir",
-        paragraphs: [
-          "Desde a Lei 14.457/2022, empresas com CIPA devem adotar medidas de prevenção e combate ao assédio sexual e a outras formas de violência no trabalho. Isso inclui regras de conduta, canal de denúncias e treinamentos periódicos.",
-          "Quando a empresa não tem canal de denúncia, ignora as reclamações ou protege o agressor, essa omissão pode pesar na avaliação da responsabilidade dela. Por isso é importante registrar que você comunicou os fatos.",
-        ],
-      },
-      {
-        title: "Caminhos possíveis para o trabalhador",
-        paragraphs: [
-          "O trabalhador pode continuar no emprego e pedir indenização, pedir a rescisão indireta (art. 483 da CLT) ou, se já saiu, cobrar a indenização em até 2 anos. A escolha depende da gravidade, da saúde da pessoa e das provas disponíveis.",
-          "Também é possível denunciar ao Ministério Público do Trabalho, especialmente quando várias pessoas sofrem o mesmo tratamento. A denúncia não substitui a ação individual, mas pode levar a empresa a mudar a prática.",
-          "O valor da indenização não é tabelado. O juiz considera a gravidade, a duração, as consequências para a saúde e a capacidade econômica da empresa. O STF entendeu que os parâmetros do art. 223-G da CLT servem de orientação, e não de teto rígido.",
-        ],
-      },
-      {
-        title: "Erros comuns e quando procurar ajuda",
-        paragraphs: [
-          "Os erros mais comuns são pedir demissão por impulso, apagar conversas, confrontar o agressor de forma que possa ser usada contra você e esperar o adoecimento piorar. Pedir demissão faz perder verbas que a rescisão indireta garantiria.",
-          "Busque um advogado antes de tomar qualquer decisão sobre sair da empresa. Com as provas organizadas, é possível avaliar o melhor caminho e o risco de cada opção.",
-        ],
-      },
-    ],
-    faq: [
-      {
-        question: "Cobrança de metas é assédio moral?",
-        answer: "Não, por si só. A cobrança vira assédio quando é feita com humilhação, ameaças, exposição pública ou metas impossíveis usadas para punir.",
-      },
-      {
-        question: "Posso processar a empresa ainda trabalhando nela?",
-        answer: "Sim. A lei não proíbe. Mas é preciso avaliar o risco de convivência e de retaliação. Uma dispensa retaliatória pode gerar nova indenização.",
-      },
-      {
-        question: "O que fazer se o RH não fizer nada com a minha denúncia?",
-        answer: "Guarde o registro da denúncia e da falta de resposta. Isso mostra a omissão da empresa. Você pode procurar o sindicato, o Ministério Público do Trabalho ou um advogado.",
-      },
-      {
-        question: "Assédio moral pode causar afastamento pelo INSS?",
-        answer: "Sim. Se o assédio causar doença, como depressão ou ansiedade, e houver relação com o trabalho, o afastamento pode ser reconhecido como acidentário, com estabilidade de 12 meses após a alta.",
-      },
-    ],
-    updatedAt: U,
-  },
-
   "trabalhista/verbas-rescisorias-o-que-voce-tem-direito": {
     sections: [
       {

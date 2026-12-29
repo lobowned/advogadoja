@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:30:01 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:40:07 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -29,6 +29,15 @@
       <category>trabalhista</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Sofreu acidente de trabalho ou tem doença ocupacional? Veja como registrar a CAT, o benefício acidentário, a estabilidade de 12 meses e a indenização.</description>
+    </item>
+    <item>
+      <title>Assédio moral no trabalho: como provar e o que fazer</title>
+      <link>https://riccioadvocacia.online/artigos/trabalhista/assedio-moral</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/trabalhista/assedio-moral</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>trabalhista</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Humilhação, isolamento ou perseguição no trabalho? Veja o que caracteriza o assédio moral, como reunir provas, a rescisão indireta e o prazo para agir.</description>
     </item>
     <item>
       <title>Aposentadoria INSS: Idade, Pontos e Regras de Transição</title>
@@ -452,15 +461,6 @@
       <category>penal</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Lista de crimes hediondos, efeitos penais após a Lei 8.072/90 e o Pacote Anticrime: progressão, fiança, livramento, anistia e graça.</description>
-    </item>
-    <item>
-      <title>Conta da Coelba Alta ou Corte de Energia: Como Contestar</title>
-      <link>https://riccioadvocacia.online/artigos/consumidor/conta-de-luz-coelba-alta</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/consumidor/conta-de-luz-coelba-alta</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-      <category>consumidor</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Conta da Coelba alta ou ameaça de corte de energia? Como reclamar, prazos de resposta, verificação do medidor, devolução em dobro e regras do corte.</description>
     </item>
   </channel>
 </rss>

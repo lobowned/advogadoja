@@ -387,59 +387,170 @@ export const blogArticles: BlogArticle[] = [
     relatedActions: ['demissao-sem-justa-causa', 'verbas-rescissorias'],
     updatedAt: '2026-12-28',
   },
+  // Reescrito em 29/12/2026 (item 207 do SEO-LOOP), juntando a expansão de 05/11/2026 (que saiu de
+  // article-expansions/trabalhista.ts). Saíram a promessa "garante todos os direitos", o prazo mal explicado
+  // ("5 anos durante a vigência do contrato"), "Fale com um advogado" e as frases de frequência sem fonte.
+  // Título, palavras-chave e resumo ficaram iguais de propósito.
+  // Conferidos em 29/12/2026: no Planalto, CLT, arts. 11, 163, 223-A, 223-B, 223-C, 223-E, 223-G, 483 e 487, § 4º;
+  // Lei 14.457/2022, art. 23; Código Civil, arts. 932, III, e 933; Lei 8.036/1990, art. 20, I. No portal do STF,
+  // a tese do Tema 237 (RE 583.937) e a decisão das ADIs 6.050, 6.069 e 6.082 (Plenário, sessão virtual de 16 a
+  // 23/6/2023). Lei 8.213/1991, arts. 20 e 118, Lei 8.036/1990, art. 15, § 5º, e Constituição, art. 7º, XXIX,
+  // conferidos em 29/12 para o artigo de acidente de trabalho (item 205).
   {
     id: 'assedio-moral',
     nicheId: 'trabalhista',
     slug: 'assedio-moral',
     title: 'Assédio Moral no Trabalho: Identificar e Combater',
-    metaTitle: 'Assédio Moral no Trabalho | Como Denunciar e Processar',
-    metaDescription: 'Está sofrendo assédio moral no trabalho? Saiba identificar, reunir provas e buscar indenização. Fale com um advogado.',
+    metaTitle: "Assédio moral no trabalho: como provar e o que fazer",
+    metaDescription:
+      "Humilhação, isolamento ou perseguição no trabalho? Veja o que caracteriza o assédio moral, como reunir provas, a rescisão indireta e o prazo para agir.",
     keywords: ['assédio moral', 'assédio no trabalho', 'humilhação trabalho', 'danos morais trabalho', 'perseguição no trabalho', 'ambiente hostil'],
     excerpt: 'Aprenda a identificar o assédio moral no trabalho, como reunir provas e quais medidas legais tomar para proteger seus direitos.',
     content: {
-      intro: 'O assédio moral no trabalho é uma conduta abusiva e repetitiva que atenta contra a dignidade do trabalhador, causando danos à sua saúde física e psicológica. É importante saber identificar e combater essa prática.',
-      whatIs: 'Assédio moral é a exposição repetida do trabalhador a situações humilhantes, vexatórias e constrangedoras durante a jornada de trabalho. Caracteriza-se pela repetição e intencionalidade das condutas.',
+      intro:
+        "Em resumo: assédio moral é a exposição repetida do trabalhador a humilhações, ameaças, isolamento ou perseguição no trabalho. A CLT protege a honra, a imagem, a autoestima e a saúde de quem trabalha (art. 223-C), e a empresa responde pelos atos de seus empregados e chefes praticados no trabalho, mesmo sem culpa própria (Código Civil, arts. 932, III, e 933). Quem sofre assédio pode pedir indenização por dano moral, continuando ou não no emprego, e pode pedir a rescisão indireta do contrato (CLT, art. 483). Depois que o contrato termina, o prazo para entrar com a ação é de 2 anos (Constituição Federal, art. 7º, XXIX).",
+      whatIs:
+        "A CLT não traz uma definição de assédio moral. O termo descreve condutas repetidas que humilham, isolam, ameaçam ou constrangem o trabalhador e que atingem bens protegidos pela lei, como a honra, a imagem, a intimidade, a liberdade de ação, a autoestima e a saúde (CLT, art. 223-C). Essa ofensa causa dano extrapatrimonial, que dá direito a reparação (art. 223-B). O assédio pode partir de um chefe, de colegas ou da própria forma de gestão da empresa.",
       whenYouHaveRight: [
-        'Humilhações públicas recorrentes',
-        'Isolamento proposital no ambiente de trabalho',
-        'Xingamentos e ofensas repetidos',
-        'Metas impossíveis de cumprir propositalmente',
-        'Retirada de tarefas ou atribuição de tarefas humilhantes',
-        'Críticas constantes e injustificadas',
+        "Humilhações, xingamentos ou ofensas repetidas, em público ou em particular",
+        "Tratamento com rigor excessivo por parte do empregador ou dos chefes (CLT, art. 483, b)",
+        "Exigência de serviços acima das forças do trabalhador, proibidos por lei ou alheios ao contrato (art. 483, a)",
+        "Ofensas à honra e à boa fama do trabalhador ou de pessoas da família dele (art. 483, e)",
+        "Isolamento proposital, retirada de tarefas ou atribuição de tarefas humilhantes",
+        "Metas impossíveis usadas para punir ou expor o trabalhador",
+        "Gestão que humilha a equipe, como rankings públicos de “piores” ou castigos por não bater meta",
       ],
       documents: [
-        'Prints de mensagens e e-mails ofensivos',
-        'Gravações de áudio ou vídeo (com cautela legal)',
-        'Testemunhos de colegas',
-        'Relatórios médicos e psicológicos',
-        'Atestados e afastamentos',
-        'Registros de reclamações ao RH',
+        "Prints de mensagens e e-mails, com data e remetente visíveis",
+        "Gravação de conversa da qual o próprio trabalhador participou",
+        "Anotações feitas na época, com data, horário, o que foi dito e quem estava presente",
+        "Nomes de colegas que presenciaram os fatos",
+        "Registro de reclamações ao RH, à ouvidoria ou ao canal de denúncias",
+        "Atestados, laudos e receitas de médico ou psicólogo",
       ],
-      deadlines: 'O prazo para ação é de 2 anos após o término do contrato ou 5 anos durante a vigência do contrato. Procure ajuda assim que identificar a conduta.',
+      deadlines:
+        "Os pedidos ligados ao contrato de trabalho, como a indenização por assédio moral, prescrevem em 5 anos, até o limite de 2 anos depois do fim do contrato (CLT, art. 11; Constituição Federal, art. 7º, XXIX). Quem já saiu da empresa tem, portanto, até 2 anos para entrar com a ação. Quem continua no emprego também pode processar a empresa, observado o prazo de 5 anos.",
       faq: [
         {
-          question: 'Posso gravar meu chefe me assediando?',
-          answer: 'Sim, desde que você seja participante da conversa. Gravações feitas por terceiros ou em ambiente privado onde você não está presente podem ser consideradas ilegais.',
+          question: "O que caracteriza o assédio moral no trabalho?",
+          answer:
+            "A repetição de condutas que humilham, isolam, ameaçam ou constrangem o trabalhador, atingindo a honra, a imagem, a autoestima ou a saúde dele (CLT, art. 223-C). Uma discussão isolada, uma advertência fundamentada ou uma cobrança feita com respeito, em regra, não bastam para caracterizar assédio.",
         },
         {
-          question: 'Qual o valor da indenização por assédio moral?',
-          answer: 'O valor depende da gravidade e da duração do assédio, das provas e das condições das partes, e é fixado pelo juiz em cada caso.',
+          question: "Cobrança de metas é assédio moral?",
+          answer:
+            "Não, por si só. A cobrança pode virar assédio quando é feita com humilhação, ameaças ou exposição pública, ou quando metas impossíveis são usadas para punir o trabalhador.",
         },
         {
-          question: 'Preciso de testemunhas para provar?',
-          answer: 'Testemunhas ajudam muito, mas não são obrigatórias. Mensagens, e-mails, gravações e laudos médicos também servem como prova.',
+          question: "Posso gravar meu chefe me assediando?",
+          answer:
+            "Sim, se você participa da conversa. O Supremo Tribunal Federal fixou que é lícita a prova obtida por gravação ambiental feita por um dos interlocutores sem conhecimento do outro (RE 583.937, Tema 237 da repercussão geral). A tese trata da gravação feita por quem participa da conversa; gravar conversas de outras pessoas, sem estar presente, é outra situação.",
         },
         {
-          question: 'Posso pedir demissão por assédio moral?',
-          answer: 'Sim, você pode pedir rescisão indireta (demissão por culpa do empregador), que garante todos os direitos como se fosse demissão sem justa causa.',
+          question: "Preciso de testemunhas para provar o assédio?",
+          answer:
+            "Testemunhas ajudam, mas não são a única prova. Mensagens, e-mails, gravações feitas pelo próprio trabalhador, registros de denúncia ao RH e laudos médicos também podem ser usados, e é o conjunto das provas que mostra a repetição das condutas.",
+        },
+        {
+          question: "A empresa responde pelo assédio feito por um chefe ou colega?",
+          answer:
+            "Sim. O empregador responde pelos atos de seus empregados e prepostos no exercício do trabalho ou em razão dele, ainda que não tenha culpa (Código Civil, arts. 932, III, e 933). A CLT também diz que respondem pelo dano todos os que colaboraram para a ofensa, na proporção da ação ou da omissão de cada um (art. 223-E).",
+        },
+        {
+          question: "Posso pedir demissão por causa do assédio?",
+          answer:
+            "Antes de pedir demissão, vale saber que existe a rescisão indireta: o trabalhador pede na Justiça o fim do contrato por falta grave do empregador, como o tratamento com rigor excessivo ou o ato lesivo da honra e da boa fama (CLT, art. 483, b e e). Na rescisão indireta, há aviso prévio (art. 487, § 4º) e o FGTS pode ser sacado (Lei 8.036/1990, art. 20, I). Como ela depende da prova da falta da empresa, vale avaliar o caso antes de sair.",
+        },
+        {
+          question: "Posso processar a empresa ainda trabalhando nela?",
+          answer:
+            "Sim. A ação pode ser proposta durante o contrato, observado o prazo de 5 anos (CLT, art. 11). Antes, vale pesar o convívio no ambiente de trabalho e guardar as provas de qualquer represália.",
+        },
+        {
+          question: "Qual o valor da indenização por assédio moral?",
+          answer:
+            "Não há tabela. Ao decidir, o juiz considera, entre outros pontos, a intensidade do sofrimento ou da humilhação, a extensão e a duração dos efeitos da ofensa, o grau de dolo ou culpa e a situação social e econômica das partes (CLT, art. 223-G). O Supremo Tribunal Federal decidiu que esses critérios orientam a decisão e que o valor pode superar os limites do § 1º do art. 223-G, conforme as circunstâncias do caso (ADI 6.050).",
+        },
+        {
+          question: "Assédio moral pode causar afastamento pelo INSS?",
+          answer:
+            "Sim, se causar doença que leve à incapacidade para o trabalho. Quando a doença tem relação com o trabalho, ela pode ser considerada doença do trabalho (Lei 8.213/1991, art. 20, II), e o benefício passa a ser acidentário: a empresa continua depositando o FGTS durante o afastamento (Lei 8.036/1990, art. 15, § 5º), e o empregado tem estabilidade de 12 meses depois que o benefício termina (Lei 8.213/1991, art. 118).",
+        },
+        {
+          question: "O que fazer se o RH não fizer nada com a minha denúncia?",
+          answer:
+            "Guarde o registro da denúncia e da falta de resposta. As empresas com Cipa devem ter procedimentos para receber e acompanhar denúncias de assédio sexual e de outras formas de violência no trabalho, com anonimato de quem denuncia (Lei 14.457/2022, art. 23, II). Também é possível procurar o sindicato da categoria ou o Ministério Público do Trabalho.",
+        },
+        {
+          question: "Quanto tempo tenho para processar por assédio moral?",
+          answer:
+            "Quem já saiu da empresa tem até 2 anos, contados do fim do contrato, para entrar com a ação, e a pretensão prescreve em 5 anos (CLT, art. 11; Constituição Federal, art. 7º, XXIX). Por isso, convém organizar as provas sem deixar para depois.",
         },
       ],
+      sections: [
+        {
+          title: "O que é e o que não é assédio moral",
+          paragraphs: [
+            "Nem todo conflito no trabalho é assédio. Uma cobrança de meta feita com respeito, uma advertência fundamentada ou uma discussão isolada, em regra, não configuram assédio moral. O que o caracteriza é a repetição de condutas que humilham, isolam ou constrangem e que atingem a dignidade de quem trabalha.",
+            "Há também o assédio organizacional, quando a própria forma de gestão humilha os empregados, como rankings públicos de “piores vendedores”, castigos por não bater meta ou ameaças coletivas de demissão. Nesses casos, a conduta é da empresa, mesmo que não haja um único chefe agressor.",
+          ],
+        },
+        {
+          title: "Como reunir provas de forma segura",
+          paragraphs: [
+            "Anote os fatos na época em que acontecem, com data, horário, o que foi dito e quem estava presente. Salve prints de mensagens com a data e o remetente visíveis e guarde os e-mails que tratam do assédio, sem levar documentos sigilosos da empresa.",
+            "A gravação de conversa da qual o trabalhador participa pode ser usada como prova: o Supremo Tribunal Federal fixou que é lícita a gravação ambiental feita por um dos interlocutores sem conhecimento do outro (RE 583.937, Tema 237). Registre também as reclamações ao RH, à ouvidoria ou ao canal de denúncias, porque isso mostra que a empresa foi avisada.",
+            "Se o assédio afetou a saúde, procure médico ou psicólogo e relate a origem do problema. Laudos que relacionam o adoecimento ao trabalho reforçam o pedido de indenização e podem levar ao reconhecimento de doença do trabalho (Lei 8.213/1991, art. 20, II).",
+          ],
+        },
+        {
+          title: "A empresa responde pelo assédio",
+          paragraphs: [
+            "O empregador responde pelos atos de seus empregados e prepostos no exercício do trabalho ou em razão dele, ainda que não tenha culpa (Código Civil, arts. 932, III, e 933). Por isso, a empresa pode ser chamada a indenizar mesmo quando o assédio partiu de um chefe ou de um colega.",
+            "A CLT também diz que respondem pelo dano todos os que colaboraram para a ofensa, na proporção da ação ou da omissão de cada um (art. 223-E). Quando a empresa sabe do assédio e não faz nada, essa omissão entra na avaliação do caso; por isso, vale registrar que ela foi avisada.",
+          ],
+        },
+        {
+          title: "O dever da empresa de prevenir",
+          paragraphs: [
+            "Desde a Lei 14.457/2022, a Cipa se chama Comissão Interna de Prevenção de Acidentes e de Assédio (CLT, art. 163), e as empresas que têm Cipa devem adotar medidas de prevenção e combate ao assédio sexual e a outras formas de violência no trabalho (Lei 14.457/2022, art. 23).",
+            "Entre essas medidas estão regras de conduta divulgadas aos empregados, procedimentos para receber e apurar denúncias com anonimato de quem denuncia, a inclusão do tema nas atividades da Cipa e ações de capacitação para todos os níveis da empresa, no mínimo a cada 12 meses.",
+          ],
+        },
+        {
+          title: "Rescisão indireta: sair sem pedir demissão",
+          paragraphs: [
+            "Quem sofre assédio não precisa pedir demissão para sair. A CLT permite ao empregado considerar o contrato rescindido e pedir a indenização devida quando é tratado com rigor excessivo, quando sofre ato lesivo da honra e da boa fama ou quando lhe exigem serviços acima das suas forças ou alheios ao contrato, entre outras faltas do empregador (art. 483, a, b e e).",
+            "Na rescisão indireta, há aviso prévio (art. 487, § 4º) e o FGTS pode ser sacado (Lei 8.036/1990, art. 20, I). A CLT prevê expressamente que o empregado pode continuar no serviço até a decisão quando a falta é o descumprimento do contrato ou a redução do trabalho por peça ou tarefa (art. 483, § 3º); nos outros casos, a decisão de sair ou ficar precisa ser avaliada antes, porque a rescisão depende da prova da falta da empresa.",
+          ],
+        },
+        {
+          title: "Indenização: como o valor é avaliado",
+          paragraphs: [
+            "O valor não é tabelado. Ao decidir, o juiz considera a natureza do bem atingido, a intensidade do sofrimento ou da humilhação, a possibilidade de superação, os reflexos pessoais e sociais, a extensão e a duração dos efeitos da ofensa, o grau de dolo ou culpa, a situação social e econômica das partes e o grau de publicidade da ofensa, entre outros pontos (CLT, art. 223-G).",
+            "Ao julgar as ADIs 6.050, 6.069 e 6.082, em 2023, o Supremo Tribunal Federal decidiu que esses critérios orientam a fundamentação da decisão e que o valor pode ficar acima dos limites do § 1º do art. 223-G, conforme as circunstâncias do caso e os princípios da razoabilidade, da proporcionalidade e da igualdade.",
+          ],
+        },
+        {
+          title: "Erros que prejudicam o caso",
+          paragraphs: [
+            "Pedir demissão por impulso, apagar conversas, confrontar o agressor de um jeito que possa ser usado contra o próprio trabalhador e deixar o adoecimento piorar sem tratamento. Pedir demissão, em vez de buscar a rescisão indireta, faz perder o aviso prévio e o saque do FGTS que ela permitiria.",
+          ],
+        },
+        {
+          title: "Quando vale pedir uma análise",
+          paragraphs: [
+            "Vale conferir o caso antes de pedir demissão, quando a empresa não responde às denúncias, quando o assédio já afetou a saúde ou levou a afastamento pelo INSS, quando há dúvida sobre a força das provas ou quando o contrato terminou há perto de 2 anos. Com as provas organizadas, é possível avaliar os caminhos e o risco de cada um.",
+          ],
+        },
+      ],
+      titulos: { quando: "Condutas que podem caracterizar assédio", documentos: "Provas que ajudam", prazos: "Prazo para agir" },
     },
     relatedActions: ['assedio-sexual', 'demissao-sem-justa-causa'],
     // Item 197 (29/12/2026): o artigo de burnout em 1º; a página da aposta de 28/12 (escala 6x1) continua em 4º, como na
     // lista automática de hoje (veredito em 04/01/2027); sai horas extras, que segue com links de muitas outras páginas.
     relacionadosFixos: ['trabalhista/burnout-no-trabalho-direitos', 'trabalhista/home-office-teletrabalho-direitos', 'trabalhista/adicional-noturno-calcular-direitos', 'trabalhista/fim-da-escala-6x1-jornada-40-horas'],
-    updatedAt: '2025-01-01',
+    updatedAt: '2026-12-29',
   },
   {
     "id": "rescisao-indireta",

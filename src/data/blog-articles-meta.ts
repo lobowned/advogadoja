@@ -81,7 +81,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "assedio-moral",
   "title": "Assédio Moral no Trabalho: Identificar e Combater",
   "excerpt": "Aprenda a identificar o assédio moral no trabalho, como reunir provas e quais medidas legais tomar para proteger seus direitos.",
-  "metaDescription": "Está sofrendo assédio moral no trabalho? Saiba identificar, reunir provas e buscar indenização. Fale com um advogado.",
+  "metaDescription": "Humilhação, isolamento ou perseguição no trabalho? Veja o que caracteriza o assédio moral, como reunir provas, a rescisão indireta e o prazo para agir.",
   "keywords": [
    "assédio moral",
    "assédio no trabalho",
@@ -90,8 +90,8 @@ export const articlesMeta: ArticleMeta[] = [
    "perseguição no trabalho",
    "ambiente hostil"
   ],
-  "updatedAt": "2026-11-05",
-  "readingTime": 5,
+  "updatedAt": "2026-12-29",
+  "readingTime": 10,
   "documentsCount": 6
  },
  {

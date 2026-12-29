@@ -113,6 +113,8 @@ export const precatorioArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ["pensao-morte", "inventario-heranca"],
+    // O outro artigo de precatório e o de inventário primeiro (item 166); antes vinham só artigos gerais do INSS.
+    relacionadosFixos: ["civil/precatorio-estado-da-bahia-servidor-falecido-herdeiros", "familia/inventario-heranca"],
     updatedAt: "2026-12-11",
   },
 
@@ -220,6 +222,9 @@ export const precatorioArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ["inventario-heranca"],
+    // O artigo do INSS e o de inventário primeiro (item 166); antes vinham usucapião, cobrança, despejo e erro médico.
+    // As perguntas de inventário do site ficaram de fora: estão com noindex (área de família, fora do foco).
+    relacionadosFixos: ["previdenciario/rpv-precatorio-inss-falecido-quem-recebe", "familia/inventario-heranca"],
     updatedAt: "2026-12-11",
   },
 ];

@@ -1752,11 +1752,19 @@ Você pode reclamar ao sindicato, denunciar ao Ministério do Trabalho (denuncia
     relatedQuestions: ['trab-4', 'trab-5'],
     metaDescription: 'A empresa pode descontar vale-refeição do salário? Sim, com limites: no PAT, até 20% do custo do benefício. Entenda as regras e o que é abusivo.'
   },
+  // Revisto em 29/12/2026: saque-rescisão x saque-aniversário conferidos na Lei 8.036/1990 (Planalto), arts. 20 (I, I-A e IX),
+  // 20-A, 20-C e 20-D, § 7º; CLT, art. 484-A, § 1º.
   {
     id: 'trab-9',
     slug: 'quanto-tempo-sacar-fgts-apos-demissao',
     question: 'Quanto tempo tenho para sacar o FGTS após demissão?',
-    answer: `Após a demissão sem justa causa, você pode sacar o FGTS assim que a empresa fizer a comunicação da rescisão à Caixa.
+    answer: `Após a demissão sem justa causa, você pode sacar o FGTS assim que a empresa fizer a comunicação da rescisão à Caixa. **Atenção:** quem optou pelo saque-aniversário não saca o saldo na demissão, só a multa de 40% (veja abaixo).
+
+**Quem pode sacar pela rescisão (saque-rescisão)**
+- Dispensa sem justa causa, rescisão indireta, culpa recíproca e força maior (Lei 8.036/1990, art. 20, I)
+- Acordo com a empresa: até 80% do saldo (art. 20, I-A; CLT, art. 484-A, § 1º)
+- Fim do contrato com prazo certo, como o de experiência, e do trabalho temporário (art. 20, IX)
+- Pedido de demissão e justa causa não liberam o saque pela rescisão
 
 **Prazo da empresa:**
 - A empresa tem **10 dias**, contados do fim do contrato, para pagar a rescisão e entregar os documentos (CLT, art. 477, §6º)
@@ -1779,12 +1787,19 @@ Você pode reclamar ao sindicato, denunciar ao Ministério do Trabalho (denuncia
 - O dinheiro continua na conta do FGTS, com a remuneração legal, até você sacar
 - Acompanhe o saldo e os depósitos pelo aplicativo FGTS
 
+**Quem está no saque-aniversário**
+- Essa opção exclui o saque por dispensa sem justa causa, acordo, fim de contrato a prazo e fechamento da empresa (Lei 8.036/1990, art. 20-A, § 2º, II)
+- Na dispensa sem justa causa, o trabalhador recebe só a multa de 40% (art. 20-D, § 7º); o saldo fica na conta e segue com os saques anuais no mês do aniversário
+- Voltar ao saque-rescisão só vale a partir do primeiro dia do 25º mês depois do pedido, e na demissão vale a opção que estava em vigor naquela data (art. 20-C, § 1º, I, e § 2º)
+- Confira no aplicativo FGTS qual é a sua opção antes de contar com o dinheiro
+
 **E a multa de 40%?**
 A empresa deposita a multa de 40% na conta do FGTS, e ela é liberada junto com o saque rescisório. Confira no aplicativo se o depósito foi feito; se não foi, você pode denunciar ao Ministério do Trabalho (Alô Trabalho 158) ou cobrar na Justiça do Trabalho, em até 2 anos da saída.`,
     area: 'trabalhista',
-    keywords: ['prazo sacar FGTS demissão', 'saque FGTS rescisão', 'quando posso sacar FGTS', 'FGTS após demissão'],
+    keywords: ['quanto tempo para sacar fgts após demissão', 'sacar fgts demissão', 'saque-aniversário demissão', 'saque aniversário posso sacar o fgts se for demitido', 'multa de 40% fgts saque', 'fgts acordo 80%', 'fgts contrato de experiência'],
     relatedQuestions: ['trab-2', 'trab-6'],
-    metaDescription: 'Quanto tempo tenho para sacar o FGTS após demissão? O saque é liberado em até 10 dias após a rescisão. Veja como sacar.'
+    metaDescription: 'Saque do FGTS na demissão: quando é liberado, onde sacar e a armadilha do saque-aniversário, que só libera a multa de 40% (Lei 8.036/1990, art. 20-D, § 7º).',
+    updatedAt: '2026-12-29',
   },
   {
     // Reescrita em 28/12/2026 (item 55 do SEO-LOOP): CLT, arts. 59 (caput e §§ 1º, 2º, 3º, 5º e 6º), 61

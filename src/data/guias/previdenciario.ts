@@ -152,6 +152,8 @@ export const guiaPrevidenciario: Guia = {
     },
   ],
   artigosRelacionados: [
+    // 29/12/2026: o artigo que junta as mudanças de 2027, com a data de cada uma.
+    "/artigos/previdenciario/o-que-muda-em-2027-inss-e-trabalho",
     "/artigos/previdenciario/aposentadoria",
     "/artigos/previdenciario/aposentadoria-2026-regras",
     "/artigos/previdenciario/simular-aposentadoria-meu-inss",

@@ -153,6 +153,8 @@ export const guiaTrabalhista: Guia = {
     },
   ],
   artigosRelacionados: [
+    // 29/12/2026: o artigo que junta as mudanças de 2027, com a data de cada uma.
+    "/artigos/previdenciario/o-que-muda-em-2027-inss-e-trabalho",
     "/artigos/trabalhista/fim-da-escala-6x1-jornada-40-horas",
     "/artigos/trabalhista/licenca-paternidade",
     "/artigos/trabalhista/abono-salarial-pis-pasep",

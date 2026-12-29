@@ -95,7 +95,7 @@ Próximos (as 9 primeiras estão no ar desde 15/12, mas ficaram fora do sitemap 
 - [ ] https://riccioadvocacia.online/artigos/previdenciario/aposentadoria-pessoa-com-deficiencia
 - [ ] https://riccioadvocacia.online/artigos/previdenciario/qualidade-de-segurado-carencia
 - [ ] https://riccioadvocacia.online/artigos/penal/saida-temporaria-saidinha
-- [ ] https://riccioadvocacia.online/advogado/salvador
+- [-] https://riccioadvocacia.online/advogado/salvador (não pedir: noindex desde 29/12, item 169 do SEO-LOOP, texto de molde)
 - [ ] https://riccioadvocacia.online/artigos/civil/usucapiao-aquisicao-imovel
 - [ ] https://riccioadvocacia.online/artigos/penal/boletim-de-ocorrencia-online-bahia
 - [ ] https://riccioadvocacia.online/artigos/consumidor/reclamacao-procon-bahia-consumidor-gov

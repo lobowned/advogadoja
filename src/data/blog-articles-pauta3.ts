@@ -1908,4 +1908,141 @@ export const pauta3Articles: BlogArticle[] = [
     foraDasSugestoes: true,
     updatedAt: "2026-12-29",
   },
+  // ============================================================
+  // BURNOUT NO TRABALHO (29/12/2026, item 196 do SEO-LOOP): quando é doença do trabalho, quem paga o afastamento, CAT,
+  // FGTS, garantia de 12 meses e indenização. Assunto que o site não tinha em nenhuma página.
+  // Conferido em 29/12/2026 no Planalto: Lei 8.213/1991, arts. 20 (I, II, §§ 1º e 2º), 21-A, 22 (§§ 1º a 3º), 59, 60
+  // (caput e § 3º) e 118; Decreto 3.048/1999, Anexo II, Lista B (redação do Decreto 6.957/2009: "Sensação de Estar
+  // Acabado (Síndrome de Burn-Out, Síndrome do Esgotamento Profissional) (Z73.0)", no grupo dos transtornos mentais e do
+  // comportamento relacionados com o trabalho; a lista é exemplificativa) e art. 305, § 1º, II (recurso em 30 dias da
+  // ciência da decisão); Lei 8.036/1990, art. 15, § 5º; CLT, arts. 157 e 476; Constituição, art. 7º, XXII, XXVIII e XXIX.
+  // No site do TST: Súmula 378 (I a III). No DOU: Portaria MTE 1.419/2024 (NR-1, item 1.5.3.1.4, fatores de risco
+  // psicossociais) e Portaria MTE 765/2025 (início da vigência adiado até 25/05/2026; nenhum novo adiamento no DOU de 2026).
+  // Até o veredito das apostas (15/01/2027, item 184): sem perguntas e fora dos relacionados automáticos, como o do item 188.
+  // ============================================================
+  {
+    id: "burnout-no-trabalho-direitos",
+    nicheId: "trabalhista",
+    slug: "burnout-no-trabalho-direitos",
+    title: "Burnout no Trabalho: Afastamento pelo INSS, Estabilidade e Quando a Empresa Responde",
+    metaTitle: "Burnout no trabalho: afastamento, estabilidade e direitos",
+    metaDescription:
+      "Burnout pode ser doença do trabalho: veja quem paga o afastamento, como fica a CAT, quando há garantia de 12 meses no emprego e quando a empresa responde.",
+    keywords: [
+      "burnout no trabalho",
+      "síndrome de burnout direitos",
+      "burnout afastamento inss",
+      "burnout é acidente de trabalho",
+      "burnout estabilidade no emprego",
+      "burnout cat",
+      "síndrome do esgotamento profissional",
+      "burnout demissão",
+      "burnout indenização",
+      "riscos psicossociais nr-1",
+      "doença do trabalho",
+    ],
+    excerpt:
+      "A síndrome de burnout está na lista oficial de doenças do trabalho. Veja quem paga o afastamento, como ficam a CAT e o FGTS, quando há garantia de 12 meses no emprego e quando a empresa pode ter de indenizar.",
+    content: {
+      intro:
+        "Em resumo: a síndrome de burnout, também chamada de síndrome do esgotamento profissional, está na lista de doenças relacionadas ao trabalho do Regulamento da Previdência Social (Decreto 3.048/1999, Anexo II). Quando ela é adquirida ou desencadeada pelas condições do trabalho, conta como acidente do trabalho (Lei 8.213/1991, art. 20). Com isso, a empresa deve comunicar o caso à Previdência pela CAT (art. 22), o FGTS continua sendo depositado durante o afastamento (Lei 8.036/1990, art. 15, § 5º) e, na volta, o empregado tem garantia de emprego de no mínimo 12 meses depois do fim do auxílio-doença acidentário (Lei 8.213/1991, art. 118). Se a empresa agiu com dolo ou culpa, ela também pode ter de indenizar (Constituição, art. 7º, XXVIII).",
+      whatIs:
+        "No Regulamento da Previdência, o burnout aparece como \"sensação de estar acabado\" (síndrome de burn-out ou do esgotamento profissional), ligado a fatores como ritmo de trabalho penoso e outras dificuldades físicas e mentais relacionadas com o trabalho (Decreto 3.048/1999, Anexo II, Lista B). O diagnóstico é do médico que acompanha o caso. Para o Direito, o ponto central é a relação com o trabalho: doença do trabalho é a adquirida ou desencadeada em função de condições especiais em que o trabalho é realizado e que com ele se relacione diretamente (Lei 8.213/1991, art. 20, II). A lista do regulamento é exemplificativa, e mesmo uma doença que não esteja nela pode ser considerada acidente do trabalho quando resulta das condições em que o trabalho é feito (art. 20, § 2º).",
+      whenYouHaveRight: [
+        "Salário pago pela empresa nos primeiros 15 dias de afastamento e, a partir do 16º dia, auxílio-doença do INSS, também chamado de auxílio por incapacidade temporária (Lei 8.213/1991, arts. 59 e 60, § 3º)",
+        "Reconhecimento do burnout como doença do trabalho quando ele tem relação com as condições de trabalho, o que torna o afastamento acidentário (Lei 8.213/1991, art. 20)",
+        "Emissão da CAT pela empresa; se ela não emitir, o próprio trabalhador, os dependentes, o sindicato, o médico que atendeu ou qualquer autoridade pública podem emitir (Lei 8.213/1991, art. 22, § 2º)",
+        "Depósito do FGTS durante o afastamento por acidente do trabalho (Lei 8.036/1990, art. 15, § 5º)",
+        "Garantia de emprego de no mínimo 12 meses depois do fim do auxílio-doença acidentário (Lei 8.213/1991, art. 118; Súmula 378 do TST)",
+        "Indenização quando a empresa age com dolo ou culpa, sem prejuízo do seguro contra acidentes de trabalho (Constituição, art. 7º, XXVIII)",
+      ],
+      documents: [
+        "Atestados, relatórios e receitas do médico que acompanha o caso",
+        "Comunicação de Acidente de Trabalho (CAT), se foi emitida",
+        "Decisão do INSS sobre o benefício e o resultado da perícia",
+        "Cartões de ponto e contracheques, para mostrar a jornada e as horas extras",
+        "Mensagens, e-mails e cobranças de metas que mostrem a pressão no trabalho",
+        "Nomes de colegas que acompanharam a situação",
+      ],
+      deadlines:
+        "Contra a decisão do INSS, o recurso deve ser apresentado em 30 dias, contados da ciência da decisão (Decreto 3.048/1999, art. 305, § 1º). Os direitos trabalhistas podem ser cobrados na Justiça do Trabalho em até 5 anos, limitado a 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX).",
+      faq: [
+        {
+          question: "Burnout é considerado doença do trabalho?",
+          answer:
+            "Pode ser. A síndrome do esgotamento profissional está na lista de doenças relacionadas ao trabalho do Regulamento da Previdência (Decreto 3.048/1999, Anexo II), e a doença do trabalho é considerada acidente do trabalho (Lei 8.213/1991, art. 20). O que precisa ficar demonstrado é a relação entre a doença e as condições de trabalho, com relatórios médicos, documentos e, se for o caso, perícia.",
+        },
+        {
+          question: "Quem paga o afastamento por burnout?",
+          answer:
+            "Nos primeiros 15 dias consecutivos de afastamento, a empresa paga o salário integral. Do 16º dia em diante, o empregado passa a receber o auxílio-doença do INSS (Lei 8.213/1991, arts. 59 e 60, caput e § 3º).",
+        },
+        {
+          question: "Quem tem burnout tem estabilidade no emprego?",
+          answer:
+            "Quando o afastamento é acidentário, tem: a garantia de emprego é de no mínimo 12 meses depois do fim do auxílio-doença acidentário (Lei 8.213/1991, art. 118). Para o TST, ela depende de afastamento por mais de 15 dias com o auxílio-doença acidentário, salvo se a doença ligada ao trabalho for constatada depois da demissão (Súmula 378, II), e vale também no contrato por prazo determinado (Súmula 378, III).",
+        },
+        {
+          question: "A empresa não quer emitir a CAT. O que fazer?",
+          answer:
+            "A CAT pode ser emitida pelo próprio trabalhador, pelos dependentes, pelo sindicato, pelo médico que o atendeu ou por qualquer autoridade pública, e nesse caso não vale o prazo dado à empresa (Lei 8.213/1991, art. 22, § 2º). Isso não livra a empresa da responsabilidade por não ter comunicado (art. 22, § 3º).",
+        },
+        {
+          question: "O INSS concedeu o benefício comum, e não o acidentário. Dá para mudar?",
+          answer:
+            "Dá para recorrer. A perícia do INSS deve reconhecer a natureza acidentária quando constatar nexo técnico epidemiológico entre o trabalho e a doença (Lei 8.213/1991, art. 21-A), e o segurado pode recorrer da decisão em 30 dias, contados da ciência (Decreto 3.048/1999, art. 305, § 1º). Relatórios médicos que expliquem a relação com o trabalho ajudam nesse pedido.",
+        },
+        {
+          question: "Posso ser demitido durante ou depois do afastamento por burnout?",
+          answer:
+            "Durante o auxílio-doença, a lei considera o empregado em licença não remunerada (CLT, art. 476). Depois da volta, se o afastamento foi acidentário, há garantia de emprego de no mínimo 12 meses (Lei 8.213/1991, art. 118). Para o TST, a garantia pode ser reconhecida mesmo quando a doença ligada ao trabalho só é constatada depois da demissão (Súmula 378, II), por isso a demissão nesses casos merece análise.",
+        },
+        {
+          question: "A empresa pode ter de indenizar quem teve burnout?",
+          answer:
+            "Pode, quando agiu com dolo ou culpa (Constituição, art. 7º, XXVIII). Cabe à empresa cumprir as normas de segurança e medicina do trabalho e instruir os empregados para evitar doenças ocupacionais (CLT, art. 157, I e II), e o gerenciamento de riscos dela deve incluir os fatores de risco psicossociais relacionados ao trabalho (NR-1, item 1.5.3.1.4, na redação da Portaria MTE 1.419/2024).",
+        },
+        {
+          question: "O FGTS continua sendo depositado durante o afastamento?",
+          answer:
+            "No afastamento por acidente do trabalho, que inclui a doença do trabalho reconhecida, sim: o depósito do FGTS é obrigatório (Lei 8.036/1990, art. 15, § 5º).",
+        },
+      ],
+      sections: [
+        {
+          title: "Como mostrar que o burnout tem relação com o trabalho",
+          paragraphs: [
+            "A prova costuma juntar o relatório do médico que acompanha o caso, descrevendo o quadro e a relação com o trabalho, com documentos do dia a dia: cartões de ponto, mensagens fora do horário, cobranças de metas e registros de afastamentos anteriores. Colegas que acompanharam a rotina podem ser testemunhas.",
+            "No INSS, essa relação é avaliada pela perícia. Na Justiça do Trabalho, quando há discussão sobre a garantia de emprego ou sobre indenização, o juiz pode determinar uma perícia própria.",
+          ],
+        },
+        {
+          title: "O que a empresa deve fazer para prevenir",
+          paragraphs: [
+            "A Constituição garante a redução dos riscos do trabalho por meio de normas de saúde, higiene e segurança (art. 7º, XXII). A CLT manda a empresa cumprir e fazer cumprir essas normas e instruir os empregados sobre as precauções para evitar doenças ocupacionais (art. 157, I e II).",
+            "Desde maio de 2026, com a nova redação do capítulo de gerenciamento de riscos da NR-1 (Portaria MTE 1.419/2024, com o início adiado pela Portaria MTE 765/2025), o gerenciamento de riscos ocupacionais da empresa deve abranger também os fatores de risco psicossociais relacionados ao trabalho.",
+          ],
+        },
+        {
+          title: "Quando vale pedir uma análise",
+          paragraphs: [
+            "Vale conferir quando a empresa se recusa a emitir a CAT, quando o INSS concede o benefício comum apesar dos relatórios que ligam o quadro ao trabalho, quando a demissão vem logo depois da volta do afastamento, ou quando há registros de jornadas excessivas e cobranças que contribuíram para a doença.",
+          ],
+        },
+      ],
+      titulos: { quando: "Direitos de quem tem burnout ligado ao trabalho", documentos: "Documentos que ajudam a provar", prazos: "Prazos no INSS e na Justiça do Trabalho" },
+    },
+    relatedActions: ["verbas-rescisorias"],
+    relacionadosFixos: [
+      "trabalhista/acidente-trabalho",
+      "trabalhista/estabilidade-provisoria-emprego",
+      "trabalhista/assedio-moral",
+      "trabalhista/atestado-medico-trabalho",
+    ],
+    perguntasFixas: ["o-que-e-justica-gratuita", "quanto-tempo-demora-processo-judicial"],
+    perguntasSoFixas: true,
+    // Fora dos relacionados automáticos até o veredito das apostas (15/01/2027, item 184), como o artigo do item 188.
+    foraDasSugestoes: true,
+    updatedAt: "2026-12-29",
+  },
 ];

@@ -2569,6 +2569,31 @@ export const articlesMeta: ArticleMeta[] = [
   "foraDasSugestoes": true
  },
  {
+  "id": "burnout-no-trabalho-direitos",
+  "nicheId": "trabalhista",
+  "slug": "burnout-no-trabalho-direitos",
+  "title": "Burnout no Trabalho: Afastamento pelo INSS, Estabilidade e Quando a Empresa Responde",
+  "excerpt": "A síndrome de burnout está na lista oficial de doenças do trabalho. Veja quem paga o afastamento, como ficam a CAT e o FGTS, quando há garantia de 12 meses no emprego e quando a empresa pode ter de indenizar.",
+  "metaDescription": "Burnout pode ser doença do trabalho: veja quem paga o afastamento, como fica a CAT, quando há garantia de 12 meses no emprego e quando a empresa responde.",
+  "keywords": [
+   "burnout no trabalho",
+   "síndrome de burnout direitos",
+   "burnout afastamento inss",
+   "burnout é acidente de trabalho",
+   "burnout estabilidade no emprego",
+   "burnout cat",
+   "síndrome do esgotamento profissional",
+   "burnout demissão",
+   "burnout indenização",
+   "riscos psicossociais nr-1",
+   "doença do trabalho"
+  ],
+  "updatedAt": "2026-12-29",
+  "readingTime": 7,
+  "documentsCount": 6,
+  "foraDasSugestoes": true
+ },
+ {
   "id": "rpv-precatorio-inss-falecido-quem-recebe",
   "nicheId": "previdenciario",
   "slug": "rpv-precatorio-inss-falecido-quem-recebe",

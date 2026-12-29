@@ -12,14 +12,16 @@ export const pauta2Articles: BlogArticle[] = [
   // 155 (com a Lei 15.397, de 30/04/2026, DOU de 04/05/2026, em vigor na publicação), 156,
   // 181 a 183; CPP arts. 28-A, 310 (com a Lei 15.358/2026), 313 e 322; Lei 9.099/1995 art. 89.
   // ============================================================
+  // 29/12/2026 (item 115 do SEO-LOOP): art. 155 do Código Penal conferido no Planalto; as mudanças de 2026 (Leis
+  // 15.358, 15.397 e 15.517) já estavam no texto, e o ano do título passou a 2027.
   {
     id: "furto",
     nicheId: "penal",
     slug: "furto",
-    title: "Furto: Pena em 2026, Furto Qualificado, Furto de Celular e Diferença para Roubo",
-    metaTitle: "Furto (Art. 155): Pena em 2026, Qualificado e de Celular",
+    title: "Furto: Pena em 2027, Furto Qualificado, Furto de Celular e Diferença para Roubo",
+    metaTitle: "Furto (Art. 155): Pena em 2027, Qualificado e de Celular",
     metaDescription:
-      "Furto (art. 155 do Código Penal) com as penas de 2026: simples, qualificado, de celular, privilegiado, diferença para roubo, fiança, acordo e o que fazer.",
+      "Furto (art. 155 do Código Penal) com as penas em 2027: simples, qualificado, de celular, privilegiado, diferença para roubo, fiança, acordo e o que fazer.",
     keywords: [
       "furto",
       "furto pena",
@@ -28,7 +30,8 @@ export const pauta2Articles: BlogArticle[] = [
       "diferença entre furto e roubo",
       "furto privilegiado",
       "artigo 155 código penal",
-      "furto 2026",
+      "furto 2027",
+      "pena de furto 2027",
     ],
     excerpt:
       "Furto é pegar coisa alheia sem violência nem ameaça. Desde 4 de maio de 2026 a pena do furto simples é de 1 a 6 anos de reclusão, e furtar celular, computador ou tablet passou a ter pena de 4 a 10 anos.",
@@ -57,7 +60,7 @@ export const pauta2Articles: BlogArticle[] = [
         "O furto comum é crime de ação pública incondicionada: a polícia e o Ministério Público agem mesmo sem pedido da vítima, então não há prazo de representação. As exceções dependem de representação da vítima, em 6 meses: o furto de coisa comum, entre condôminos, herdeiros ou sócios (art. 156), e o furto contra cônjuge separado, irmão, ou tio e sobrinho que moram juntos (art. 182). Quem é preso em flagrante deve ser levado ao juiz em até 24 horas.",
       faq: [
         {
-          question: "Qual a pena de furto em 2026?",
+          question: "Qual a pena de furto em 2027?",
           answer:
             "Furto simples: reclusão de 1 a 6 anos e multa, desde 4 de maio de 2026 (Lei 15.397/2026). Durante o repouso noturno, a pena aumenta de metade. Furto qualificado (rompimento de obstáculo, abuso de confiança, fraude, escalada, destreza, chave falsa, duas ou mais pessoas): 2 a 8 anos. Furto de celular ou computador, de veículo levado para outro estado ou para o exterior, de animal, de arma de fogo e furto por fraude eletrônica: 4 a 10 anos. Para fatos anteriores a 4 de maio de 2026 valem as penas antigas; no furto simples, 1 a 4 anos.",
         },
@@ -104,7 +107,7 @@ export const pauta2Articles: BlogArticle[] = [
       ],
       sections: [
         {
-          title: "Furto simples e as penas de 2026",
+          title: "Furto simples e as penas desde maio de 2026",
           paragraphs: [
             "O furto simples é pegar coisa alheia móvel sem violência ou ameaça. Desde 4 de maio de 2026, data em que a Lei 15.397/2026 foi publicada e entrou em vigor, a pena é de reclusão de 1 a 6 anos e multa. Se o furto acontece durante o repouso noturno, a pena aumenta de metade (art. 155, § 1º).",
             "A lei penal mais grave não alcança fatos anteriores: a Constituição só permite que a lei penal volte no tempo para beneficiar o réu (art. 5º, XL), e o Código Penal manda aplicar a lei posterior mais favorável aos fatos anteriores (art. 2º). Por isso, para furtos cometidos até 3 de maio de 2026, a pena do furto simples continua de 1 a 4 anos, e o aumento do repouso noturno continua de um terço.",
@@ -148,7 +151,7 @@ export const pauta2Articles: BlogArticle[] = [
       ],
     },
     relatedActions: ["crimes-patrimoniais", "defesa-flagrante"],
-    updatedAt: "2026-11-08",
+    updatedAt: "2026-12-29",
   },
 
   // ============================================================

@@ -1954,9 +1954,9 @@ export const articlesMeta: ArticleMeta[] = [
   "id": "furto",
   "nicheId": "penal",
   "slug": "furto",
-  "title": "Furto: Pena em 2026, Furto Qualificado, Furto de Celular e Diferença para Roubo",
+  "title": "Furto: Pena em 2027, Furto Qualificado, Furto de Celular e Diferença para Roubo",
   "excerpt": "Furto é pegar coisa alheia sem violência nem ameaça. Desde 4 de maio de 2026 a pena do furto simples é de 1 a 6 anos de reclusão, e furtar celular, computador ou tablet passou a ter pena de 4 a 10 anos.",
-  "metaDescription": "Furto (art. 155 do Código Penal) com as penas de 2026: simples, qualificado, de celular, privilegiado, diferença para roubo, fiança, acordo e o que fazer.",
+  "metaDescription": "Furto (art. 155 do Código Penal) com as penas em 2027: simples, qualificado, de celular, privilegiado, diferença para roubo, fiança, acordo e o que fazer.",
   "keywords": [
    "furto",
    "furto pena",
@@ -1965,9 +1965,10 @@ export const articlesMeta: ArticleMeta[] = [
    "diferença entre furto e roubo",
    "furto privilegiado",
    "artigo 155 código penal",
-   "furto 2026"
+   "furto 2027",
+   "pena de furto 2027"
   ],
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-12-29",
   "readingTime": 11,
   "documentsCount": 5
  },

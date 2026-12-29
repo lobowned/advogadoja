@@ -1076,7 +1076,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       "Advogado de INSS em Vitória da Conquista: aposentadoria especial da saúde, BPC/LOAS, auxílio por incapacidade e pensão por morte. Subseção Federal local.",
     h1: "Advogado previdenciário (INSS) em Vitória da Conquista",
     intro:
-      "Vitória da Conquista é polo regional de saúde e de ensino superior. Muitos trabalhadores aqui têm tempo especial que o INSS costuma não reconhecer de primeira: enfermagem, técnicos de laboratório, professores universitários, motoristas.",
+      "Vitória da Conquista é polo regional de saúde e de ensino superior. Muitos trabalhadores aqui têm tempo especial que o INSS costuma não reconhecer de primeira, como os de enfermagem, os técnicos de laboratório e os motoristas.",
     sections: [
       {
         h2: "Tempo especial em hospital e laboratório",
@@ -1084,9 +1084,10 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
           "Enfermeiros, técnicos de enfermagem, farmacêuticos de hospital e trabalhadores de laboratórios podem ter contato com agentes biológicos. Com PPP (Perfil Profissiográfico Previdenciário) emitido pelo empregador descrevendo a exposição, é possível pedir aposentadoria especial ou converter o tempo especial em comum para períodos até 13/11/2019. PPP incompleto ou sem metodologia é uma das causas mais comuns de indeferimento.",
       },
       {
+        // Constituição, art. 201, § 8º, conferido no Planalto em 29/12/2026 (item 180 do SEO-LOOP): só educação infantil, ensino fundamental e médio.
         h2: "Professor e segurado especial da zona rural",
         body:
-          "Professor com tempo de magistério tem regra própria de aposentadoria (art. 201, §8º, da Constituição). Trabalhador rural das cidades da região em volta de Conquista, se segurado especial, se aposenta por idade sem exigência de contribuição formal, bastando comprovar a atividade rural pelo tempo exigido (Lei 8.213/1991, art. 48).",
+          "Professor da educação infantil e dos ensinos fundamental e médio tem regra própria: na regra permanente, a idade mínima para se aposentar é 5 anos menor (art. 201, § 8º, da Constituição). Professor universitário segue a regra geral. Trabalhador rural das cidades da região em volta de Conquista, se segurado especial, se aposenta por idade sem exigência de contribuição formal, bastando comprovar a atividade rural pelo tempo exigido (Lei 8.213/1991, art. 48).",
       },
       {
         h2: "Ação na Subseção Federal de Vitória da Conquista",

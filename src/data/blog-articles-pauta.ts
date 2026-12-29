@@ -889,6 +889,11 @@ export const pautaArticles: BlogArticle[] = [
   // no Planalto, com a Lei 15.157/2025). Revisto em 08/11/2026: análise só por documentos limitada a
   // 30 dias pela Lei 15.265/2025 (art. 60, §§ 11-F a 11-I), ampliada por ato do Executivo para até
   // 90 dias no novo Atestmed (notícia do Ministério da Previdência de 22/04/2026, atualizada em 26/10/2026).
+  // Revisto em 29/12/2026 (item 201): o limite é a soma dos benefícios concedidos só por documentos. Lidas no DOU as
+  // Portarias Conjuntas MPS/INSS 13/2026 (arts. 2º, 3º e 6º, VI: 30 dias; novo pedido por documentos só 30 dias
+  // depois de negado), 14/2026 (90 dias, excepcional e transitório), 43/2026 (prorrogação por 365 dias) e 54/2026
+  // (reanálise em 10 dias). Página na aposta de 29/12: só a correção jurídica; metaTitle, metaDescription e data
+  // (updatedAt) iguais, porque a data nova muda o desempate dos relacionados de páginas em aposta.
   // ============================================================
   {
     id: "pericia-inss",
@@ -911,7 +916,7 @@ export const pautaArticles: BlogArticle[] = [
       "A perícia médica decide se a pessoa está incapaz para o trabalho. Veja como pedir pelo Meu INSS, o que o atestado precisa ter, quando o INSS decide só com documentos, o que levar e o que fazer se o benefício for negado.",
     content: {
       intro:
-        "Em resumo: a perícia médica do INSS avalia se a doença ou lesão deixa a pessoa incapaz para o trabalho ou para a atividade habitual. O pedido é feito todo pela internet, no Meu INSS (\"Benefício por incapacidade\" e depois \"Pedir novo benefício\"), ou pelo telefone 135. O atestado ou laudo precisa ter nome completo, data, período de repouso estimado, assinatura do profissional com registro no conselho e a doença ou o CID; em afastamentos de até 180 dias, o INSS pode decidir só com esse documento ou chamar para perícia. O empregado recebe da empresa os primeiros 15 dias. Se o benefício for negado, dá para recorrer em 30 dias, fazer novo pedido com novos documentos ou ir ao Juizado Especial Federal.",
+        "Em resumo: a perícia médica do INSS avalia se a doença ou lesão deixa a pessoa incapaz para o trabalho ou para a atividade habitual. O pedido é feito todo pela internet, no Meu INSS (\"Benefício por incapacidade\" e depois \"Pedir novo benefício\"), ou pelo telefone 135. O atestado ou laudo precisa ter nome completo, data, assinatura do profissional com registro no conselho e a doença ou o CID, e convém que traga o período de repouso estimado; enquanto a soma dos benefícios concedidos só com documentos não passa de 90 dias, o INSS pode decidir só com esse documento ou chamar para perícia. O empregado recebe da empresa os primeiros 15 dias. Se o benefício for negado, dá para recorrer em 30 dias, fazer novo pedido com novos documentos ou ir ao Juizado Especial Federal.",
       whatIs:
         "É o exame feito por um perito médico federal para verificar se existe incapacidade e por quanto tempo. Ela é exigida no auxílio por incapacidade temporária (o antigo auxílio-doença), na aposentadoria por incapacidade permanente e no auxílio-acidente; no BPC/LOAS da pessoa com deficiência há avaliação médica e social. A perícia não avalia só o diagnóstico: avalia o que a doença impede você de fazer no seu trabalho.",
       whenYouHaveRight: [
@@ -936,7 +941,7 @@ export const pautaArticles: BlogArticle[] = [
         {
           question: "Como funciona a perícia do INSS?",
           answer:
-            "Você pede o benefício no Meu INSS e envia o atestado ou laudo. Quando o atestado recomenda afastamento de até 90 dias (limite do novo Atestmed, em vigor desde março de 2026), o INSS pode conceder só com a análise do documento; se ele não bastar, você é chamado para a perícia, em que um perito médico federal examina você e os documentos e decide se há incapacidade e por quanto tempo. O resultado aparece no Meu INSS, em \"Consultar pedidos\".",
+            "Você pede o benefício no Meu INSS e envia o atestado ou laudo. O INSS pode conceder só com a análise do documento enquanto a soma dos benefícios concedidos dessa forma, mesmo em pedidos separados, não passa de 90 dias (limite ampliado em março de 2026 e prorrogado em setembro); se o documento não bastar, ou se esse limite já foi atingido, você é chamado para a perícia, em que um perito médico federal examina você e os documentos e decide se há incapacidade e por quanto tempo. O resultado aparece no Meu INSS, em \"Consultar pedidos\".",
         },
         {
           question: "O que levar na perícia do INSS?",
@@ -946,7 +951,7 @@ export const pautaArticles: BlogArticle[] = [
         {
           question: "O INSS pode conceder o benefício sem perícia presencial?",
           answer:
-            "Sim, no auxílio por incapacidade temporária. Quando o atestado recomenda afastamento de até 90 dias, o INSS pode decidir só com o atestado ou laudo enviado pelo Meu INSS; antes de março de 2026 esse limite era de 60 dias, e a lei permite ao governo mudá-lo (art. 60, §§ 11-F e 11-I, da Lei 8.213/1991). Por isso o documento precisa estar completo e legível: nome, data de emissão, período estimado de repouso, assinatura e carimbo com registro do profissional e a doença ou o CID.",
+            "Sim, no auxílio por incapacidade temporária. O INSS pode decidir só com o atestado ou laudo enviado pelo Meu INSS enquanto a soma dos benefícios concedidos dessa forma, mesmo em pedidos separados, não passa de 90 dias. A regra fixa é de 30 dias (Portaria Conjunta MPS/INSS 13/2026); os 90 dias valem de forma excepcional e transitória desde março de 2026 e foram prorrogados por 365 dias em setembro de 2026 (Portarias Conjuntas MPS/INSS 14/2026 e 43/2026), e a lei permite ao governo mudar esse limite (art. 60, §§ 11-F e 11-I, da Lei 8.213/1991). Por isso o documento precisa estar completo e legível: nome, data de emissão, a doença ou o CID, assinatura e identificação do profissional, com o registro no conselho ou carimbo; o período estimado de repouso ajuda na análise.",
         },
         {
           question: "Quanto tempo demora o resultado?",
@@ -956,7 +961,7 @@ export const pautaArticles: BlogArticle[] = [
         {
           question: "A perícia negou o benefício. O que fazer?",
           answer:
-            "Leia o motivo na decisão do Meu INSS. Se faltou documento ou o atestado estava incompleto, um novo pedido bem instruído pode resolver. Se o perito concluiu que não há incapacidade, cabe recurso à Junta de Recursos em 30 dias ou ação no Juizado Especial Federal, em que um perito nomeado pelo juiz faz um novo exame.",
+            "Leia o motivo na decisão do Meu INSS. Se a negativa veio da análise só dos documentos, dá para pedir a reanálise em até 10 dias da ciência da decisão, com documentos novos, antes do recurso (quem recorre antes perde essa opção); um novo pedido só por documentos é aceito 30 dias depois da decisão. Se o perito concluiu que não há incapacidade, cabe recurso à Junta de Recursos em 30 dias ou ação no Juizado Especial Federal, em que um perito nomeado pelo juiz faz um novo exame.",
         },
         {
           question: "Como pedir a prorrogação do benefício?",
@@ -984,7 +989,7 @@ export const pautaArticles: BlogArticle[] = [
           title: "Como pedir e como funciona a análise",
           paragraphs: [
             "No Meu INSS (site ou aplicativo), entre com a conta gov.br, procure \"Benefício por incapacidade\" e escolha \"Pedir novo benefício\". O pedido começa todo pela internet; o telefone 135 atende de segunda a sábado, das 7h às 22h, e agenda atendimento presencial quando necessário. Empregados com carteira recebem os primeiros 15 dias de afastamento da empresa; o INSS paga a partir do 16º dia.",
-            "Quando o atestado recomenda afastamento de até 90 dias, o INSS pode conceder o benefício só com a análise do atestado ou laudo enviado (novo Atestmed, desde março de 2026). Se o documento não for suficiente, ou se o caso exigir, a pessoa é chamada para a perícia presencial, que também define se a incapacidade é temporária ou permanente.",
+            "O INSS pode conceder o benefício só com a análise do atestado ou laudo enviado enquanto a soma dos benefícios concedidos dessa forma não passa de 90 dias (limite excepcional e transitório desde março de 2026). Se o documento não for suficiente, ou se o caso exigir, a pessoa é chamada para a perícia presencial, que também define se a incapacidade é temporária ou permanente.",
           ],
         },
         {
@@ -1011,7 +1016,7 @@ export const pautaArticles: BlogArticle[] = [
         {
           title: "Se o benefício for negado",
           paragraphs: [
-            "Primeiro, leia o motivo. Atestado sem período de repouso, sem CID ou sem assinatura legível é causa frequente de negativa por documento, e um novo pedido com o atestado completo resolve. Se o perito concluiu que não há incapacidade, há dois caminhos: recurso à Junta de Recursos, em 30 dias, ou ação na Justiça.",
+            "Primeiro, leia o motivo. Atestado sem CID ou sem a assinatura e a identificação legíveis do profissional pode levar à negativa por documento; nesse caso, dá para pedir a reanálise em até 10 dias, com o atestado completo, antes do recurso (Portaria Conjunta MPS/INSS 54/2026). Se o perito concluiu que não há incapacidade, há dois caminhos: recurso à Junta de Recursos, em 30 dias, ou ação na Justiça.",
             "No processo, o juiz nomeia um perito próprio, que não é do INSS, e os laudos do seu médico assistente ajudam a orientar o exame. Onde entrar com a ação na Bahia está na seção seguinte.",
           ],
         },

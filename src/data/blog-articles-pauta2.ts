@@ -1103,7 +1103,10 @@ export const pauta2Articles: BlogArticle[] = [
   // e 15.377/2026); Lei 8.213/1991 art. 60 (com a Lei 15.265/2025); Decreto 3.048/1999 art. 75;
   // Lei 5.081/1966 art. 6º, III; Resolução CFM 2.381/2024 (DOU de 02/07/2024), arts. 2º, 4º e 5º,
   // que revogou a Resolução CFM 1.658/2002; notícia do Ministério da Previdência sobre o novo
-  // Atestmed (22/04/2026, atualizada em 26/10/2026).
+  // Atestmed (22/04/2026, atualizada em 26/10/2026). Revisto em 29/12/2026 (item 201): o limite da análise só por
+  // documentos é a soma dos benefícios concedidos assim (Portarias Conjuntas MPS/INSS 13/2026, art. 3º, 14/2026 e
+  // 43/2026, lidas no DOU). Data (updatedAt) mantida: a nova tirava o link de estabilidade-provisoria-emprego para
+  // trabalhei-sem-carteira-assinada-como-provar, que está na aposta de 29/12.
   // ============================================================
   {
     id: "atestado-medico-trabalho",
@@ -1175,7 +1178,7 @@ export const pauta2Articles: BlogArticle[] = [
         {
           question: "Atestado de mais de 15 dias: quem paga?",
           answer:
-            "A empresa paga os primeiros 15 dias; a partir do 16º, o INSS paga o auxílio por incapacidade temporária, pedido pelo Meu INSS (art. 60 da Lei 8.213/1991). Desde março de 2026, atestados que recomendam até 90 dias podem ser analisados só por documentos, sem perícia presencial, no novo Atestmed.",
+            "A empresa paga os primeiros 15 dias; a partir do 16º, o INSS paga o auxílio por incapacidade temporária, pedido pelo Meu INSS (art. 60 da Lei 8.213/1991). Desde março de 2026, o INSS pode conceder só pela análise dos documentos, sem perícia presencial, enquanto a soma dos benefícios concedidos dessa forma não passa de 90 dias.",
         },
         {
           question: "Atestados seguidos da mesma doença se somam?",
@@ -1225,7 +1228,7 @@ export const pauta2Articles: BlogArticle[] = [
         {
           title: "Mais de 15 dias: o INSS entra",
           paragraphs: [
-            "A partir do 16º dia de afastamento, o empregado deve pedir o auxílio por incapacidade temporária no Meu INSS. Desde março de 2026, com o novo Atestmed, atestados que recomendam até 90 dias podem ser analisados só pelos documentos; acima disso, ou se o documento não bastar, há perícia. Se o pedido for feito com mais de 30 dias de afastamento, o benefício é pago a partir da data do pedido.",
+            "A partir do 16º dia de afastamento, o empregado deve pedir o auxílio por incapacidade temporária no Meu INSS. Desde março de 2026, o INSS pode conceder só pela análise dos documentos enquanto a soma dos benefícios concedidos dessa forma não passa de 90 dias (limite excepcional e transitório; a regra fixa é de 30 dias); acima disso, ou se o documento não bastar, há perícia. Se o pedido for feito com mais de 30 dias de afastamento, o benefício é pago a partir da data do pedido.",
             "Se a doença ou o acidente tem relação com o trabalho, a empresa deve emitir a Comunicação de Acidente de Trabalho (CAT), e o benefício acidentário garante estabilidade de 12 meses depois da alta (art. 118 da Lei 8.213/1991). Durante o benefício do INSS, o contrato fica suspenso.",
           ],
         },

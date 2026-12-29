@@ -3,6 +3,9 @@
 const U = "2026-11-05";
 
 const expansions: Record<string, ArticleExpansion> = {
+  // Revisto em 29/12/2026 (item 201): limite da análise só por documentos e reanálise em 10 dias (Portarias Conjuntas
+  // MPS/INSS 13/2026, 14/2026, 43/2026 e 54/2026, lidas no DOU). Data mantida: a nova mexia nos relacionados de
+  // páginas em aposta; o item 202 reescreve o artigo.
   "previdenciario/auxilio-doenca": {
     updatedAt: "2026-11-08",
     sections: [
@@ -18,7 +21,7 @@ const expansions: Record<string, ArticleExpansion> = {
         title: "Passo a passo para pedir pelo Meu INSS",
         paragraphs: [
           "Entre no site ou aplicativo Meu INSS com a conta Gov.br. Na busca, digite benefício por incapacidade e escolha a opção de pedido. O sistema pergunta se você quer enviar os documentos médicos para análise documental (o chamado Atestmed) ou agendar perícia presencial.",
-          "Na análise documental, você anexa atestado ou laudo legível, com nome completo, data, CID ou descrição da doença, tempo estimado de afastamento, assinatura e número do conselho do médico. Desde março de 2026, com o novo Atestmed, essa via vale para atestados que recomendam afastamento de até 90 dias (antes, 60). Se o documento estiver incompleto, o pedido costuma ser negado ou convertido em perícia. Na perícia presencial, leve todos os originais e chegue com antecedência.",
+          "Na análise documental, você anexa atestado ou laudo legível, com nome completo, data, CID ou descrição da doença, assinatura e número do conselho do médico e, de preferência, o tempo estimado de afastamento. Desde março de 2026, essa via vale enquanto a soma dos benefícios concedidos só por documentos, mesmo em pedidos separados, não passa de 90 dias (limite excepcional e transitório; a regra fixa é de 30 dias). Se o documento estiver incompleto, o pedido costuma ser negado ou convertido em perícia. Na perícia presencial, leve todos os originais e chegue com antecedência.",
           "Depois do pedido, acompanhe pela opção Consultar pedidos. O resultado aparece ali, com a data de cessação do benefício (DCB). Se você continuar incapaz quando a data estiver perto, faça o pedido de prorrogação nos 15 dias finais antes da cessação, também pelo Meu INSS ou pelo telefone 135.",
         ],
       },
@@ -57,7 +60,7 @@ const expansions: Record<string, ArticleExpansion> = {
       },
       {
         question: "Posso pedir auxílio-doença sem perícia?",
-        answer: "Sim, quando o atestado recomenda afastamento de até 90 dias (novo Atestmed, desde março de 2026). O Meu INSS permite enviar atestado ou laudo para análise documental. Se o documento for considerado insuficiente, o INSS pode negar ou exigir perícia presencial.",
+        answer: "Sim, pela análise documental: o Meu INSS permite enviar atestado ou laudo, e o INSS pode conceder só com ele enquanto a soma dos benefícios concedidos dessa forma não passa de 90 dias (limite excepcional e transitório desde março de 2026). Se o documento for considerado insuficiente, o INSS pode negar ou exigir perícia presencial; se negar, dá para pedir a reanálise dos documentos em até 10 dias, antes do recurso.",
       },
       {
         question: "O que fazer quando o auxílio-doença acaba e eu ainda estou doente?",

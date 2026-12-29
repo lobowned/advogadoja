@@ -350,7 +350,7 @@ export const articlesMeta: ArticleMeta[] = [
    "BPC incapacidade"
   ],
   "updatedAt": "2026-11-08",
-  "readingTime": 6,
+  "readingTime": 7,
   "documentsCount": 6
  },
  {
@@ -1914,7 +1914,7 @@ export const articlesMeta: ArticleMeta[] = [
    "perícia médica inss"
   ],
   "updatedAt": "2026-12-28",
-  "readingTime": 9,
+  "readingTime": 10,
   "documentsCount": 6
  },
  {

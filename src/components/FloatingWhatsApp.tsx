@@ -44,11 +44,17 @@ export const FloatingWhatsApp = () => {
   // Nas páginas das duas áreas a mensagem já diz o assunto.
   const rota = location.pathname;
   const ehOutraMateria = /contrato|distrato|aluguel|pensao-alimenticia|calculadora-pensao$/.test(rota);
-  const mensagem = ehOutraMateria
-    ? DEFAULT_MESSAGE
+  const assuntoDaRota: 'trab' | 'prev' | null = ehOutraMateria
+    ? null
     : /trabalhista|verbas-rescis|rescisao-indireta|fgts|horas-extras|insalubridade|seguro-desemprego|demiss/.test(rota)
-      ? "Olá! Preciso de orientação sobre um problema trabalhista."
+      ? 'trab'
       : /previdenci|inss|bpc|loas|aposentadoria|auxilio-doenca|auxilio-acidente|pensao-morte|pensao-por-morte/.test(rota)
+        ? 'prev'
+        : null;
+  const mensagem =
+    assuntoDaRota === 'trab'
+      ? "Olá! Preciso de orientação sobre um problema trabalhista."
+      : assuntoDaRota === 'prev'
         ? "Olá! Preciso de orientação sobre um benefício do INSS."
         : DEFAULT_MESSAGE;
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(mensagem)}`;
@@ -57,9 +63,21 @@ export const FloatingWhatsApp = () => {
     // Artigos, perguntas e guias: a mensagem diz a página lida, para a equipe saber qual página trouxe o contato
     // (origem "site: <título>" na planilha do atendimento). O título vem da aba, que já está certo na hora do clique.
     // O endereço é montado de novo a cada clique, para não sobrar o título de uma página vista antes.
+    // A página da pergunta marca a área (data-area-da-pagina), que vale mais que o endereço: nem todo endereço tem a
+    // palavra da área (perdao-das-dividas-do-mei é do INSS).
+    const areaMarcada = document.querySelector('[data-area-da-pagina]')?.getAttribute('data-area-da-pagina');
+    const assunto: 'trab' | 'prev' | null = areaMarcada
+      ? areaMarcada === 'trabalhista' ? 'trab' : areaMarcada === 'previdenciario' ? 'prev' : null
+      : assuntoDaRota;
     let destino = whatsappUrl;
-    if (/^\/(artigos|perguntas|guia)\//.test(rota) && !ehOutraMateria) {
-      const pedido = mensagem === DEFAULT_MESSAGE ? "preciso de orientação." : mensagem.replace("Olá! Preciso", "preciso");
+    // Com a área marcada, a página lida vai sempre na mensagem, como no botão do meio da pergunta.
+    if (/^\/(artigos|perguntas|guia)\//.test(rota) && (Boolean(areaMarcada) || !ehOutraMateria)) {
+      const pedido =
+        assunto === 'trab'
+          ? "preciso de orientação sobre um problema trabalhista."
+          : assunto === 'prev'
+            ? "preciso de orientação sobre um benefício do INSS."
+            : "preciso de orientação.";
       const texto = mensagemDaPagina(document.title, pedido);
       if (texto) destino = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(texto)}`;
     }
@@ -69,10 +87,8 @@ export const FloatingWhatsApp = () => {
       trackWhatsAppConversion();
     }
     // Páginas das duas áreas de campanha contam a conversão da área.
-    const p = location.pathname;
-    if (/contrato|distrato|aluguel|pensao-alimenticia|calculadora-pensao$/.test(p)) return;
-    if (/trabalhista|verbas-rescis|rescisao-indireta|fgts|horas-extras|insalubridade|seguro-desemprego|demiss/.test(p)) trackWhatsappClick('whatsapp_click_trab', 'flutuante');
-    else if (/previdenci|inss|bpc|loas|aposentadoria|auxilio-doenca|auxilio-acidente|pensao-morte|pensao-por-morte/.test(p)) trackWhatsappClick('whatsapp_click_prev', 'flutuante');
+    if (assunto === 'trab') trackWhatsappClick('whatsapp_click_trab', 'flutuante');
+    else if (assunto === 'prev') trackWhatsappClick('whatsapp_click_prev', 'flutuante');
   };
 
   return (

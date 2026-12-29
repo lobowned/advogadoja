@@ -337,7 +337,8 @@ const FAQQuestion = () => {
 
           <div className="grid lg:grid-cols-3 gap-8">
             {/* Main Content */}
-            <article className="lg:col-span-2 space-y-6">
+            {/* data-area-da-pagina: o botão verde flutuante usa a área da pergunta, e não só o endereço */}
+            <article className="lg:col-span-2 space-y-6" data-area-da-pagina={faq.area}>
               <Card>
                 <CardContent className="p-6 lg:p-8">
                   {/* Header */}

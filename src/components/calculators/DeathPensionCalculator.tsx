@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { PISO_INSS, ANO_SALARIO_MINIMO, brl } from "@/data/valores-vigentes";
+import { PISO_INSS, ANO_SALARIO_MINIMO, TETO_INSS, ANO_TETO_INSS, brl } from "@/data/valores-vigentes";
+import { calcularPensaoMorte } from "@/lib/calculo-pensao-morte";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
@@ -18,6 +19,7 @@ const DeathPensionCalculator = () => {
   const [numDependentes, setNumDependentes] = useState("");
   const [tipoDependente, setTipoDependente] = useState("");
   const [idadeConjuge, setIdadeConjuge] = useState("");
+  const [dependenteInvalido, setDependenteInvalido] = useState("nao");
   const [isCalculating, setIsCalculating] = useState(false);
   const [result, setResult] = useState<CalculationResult | null>(null);
 
@@ -35,19 +37,14 @@ const DeathPensionCalculator = () => {
     
     setTimeout(() => {
       const beneficio = parseValue(valorBeneficio);
-      const dependentes = parseNumber(numDependentes);
+      const dependentes = Math.max(1, parseNumber(numDependentes));
       const idade = parseNumber(idadeConjuge);
-      
-      // Cálculo da pensão por morte pós-reforma (2019)
-      // Base: 50% + 10% por dependente (máx 100%)
-      let percentualBase = 50 + (dependentes * 10);
-      percentualBase = Math.min(percentualBase, 100);
-      
-      const valorPensao = beneficio * (percentualBase / 100);
-      
-      // Cota por dependente
-      const cotaPorDependente = valorPensao / dependentes;
-      
+      const comInvalido = tipoDependente === "filho_invalido" || dependenteInvalido === "sim";
+
+      // Emenda Constitucional 103/2019, art. 23 (50% + 10 pontos por dependente; 100% com dependente
+      // inválido ou com deficiência intelectual, mental ou grave) e Lei 8.213/1991, art. 33 (piso e teto).
+      const pensao = calcularPensaoMorte(beneficio, dependentes, comInvalido, PISO_INSS, TETO_INSS);
+
       // Duração para cônjuge: Lei 8.213/1991, art. 77, § 2º, V, com as idades da Portaria ME 424/2020
       // (óbitos desde 01/01/2021). Lido em gov.br/inss em 15/12/2026.
       let duracao = "";
@@ -62,48 +59,58 @@ const DeathPensionCalculator = () => {
       } else if (tipoDependente === "filho_menor") {
         duracao = "Até os 21 anos";
       } else if (tipoDependente === "filho_invalido") {
-        duracao = "Enquanto durar a invalidez";
+        duracao = "Enquanto durar a invalidez ou a deficiência";
       } else {
         duracao = "Conforme tipo de dependência";
       }
 
-      const pisoINSS = PISO_INSS;
-      const valorFinal = Math.max(valorPensao, pisoINSS);
-
-      const items = [
+      const items: CalculationResult["items"] = [
         {
           label: "Valor Base do Falecido",
-          value: beneficio,
-          description: "Aposentadoria ou salário de contribuição"
+          value: pensao.base,
+          description: pensao.limitadoAoTeto
+            ? `Limitado ao teto do INSS (${brl(TETO_INSS)} em ${ANO_TETO_INSS}): nenhum benefício passa dele`
+            : "Aposentadoria ou salário de contribuição",
         },
         {
           label: "Percentual da Pensão",
-          value: percentualBase,
-          description: `50% + 10% × ${dependentes} dependente(s)`,
+          value: pensao.percentual,
+          description: comInvalido
+            ? "100%, porque há dependente inválido ou com deficiência intelectual, mental ou grave (Emenda Constitucional 103/2019, art. 23, § 2º)"
+            : `50% + 10% × ${dependentes} dependente(s), até 100% (Emenda Constitucional 103/2019, art. 23)`,
           format: "percent" as const,
         },
+      ];
+      if (pensao.pisoAplicado) {
+        items.push({
+          label: "Piso do INSS",
+          value: PISO_INSS,
+          description: `A pensão não fica abaixo do salário mínimo (${brl(PISO_INSS)} em ${ANO_SALARIO_MINIMO})`,
+        });
+      }
+      items.push(
         {
           label: "Cota por Dependente",
-          value: cotaPorDependente,
-          description: `Divisão entre ${dependentes} dependente(s)`
+          value: pensao.cotaPorDependente,
+          description: `Valor final dividido entre ${dependentes} dependente(s)`,
         },
         {
           label: "Duração estimada",
           value: 0,
           description: duracao,
           format: "text" as const,
-        }
-      ];
+        },
+      );
 
       setResult({
-        total: valorFinal,
+        total: pensao.valorFinal,
         items
       });
       setIsCalculating(false);
     }, 800);
   };
 
-  const isValid = valorBeneficio && numDependentes && tipoDependente && (tipoDependente !== "conjuge" || parseNumber(idadeConjuge) > 0);
+  const isValid = valorBeneficio && parseNumber(numDependentes) >= 1 && tipoDependente && (tipoDependente !== "conjuge" || parseNumber(idadeConjuge) > 0);
 
   return (
     <div className="space-y-8">
@@ -142,7 +149,7 @@ const DeathPensionCalculator = () => {
               <SelectContent>
                 <SelectItem value="conjuge">Cônjuge/Companheiro(a)</SelectItem>
                 <SelectItem value="filho_menor">Filho(a) menor de 21 anos</SelectItem>
-                <SelectItem value="filho_invalido">Filho(a) inválido/deficiente</SelectItem>
+                <SelectItem value="filho_invalido">Filho(a) inválido(a) ou com deficiência</SelectItem>
                 <SelectItem value="pais">Pais (se dependentes)</SelectItem>
               </SelectContent>
             </Select>
@@ -160,6 +167,21 @@ const DeathPensionCalculator = () => {
               min={18}
               max={100}
             />
+          )}
+
+          {tipoDependente && tipoDependente !== "filho_invalido" && (
+            <div className="space-y-2">
+              <Label htmlFor="dependenteInvalido">Algum dependente inválido ou com deficiência?</Label>
+              <Select value={dependenteInvalido} onValueChange={setDependenteInvalido}>
+                <SelectTrigger id="dependenteInvalido">
+                  <SelectValue placeholder="Selecione" />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="nao">Não</SelectItem>
+                  <SelectItem value="sim">Sim: inválido ou com deficiência intelectual, mental ou grave (100%)</SelectItem>
+                </SelectContent>
+              </Select>
+            </div>
           )}
         </div>
 
@@ -187,12 +209,12 @@ const DeathPensionCalculator = () => {
       <Card className="p-6 bg-emerald-50 dark:bg-emerald-950/20 border-emerald-200 dark:border-emerald-800">
         <h3 className="font-semibold mb-3">Regras da Pensão por Morte (Pós-Reforma 2019)</h3>
         <ul className="text-sm text-muted-foreground space-y-2">
-          <li>• <strong>Cálculo:</strong> 50% do valor + 10% por dependente (máximo 100%)</li>
+          <li>• <strong>Cálculo:</strong> 50% do valor + 10% por dependente (máximo 100%); 100% se houver dependente inválido ou com deficiência intelectual, mental ou grave</li>
           <li>• <strong>Piso:</strong> 1 salário mínimo ({brl(PISO_INSS)} em {ANO_SALARIO_MINIMO})</li>
           <li>• <strong>Cônjuge:</strong> de 3 anos a vitalícia, conforme a idade na data do óbito (vitalícia a partir de 45 anos); em regra, 4 meses se não havia 18 contribuições ou 2 anos de casamento ou união</li>
           <li>• <strong>Filhos:</strong> até 21 anos, mesmo que esteja na faculdade</li>
-          <li>• <strong>Filhos inválidos:</strong> enquanto durar a invalidez</li>
-          <li>• <strong>Importante:</strong> cada dependente recebe uma cota-parte</li>
+          <li>• <strong>Filhos inválidos ou com deficiência intelectual, mental ou grave:</strong> enquanto durar a condição</li>
+          <li>• <strong>Importante:</strong> cada dependente recebe uma cota-parte; quando um perde o direito, a cota dele não passa aos demais, e a pensão só continua em 100% se restarem cinco ou mais</li>
         </ul>
       </Card>
     </div>

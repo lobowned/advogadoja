@@ -157,10 +157,12 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     url: `${BASE_URL}/calculadora-aposentadoria`,
     category: "previdenciario",
     features: ["Idade Mínima", "Tempo Contribuição", "Valor Benefício", "Regras Pós-Reforma"],
+    // Respostas conferidas no Planalto em 29/12/2026: Emenda Constitucional 103/2019, arts. 3º, 15 a 20 e 26;
+    // Constituição Federal, art. 201, § 7º; Lei 8.213/1991, art. 33 (item 143 do SEO-LOOP).
     faqs: [
-      { question: "Qual a idade mínima para aposentar?", answer: "Após a reforma de 2019, a idade mínima é 65 anos para homens e 62 anos para mulheres, com 15 anos de contribuição. O homem que começou a contribuir depois de 13/11/2019 precisa de 20 anos (Emenda 103/2019, arts. 18 e 19)." },
-      { question: "Como é calculado o valor da aposentadoria?", answer: "O valor é 60% da média de todos os salários de contribuição desde julho/1994, mais 2% para cada ano que exceder 20 anos de contribuição (homens) ou 15 anos (mulheres)." },
-      { question: "Existe aposentadoria por tempo de contribuição?", answer: "A aposentadoria exclusivamente por tempo de contribuição foi extinta pela reforma. Agora é necessário cumprir também a idade mínima, exceto para quem tem direito às regras de transição." }
+      { question: "Qual a idade mínima para aposentar?", answer: "Depois da reforma de 2019, a regra geral é 65 anos para homens e 62 para mulheres, com 15 anos de contribuição; o homem que se filiou ao INSS depois de 13/11/2019 precisa de 20 anos (Emenda Constitucional 103/2019, arts. 18 e 19). Trabalhadores rurais e quem trabalha em regime de economia familiar, como o produtor rural, o garimpeiro e o pescador artesanal, se aposentam por idade aos 60 anos, se homem, e aos 55, se mulher (Constituição Federal, art. 201, § 7º, II)." },
+      { question: "Como é calculado o valor da aposentadoria?", answer: "Pela regra da reforma, o valor é 60% da média de todos os salários de contribuição desde julho de 1994, mais 2 pontos percentuais por ano de contribuição acima de 20 anos, para homens, ou acima de 15 anos, para mulheres (Emenda Constitucional 103/2019, art. 26, §§ 2º e 5º). Contribuições que baixam a média podem ser descartadas, desde que se mantenha o tempo mínimo exigido, mas o tempo descartado deixa de contar para qualquer fim, inclusive para os pontos a mais (art. 26, § 6º). O benefício não fica abaixo do salário mínimo nem acima do teto do INSS (Lei 8.213/1991, art. 33)." },
+      { question: "Existe aposentadoria por tempo de contribuição?", answer: "Para quem se filiou ao INSS depois de 13/11/2019, não: a aposentadoria passou a exigir idade mínima. Quem já contribuía antes pode usar as regras de transição da Emenda Constitucional 103/2019: pontos, que somam idade e tempo de contribuição (art. 15); idade mínima que sobe 6 meses por ano (art. 16); pedágio de 50%, sem idade mínima, para quem em 13/11/2019 tinha mais de 28 anos de contribuição, se mulher, ou 33, se homem (art. 17); e pedágio de 100%, com 57 anos de idade, se mulher, ou 60, se homem (art. 20). Quem já tinha cumprido os requisitos até 13/11/2019 mantém o direito de se aposentar pela regra antiga (art. 3º)." }
     ]
   },
   "pensao-morte": {
@@ -173,10 +175,12 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     url: `${BASE_URL}/calculadora-pensao-morte`,
     category: "previdenciario",
     features: ["Valor Benefício", "Cota Dependentes", "Duração", "Pós-Reforma"],
+    // Respostas conferidas no Planalto em 29/12/2026: Lei 8.213/1991, arts. 16, 33 e 77; Emenda Constitucional
+    // 103/2019, art. 23; idades da Portaria ME 424/2020 lidas em gov.br (item 143 do SEO-LOOP).
     faqs: [
-      { question: "Quem tem direito à pensão por morte?", answer: "Têm direito os dependentes do segurado falecido: cônjuge/companheiro, filhos menores de 21 anos (ou inválidos/deficientes de qualquer idade), e pais (se comprovada dependência econômica)." },
-      { question: "Qual o valor da pensão por morte?", answer: "O valor é 50% da aposentadoria que o falecido recebia ou teria direito, mais 10% por dependente, até o máximo de 100%. O valor mínimo é 1 salário mínimo." },
-      { question: "Por quanto tempo recebo pensão por morte?", answer: "Para cônjuge, de 3 anos a vitalícia, conforme a idade na data do óbito (vitalícia a partir de 45 anos), se havia 18 contribuições e 2 anos de casamento ou união; sem isso, em regra, 4 meses. Para filhos, até 21 anos (ou enquanto durar a invalidez/deficiência)." }
+      { question: "Quem tem direito à pensão por morte?", answer: "Os dependentes do segurado falecido, em três classes (Lei 8.213/1991, art. 16): primeiro, o cônjuge, o companheiro ou a companheira e os filhos não emancipados menores de 21 anos, ou de qualquer idade se inválidos ou com deficiência intelectual, mental ou grave; depois, os pais; por último, os irmãos nas mesmas condições dos filhos. Havendo dependente de uma classe, os das classes seguintes não recebem (§ 1º). A dependência econômica da primeira classe é presumida; pais e irmãos precisam comprová-la (§ 4º)." },
+      { question: "Qual o valor da pensão por morte?", answer: "É uma cota familiar de 50% da aposentadoria que o falecido recebia, ou da aposentadoria por incapacidade permanente a que teria direito na data do óbito, mais 10 pontos percentuais por dependente, até 100% (Emenda Constitucional 103/2019, art. 23). Havendo dependente inválido ou com deficiência intelectual, mental ou grave, a pensão é de 100% até o teto do INSS (art. 23, § 2º). Quando um dependente perde o direito, a cota dele não passa aos demais, e a pensão só continua em 100% se restarem cinco ou mais dependentes (art. 23, § 1º). O total não fica abaixo do salário mínimo (Lei 8.213/1991, art. 33)." },
+      { question: "Por quanto tempo recebo pensão por morte?", answer: "Para o cônjuge ou companheiro, se o falecido tinha 18 contribuições mensais e o casamento ou a união durava pelo menos 2 anos, o prazo depende da idade na data do óbito: 3 anos (menos de 22), 6 anos (22 a 27), 10 anos (28 a 30), 15 anos (31 a 41), 20 anos (42 a 44) e vitalícia (45 ou mais), pela Portaria ME 424/2020, para óbitos desde 1º/1/2021 (Lei 8.213/1991, art. 77, § 2º, V, c, e § 2º-B). Sem as 18 contribuições ou os 2 anos, a pensão dura 4 meses, salvo morte por acidente de qualquer natureza ou por doença profissional ou do trabalho, em que vale a tabela por idade (§ 2º, V, b, e § 2º-A). Para filhos e irmãos, vai até os 21 anos, salvo invalidez ou deficiência intelectual, mental ou grave (§ 2º, II)." }
     ]
   },
   "auxilio-doenca": {
@@ -189,10 +193,12 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     url: `${BASE_URL}/calculadora-auxilio-doenca`,
     category: "previdenciario",
     features: ["Valor 91%", "Carência", "Comum", "Acidentário"],
+    // Respostas conferidas no Planalto em 29/12/2026: Lei 8.213/1991, arts. 25, 26, 29, 33, 61, 118 e 151;
+    // Lei 8.036/1990, art. 15, § 5º; Emenda Constitucional 103/2019, art. 26 (item 143 do SEO-LOOP).
     faqs: [
-      { question: "Qual o valor do auxílio-doença?", answer: "O valor é 91% do salário de benefício, que é calculado sobre a média de todos os seus salários de contribuição. O valor mínimo é 1 salário mínimo." },
-      { question: "Qual a diferença entre auxílio-doença comum e acidentário?", answer: "O auxílio-doença comum (B31) é para doenças não relacionadas ao trabalho. O acidentário (B91) é para doenças ou acidentes relacionados ao trabalho e garante estabilidade de 12 meses após alta." },
-      { question: "Preciso cumprir carência para auxílio-doença?", answer: "Sim, são necessárias 12 contribuições mensais. Porém, acidentes de qualquer natureza e doenças graves especificadas em lei dispensam carência." }
+      { question: "Qual o valor do auxílio-doença?", answer: "É 91% do salário de benefício, que é a média dos salários de contribuição desde julho de 1994 (Lei 8.213/1991, art. 61; Emenda Constitucional 103/2019, art. 26). Esse valor não pode passar da média dos últimos 12 salários de contribuição (Lei 8.213/1991, art. 29, § 10), nem ficar abaixo do salário mínimo ou acima do teto do INSS (art. 33)." },
+      { question: "Qual a diferença entre auxílio-doença comum e acidentário?", answer: "O comum (código B31) é para doença ou acidente sem relação com o trabalho. O acidentário (B91) é para acidente do trabalho ou doença profissional ou do trabalho e não exige carência (Lei 8.213/1991, art. 26, II). Durante o afastamento por acidente do trabalho, a empresa continua depositando o FGTS (Lei 8.036/1990, art. 15, § 5º), e, quando o benefício acaba, o empregado tem garantia de emprego por pelo menos 12 meses (Lei 8.213/1991, art. 118)." },
+      { question: "Preciso cumprir carência para auxílio-doença?", answer: "Em regra, sim: 12 contribuições mensais (Lei 8.213/1991, art. 25, I). Não há carência em acidente de qualquer natureza, em doença profissional ou do trabalho e quando o segurado, depois de se filiar ao INSS, passa a ter doença grave da lista oficial, como câncer (neoplasia maligna), tuberculose ativa, hanseníase, cardiopatia grave, doença de Parkinson, esclerose múltipla, nefropatia grave ou aids (arts. 26, II, e 151)." }
     ]
   },
   "bpc-loas": {
@@ -204,10 +210,12 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
     url: `${BASE_URL}/calculadora-bpc-loas`,
     category: "previdenciario",
     features: ["Renda Per Capita", "Idoso 65+", "Deficiência", "Documentos"],
+    // Respostas conferidas no Planalto em 29/12/2026: Lei 8.742/1993, arts. 20 e 21; Decreto 6.214/2007,
+    // arts. 22 e 23 (item 143 do SEO-LOOP).
     faqs: [
-      { question: "Quem tem direito ao BPC/LOAS?", answer: "Têm direito idosos com 65 anos ou mais e pessoas com deficiência de qualquer idade, desde que a renda familiar por pessoa seja igual ou inferior a 1/4 do salário mínimo (art. 20, § 3º, da Lei 8.742/1993)." },
-      { question: "Qual o valor do BPC/LOAS?", answer: `O valor é sempre 1 salário mínimo por mês. Em ${ANO_SALARIO_MINIMO}, isso equivale a ${brl(SALARIO_MINIMO)}.` },
-      { question: "Preciso ter contribuído ao INSS para receber BPC?", answer: "Não. O BPC é um benefício assistencial e não exige contribuição prévia ao INSS. É pago pela Assistência Social, não pela Previdência." }
+      { question: "Quem tem direito ao BPC/LOAS?", answer: "Idosos com 65 anos ou mais e pessoas com deficiência de qualquer idade, com impedimento de longo prazo, de pelo menos 2 anos, cuja família tenha renda mensal por pessoa igual ou inferior a 1/4 do salário mínimo (Lei 8.742/1993, art. 20, caput e §§ 2º, 3º e 10). Para essa conta, a família é quem mora na mesma casa: o requerente, o cônjuge ou companheiro, os pais (na falta de um deles, a madrasta ou o padrasto), os irmãos solteiros, os filhos e enteados solteiros e os menores tutelados (§ 1º). A lei permite usar outras provas da situação de miséria e vulnerabilidade (§ 11), e é preciso ter CPF e inscrição no Cadastro Único (§ 12)." },
+      { question: "Qual o valor do BPC/LOAS?", answer: `Sempre 1 salário mínimo por mês (Lei 8.742/1993, art. 20). Em ${ANO_SALARIO_MINIMO}, isso equivale a ${brl(SALARIO_MINIMO)}. O BPC não tem 13º salário (Decreto 6.214/2007, art. 22).` },
+      { question: "Preciso ter contribuído ao INSS para receber BPC?", answer: "Não. O BPC é um benefício da assistência social, não da Previdência, e não exige contribuição (Lei 8.742/1993, art. 20). Por isso não deixa pensão por morte, mas o valor que ficou sem receber em vida é pago aos herdeiros (Decreto 6.214/2007, art. 23). Também não pode ser somado a outro benefício da seguridade social, salvo assistência médica, pensão especial de natureza indenizatória e programas de transferência de renda (Lei 8.742/1993, art. 20, § 4º), e é revisto a cada 2 anos (art. 21)." }
     ]
   },
   "danos-morais": {

@@ -77,6 +77,11 @@ const LaborCalculator = () => {
             : "Um período completo sem tirar férias, pago na saída (CLT, art. 146)",
         },
         {
+          label: "Aviso Indenizado no 13º e nas Férias",
+          value: r.projecao,
+          description: `${r.mesesProjecao} mês(es) a mais de ${decimoTerceiro ? "13º e de férias com 1/3" : "férias com 1/3"}: o aviso indenizado conta como tempo de serviço (CLT, art. 487, § 1º; Súmula 371 do TST). Suposição: saída no dia 15`,
+        },
+        {
           label: tipo === "acordo" ? "FGTS que pode sacar: 80% (estimativa)" : "FGTS do período (estimativa)",
           value: r.fgts,
           description: tipo === "acordo"

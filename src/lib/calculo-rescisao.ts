@@ -2,6 +2,9 @@
  * Conta da rescisão trabalhista, separada da tela para poder ser testada (scripts/testa-calculo-rescisao.ts).
  * Conferida no Planalto em 29/12/2026, sem o texto riscado (item 149 do SEO-LOOP):
  * - CLT, art. 487, § 1º, e Lei 12.506/2011: aviso prévio de 30 dias mais 3 por ano completo, até 90;
+ * - aviso indenizado na demissão sem justa causa conta como tempo de serviço e soma 1/12 de 13º e de férias
+ *   por mês projetado, com 15 dias ou mais valendo mês (CLT, art. 487, § 1º; Súmula 371 do TST; Lei 4.090/1962,
+ *   art. 1º, § 2º); a multa do FGTS não muda (OJ 42, II, da SDI-1 do TST). Item 149b;
  * - CLT, art. 484-A: no acordo, metade do aviso indenizado e da multa do FGTS, e saque de até 80% do FGTS;
  * - Lei 4.090/1962: 13º de 1/12 por mês trabalhado no ano da saída; sem 13º proporcional na justa causa;
  * - CLT, arts. 134, 137 e 146: férias vencidas pagas na saída, em dobro só depois dos 12 meses que a empresa
@@ -40,6 +43,10 @@ export interface Rescisao {
   mesesFerias: number;
   feriasProporcionais: number;
   feriasVencidas: number;
+  /** Meses a mais de 13º e de férias pela projeção do aviso indenizado (só na demissão sem justa causa). */
+  mesesProjecao: number;
+  /** Valor desses meses: 1/12 de 13º (se marcado) e 1/12 de férias com 1/3, por mês. */
+  projecao: number;
   /** FGTS que pode ser sacado (estimativa dos depósitos): 80% no acordo; 0 sem saque (pedido de demissão e justa causa). */
   fgts: number;
   multaFgts: number;
@@ -71,6 +78,12 @@ export function calcularRescisao(e: EntradaRescisao): Rescisao {
   const feriasProporcionais = centavos(((salario / 12) * mesesFerias * 4) / 3);
   const feriasVencidas = centavos(e.feriasVencidas === "nao" ? 0 : ((salario * 4) / 3) * (e.feriasVencidas === "dobro" ? 2 : 1));
 
+  // O saldo supõe saída no dia 15: os primeiros 15 dias do aviso completam o mês da saída, que já está na conta.
+  // O que sobra vira meses, e a fração de 15 dias ou mais conta como mês inteiro.
+  const resto = e.tipo === "sem-justa-causa" ? diasAviso - 15 : 0;
+  const mesesProjecao = resto > 0 ? Math.floor(resto / 30) + (resto % 30 >= 15 ? 1 : 0) : 0;
+  const projecao = centavos((salario / 12) * mesesProjecao * ((e.decimoTerceiro ? 1 : 0) + 4 / 3));
+
   const depositos = salario * 0.08 * meses;
   const fgts = e.tipo === "pedido-demissao" || justaCausa ? 0 : centavos(depositos * (e.tipo === "acordo" ? 0.8 : 1));
   const multaFgts = centavos(e.tipo === "sem-justa-causa" ? depositos * 0.4 : e.tipo === "acordo" ? depositos * 0.2 : 0);
@@ -78,9 +91,9 @@ export function calcularRescisao(e: EntradaRescisao): Rescisao {
   const mesesHorasExtras = Math.min(meses, 60);
   const horasExtras = centavos((salario / (e.divisor || 220)) * 1.5 * Math.max(0, e.horasExtrasMes || 0) * mesesHorasExtras);
 
-  const total = centavos(saldoSalario + aviso + decimo + feriasProporcionais + feriasVencidas + fgts + multaFgts + horasExtras);
+  const total = centavos(saldoSalario + aviso + decimo + feriasProporcionais + feriasVencidas + projecao + fgts + multaFgts + horasExtras);
   return {
-    saldoSalario, diasAviso, aviso, mesesDecimo, decimo, mesesFerias, feriasProporcionais, feriasVencidas,
+    saldoSalario, diasAviso, aviso, mesesDecimo, decimo, mesesFerias, feriasProporcionais, feriasVencidas, mesesProjecao, projecao,
     fgts, multaFgts, mesesHorasExtras, horasExtras, multa477: centavos(salario), total,
   };
 }

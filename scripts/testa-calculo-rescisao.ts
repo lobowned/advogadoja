@@ -18,11 +18,13 @@ const base: EntradaRescisao = {
 //    FGTS de 30 meses e multa de 40%.
 let r = calcularRescisao(base);
 confere("sem justa causa: itens", [r.saldoSalario, r.diasAviso, r.aviso, r.mesesDecimo, r.decimo, r.mesesFerias, r.feriasProporcionais, r.fgts, r.multaFgts], [1500, 36, 3600, 6, 1500, 6, 2000, 7200, 2880]);
-confere("sem justa causa: total sem a multa do 477", [r.total, r.multa477], [18680, 3000]);
+// Projeção do aviso de 36 dias: 15 completam o mês da saída, sobram 21 (15 ou mais = 1 mês): 250 de 13º + 333,33 de férias.
+confere("sem justa causa: projeção do aviso", [r.mesesProjecao, r.projecao], [1, 583.33]);
+confere("sem justa causa: total sem a multa do 477", [r.total, r.multa477], [19263.33, 3000]);
 
 // 2. Acordo (CLT, art. 484-A): metade do aviso, multa de 20% e saque de 80% do FGTS.
 r = calcularRescisao({ ...base, tipo: "acordo" });
-confere("acordo", [r.aviso, r.fgts, r.multaFgts, r.total], [1800, 5760, 1440, 14000]);
+confere("acordo (sem projeção)", [r.aviso, r.fgts, r.multaFgts, r.mesesProjecao, r.total], [1800, 5760, 1440, 0, 14000]);
 
 // 3. Justa causa: só saldo e férias vencidas (CLT, art. 146).
 r = calcularRescisao({ ...base, tipo: "justa-causa", feriasVencidas: "simples" });
@@ -53,6 +55,15 @@ confere("aviso máximo", r.diasAviso, 90);
 // 9. Horas extras só dos últimos 60 meses (Constituição, art. 7º, XXIX).
 r = calcularRescisao({ ...base, meses: 80, horasExtrasMes: 10 });
 confere("horas extras limitadas a 60 meses", [r.mesesHorasExtras, r.horasExtras], [60, 12272.73]);
+
+// 10. Projeção do aviso pelos dias (sobra depois dos 15 dias que completam o mês da saída).
+const proj = (meses: number) => calcularRescisao({ ...base, meses }).mesesProjecao;
+confere("projeção: 30, 45, 60 e 90 dias de aviso", [proj(8), proj(60), proj(120), proj(300)], [1, 1, 2, 3]);
+confere("projeção: aviso trabalhado não projeta", calcularRescisao({ ...base, avisoIndenizado: false }).mesesProjecao, 0);
+r = calcularRescisao({ ...base, decimoTerceiro: false });
+confere("projeção sem o 13º marcado: só férias", r.projecao, 333.33);
+// A multa do FGTS não conta a projeção (OJ 42, II, da SDI-1 do TST).
+confere("multa do FGTS igual com projeção", calcularRescisao(base).multaFgts, 2880);
 
 console.log(falhas ? `${falhas} falha(s)` : "Tudo certo");
 process.exit(falhas ? 1 : 0);

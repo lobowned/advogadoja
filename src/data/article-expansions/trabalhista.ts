@@ -296,65 +296,6 @@ const expansions: Record<string, ArticleExpansion> = {
     updatedAt: U,
   },
 
-  "trabalhista/intervalo-intrajornada-almoco": {
-    sections: [
-      {
-        title: "Como estimar o valor do intervalo não concedido",
-        paragraphs: [
-          "Depois da Reforma de 2017, a empresa paga apenas os minutos que faltaram do intervalo, com acréscimo de 50% sobre a hora normal (art. 71, §4º, da CLT). Se você tinha direito a 1 hora e teve 20 minutos, recebe 40 minutos com o adicional.",
-          "Multiplique os minutos suprimidos pelo número de dias em que isso aconteceu e pelo valor da hora com adicional. Pela lei atual, esse valor tem natureza indenizatória. Por isso, em regra, não reflete em férias, 13º e FGTS.",
-          "Para períodos anteriores a novembro de 2017, os tribunais aplicavam a regra antiga, que mandava pagar a hora inteira, com reflexos. Contratos longos podem ter as duas regras em períodos diferentes.",
-        ],
-      },
-      {
-        title: "Quando o intervalo pode ser reduzido",
-        paragraphs: [
-          "A redução do intervalo de 1 hora é possível em duas situações. A primeira é por convenção ou acordo coletivo, com mínimo de 30 minutos para jornadas acima de 6 horas (art. 611-A, III, da CLT). A segunda é por ato do Ministério do Trabalho, quando a empresa tem refeitório adequado e os empregados não fazem horas extras (art. 71, §3º).",
-          "Acordo individual, assinado só entre você e a empresa, não basta para reduzir o intervalo. Se a redução não tiver uma dessas bases, os minutos que faltaram podem ser cobrados.",
-        ],
-      },
-      {
-        title: "Situações comuns que viram intervalo suprimido",
-        paragraphs: [
-          "Almoçar no posto de trabalho atendendo clientes ou telefone. Ficar no intervalo com o rádio ou celular da empresa, obrigado a responder. Ter o intervalo pré-assinalado no ponto, mas na prática voltar ao trabalho em poucos minutos.",
-          "Também é comum em quem trabalha sozinho no turno, como vigilantes e caixas de pequenos comércios, que não podem sair do posto. Nesses casos, testemunhas e mensagens enviadas no horário do almoço são provas importantes.",
-        ],
-      },
-      {
-        title: "Intervalo entre jornadas e escala 12x36",
-        paragraphs: [
-          "Além do almoço, a lei garante 11 horas de descanso entre o fim de um dia de trabalho e o início do outro (art. 66 da CLT). Se você sai às 23h e volta às 7h, teve só 8 horas de descanso. As horas que faltaram podem ser cobradas.",
-          "Na escala 12x36, a lei permite que os intervalos para alimentação sejam concedidos ou indenizados (art. 59-A da CLT). Se não houve intervalo, ele deve ser pago. Confira o que diz a norma coletiva da sua categoria.",
-        ],
-      },
-      {
-        title: "Quando procurar um advogado",
-        paragraphs: [
-          "Busque orientação se o intervalo é reduzido todos os dias, se o ponto registra um intervalo que não existiu ou se você fica à disposição durante o almoço. Como só podem ser cobrados os últimos 5 anos, esperar demais significa perder meses de direitos.",
-        ],
-      },
-    ],
-    faq: [
-      {
-        question: "Posso trocar meu horário de almoço por sair mais cedo?",
-        answer: "Não por acordo individual. O intervalo é uma norma de saúde. A redução só vale nas hipóteses da lei, como norma coletiva com mínimo de 30 minutos.",
-      },
-      {
-        question: "Quem trabalha 6 horas tem direito a 1 hora de almoço?",
-        answer: "Não. Para jornadas acima de 4 e até 6 horas, o intervalo é de 15 minutos. Se a jornada passa de 6 horas com frequência, por horas extras, o intervalo de 1 hora passa a ser exigível.",
-      },
-      {
-        question: "O intervalo de almoço conta como hora trabalhada?",
-        answer: "Não. O intervalo não é computado na jornada (art. 71, §2º, da CLT). Mas, se você ficou trabalhando nele, o tempo suprimido deve ser pago.",
-      },
-      {
-        question: "A empresa pode me obrigar a ficar no local durante o almoço?",
-        answer: "Pode exigir que você permaneça no local, mas não pode exigir que trabalhe ou fique de prontidão. Se houver obrigação de atender, o intervalo pode ser considerado suprimido.",
-      },
-    ],
-    updatedAt: U,
-  },
-
   "trabalhista/demissao-justa-causa": {
     sections: [
       {

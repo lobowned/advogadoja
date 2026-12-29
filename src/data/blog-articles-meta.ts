@@ -735,7 +735,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "intervalo-intrajornada-almoco",
   "title": "Intervalo Intrajornada: Seus Direitos ao Horário de Almoço",
   "excerpt": "Saiba quais são seus direitos em relação ao intervalo de almoço e o que fazer quando a empresa não concede o tempo mínimo.",
-  "metaDescription": "Não tem intervalo de almoço completo? Veja o que a CLT prevê para o intervalo não concedido e como conferir o seu caso.",
+  "metaDescription": "Quanto tempo de almoço a CLT exige, quando o intervalo pode cair para 30 minutos e como é pago o intervalo não concedido. Veja as regras e o prazo.",
   "keywords": [
    "intervalo intrajornada",
    "horário almoço",
@@ -744,8 +744,8 @@ export const articlesMeta: ArticleMeta[] = [
    "hora extra intervalo",
    "CLT intervalo"
   ],
-  "updatedAt": "2026-11-05",
-  "readingTime": 5,
+  "updatedAt": "2026-12-29",
+  "readingTime": 9,
   "documentsCount": 6
  },
  {

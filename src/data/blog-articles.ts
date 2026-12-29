@@ -3004,55 +3004,147 @@ export const blogArticles: BlogArticle[] = [
     updatedAt: '2025-01-01',
   },
   // NOVOS ARTIGOS - TRABALHISTA
+  // Reescrito em 29/12/2026 (item 208 do SEO-LOOP), juntando a expansão de 05/11/2026 (que saiu de
+  // article-expansions/trabalhista.ts). Corrigidos: a redução por norma coletiva não depende de refeitório (o refeitório
+  // é exigência só da redução por ato do Ministério, art. 71, § 3º); o intervalo não é "norma de saúde" para fins de
+  // negociação coletiva (art. 611-B, parágrafo único); entrou o acordo individual do empregado do art. 444, parágrafo
+  // único, e a regra dos domésticos. Saíram a regra antiga de antes da Reforma, os reflexos não conferidos, as frases
+  // de frequência e "Quando procurar um advogado". Título, palavras-chave e resumo ficaram iguais de propósito.
+  // Conferidos em 29/12/2026: no Planalto, CLT, arts. 4º, 11, 59-A, 62, III, 66, 71 (caput e §§ 1º a 5º), 74, § 2º,
+  // 75-B, §§ 2º e 3º, 444, parágrafo único, 611-A, III, e 611-B, parágrafo único; Lei Complementar 150/2015, arts. 13 e
+  // 15. No TST (jurisprudencia.tst.jus.br), a Súmula 437 e a OJ 355 da SDI-1 estão canceladas por perda de eficácia a
+  // partir de 11/11/2017 (Res. 225/2025). Constituição, art. 7º, XXIX, conferido em 29/12 (item 205).
   {
     id: 'intervalo-intrajornada',
     nicheId: 'trabalhista',
     slug: 'intervalo-intrajornada-almoco',
     title: 'Intervalo Intrajornada: Seus Direitos ao Horário de Almoço',
-    metaTitle: 'Intervalo Intrajornada | Horário Almoço Não Concedido',
-    metaDescription: 'Não tem intervalo de almoço completo? Veja o que a CLT prevê para o intervalo não concedido e como conferir o seu caso.',
+    metaTitle: "Intervalo de almoço: regras da CLT e o que fazer se faltar",
+    metaDescription:
+      "Quanto tempo de almoço a CLT exige, quando o intervalo pode cair para 30 minutos e como é pago o intervalo não concedido. Veja as regras e o prazo.",
     keywords: ['intervalo intrajornada', 'horário almoço', 'intervalo trabalho', 'descanso não concedido', 'hora extra intervalo', 'CLT intervalo'],
     excerpt: 'Saiba quais são seus direitos em relação ao intervalo de almoço e o que fazer quando a empresa não concede o tempo mínimo.',
     content: {
-      intro: 'O intervalo intrajornada, conhecido como horário de almoço, é um direito garantido pela CLT. Quando não concedido ou reduzido indevidamente, a empresa deve pagar como hora extra.',
-      whatIs: 'O intervalo intrajornada é o período de descanso dentro da jornada de trabalho. Para jornadas acima de 6 horas, o mínimo é 1 hora. Para jornadas entre 4 e 6 horas, é de 15 minutos.',
+      intro:
+        "Em resumo: quem trabalha mais de 6 horas seguidas tem direito a um intervalo de no mínimo 1 hora para repouso e alimentação; quem trabalha mais de 4 e até 6 horas, a 15 minutos (CLT, art. 71, caput e § 1º). O intervalo não conta como hora trabalhada (art. 71, § 2º). Se a empresa não concede o intervalo ou concede só parte dele, paga o tempo que faltou com acréscimo de 50% sobre o valor da hora normal, como indenização (art. 71, § 4º). O intervalo de 1 hora só pode ser reduzido nos casos da lei, como a norma coletiva que mantém pelo menos 30 minutos (art. 611-A, III).",
+      whatIs:
+        "É o descanso dentro da jornada, usado para repouso e alimentação. A duração depende de quanto o trabalho contínuo dura: passando de 6 horas, o intervalo é de no mínimo 1 hora e de no máximo 2 horas, salvo acordo escrito ou norma coletiva; passando de 4 e não de 6 horas, é de 15 minutos (CLT, art. 71, caput e § 1º). Para o empregado doméstico, as regras estão na Lei Complementar 150/2015 (art. 13).",
       whenYouHaveRight: [
-        'Quando o intervalo é inferior ao mínimo legal',
-        'Quando é obrigado a trabalhar durante o almoço',
-        'Quando precisa ficar disponível no intervalo',
-        'Quando o intervalo é "suprimido" pela empresa',
-        'Quando há pressão para reduzir o tempo de descanso',
+        "Intervalo menor que o mínimo da lei, sem norma coletiva ou outra base legal para a redução",
+        "Trabalho durante o almoço, como atender clientes, telefone ou mensagens da empresa",
+        "Intervalo passado aguardando ou executando ordens, o que é tempo de serviço (CLT, art. 4º)",
+        "Ponto com intervalo pré-assinalado que não foi usufruído de fato",
+        "Trabalho contínuo que passa de 6 horas na prática, com intervalo de só 15 minutos",
+        "Teletrabalho por jornada sem intervalo (o teletrabalho por produção ou tarefa fica fora dessas regras)",
       ],
       documents: [
-        'Registros de ponto',
-        'Testemunhos de colegas',
-        'E-mails durante horário de almoço',
-        'Mensagens de trabalho no intervalo',
-        'Contrato de trabalho',
-        'Acordo ou convenção coletiva',
+        "Registros de ponto, inclusive os que trazem o intervalo pré-assinalado",
+        "Mensagens e e-mails de trabalho enviados no horário do almoço",
+        "Nomes de colegas que presenciaram a rotina",
+        "Escalas de trabalho",
+        "Contrato de trabalho",
+        "Convenção ou acordo coletivo da categoria",
       ],
-      deadlines: 'Você pode cobrar os últimos 5 anos de intervalos não concedidos. Prazo de 2 anos após sair da empresa para entrar com ação.',
+      deadlines:
+        "O intervalo não concedido pode ser cobrado dentro do prazo de 5 anos, até o limite de 2 anos depois do fim do contrato (CLT, art. 11; Constituição Federal, art. 7º, XXIX). Quem já saiu da empresa tem até 2 anos para entrar com a ação, e os meses mais antigos vão saindo do prazo de 5 anos com o tempo.",
       faq: [
         {
-          question: 'Quanto devo receber por intervalo não concedido?',
-          answer: 'Após a Reforma Trabalhista, você recebe apenas o tempo suprimido como hora extra (ex: se teve 30min ao invés de 1h, recebe 30min extras).',
+          question: "Quanto tempo de almoço a CLT exige?",
+          answer:
+            "Para quem trabalha mais de 6 horas seguidas, no mínimo 1 hora e, salvo acordo escrito ou norma coletiva, no máximo 2 horas. Para quem trabalha mais de 4 e até 6 horas, 15 minutos (CLT, art. 71, caput e § 1º).",
         },
         {
-          question: 'A empresa pode reduzir meu intervalo para 30 minutos?',
-          answer: 'Só com autorização do Ministério do Trabalho ou previsão em convenção coletiva, e desde que tenha refeitório na empresa.',
+          question: "Quanto recebo por intervalo não concedido?",
+          answer:
+            "A empresa paga apenas o tempo que faltou, com acréscimo de 50% sobre o valor da hora normal, e a lei diz que esse pagamento tem natureza indenizatória (CLT, art. 71, § 4º, na redação da Lei 13.467/2017). Exemplo: quem tinha direito a 1 hora e teve 20 minutos recebe 40 minutos com o acréscimo, em cada dia em que isso aconteceu. A antiga Súmula 437 do TST, que mandava pagar a hora inteira, foi cancelada em 2025, por perda de eficácia a partir de 11/11/2017.",
         },
         {
-          question: 'E se eu almoçar rápido por vontade própria?',
-          answer: 'Se for por escolha sua e não por imposição da empresa, não há direito. Mas a empresa deve disponibilizar o tempo integral.',
+          question: "A empresa pode reduzir meu intervalo para 30 minutos?",
+          answer:
+            "Só nos casos da lei: por convenção ou acordo coletivo, com mínimo de 30 minutos para jornadas acima de 6 horas (CLT, art. 611-A, III); por ato do Ministério do Trabalho, quando o estabelecimento tem refeitório que atende às exigências e os empregados não fazem horas extras (art. 71, § 3º); ou por acordo individual do empregado com diploma de nível superior e salário mensal igual ou superior a duas vezes o teto dos benefícios do INSS (art. 444, parágrafo único). Para o doméstico, a redução a 30 minutos pode ser feita por acordo escrito prévio (Lei Complementar 150/2015, art. 13).",
         },
         {
-          question: 'Vale para home office também?',
-          answer: 'Sim, no teletrabalho também deve haver intervalo. Se você trabalha durante o almoço, pode cobrar.',
+          question: "Posso trocar o horário de almoço por sair mais cedo?",
+          answer:
+            "Por acordo individual, em regra, não: fora das situações da lei, como a norma coletiva e o empregado com diploma de nível superior e salário mensal igual ou superior a duas vezes o teto do INSS, o acordo individual não basta para reduzir o intervalo (CLT, arts. 71, 444, parágrafo único, e 611-A, III).",
+        },
+        {
+          question: "Quem trabalha 6 horas tem direito a 1 hora de almoço?",
+          answer:
+            "A lei leva em conta a duração do trabalho contínuo: se passa de 4 e não de 6 horas, o intervalo é de 15 minutos (CLT, art. 71, § 1º); se passa de 6 horas, o intervalo mínimo é de 1 hora (art. 71). Quem é contratado para 6 horas, mas trabalha mais que isso por causa de horas extras, pode ter direito ao intervalo maior.",
+        },
+        {
+          question: "O intervalo de almoço conta como hora trabalhada?",
+          answer:
+            "Não. Os intervalos de descanso não são computados na duração do trabalho (CLT, art. 71, § 2º). Mas, se o trabalhador fica aguardando ou executando ordens durante o intervalo, esse tempo é considerado de serviço (art. 4º).",
+        },
+        {
+          question: "A empresa pode me deixar de prontidão no almoço?",
+          answer:
+            "Se o trabalhador precisa atender, responder mensagens ou aguardar ordens durante o intervalo, esse tempo é de serviço (CLT, art. 4º), e o intervalo deixa de ser de descanso. Nesse caso, o tempo que faltou do intervalo pode ser cobrado (art. 71, § 4º).",
+        },
+        {
+          question: "O ponto pode vir com o intervalo já marcado?",
+          answer:
+            "Pode. Nos estabelecimentos com mais de 20 trabalhadores, a CLT obriga o registro da entrada e da saída e permite a pré-assinalação do período de repouso (art. 74, § 2º). Se o intervalo marcado não foi usufruído de fato, isso pode ser provado com testemunhas, mensagens e outros registros.",
+        },
+        {
+          question: "Vale para quem trabalha em home office?",
+          answer:
+            "Vale para o teletrabalho por jornada. Quem trabalha em teletrabalho por produção ou tarefa fica fora das regras de duração do trabalho da CLT, inclusive as de intervalo (arts. 62, III, e 75-B, §§ 2º e 3º).",
+        },
+        {
+          question: "Empregada doméstica tem direito a quanto tempo de almoço?",
+          answer:
+            "No mínimo 1 hora e no máximo 2 horas, com possibilidade de redução a 30 minutos por acordo escrito prévio (Lei Complementar 150/2015, art. 13). Se a empregada mora no local de trabalho, o intervalo pode ser dividido em dois períodos de pelo menos 1 hora cada, até o limite de 4 horas por dia, com anotação no registro de horário (art. 13, §§ 1º e 2º).",
+        },
+        {
+          question: "Como fica o intervalo na escala 12x36?",
+          answer:
+            "Na escala 12x36, a lei permite que os intervalos para repouso e alimentação sejam concedidos ou indenizados (CLT, art. 59-A). Se não houve intervalo nem indenização, o tempo pode ser cobrado; vale conferir também o que diz a norma coletiva da categoria.",
         },
       ],
+      sections: [
+        {
+          title: "Como é calculado o intervalo não concedido",
+          paragraphs: [
+            "Desde a Reforma Trabalhista (Lei 13.467/2017), a empresa paga apenas os minutos que faltaram do intervalo, com acréscimo de 50% sobre o valor da hora normal, e a lei define esse pagamento como indenização (CLT, art. 71, § 4º). Se o trabalhador tinha direito a 1 hora e teve 20 minutos, recebe 40 minutos com o acréscimo.",
+            "Para estimar o total, multiplique os minutos que faltaram pelo número de dias em que isso aconteceu e pelo valor da hora normal com o acréscimo de 50%. A regra antiga, que mandava pagar a hora inteira, vinha da Súmula 437 do TST, cancelada em 2025 por perda de eficácia a partir de 11/11/2017.",
+          ],
+        },
+        {
+          title: "Quando o intervalo pode ser reduzido",
+          paragraphs: [
+            "A convenção ou o acordo coletivo podem reduzir o intervalo, desde que mantenham pelo menos 30 minutos nas jornadas acima de 6 horas (CLT, art. 611-A, III). Para fins de negociação coletiva, a CLT diz que as regras sobre intervalos não são consideradas normas de saúde, higiene e segurança do trabalho (art. 611-B, parágrafo único).",
+            "A redução também pode ser feita por ato do Ministério do Trabalho, quando o estabelecimento atende às exigências de organização dos refeitórios e os empregados não fazem horas extras (art. 71, § 3º), e por acordo individual do empregado com diploma de nível superior e salário mensal igual ou superior a duas vezes o teto dos benefícios do INSS (art. 444, parágrafo único). Para motoristas, cobradores e trabalhadores afins do transporte coletivo de passageiros, a norma coletiva pode reduzir e fracionar o intervalo (art. 71, § 5º).",
+            "Fora dessas situações, o acordo assinado só entre o empregado e a empresa não basta para reduzir o intervalo, e os minutos que faltaram podem ser cobrados.",
+          ],
+        },
+        {
+          title: "Exemplos de intervalo suprimido",
+          paragraphs: [
+            "Almoçar no posto de trabalho atendendo clientes ou telefone; passar o intervalo com o rádio ou o celular da empresa, com a obrigação de responder; ter o intervalo pré-assinalado no ponto e voltar ao trabalho em poucos minutos; trabalhar sozinho no turno, sem poder sair do posto, como vigilantes e caixas de pequenos comércios.",
+            "Nessas situações, testemunhas e mensagens enviadas no horário do almoço ajudam a mostrar que o intervalo não foi usufruído.",
+          ],
+        },
+        {
+          title: "Descanso entre jornadas e escala 12x36",
+          paragraphs: [
+            "Além do intervalo de almoço, a CLT exige pelo menos 11 horas seguidas de descanso entre uma jornada e outra (art. 66); para o doméstico, a regra é a mesma (Lei Complementar 150/2015, art. 15). Quem sai às 23h e volta às 7h teve só 8 horas de descanso. Vale guardar os registros de ponto que mostram esses horários: a Orientação Jurisprudencial 355 do TST, que tratava do pagamento dessas horas, foi cancelada em 2025, e a forma de cobrar depende do caso.",
+            "Na escala 12x36, a lei permite que os intervalos para repouso e alimentação sejam concedidos ou indenizados (CLT, art. 59-A). Confira também o que diz a norma coletiva da categoria.",
+          ],
+        },
+        {
+          title: "Quando vale pedir uma análise",
+          paragraphs: [
+            "Vale conferir o caso quando o intervalo é reduzido todos os dias sem norma coletiva, quando o ponto registra um intervalo que não existiu ou quando o trabalhador fica à disposição da empresa durante o almoço. Como os meses mais antigos vão saindo do prazo de 5 anos, organizar as provas cedo evita perder parte do que pode ser cobrado.",
+          ],
+        },
+      ],
+      titulos: { quando: "Situações de intervalo irregular", documentos: "Provas que ajudam", prazos: "Prazo para cobrar" },
     },
     relatedActions: ['horas-extras', 'demissao-sem-justa-causa'],
-    updatedAt: '2025-01-01',
+    updatedAt: '2026-12-29',
   },
   // Reescrito em 29/12/2026 (item 200 do SEO-LOOP), juntando a expansão de novembro (que saiu de
   // article-expansions/trabalhista.ts) e tirando o que prometia demais. Título e palavras-chave ficaram iguais de

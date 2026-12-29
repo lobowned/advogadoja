@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:40:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:50:27 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -56,6 +56,15 @@
       <category>previdenciario</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Auxílio-doença (auxílio por incapacidade temporária): quem tem direito, carência, como pedir no Meu INSS, quanto se recebe e o que fazer se o INSS negar.</description>
+    </item>
+    <item>
+      <title>Intervalo de almoço: regras da CLT e o que fazer se faltar</title>
+      <link>https://riccioadvocacia.online/artigos/trabalhista/intervalo-intrajornada-almoco</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/trabalhista/intervalo-intrajornada-almoco</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>trabalhista</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Quanto tempo de almoço a CLT exige, quando o intervalo pode cair para 30 minutos e como é pago o intervalo não concedido. Veja as regras e o prazo.</description>
     </item>
     <item>
       <title>Estabilidade provisória: gestante, acidentado e CIPA</title>
@@ -452,15 +461,6 @@
       <category>trabalhista</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Entenda como funciona a cobrança do advogado trabalhista: Tabela de Honorários OAB/BA, êxito, consulta e contrato. Veja o que considerar antes de contratar.</description>
-    </item>
-    <item>
-      <title>Crime Hediondo | Lei 8.072/90 e Pacote Anticrime</title>
-      <link>https://riccioadvocacia.online/artigos/penal/crime-hediondo-o-que-e</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/penal/crime-hediondo-o-que-e</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-      <category>penal</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Lista de crimes hediondos, efeitos penais após a Lei 8.072/90 e o Pacote Anticrime: progressão, fiança, livramento, anistia e graça.</description>
     </item>
   </channel>
 </rss>

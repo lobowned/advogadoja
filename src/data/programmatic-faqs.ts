@@ -209,36 +209,45 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
     metaDescription: 'Horas extras não pagas: adicional de 50%, domingo e feriado em dobro, reflexos, como provar a jornada (Súmula 338 do TST), banco de horas e prazo para cobrar.',
     updatedAt: '2026-12-29',
   },
+  // Revisto em 29/12/2026: CLT, arts. 146, parágrafo único, 147, 477, §§ 6º e 8º, e 487, § 1º; Lei 4.090/1962, arts. 1º e 3º;
+  // Lei 8.036/1990, arts. 18, §§ 1º e 2º, 20, I, 20-A, § 2º, II, e 20-D, § 7º; Lei 12.506/2011, conferidos no Planalto.
+  // Exemplo recalculado em 29/12/2026 (36 dias de aviso, projetados até 21/7/2026; total de R$ 8.516,67).
   {
     id: 'trab-5',
     slug: 'como-calcular-rescisao-trabalhista',
     question: 'Como calcular minha rescisão trabalhista?',
-    answer: `O cálculo da rescisão trabalhista depende do tipo de demissão. Veja os principais componentes:
+    answer: `**O cálculo depende do tipo de saída.** Na dispensa sem justa causa entram todas as verbas abaixo; no pedido de demissão, na justa causa e no acordo, algumas saem ou diminuem (veja a pergunta "O que são verbas rescisórias e quais tenho direito?").
 
 **Fórmulas básicas:**
 
-**Saldo de salário:** Salário ÷ 30 × dias trabalhados no mês
+**Saldo de salário:** salário ÷ 30 × dias trabalhados no mês da saída
 
-**Férias proporcionais:** Salário ÷ 12 × meses trabalhados no período aquisitivo + 1/3 (a fração de 15 dias ou mais conta como mês inteiro)
+**Aviso prévio:** 30 dias + 3 dias por ano completo na mesma empresa, até o máximo de 90 dias (Lei 12.506/2011). Quando indenizado, o período entra no tempo de serviço e conta para férias e 13º (CLT, art. 487, § 1º)
 
-**13º proporcional:** Salário ÷ 12 × meses trabalhados no ano (também conta como mês a fração de 15 dias ou mais)
+**13º proporcional:** salário ÷ 12 × meses trabalhados no ano; a fração de 15 dias ou mais conta como mês inteiro (Lei 4.090/1962, arts. 1º, § 2º, e 3º)
 
-**Aviso prévio:** 30 dias + 3 dias por ano completo de serviço na mesma empresa, até o máximo de 90 dias (Lei 12.506/2011). Quando indenizado, esse período também conta para férias e 13º
+**Férias proporcionais:** salário ÷ 12 × meses do período aquisitivo em curso + 1/3; a fração de mais de 14 dias conta como mês. Na dispensa sem justa causa, são devidas mesmo com menos de 1 ano de casa (CLT, arts. 146, parágrafo único, e 147). Férias vencidas e não tiradas também entram, com 1/3 (art. 146)
 
-**Multa FGTS (40%):** Total depositado no FGTS durante o contrato, com correção × 0,40
+**Multa do FGTS:** 40% de todos os depósitos feitos durante o contrato, com correção e juros; 20% na culpa recíproca ou força maior reconhecida pela Justiça do Trabalho (Lei 8.036/1990, art. 18, §§ 1º e 2º)
 
-**Exemplo para salário de R$ 3.000:**
-- 6 meses no ano, demissão sem justa causa
-- Férias proporcionais: R$ 3.000 ÷ 12 × 6 = R$ 1.500 + R$ 500 (1/3) = R$ 2.000
-- 13º proporcional: R$ 3.000 ÷ 12 × 6 = R$ 1.500
+**Exemplo completo (dispensa sem justa causa, aviso indenizado):**
+- Salário de R$ 3.000, admissão em 1º/3/2024, dispensa em 15/6/2026 (último dia trabalhado); férias dos períodos completos já tiradas
+- Aviso prévio: 2 anos completos, então 30 + 6 = 36 dias, que contam como tempo de serviço até 21/7/2026
+- Saldo de salário: R$ 3.000 ÷ 30 × 15 = R$ 1.500,00
+- Aviso prévio indenizado: R$ 3.000 ÷ 30 × 36 = R$ 3.600,00
+- 13º proporcional: 7/12 (janeiro a julho; julho conta porque o aviso cobre 21 dias dele) = R$ 1.750,00
+- Férias proporcionais: 5/12 (de 1º/3 a 21/7) = R$ 1.250,00 + 1/3 de R$ 416,67 = R$ 1.666,67
+- Total: R$ 8.516,67 brutos, antes dos descontos de INSS e Imposto de Renda que couberem
+- FGTS: a empresa deposita a multa de 40% (se o extrato mostrar R$ 7.000 depositados no contrato, a multa é de R$ 2.800) e o trabalhador saca o saldo da conta (Lei 8.036/1990, art. 20, I); quem aderiu ao saque-aniversário saca só a multa (arts. 20-A, § 2º, II, e 20-D, § 7º)
 
-**Prazo para pagar:** A empresa tem 10 dias, contados do fim do contrato, para pagar as verbas rescisórias e entregar os documentos da rescisão (CLT, art. 477, §6º). O atraso gera multa equivalente a um salário do empregado (art. 477, §8º).
+**Prazo para pagar:** a empresa tem 10 dias, contados do fim do contrato, para pagar as verbas e entregar os documentos da rescisão (CLT, art. 477, § 6º). O atraso gera multa equivalente a um salário do empregado (art. 477, § 8º).
 
-**Use nossa calculadora:** Acesse a calculadora trabalhista para uma estimativa. O valor exato depende dos documentos do contrato (contracheques, extrato do FGTS e convenção coletiva).`,
+**Use nossa calculadora:** a calculadora trabalhista do site faz essa conta com os seus dados. O valor exato depende dos documentos do contrato (contracheques, extrato do FGTS e convenção coletiva).`,
     area: 'trabalhista',
-    keywords: ['calcular rescisão', 'cálculo rescisão trabalhista', 'quanto vou receber demissão', 'simulador rescisão'],
+    keywords: ['calcular rescisão', 'cálculo rescisão trabalhista', 'quanto vou receber demissão', 'simulador rescisão', 'cálculo aviso prévio proporcional', 'férias proporcionais cálculo', 'multa 40% FGTS cálculo'],
     relatedQuestions: ['trab-2', 'trab-4', 'trab-6'],
-    metaDescription: 'Aprenda a calcular sua rescisão trabalhista: saldo de salário, férias, 13º, aviso prévio e multa do FGTS. Fórmulas e exemplo prático.'
+    metaDescription: 'Como calcular a rescisão: saldo de salário, aviso de 30 dias + 3 por ano, 13º e férias proporcionais e multa de 40% do FGTS. Exemplo com salário de R$ 3.000.',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'trab-6',

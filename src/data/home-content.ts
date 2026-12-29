@@ -149,6 +149,26 @@ export const HOME_DESTAQUES: { href: string; area: string; label: string }[] = [
   },
 ];
 
+/**
+ * Perguntas do foco linkadas da página inicial. Até 29/12/2026 nenhuma delas tinha link da home,
+ * a página que o Google mais visita, e quase todas estavam "Detectada, mas não indexada".
+ * A lista também vai no HTML pronto da home (vite-plugin-static-seo), que avisa se o link não existir.
+ */
+export const HOME_PERGUNTAS: { href: string; area: string; label: string }[] = [
+  { href: "/perguntas/quanto-tempo-para-entrar-com-processo-trabalhista", area: "Trabalhista", label: "Quanto tempo tenho para entrar com processo trabalhista?" },
+  { href: "/perguntas/o-que-sao-verbas-rescisorias", area: "Trabalhista", label: "O que são verbas rescisórias e quais tenho direito?" },
+  { href: "/perguntas/empresa-nao-pagou-horas-extras", area: "Trabalhista", label: "O que fazer se a empresa não pagou horas extras?" },
+  { href: "/perguntas/posso-processar-empresa-ainda-trabalhando", area: "Trabalhista", label: "Posso processar a empresa mesmo ainda trabalhando nela?" },
+  { href: "/perguntas/seguro-desemprego-quem-tem-direito", area: "Trabalhista", label: "Quem tem direito ao seguro-desemprego?" },
+  { href: "/perguntas/quanto-tempo-sacar-fgts-apos-demissao", area: "Trabalhista", label: "Quanto tempo tenho para sacar o FGTS após demissão?" },
+  { href: "/perguntas/o-que-e-bpc-loas-quem-tem-direito", area: "INSS", label: "O que é BPC/LOAS e quem tem direito?" },
+  { href: "/perguntas/inss-negou-beneficio-o-que-fazer", area: "INSS", label: "O INSS negou meu benefício. O que fazer?" },
+  { href: "/perguntas/auxilio-doenca-pode-virar-aposentadoria-invalidez", area: "INSS", label: "Auxílio-doença pode virar aposentadoria por invalidez?" },
+  { href: "/perguntas/pode-receber-dois-beneficios-inss", area: "INSS", label: "Posso receber dois benefícios do INSS ao mesmo tempo?" },
+  { href: "/perguntas/vara-trabalho-salvador-endereco", area: "Bahia", label: "Onde fica a Vara do Trabalho de Salvador?" },
+  { href: "/perguntas/direitos-trabalhadores-polo-petroquimico", area: "Bahia", label: "Quais os direitos dos trabalhadores do Polo Petroquímico de Camaçari?" },
+];
+
 export type HomeFaq = { question: string; answer: string };
 
 /** Dúvidas que costumam travar quem ainda não procurou um advogado. */

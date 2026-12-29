@@ -499,6 +499,10 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
   for (const x of hc.HOME_DESTAQUES || []) {
     if (!articleRoutes.has(x.href)) console.warn(`[static-seo] aviso: artigo em destaque da home não existe: ${x.href}`);
   }
+  const faqRoutes = new Set(((d.faqs?.programmaticFAQs || []) as any[]).map((f) => `/perguntas/${f.slug}`));
+  for (const x of hc.HOME_PERGUNTAS || []) {
+    if (!faqRoutes.has(x.href)) console.warn(`[static-seo] aviso: pergunta em destaque da home não existe: ${x.href}`);
+  }
   pages.push({
     route: "/",
     noCanonical: true,
@@ -521,6 +525,13 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
         h2: "Artigos em destaque",
         links: (hc.HOME_DESTAQUES || [])
           .filter((x: any) => articleRoutes.has(x.href))
+          .map((x: any) => ({ href: x.href, label: x.label })),
+      },
+      {
+        // Perguntas do foco (HomeDestaques mostra a mesma lista na página React).
+        h2: "Perguntas mais procuradas",
+        links: (hc.HOME_PERGUNTAS || [])
+          .filter((x: any) => faqRoutes.has(x.href))
           .map((x: any) => ({ href: x.href, label: x.label })),
       },
     ],

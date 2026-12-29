@@ -360,12 +360,37 @@ function generateSitemap(guiaUrls: SitemapURL[]): string {
 }
 
 // ============================================
+// SITEMAP DO FOCO (trabalhista e INSS)
+// ============================================
+// Só as páginas do foco do site, em arquivo próprio, para o Search Console mostrar quantas delas o
+// Google indexou (relatório "Páginas", filtro por sitemap). Os mesmos endereços continuam no sitemap.xml.
+const FOCUS_FAQS = new Set(
+  programmaticFAQs.filter(f => f.area === 'trabalhista' || f.area === 'previdenciario').map(f => `/perguntas/${f.slug}`),
+);
+const FOCUS_RE = new RegExp(
+  '^/(?:$|riccioadvocacia$|artigos/(?:trabalhista|previdenciario)/|advogado-(?:trabalhista|previdenciario)(?:-|$)|' +
+    'trabalhista/|prev(?:/|$)|guia/(?:trabalhista|previdenciario)$|' +
+    'calculadora-(?:trabalhista|horas-extras|insalubridade|seguro-desemprego|fgts|aposentadoria|auxilio-doenca|bpc-loas|pensao-morte)$)',
+);
+const isFocus = (loc: string) => FOCUS_RE.test(loc) || FOCUS_FAQS.has(loc);
+
+function focusSitemap(all: string): { xml: string; total: number } {
+  const entries = [...all.matchAll(/  <url>\n    <loc>([^<]+)<\/loc>[\s\S]*?<\/url>/g)].filter(m => isFocus(m[1].replace(BASE_URL, '') || '/'));
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+    entries.map(m => m[0]).join('\n') + `\n</urlset>\n`;
+  return { xml, total: entries.length };
+}
+
+// ============================================
 // EXECUTE
 // ============================================
 const sitemap = generateSitemap(await generateGuiaUrls());
 const outputPath = path.resolve(process.cwd(), 'public/sitemap.xml');
 
 fs.writeFileSync(outputPath, sitemap, 'utf-8');
+const foco = focusSitemap(sitemap);
+fs.writeFileSync(path.resolve(process.cwd(), 'public/sitemap-foco.xml'), foco.xml, 'utf-8');
+console.log(`🎯 sitemap-foco.xml: ${foco.total} páginas de trabalhista e INSS`);
 
 console.log(`✅ Sitemap gerado com sucesso!`);
 console.log(`📁 Arquivo: ${outputPath}`);

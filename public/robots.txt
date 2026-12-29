@@ -7,3 +7,4 @@ Disallow: /conversao
 Disallow: /selecionar-acao/
 
 Sitemap: https://riccioadvocacia.online/sitemap.xml
+Sitemap: https://riccioadvocacia.online/sitemap-foco.xml

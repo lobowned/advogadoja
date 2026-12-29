@@ -14,6 +14,7 @@ O que espera você:
   - os 12 posts do blog com o texto limpo para quem lê sem JavaScript (antes saíam as marcas do código no meio do texto).
   - /advogado-trabalhista com título próprio ("Advogado Trabalhista na Bahia"); antes tinha o mesmo título de /advogado-trabalhista-online e as duas disputavam a mesma busca.
   - home com 12 artigos em destaque (eram 4), incluindo os 7 de trabalhista e INSS de 14/12: a home é a página que o Google mais visita e não levava a eles.
+- **Proposta (decisão sua): tirar este site do Lovable, como o do CT em 22/12.** Hoje cada melhoria só entra no ar quando você clica em Publicar; nesta rodada ficaram 8 envios esperando. No Cloudflare grátis, ligado ao GitHub, cada envio já publica sozinho em cerca de 2 minutos, o selo "Edit with Lovable" sai e os redirecionamentos viram 301 de verdade (melhor para o Google). O domínio continua seu, no mesmo lugar. Precisa do seu OK e do seu login no Cloudflare e no Lovable; a troca é de madrugada, com até 1 hora de erro intermitente (lição do CT).
 - **Links de fora** (é o que mais faz o Google visitar um domínio novo; só você pode criar):
   - Instagram @advoga_prev: pôr https://riccioadvocacia.online no link da bio. A bio aparece no Google com "Análise gratuita do seu caso"; no site evitamos a palavra "gratuita" pela regra da OAB que você pediu.
   - Perfis que já aparecem no Google quando se busca "Riccio Advocacia": Correspondentes na Web e Jurídico Certo. Pôr o endereço do site em cada um.

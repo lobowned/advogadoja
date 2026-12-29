@@ -2037,6 +2037,10 @@ O MEI contribui com 5% do salário mínimo. Para que esse período conte como te
     relatedQuestions: ['prev-1', 'prev-3'],
     metaDescription: 'Quem paga MEI tem direito a aposentadoria? Sim! Entenda quais benefícios o MEI tem direito e como conseguir valor maior.'
   },
+  // Revisto em 29/12/2026: Lei 8.213/1991, arts. 65, parágrafo único, 66, 86, §§ 2º e 3º, e 124; EC 103/2019, arts. 24 e 27;
+  // Decreto 3.048/1999, art. 167-A; Lei 8.742/1993, art. 20, § 4º (redação da Lei 14.601/2023); Lei 14.601/2023, art. 1º, § 1º,
+  // conferidos no Planalto.
+  // A Súmula 507 do STJ ficou do texto anterior: o site do STJ pediu verificação anti-robô em 29/12 e ela não foi relida.
   {
     id: 'prev-7',
     slug: 'pode-receber-dois-beneficios-inss',
@@ -2044,34 +2048,41 @@ O MEI contribui com 5% do salário mínimo. Para que esse período conte como te
     answer: `**Depende de quais benefícios.** Alguns podem ser acumulados, outros não (Lei 8.213/1991, art. 124).
 
 **PODE acumular:**
-- Aposentadoria + Pensão por morte (com redução após a Reforma de 2019)
+- Aposentadoria + Pensão por morte (com redução desde a Reforma de 2019, veja abaixo)
 - Pensões por morte de regimes diferentes (INSS + regime de servidor), com redução
-- Pensões deixadas por pessoas diferentes, quando só uma delas é de cônjuge ou companheiro (por exemplo, pensão pela morte do pai e pela do marido)
-- Auxílio-acidente + Aposentadoria, somente se a lesão e a aposentadoria forem anteriores a 11/11/1997 (Súmula 507 do STJ)
-- Aposentadoria + Salário-família
+- Pensões deixadas por pessoas diferentes, desde que no máximo uma venha de cônjuge ou companheiro (por exemplo, pensão pela morte do pai e pela da mãe, para o filho que tem direito às duas)
+- Auxílio-acidente + salário ou outro benefício que não seja aposentadoria (Lei 8.213/1991, art. 86, § 3º)
+- Aposentadoria + Salário-família, para o aposentado por invalidez ou por idade, ou com 65 anos ou mais (homem) ou 60 (mulher), que tenha filho de até 14 anos ou inválido de qualquer idade e renda dentro do limite de baixa renda, corrigido todo ano (Lei 8.213/1991, arts. 65, parágrafo único, e 66; EC 103/2019, art. 27)
+- BPC/LOAS + Bolsa Família (Lei 8.742/1993, art. 20, § 4º; Lei 14.601/2023, art. 1º, § 1º)
 
 **NÃO pode acumular:**
 - Duas aposentadorias do INSS
 - Auxílio-doença + Aposentadoria
+- Salário-maternidade + Auxílio-doença
+- Dois auxílios-acidente
 - Mais de uma pensão deixada por cônjuge ou companheiro no INSS (pode escolher a mais vantajosa)
 - Seguro-desemprego + benefício previdenciário, exceto pensão por morte e auxílio-acidente (art. 124, parágrafo único)
-- BPC/LOAS + Aposentadoria ou outro benefício previdenciário
+- Auxílio-acidente + Aposentadoria: a lei proíbe desde 1997 (Lei 8.213/1991, art. 86, § 2º); só quem já tinha a lesão e a aposentadoria antes de 11/11/1997 mantém os dois (Súmula 507 do STJ)
+- BPC/LOAS + Aposentadoria, pensão ou outro benefício, do INSS ou de outro regime (Lei 8.742/1993, art. 20, § 4º)
 
 **Regra de redução da Reforma (EC 103/2019, art. 24):**
 Vale quando a pensão deixada por cônjuge ou companheiro é acumulada com aposentadoria ou com pensão de outro regime:
 - Recebe 100% do benefício mais vantajoso
-- Do outro, recebe por faixas: o valor até 1 salário mínimo inteiro; 60% do que passar de 1 até 2 salários mínimos; 40% de 2 a 3; 20% de 3 a 4; e 10% acima de 4
+- Do outro, a parte até 1 salário mínimo vem inteira, porque as faixas de redução começam no que passa de 1 salário mínimo: 60% do que vai de 1 a 2 salários mínimos; 40% de 2 a 3; 20% de 3 a 4; e 10% acima de 4
+- Se o direito aos dois benefícios já existia antes de 13/11/2019, a redução não se aplica (art. 24, § 4º)
+- A conta pode ser refeita a pedido quando um dos benefícios mudar (art. 24, § 3º)
 
 **Exemplo prático (em salários mínimos):**
 - Aposentadoria de 3 salários mínimos: recebe 100%
 - Pensão de 2 salários mínimos: recebe 1 salário mínimo inteiro + 60% do segundo = 1,6 salário mínimo
 - Total: 4,6 salários mínimos
 
-**Dica:** Consulte um advogado previdenciário para calcular o melhor cenário e conferir se a redução foi aplicada corretamente.`,
+**Dica:** confira na carta de concessão se a redução foi aplicada e se os dois direitos não eram anteriores a 13/11/2019. Um advogado previdenciário pode calcular o melhor cenário.`,
     area: 'previdenciario',
-    keywords: ['acumular benefícios INSS', 'dois benefícios INSS', 'aposentadoria e pensão', 'acumulação benefícios'],
+    keywords: ['acumular benefícios INSS', 'dois benefícios INSS', 'aposentadoria e pensão', 'acumulação benefícios', 'acumular aposentadoria e pensão', 'BPC e Bolsa Família', 'auxílio-acidente e aposentadoria'],
     relatedQuestions: ['prev-1', 'prev-5'],
-    metaDescription: 'Posso receber dois benefícios do INSS ao mesmo tempo? Depende: veja o que pode e o que não pode acumular.'
+    metaDescription: 'Posso receber dois benefícios do INSS? Aposentadoria e pensão, sim, com redução por faixas (EC 103/2019); duas aposentadorias, não (Lei 8.213/1991, art. 124).',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'prev-9',

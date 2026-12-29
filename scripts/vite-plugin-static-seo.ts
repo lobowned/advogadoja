@@ -352,6 +352,8 @@ function renderHtml(base: string, p: Page): string {
     .replace(/<title>[\s\S]*?<\/title>/i, "")
     .replace(/<meta\s+(?:name|property)="(?:title|description|og:title|og:description|og:url|og:type|twitter:title|twitter:description|twitter:url)"[^>]*>\s*/gi, "")
     .replace(/<link\s+rel="canonical"[^>]*>\s*/gi, "");
+  // Página com robots próprio (noindex): sai o "index, follow" genérico do index.html, para não ficarem dois.
+  if (p.robots) html = html.replace(/<meta\s+name="robots"[^>]*>\s*/gi, "");
   // O poster do vídeo só aparece na home; nas outras páginas a pré-carga com prioridade alta
   // só disputava a banda do celular com o que importa (texto, CSS, JS).
   if (p.route !== "/") {
@@ -415,6 +417,7 @@ async function loadData(root: string) {
       calcSchemas: await load("src/data/calculator-schemas.ts"),
       redirects: await load("src/data/article-redirects.ts"),
       routeRedirects: await load("src/data/route-redirects.ts"),
+      noindex: await load("src/data/noindex-paths.ts"),
       componentSources: Object.fromEntries(
         COMPONENT_PAGES.map((c) => {
           try {
@@ -1045,6 +1048,9 @@ export default function staticSeo(): Plugin {
         const baseDesc = unent(base.match(/<meta\s+name="description"\s+content="([^"]*)"/i)?.[1] || "");
         const data = await loadData(config.root);
         const pages = buildPages(data, baseTitle, baseDesc);
+        // Páginas fora do foco e com pouco texto (src/data/noindex-paths.ts): noindex, follow
+        const noindexPaths: ReadonlySet<string> = data.noindex?.NOINDEX_PATHS || new Set();
+        for (const p of pages) if (noindexPaths.has(p.route)) p.robots = "noindex, follow";
         let n = 0;
         for (const p of pages) {
           try {

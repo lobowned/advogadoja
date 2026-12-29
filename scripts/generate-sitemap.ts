@@ -21,6 +21,7 @@ import { blogPosts } from '../src/data/blog-posts';
 import { brazilianCities, isCityIndexable } from '../src/data/cities';
 import { legalNiches } from '../src/data/legal-niches';
 import { localSEOArticles, isIndexableLocalSEOArticle } from '../src/data/local-seo-articles';
+import { NOINDEX_PATHS } from '../src/data/noindex-paths';
 import { redirectedPaths } from '../src/data/article-redirects';
 import * as fs from 'fs';
 import * as path from 'path';
@@ -318,6 +319,7 @@ function generateSitemap(guiaUrls: SitemapURL[]): string {
   const localSEOUrls = generateLocalSEOArticleUrls();
   const cityConsumerUrls = generateCityConsumerUrls();
   
+  // Páginas com noindex (src/data/noindex-paths.ts) não entram no sitemap
   const sections = [
     { title: 'PÁGINAS ESTÁTICAS', urls: staticPages },
     { title: 'GUIAS PILARES', urls: guiaUrls },
@@ -330,7 +332,7 @@ function generateSitemap(guiaUrls: SitemapURL[]): string {
     { title: 'ARTIGOS DO BLOG (LEGACY)', urls: articleUrls },
     { title: 'BLOG POSTS (NOVOS)', urls: blogPostUrls },
     { title: 'PERGUNTAS FREQUENTES (FAQs)', urls: faqUrls },
-  ];
+  ].map(({ title, urls }) => ({ title, urls: urls.filter((u) => !NOINDEX_PATHS.has(u.loc)) }));
 
   let xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`;

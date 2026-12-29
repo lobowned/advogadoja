@@ -10,6 +10,7 @@ O que espera você:
   - artigo da escala 6x1 atualizado para as 42 horas em vigor, com a decisão do STF de 15/12 e o Decreto 13.173/2026 (o texto no ar ainda fala da mudança no futuro).
   - sitemap e RSS novos: 9 páginas de trabalhista e INSS criadas em 14/12 estão no ar, mas o Google não as recebe pelo sitemap publicado.
   - calculadora de horas extras com a jornada de 42 horas (divisor 210, Decreto 13.173/2026) e textos de horas extras e adicional noturno com o divisor novo.
+  - 117 páginas fora do foco (perguntas de consumidor, família, cível e penal; áreas por cidade fora de Salvador; artigos de consumidor por cidade) saem do Google com noindex e do sitemap, para o Google gastar a visita com trabalhista e INSS. Continuam no ar. Volta atrás em minutos se quiser.
 - **Bing Webmaster**: está deslogado no Chrome e o login é seu. Basta entrar uma vez em bing.com/webmasters com a sua conta; depois eu meço e mando os 100 endereços por dia.
 
 ## 0. Dados de clientes: RESOLVIDO (07/11)

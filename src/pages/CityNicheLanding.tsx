@@ -10,6 +10,7 @@ import {
   getLocalPage, type LocalPageContent, LOCAL_PAGE_ROUTES, LOCAL_CITY_NAMES, LOCAL_NICHE_NAMES} from "@/data/local-pages";
 
 import { trackWhatsappClick } from "@/lib/whatsapp-track";
+import { isNoindexPath } from "@/data/noindex-paths";
 
 const WHATSAPP_NUMBER = "5571997036269";
 
@@ -107,6 +108,7 @@ function LocalNichePage({
           <title>{local.title}</title>
           <meta name="description" content={local.metaDescription} />
           <link rel="canonical" href={canonicalUrl} />
+          {isNoindexPath(`/advogado-${areaSlug}-${citySlug}`) && <meta name="robots" content="noindex, follow" />}
           <meta property="og:title" content={local.title} />
           <meta property="og:description" content={local.metaDescription} />
           <meta property="og:url" content={canonicalUrl} />

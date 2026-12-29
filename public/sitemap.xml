@@ -391,54 +391,9 @@
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
-  <!-- ===== LANDING PAGES CIDADE + NICHO (43 URLs) ===== -->
+  <!-- ===== LANDING PAGES CIDADE + NICHO (23 URLs) ===== -->
   <url>
     <loc>https://riccioadvocacia.online/advogado-criminal-salvador</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-criminal-camacari</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-criminal-lauro-de-freitas</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-criminal-feira-de-santana</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-criminal-vitoria-da-conquista</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-criminal-ilheus</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-criminal-itabuna</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-criminal-juazeiro</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-criminal-porto-seguro</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-criminal-barreiras</loc>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
@@ -548,158 +503,13 @@
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://riccioadvocacia.online/advogado-familia-camacari</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-familia-lauro-de-freitas</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-familia-feira-de-santana</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-familia-vitoria-da-conquista</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-familia-ilheus</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-familia-itabuna</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-familia-juazeiro</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-familia-porto-seguro</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-familia-barreiras</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
     <loc>https://riccioadvocacia.online/advogado-consumidor-salvador</loc>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-consumidor-camacari</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/advogado-consumidor-lauro-de-freitas</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <!-- ===== ARTIGOS SEO LOCAL (16 URLs) ===== -->
-  <url>
-    <loc>https://riccioadvocacia.online/artigos/consumidor/produto-defeituoso-salvador</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/artigos/consumidor/voo-cancelado-salvador</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/artigos/consumidor/plano-saude-negou-salvador</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/artigos/consumidor/nome-negativado-salvador</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/artigos/consumidor/golpe-pix-salvador</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/artigos/consumidor/cobranca-indevida-salvador</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/artigos/consumidor/produto-defeituoso-feira-de-santana</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/artigos/consumidor/cobranca-indevida-feira-de-santana</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/artigos/consumidor/plano-saude-negou-vitoria-conquista</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/artigos/consumidor/nome-negativado-itabuna</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/artigos/consumidor/fraude-bancaria-ilheus</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/artigos/consumidor/cobranca-indevida-juazeiro</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
+  <!-- ===== ARTIGOS SEO LOCAL (1 URLs) ===== -->
   <url>
     <loc>https://riccioadvocacia.online/artigos/consumidor/plano-saude-negou-camacari</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/artigos/consumidor/produto-defeituoso-lauro-freitas</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/artigos/consumidor/nome-negativado-barreiras</loc>
-    <lastmod>2026-11-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/artigos/consumidor/cobranca-indevida-jequie</loc>
     <lastmod>2026-11-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1492,7 +1302,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- ===== PERGUNTAS FREQUENTES (FAQs) (116 URLs) ===== -->
+  <!-- ===== PERGUNTAS FREQUENTES (FAQs) (34 URLs) ===== -->
   <url>
     <loc>https://riccioadvocacia.online/perguntas/quanto-tempo-para-entrar-com-processo-trabalhista</loc>
     <changefreq>monthly</changefreq>
@@ -1524,31 +1334,6 @@
     <priority>0.65</priority>
   </url>
   <url>
-    <loc>https://riccioadvocacia.online/perguntas/como-funciona-guarda-compartilhada</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/como-calcular-pensao-alimenticia</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/quanto-tempo-demora-divorcio</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/posso-pedir-revisao-pensao-alimenticia</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/o-que-e-alienacao-parental</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
     <loc>https://riccioadvocacia.online/perguntas/quanto-tempo-demora-aposentadoria-inss</loc>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
@@ -1570,116 +1355,6 @@
   </url>
   <url>
     <loc>https://riccioadvocacia.online/perguntas/o-que-e-bpc-loas-quem-tem-direito</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/como-funciona-processo-inventario</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/prazo-para-abrir-inventario</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/resolver-disputas-sem-ir-justica</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/como-fazer-testamento</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/nome-negativado-indevidamente-indenizacao</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/prazo-reclamar-defeito-produto</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/direito-arrependimento-compra-online</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/empresa-pode-cobrar-taxa-cancelamento</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/meu-voo-foi-cancelado-direitos</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/bagagem-extraviada-indenizacao</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/operadora-cobranca-servico-nao-contratado</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/internet-velocidade-abaixo-contratado</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/contrato-fidelidade-multa-cancelamento</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/juros-abusivos-emprestimo-banco</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/garantia-produto-prazo-legal</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/compra-online-produto-nao-chegou</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/plano-saude-negou-cirurgia</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/reajuste-abusivo-plano-saude</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/fui-chamado-delegacia-preciso-advogado</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/o-que-e-habeas-corpus</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/quanto-tempo-ficha-fica-limpa</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/qual-diferenca-flagrante-preventiva</loc>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -1724,26 +1399,6 @@
     <priority>0.65</priority>
   </url>
   <url>
-    <loc>https://riccioadvocacia.online/perguntas/pai-nao-paga-pensao-pode-perder-guarda</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/mudar-nome-filho-sem-autorizacao-pai</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/uniao-estavel-tempo-direito-heranca</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/como-funciona-inventario-extrajudicial</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
     <loc>https://riccioadvocacia.online/perguntas/mei-tem-direito-aposentadoria</loc>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
@@ -1764,137 +1419,7 @@
     <priority>0.65</priority>
   </url>
   <url>
-    <loc>https://riccioadvocacia.online/perguntas/cobranca-indevida-devolucao-em-dobro</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/processar-banco-emprestimo-nao-autorizado</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/plano-saude-pode-ter-carencia-emergencia</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/imovel-alugado-defeito-quem-paga-conserto</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/fiador-pode-sair-contrato-aluguel</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/como-cobrar-divida-pessoa-nao-paga</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/posso-processar-promessa-nao-cumprida</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/quanto-ganho-indenizacao-voo-cancelado</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/meu-nome-foi-negativado-sem-dever</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/prazo-direito-arrependimento-7-dias</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/golpe-pix-banco-devolve-dinheiro</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/bagagem-extraviada-quanto-receber</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/overbooking-direitos-passageiro</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/produto-defeituoso-prazo-troca</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/plano-saude-prazo-carencia-urgencia</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/cobranca-divida-prescrita-prazo</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/cartao-clonado-quem-paga</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/atraso-entrega-produto-comprado-online</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/servico-nao-contratado-cobrado-fatura</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/recall-carro-nao-fiz-posso-processar</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/voo-atrasado-mais-4-horas-direitos</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/nome-sujo-quanto-tempo-limpar</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/como-processar-empresa-salvador</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/procon-salvador-endereco-telefone</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/juizado-especial-salvador-onde-fica</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
     <loc>https://riccioadvocacia.online/perguntas/vara-trabalho-salvador-endereco</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/tjba-demora-processo-consumidor</loc>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -1909,41 +1434,6 @@
     <priority>0.65</priority>
   </url>
   <url>
-    <loc>https://riccioadvocacia.online/perguntas/divorcio-cartorio-salvador</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/voo-cancelado-aeroporto-salvador</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/plano-saude-negou-cirurgia-salvador</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/golpe-pix-salvador-como-recuperar</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/nome-negativado-indevidamente-salvador</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/procon-feira-de-santana-endereco</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/juizado-especial-feira-de-santana</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
     <loc>https://riccioadvocacia.online/perguntas/vara-trabalho-feira-de-santana</loc>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
@@ -1954,42 +1444,12 @@
     <priority>0.65</priority>
   </url>
   <url>
-    <loc>https://riccioadvocacia.online/perguntas/produto-defeituoso-feira-santana</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/cobranca-indevida-feira-santana</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/procon-vitoria-da-conquista</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
     <loc>https://riccioadvocacia.online/perguntas/inss-vitoria-conquista-aposentadoria</loc>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
   <url>
-    <loc>https://riccioadvocacia.online/perguntas/plano-saude-negou-exame-vitoria-conquista</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/juizado-especial-vitoria-conquista</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
     <loc>https://riccioadvocacia.online/perguntas/advogado-previdenciario-vitoria-conquista</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/procon-camacari-bahia</loc>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -2004,72 +1464,12 @@
     <priority>0.65</priority>
   </url>
   <url>
-    <loc>https://riccioadvocacia.online/perguntas/juizado-especial-camacari</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/procon-itabuna-bahia</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/nome-negativado-itabuna-bahia</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/juizado-especial-itabuna</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/procon-ilheus-bahia</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
     <loc>https://riccioadvocacia.online/perguntas/direitos-trabalhadores-turismo-ilheus</loc>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
   <url>
-    <loc>https://riccioadvocacia.online/perguntas/fraude-bancaria-ilheus</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/procon-juazeiro-bahia</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
     <loc>https://riccioadvocacia.online/perguntas/inss-juazeiro-bahia</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/cobranca-indevida-juazeiro-bahia</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/procon-lauro-de-freitas</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/produto-defeituoso-lauro-freitas</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/procon-barreiras-bahia</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.65</priority>
-  </url>
-  <url>
-    <loc>https://riccioadvocacia.online/perguntas/procon-jequie-bahia</loc>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>

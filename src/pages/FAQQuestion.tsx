@@ -21,6 +21,7 @@ import {
 const dataBr = (iso: string) => iso.slice(0, 10).split("-").reverse().join("/");
 import { getRelatedCalculatorsForFAQ, getRelatedArticlesForFAQ } from '@/data/faq-internal-links';
 import PageTransition from '@/components/motion/PageTransition';
+import { isNoindexPath } from '@/data/noindex-paths';
 
 const FAQQuestion = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -282,6 +283,7 @@ const FAQQuestion = () => {
           <title>{`${faq.question} | Riccio Advocacia`}</title>
           <meta name="description" content={description} />
           <meta name="keywords" content={faq.keywords.join(', ')} />
+          {isNoindexPath(`/perguntas/${faq.slug}`) && <meta name="robots" content="noindex, follow" />}
           <link rel="canonical" href={canonicalUrl} />
 
           {/* Open Graph */}

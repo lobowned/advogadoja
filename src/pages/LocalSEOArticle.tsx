@@ -34,6 +34,7 @@ import {
 } from "@/data/local-seo-articles";
 import { getArticleBySlug } from "@/data/blog-articles";
 import { LOCAL_PAGE_KEYS } from "@/data/local-page-keys";
+import { isNoindexPath } from "@/data/noindex-paths";
 import BlogPost from "@/pages/BlogPost";
 
 // Links internos só para páginas que existem: os dados apontavam para
@@ -177,7 +178,10 @@ const LocalSEOArticle = () => {
         <meta name="description" content={article.metaDescription} />
         <meta name="keywords" content={article.keywords.join(", ")} />
         {/* Fora da Bahia o escritório não atende presencialmente: página fica acessível, mas fora do índice. */}
-        {!isIndexableLocalSEOArticle(article) && <meta name="robots" content="noindex,follow" />}
+        {/* Também fora do índice: artigos locais fora do foco e com pouco texto (src/data/noindex-paths.ts). */}
+        {(!isIndexableLocalSEOArticle(article) || isNoindexPath(`/artigos/consumidor/${article.slug}`)) && (
+          <meta name="robots" content="noindex,follow" />
+        )}
         <link rel="canonical" href={`https://riccioadvocacia.online/artigos/consumidor/${article.slug}`} />
         
         {/* Open Graph */}

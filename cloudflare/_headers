@@ -1,0 +1,8 @@
+# Lido pela Cloudflare. Copiado para dist/ só no "npm run build:cf" (scripts/copiar-headers-cloudflare.mjs):
+# o Lovable não recebe este arquivo. Item 139 do SEO-LOOP, 29/12/2026.
+# O mesmo cabeçalho de segurança que o Lovable manda hoje.
+/*
+  X-Content-Type-Options: nosniff
+# Arquivos com código no nome nunca mudam: o navegador guarda por 1 ano.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable

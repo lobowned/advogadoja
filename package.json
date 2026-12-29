@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "build:dev": "vite build --mode development",
+    "build:cf": "vite build && node scripts/copiar-headers-cloudflare.mjs && node scripts/manter-anteriores.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
     "check:jsonld": "node scripts/check-jsonld.mjs"

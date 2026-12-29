@@ -1,0 +1,17 @@
+{
+  // Hospedagem do site na Cloudflare (Workers com arquivos estáticos), fora do Lovable (item 139 do SEO-LOOP, 29/12/2026).
+  // A Cloudflare monta com "npm run build:cf" a cada push no main e serve a pasta dist.
+  // O Lovable continua montando com "npm run build" e não lê este arquivo. Passo a passo: _planos/SAIR-DO-LOVABLE.md.
+  "name": "riccioadvocacia",
+  "compatibility_date": "2026-12-01",
+  // Só é chamado quando o endereço pedido não existe entre os arquivos (ver worker/index.js).
+  "main": "./worker/index.js",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    // Endereços sem barra no fim, como no canonical e no sitemap (/advogado-trabalhista).
+    "html_handling": "drop-trailing-slash",
+    // Quem decide o que fazer com endereço que não existe é o worker.
+    "not_found_handling": "none"
+  }
+}

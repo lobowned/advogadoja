@@ -502,7 +502,12 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
     linkGroups: [
       {
         h2: "Áreas de atuação",
-        links: (hc.HOME_AREAS || []).map((a: any) => ({ href: a.href, label: `${a.title} (${a.linkLabel}): ${a.description}` })),
+        // A área e os assuntos com página própria, como em PracticeAreasSection (os assuntos ficaram fora
+        // do HTML pronto até 28/12/2026, e a home é a página que o Google mais visita).
+        links: (hc.HOME_AREAS || []).flatMap((a: any) => [
+          { href: a.href, label: `${a.title} (${a.linkLabel}): ${a.description}` },
+          ...(a.topics || []).map((t: any) => ({ href: t.href, label: t.label })),
+        ]),
       },
       {
         h2: "Artigos em destaque",

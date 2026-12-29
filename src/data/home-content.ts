@@ -79,7 +79,48 @@ export const HOME_DESTAQUES: { href: string; area: string; label: string }[] = [
   {
     href: "/artigos/trabalhista/fim-da-escala-6x1-jornada-40-horas",
     area: "Trabalhista",
-    label: "Fim da escala 6x1: jornada de 40 horas e duas folgas por semana",
+    label: "Fim da escala 6x1: 42 horas desde 16/12/2026, 40 horas em 2027 e duas folgas",
+  },
+  // Artigos do foco publicados em 14/12/2026: até 28/12 nenhuma página que o Google visita levava a eles.
+  {
+    href: "/artigos/previdenciario/inss-negou-auxilio-doenca-o-que-fazer",
+    area: "INSS",
+    label: "INSS negou ou cortou o auxílio-doença: o que fazer",
+  },
+  {
+    href: "/artigos/trabalhista/trabalhei-sem-carteira-assinada-como-provar",
+    area: "Trabalhista",
+    label: "Trabalhei sem carteira assinada: como provar e o que cobrar",
+  },
+  {
+    href: "/artigos/previdenciario/bpc-loas-negado-o-que-fazer",
+    area: "INSS",
+    label: "BPC/LOAS negado: motivos mais comuns e o que fazer",
+  },
+  {
+    href: "/artigos/trabalhista/empresa-nao-depositou-fgts-o-que-fazer",
+    area: "Trabalhista",
+    label: "Empresa não depositou o FGTS: como conferir e o que fazer",
+  },
+  {
+    href: "/artigos/previdenciario/bpc-suspenso-bloqueado-ou-cortado-o-que-fazer",
+    area: "INSS",
+    label: "BPC bloqueado, suspenso ou cortado: o que fazer e quais os prazos",
+  },
+  {
+    href: "/artigos/trabalhista/empresa-nao-deu-baixa-na-carteira-o-que-fazer",
+    area: "Trabalhista",
+    label: "Empresa não deu baixa na carteira: o que fazer",
+  },
+  {
+    href: "/artigos/trabalhista/alta-do-inss-empresa-nao-aceita-de-volta",
+    area: "Trabalhista",
+    label: "O INSS deu alta e a empresa não aceita de volta: o que fazer",
+  },
+  {
+    href: "/artigos/trabalhista/horas-extras",
+    area: "Trabalhista",
+    label: "Horas extras não pagas: como calcular e cobrar",
   },
   {
     href: "/artigos/trabalhista/acidente-trabalho",

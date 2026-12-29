@@ -145,6 +145,9 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['demissao-sem-justa-causa', 'assedio-moral'],
+    // Item 197 (29/12/2026): o artigo de burnout em 1º; a página da aposta de 29/12 (trabalhei-sem-carteira) continua em 3º,
+    // como na lista automática de hoje (veredito em 05/01/2027); sai horas extras, que segue com links de muitas outras páginas.
+    relacionadosFixos: ['trabalhista/burnout-no-trabalho-direitos', 'trabalhista/home-office-teletrabalho-direitos', 'trabalhista/trabalhei-sem-carteira-assinada-como-provar', 'trabalhista/estabilidade-provisoria-emprego'],
     updatedAt: '2025-01-01',
   },
   {
@@ -246,6 +249,9 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['assedio-sexual', 'demissao-sem-justa-causa'],
+    // Item 197 (29/12/2026): o artigo de burnout em 1º; a página da aposta de 28/12 (escala 6x1) continua em 4º, como na
+    // lista automática de hoje (veredito em 04/01/2027); sai horas extras, que segue com links de muitas outras páginas.
+    relacionadosFixos: ['trabalhista/burnout-no-trabalho-direitos', 'trabalhista/home-office-teletrabalho-direitos', 'trabalhista/adicional-noturno-calcular-direitos', 'trabalhista/fim-da-escala-6x1-jornada-40-horas'],
     updatedAt: '2025-01-01',
   },
   {

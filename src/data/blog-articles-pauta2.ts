@@ -1232,6 +1232,9 @@ export const pauta2Articles: BlogArticle[] = [
       ],
     },
     relatedActions: ["acidente-trabalho", "demissao-sem-justa-causa"],
+    // Item 197 (29/12/2026): o artigo de burnout em 1º (afastamento por doença ligada ao trabalho); sai a rescisão indireta,
+    // que segue com links de muitas outras páginas.
+    relacionadosFixos: ["trabalhista/burnout-no-trabalho-direitos", "trabalhista/home-office-teletrabalho-direitos", "trabalhista/licenca-paternidade", "trabalhista/alta-do-inss-empresa-nao-aceita-de-volta"],
     updatedAt: "2026-11-08",
   },
 

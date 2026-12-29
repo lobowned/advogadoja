@@ -4080,6 +4080,8 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
     relatedQuestions: ['bahia-19', 'bahia-3', 'bahia-14'],
     metaDescription: 'Juizados Especiais de Vitória da Conquista: Fórum João Mangabeira, Praça Estevão Santos, 5º andar, Centro. Como processar, documentos e custos.'
   },
+  // Revisto em 29/12/2026: endereço e horário da DPU em dpu.def.br/unidade-vitoria-conquista-ba e da Subseção Judiciária de Vitória da Conquista
+  // em trf1.jus.br/sjba; agência do INSS no serviço Encontre uma Agência do Meu INSS. O endereço da Defensoria Pública da Bahia vem da revisão anterior.
   {
     id: 'bahia-23',
     slug: 'advogado-previdenciario-vitoria-conquista',
@@ -4113,16 +4115,19 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
 - Desconfie de quem promete resultado ou valor garantido
 
 **Atendimento gratuito:**
-- Causas contra o INSS são da Justiça Federal; quem não pode pagar advogado pode procurar a Defensoria Pública da União (dpu.def.br)
-- No Juizado Especial Federal (até 60 salários mínimos), a ação pode ser proposta sem advogado no 1º grau
+- Causas contra o INSS são da Justiça Federal; quem não pode pagar advogado pode procurar a Defensoria Pública da União, que em Vitória da Conquista atende na Rua Ministro Victor Nunes Leal, 96, Cidade Universitária, de segunda a sexta, das 8h às 14h, telefone (77) 98112-3241
+- No Juizado Especial Federal (até 60 salários mínimos), a ação pode ser proposta sem advogado no 1º grau; em Vitória da Conquista, ele funciona na Justiça Federal, Rua Ministro Hermes Lima, s/n, Cidade Universitária, telefone (77) 3423-8900
+- Endereços da DPU e da Justiça Federal conforme os sites oficiais em 29/12/2026; confirme antes de ir
 - Ações de acidente de trabalho contra o INSS são julgadas pela Justiça Estadual; nesse caso, a Defensoria Pública da Bahia pode atender. Em Vitória da Conquista: Rua Rio Doce, 2294, Loteamento Itamaraty, Candeias, (77) 3229-2050
 
 **INSS em Vitória da Conquista:**
-- Agendamento e endereço da agência: Meu INSS ou Central 135 (segunda a sábado, das 7h às 22h)`,
+- Agência da Previdência Social: Av. Rosa Cruz, 6, Candeias, de segunda a sexta, das 7h às 13h, segundo o serviço "Encontre uma Agência" do Meu INSS (consultado em 29/12/2026)
+- Agendamento: Meu INSS ou Central 135 (segunda a sábado, das 7h às 22h)`,
     area: 'previdenciario',
     keywords: ['advogado previdenciário vitória conquista', 'advogado inss conquista', 'aposentadoria vitória conquista', 'benefício negado conquista'],
     relatedQuestions: ['bahia-20', 'prev-3', 'bahia-7'],
-    metaDescription: 'Precisa de advogado previdenciário em Vitória da Conquista? Quando vale a pena, como escolher, honorários por escrito e opções gratuitas (DPU e DPE-BA).'
+    metaDescription: 'Precisa de advogado previdenciário em Vitória da Conquista? Quando vale a pena, como escolher, honorários por escrito e opções gratuitas (DPU e DPE-BA).',
+    updatedAt: '2026-12-29',
   },
 
   // CAMAÇARI (4 FAQs)

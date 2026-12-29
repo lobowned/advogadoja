@@ -2359,6 +2359,30 @@ export const articlesMeta: ArticleMeta[] = [
   "documentsCount": 4
  },
  {
+  "id": "o-que-muda-em-2027",
+  "nicheId": "previdenciario",
+  "slug": "o-que-muda-em-2027-inss-e-trabalho",
+  "title": "O Que Muda em 2027 no INSS, no Trabalho e para o MEI",
+  "excerpt": "Em 1º de janeiro de 2027 entram o salário mínimo de R$ 1.743,00, a licença-paternidade de 10 dias paga como salário-paternidade, o perdão das dívidas do MEI com o INSS e as novas exigências das regras de transição da aposentadoria. Em 16 de dezembro, a jornada máxima cai para 40 horas por semana.",
+  "metaDescription": "Salário mínimo de R$ 1.743, licença-paternidade de 10 dias, perdão das dívidas do MEI, aposentadoria com 94 e 104 pontos e jornada de 40 horas: datas de 2027.",
+  "keywords": [
+   "o que muda em 2027",
+   "o que muda no inss em 2027",
+   "mudanças 2027 trabalhador",
+   "novidades inss 2027",
+   "salário mínimo 2027",
+   "licença paternidade 2027",
+   "perdão dívidas mei 2027",
+   "aposentadoria 2027 pontos",
+   "jornada 40 horas 2027",
+   "abono pis 2027",
+   "bpc 2027"
+  ],
+  "updatedAt": "2026-12-29",
+  "readingTime": 10,
+  "documentsCount": 5
+ },
+ {
   "id": "rpv-precatorio-inss-falecido-quem-recebe",
   "nicheId": "previdenciario",
   "slug": "rpv-precatorio-inss-falecido-quem-recebe",

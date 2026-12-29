@@ -647,4 +647,156 @@ export const pauta3Articles: BlogArticle[] = [
     relatedActions: ["verbas-rescisorias", "demissao-sem-justa-causa"],
     updatedAt: "2026-12-28",
   },
+  // ============================================================
+  // O QUE MUDA EM 2027 (29/12/2026): artigo que junta as mudanças do ano com as datas.
+  // Conferido no Planalto em 29/12/2026: Constituição, art. 201, § 2º; Lei 8.213/1991, art. 41-A; Lei 8.742/1993,
+  // art. 20, § 3º; Decreto 3.048/1999, arts. 103, 103-O e 173 (Decreto 13.213/2026). Já conferidos nesta fila:
+  // Decreto 13.219/2026 (item 53), Lei 15.371/2026 e Decreto 13.213/2026 (artigo da licença-paternidade), LC 238/2026
+  // e a página da PGFN (item 90), Emenda 103/2019, arts. 15, 16 e 18 (itens 5 e 54), Emenda 141/2026 (artigo da 6x1)
+  // e o calendário do abono do MTE de 09/12/2026 (artigo do abono).
+  // ============================================================
+  {
+    id: "o-que-muda-em-2027",
+    nicheId: "previdenciario",
+    slug: "o-que-muda-em-2027-inss-e-trabalho",
+    title: "O Que Muda em 2027 no INSS, no Trabalho e para o MEI",
+    metaTitle: "O que muda em 2027 no INSS, no trabalho e para o MEI",
+    metaDescription:
+      "Salário mínimo de R$ 1.743, licença-paternidade de 10 dias, perdão das dívidas do MEI, aposentadoria com 94 e 104 pontos e jornada de 40 horas: datas de 2027.",
+    keywords: [
+      "o que muda em 2027",
+      "o que muda no inss em 2027",
+      "mudanças 2027 trabalhador",
+      "novidades inss 2027",
+      "salário mínimo 2027",
+      "licença paternidade 2027",
+      "perdão dívidas mei 2027",
+      "aposentadoria 2027 pontos",
+      "jornada 40 horas 2027",
+      "abono pis 2027",
+      "bpc 2027",
+    ],
+    excerpt:
+      "Em 1º de janeiro de 2027 entram o salário mínimo de R$ 1.743,00, a licença-paternidade de 10 dias paga como salário-paternidade, o perdão das dívidas do MEI com o INSS e as novas exigências das regras de transição da aposentadoria. Em 16 de dezembro, a jornada máxima cai para 40 horas por semana.",
+    content: {
+      intro:
+        "Em resumo: 2027 começa com várias mudanças ao mesmo tempo. Em 1º de janeiro, o salário mínimo passa a R$ 1.743,00 (Decreto 13.219/2026), e com ele o piso das aposentadorias, pensões e auxílios do INSS, o BPC/LOAS e o valor máximo do abono salarial; a licença-paternidade passa a 10 dias, paga como salário-paternidade (Lei 15.371/2026 e Decreto 13.213/2026); as contribuições do MEI ao INSS vencidas até 13 de outubro de 2026 são perdoadas sem pedido (Lei Complementar 238/2026); e as regras de transição da aposentadoria passam a exigir 94 pontos da mulher e 104 do homem (Emenda Constitucional 103/2019). Em 15 de fevereiro começa o pagamento do abono salarial PIS/Pasep. Em 16 de dezembro de 2027, a jornada máxima cai de 42 para 40 horas por semana (Emenda Constitucional 141/2026). O teto do INSS e as tabelas de contribuição e do seguro-desemprego de 2027 saem em janeiro.",
+      whatIs:
+        "Não é uma lei só: são normas publicadas ao longo de 2026, cada uma com a sua data de início. Algumas valem para todos de uma vez, como o salário mínimo. Outras dependem da situação de cada pessoa, como as regras de transição da aposentadoria, que mudam a cada 1º de janeiro e só se aplicam a quem já contribuía para o INSS antes da Reforma da Previdência, em 13/11/2019. Abaixo está cada mudança com a norma, a data e quem ela atinge; no fim da página ficam os artigos e as perguntas do site que explicam cada assunto em detalhe.",
+      whenYouHaveRight: [
+        "Aposentadoria, pensão ou auxílio do INSS no valor do salário mínimo: passa a R$ 1.743,00 em 1º/1/2027",
+        "BPC/LOAS: R$ 1.743,00, para família com renda de até R$ 435,75 por pessoa",
+        "Pai segurado do INSS, inclusive o aposentado que voltou a trabalhar: licença-paternidade de 10 dias e salário-paternidade a partir de 1º/1/2027",
+        "MEI com contribuição ao INSS vencida até 13/10/2026: perdão automático, desde que pague em dia os DAS de janeiro a junho de 2027",
+        "Quem já contribuía antes de 13/11/2019: regra de pontos com 94 (mulher) e 104 (homem) e idade mínima de 60 e 65 anos",
+        "Quem trabalhou com carteira assinada em 2025 e ganhou em média até R$ 2.874,00 por mês: abono PIS/Pasep a partir de 15/2/2027",
+        "Empregados em geral: jornada de até 42 horas por semana, e de até 40 horas a partir de 16/12/2027",
+      ],
+      documents: [
+        "Extrato do CNIS, no Meu INSS, para conferir o tempo de contribuição e os pontos",
+        "Certidão de nascimento, termo de adoção ou de guarda, para a licença e o salário-paternidade",
+        "Comprovantes de pagamento dos DAS do MEI de 2027",
+        "Extrato da dívida no Regularize (código de receita 1537), para conferir o perdão do MEI",
+        "Carteira de Trabalho Digital, para conferir os meses de 2025 que contam para o abono",
+      ],
+      deadlines:
+        "1º/1/2027: salário mínimo de R$ 1.743,00, licença-paternidade de 10 dias, perdão das dívidas do MEI e novas exigências das regras de transição. Até 10/1/2027: data que a PGFN indica para o extrato do MEI aparecer zerado no Regularize. Janeiro: portaria com o teto do INSS e as faixas de contribuição de 2027. 15/2/2027: começa o pagamento do abono PIS/Pasep, para os nascidos em janeiro. De 20/2 a 20/7/2027: vencem os DAS de janeiro a junho, que o MEI precisa pagar em dia para manter o perdão. 16/12/2027: a jornada máxima passa a 40 horas por semana.",
+      faq: [
+        {
+          question: "Qual é o salário mínimo de 2027?",
+          answer:
+            "R$ 1.743,00, a partir de 1º de janeiro de 2027 (Decreto 13.219/2026, art. 1º). Em 2026 era R$ 1.621,00. É também o menor valor das aposentadorias, pensões e auxílios do INSS e o valor do BPC/LOAS.",
+        },
+        {
+          question: "O que muda na licença-paternidade em 2027?",
+          answer:
+            "Ela passa de 5 para 10 dias a partir de 1º de janeiro de 2027 e é paga como salário-paternidade, um benefício da Previdência (Lei 15.371/2026 e Decreto 13.213/2026). Sobe para 15 dias em 2028 e para 20 dias em 2029; esta última etapa depende do cumprimento da meta fiscal.",
+        },
+        {
+          question: "O MEI precisa pedir o perdão das dívidas?",
+          answer:
+            "Não. Segundo a PGFN, a baixa das contribuições do MEI ao INSS vencidas até 13/10/2026 é automática a partir de 1º/1/2027, sem pedido e sem taxa (Lei Complementar 238/2026). Para não perder o perdão, quem continua MEI precisa pagar em dia os DAS de janeiro a junho de 2027.",
+        },
+        {
+          question: "Quantos pontos são necessários para se aposentar em 2027?",
+          answer:
+            "94 pontos para a mulher e 104 para o homem, somando a idade e o tempo de contribuição, com pelo menos 30 e 35 anos de contribuição (Emenda Constitucional 103/2019, art. 15). A regra vale para quem já contribuía antes de 13/11/2019.",
+        },
+        {
+          question: "Quando a jornada de trabalho cai para 40 horas?",
+          answer:
+            "Em 16 de dezembro de 2027 (Emenda Constitucional 141/2026). Desde 16/12/2026, o limite é de 42 horas por semana, com 2 dias de descanso semanal remunerado.",
+        },
+        {
+          question: "Quando sai o teto do INSS de 2027?",
+          answer:
+            "O teto e as faixas de contribuição costumam sair em janeiro, em portaria do Ministério da Previdência Social e do Ministério da Fazenda. Os valores entram nesta página quando forem publicados.",
+        },
+      ],
+      sections: [
+        {
+          title: "1º de janeiro: salário mínimo de R$ 1.743,00",
+          paragraphs: [
+            "O salário mínimo passa de R$ 1.621,00 para R$ 1.743,00 em 1º de janeiro de 2027 (Decreto 13.219/2026, art. 1º). Nenhum benefício do INSS que substitua o salário, como aposentadoria, pensão por morte e auxílio por incapacidade, pode ser menor que o salário mínimo (Constituição, art. 201, § 2º); por isso, quem recebe o piso passa a receber R$ 1.743,00. Quem recebe mais que o mínimo tem o reajuste anual na mesma data, pelo INPC do IBGE, proporcional ao tempo de benefício no último ano (Lei 8.213/1991, art. 41-A); o índice sai em janeiro.",
+            "O BPC/LOAS, que paga um salário mínimo por mês ao idoso com 65 anos ou mais e à pessoa com deficiência de família de baixa renda, também passa a R$ 1.743,00. O limite de renda para ter direito é de 1/4 do salário mínimo por pessoa da família (Lei 8.742/1993, art. 20, § 3º): R$ 435,75 em 2027.",
+          ],
+        },
+        {
+          title: "1º de janeiro: licença-paternidade de 10 dias e salário-paternidade",
+          paragraphs: [
+            "A Lei 15.371/2026 entra em vigor em 1º de janeiro de 2027. A licença-paternidade passa de 5 para 10 dias em 2027, 15 dias em 2028 e 20 dias em 2029, e a etapa dos 20 dias depende do cumprimento da meta fiscal (art. 11). O pagamento vira um benefício da Previdência, o salário-paternidade, regulamentado pelo Decreto 13.213/2026: para quem tem carteira assinada em empresa, a empresa paga e depois é reembolsada; o doméstico, o empregado de MEI, o avulso, o autônomo, o MEI, o segurado especial e quem está desempregado mas mantém a qualidade de segurado recebem direto do INSS. O pai fica protegido contra demissão sem justa causa do início da licença até 1 mês depois do fim e deve avisar a empresa com 30 dias de antecedência.",
+            "Quem volta a trabalhar já aposentado também passa a ter direito ao salário-paternidade (Decreto 3.048/1999, arts. 103-O e 173, III, incluídos pelo Decreto 13.213/2026). A aposentada que volta a trabalhar já tinha direito ao salário-maternidade (arts. 103 e 173, II).",
+          ],
+        },
+        {
+          title: "1º de janeiro: perdão das dívidas do MEI com o INSS",
+          paragraphs: [
+            "A Lei Complementar 238/2026 perdoa as contribuições do MEI ao INSS vencidas até 13 de outubro de 2026, com multa e juros (art. 5º). Segundo a Procuradoria-Geral da Fazenda Nacional (PGFN), a baixa é automática a partir de 1º de janeiro de 2027, sem pedido e sem taxa, e vale só para a parte do INSS do DAS: o ICMS e o ISS continuam devidos. Quem continua MEI precisa pagar em dia os DAS de janeiro a junho de 2027, que vencem de 20 de fevereiro a 20 de julho, ou perde o perdão (art. 5º, § 4º). Quem já pagou não recebe de volta (art. 5º, § 3º), e quem discute a dívida na Justiça precisa desistir da ação (art. 6º).",
+            "A lei não diz se os meses perdoados contam como contribuição para a aposentadoria. A PGFN informa que vai mandar ao INSS a lista dos meses perdoados e que esse efeito será definido pelo INSS. A PGFN também orienta esperar até 10 de janeiro de 2027 para ver o extrato zerado no Regularize. Não é preciso pagar taxa nem contratar ninguém para receber o perdão: desconfie de mensagem que cobre por isso.",
+          ],
+        },
+        {
+          title: "1º de janeiro: regras de transição da aposentadoria",
+          paragraphs: [
+            "Para quem já contribuía antes de 13/11/2019, a regra de pontos, que soma a idade e o tempo de contribuição, passa a exigir 94 pontos da mulher e 104 do homem, com pelo menos 30 e 35 anos de contribuição (Emenda Constitucional 103/2019, art. 15). Na regra da idade mínima, a idade sobe para 60 anos (mulher) e 65 anos (homem), também com 30 e 35 anos de contribuição (art. 16). Em 2026 eram 93 e 103 pontos e 59 anos e 6 meses ou 64 anos e 6 meses. Com os 65 anos de 2027, a idade mínima do homem para de subir; a da mulher continua subindo 6 meses por ano até chegar a 62 anos.",
+            "A aposentadoria por idade de quem já contribuía antes da reforma continua aos 62 anos para a mulher e 65 para o homem, com 15 anos de contribuição (art. 18). Antes de pedir, vale conferir no extrato do CNIS se todo o tempo de contribuição está lá: período sem registro pode ser incluído com documentos.",
+          ],
+        },
+        {
+          title: "15 de fevereiro: abono salarial PIS/Pasep",
+          paragraphs: [
+            "O abono de 2027 usa os dados de 2025: tem direito quem trabalhou com carteira assinada em empresa, ou como servidor público, por pelo menos 30 dias naquele ano, ganhou em média até R$ 2.874,00 por mês e está inscrito no PIS/Pasep há pelo menos 5 anos. O valor é proporcional aos meses trabalhados em 2025 e chega a R$ 1.743,00 para quem trabalhou o ano todo. O pagamento começa em 15 de fevereiro de 2027 para os nascidos em janeiro e vai até 16 de agosto, conforme o mês de nascimento, e o dinheiro fica disponível até 30 de dezembro de 2027, segundo o calendário divulgado pelo Ministério do Trabalho e Emprego em 9 de dezembro de 2026.",
+          ],
+        },
+        {
+          title: "16 de dezembro: jornada de 40 horas por semana",
+          paragraphs: [
+            "Desde 16 de dezembro de 2026, a jornada normal de trabalho tem limite de 42 horas por semana e o descanso semanal remunerado é de 2 dias, um deles preferencialmente no domingo: na prática, é o fim da escala 6x1 como regra (Emenda Constitucional 141/2026). Em 16 de dezembro de 2027, o limite cai para 40 horas semanais. A redução não pode diminuir o salário nem os pisos e vale para os contratos em vigor, inclusive de trabalhadores rurais e domésticos.",
+          ],
+        },
+        {
+          title: "O que ainda não saiu",
+          paragraphs: [
+            "O teto do INSS, as faixas de contribuição de empregados, domésticos e avulsos e o limite de renda do auxílio-reclusão de 2027 costumam sair em janeiro, em portaria do Ministério da Previdência Social e do Ministério da Fazenda. A tabela das parcelas do seguro-desemprego também é atualizada no começo do ano. Os valores entram nesta página quando forem publicados.",
+            "Se o INSS negar o salário-paternidade, se a empresa recusar a licença ou se houver dúvida sobre qual regra de aposentadoria usar em 2027, a equipe do escritório pode analisar os documentos pelo WhatsApp e explicar os caminhos possíveis.",
+          ],
+        },
+      ],
+    },
+    relatedActions: ["bpc-loas", "auxilio-doenca"],
+    relacionadosFixos: [
+      "trabalhista/licenca-paternidade",
+      "previdenciario/aposentadoria-2026-regras",
+      "previdenciario/bpc-loas",
+      "trabalhista/abono-salarial-pis-pasep",
+      "trabalhista/fim-da-escala-6x1-jornada-40-horas",
+    ],
+    perguntasFixas: [
+      "perdao-das-dividas-do-mei",
+      "mei-tem-direito-aposentadoria",
+      "posso-trabalhar-recebendo-aposentadoria",
+      "o-que-e-bpc-loas-quem-tem-direito",
+    ],
+    updatedAt: "2026-12-29",
+  },
 ];

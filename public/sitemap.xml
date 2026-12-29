@@ -514,7 +514,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- ===== ARTIGOS DO BLOG (LEGACY) (121 URLs) ===== -->
+  <!-- ===== ARTIGOS DO BLOG (LEGACY) (122 URLs) ===== -->
   <url>
     <loc>https://riccioadvocacia.online/artigos/trabalhista/demissao-sem-justa-causa</loc>
     <lastmod>2026-11-05</lastmod>
@@ -1226,6 +1226,12 @@
   <url>
     <loc>https://riccioadvocacia.online/artigos/trabalhista/abono-salarial-pis-pasep</loc>
     <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://riccioadvocacia.online/artigos/previdenciario/o-que-muda-em-2027-inss-e-trabalho</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

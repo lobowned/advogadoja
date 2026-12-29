@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:48:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:01:44 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -47,6 +47,15 @@
       <category>trabalhista</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Lei 15.371/2026: licença-paternidade de 10 dias a partir de 1º/1/2027 (15 em 2028, 20 em 2029), salário-paternidade do INSS, estabilidade e aviso à empresa.</description>
+    </item>
+    <item>
+      <title>O que muda em 2027 no INSS, no trabalho e para o MEI</title>
+      <link>https://riccioadvocacia.online/artigos/previdenciario/o-que-muda-em-2027-inss-e-trabalho</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/previdenciario/o-que-muda-em-2027-inss-e-trabalho</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>previdenciario</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Salário mínimo de R$ 1.743, licença-paternidade de 10 dias, perdão das dívidas do MEI, aposentadoria com 94 e 104 pontos e jornada de 40 horas: datas de 2027.</description>
     </item>
     <item>
       <title>Horas Extras Não Pagas | Como Cobrar na Justiça</title>
@@ -452,15 +461,6 @@
       <category>penal</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Inquérito policial: como começa, prazos de 10 e 30 dias, direito ao silêncio, acesso do advogado, arquivamento e acordo de não persecução penal.</description>
-    </item>
-    <item>
-      <title>Lesão Corporal: Leve, Grave, Gravíssima e Penas (Art. 129)</title>
-      <link>https://riccioadvocacia.online/artigos/penal/lesao-corporal</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/penal/lesao-corporal</guid>
-      <pubDate>Sat, 07 Nov 2026 12:00:00 GMT</pubDate>
-      <category>penal</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Lesão corporal (art. 129 do CP): leve, grave e gravíssima, penas atualizadas, violência doméstica, exame de corpo de delito e prazo de representação.</description>
     </item>
   </channel>
 </rss>

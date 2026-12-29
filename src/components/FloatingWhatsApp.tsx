@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, type MouseEvent as ReactMouseEvent } from 'react';
 import { useLocation } from 'react-router-dom';
 import { trackWhatsAppConversion } from '@/lib/trackWhatsApp';
 import { trackWhatsappClick } from '@/lib/whatsapp-track';
@@ -52,7 +52,19 @@ export const FloatingWhatsApp = () => {
         : DEFAULT_MESSAGE;
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(mensagem)}`;
 
-  const handleClick = () => {
+  const handleClick = (e: ReactMouseEvent<HTMLAnchorElement>) => {
+    // Artigos, perguntas e guias: a mensagem diz a página lida, para a equipe saber qual página trouxe o contato
+    // (origem "site: <título>" na planilha do atendimento). O título vem da aba, que já está certo na hora do clique.
+    // O endereço é montado de novo a cada clique, para não sobrar o título de uma página vista antes.
+    let destino = whatsappUrl;
+    if (/^\/(artigos|perguntas|guia)\//.test(rota) && !ehOutraMateria) {
+      const titulo = document.title.split(" | ")[0].replace(/\s+/g, " ").trim().slice(0, 100);
+      if (titulo) {
+        const pedido = mensagem === DEFAULT_MESSAGE ? "preciso de orientação." : mensagem.replace("Olá! Preciso", "preciso");
+        destino = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(`Olá! Li no site a página "${titulo}" e ${pedido}`)}`;
+      }
+    }
+    e.currentTarget.href = destino;
     // Páginas onde o GTM existente não cobre o trigger — disparar gtag explicitamente
     if (location.pathname === '/criminal') {
       trackWhatsAppConversion();

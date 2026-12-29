@@ -328,7 +328,7 @@ export const articlesMeta: ArticleMeta[] = [
    "reforma da previdência",
    "cálculo aposentadoria"
   ],
-  "updatedAt": "2026-11-05",
+  "updatedAt": "2026-12-29",
   "readingTime": 6,
   "documentsCount": 7
  },

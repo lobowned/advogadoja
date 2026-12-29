@@ -1126,6 +1126,8 @@ export const blogArticles: BlogArticle[] = [
   },
 
   // PREVIDENCIÁRIO
+  // 29/12/2026 (item 120 do SEO-LOOP): arts. 15 e 16 da Emenda Constitucional 103/2019 conferidos no Planalto;
+  // pontos e idade mínima progressiva passaram a trazer 2026 e 2027 lado a lado, e o artigo de 2027 virou relacionado fixo.
   {
     "id": "aposentadoria",
     "nicheId": "previdenciario",
@@ -1159,8 +1161,8 @@ export const blogArticles: BlogArticle[] = [
         {
           "title": "As regras de transição",
           "paragraphs": [
-            "Regra dos pontos: soma de idade e tempo de contribuição, com mínimo de 30 anos de contribuição para mulheres e 35 para homens. A pontuação sobe um ponto por ano: em 2026 são 93 pontos para mulheres e 103 para homens, até o limite de 100 e 105 pontos.",
-            "Idade mínima progressiva: 30 anos de contribuição (mulher) ou 35 (homem) e uma idade mínima que aumenta seis meses por ano. Em 2026 são 59 anos e meio para mulheres e 64 anos e meio para homens, até chegar a 62 e 65.",
+            "Regra dos pontos: soma de idade e tempo de contribuição, com mínimo de 30 anos de contribuição para mulheres e 35 para homens. A pontuação sobe um ponto por ano: são 93 pontos para mulheres e 103 para homens em 2026 e 94 e 104 em 2027, até o limite de 100 pontos para mulheres, em 2033, e de 105 para homens, em 2028.",
+            "Idade mínima progressiva: 30 anos de contribuição (mulher) ou 35 (homem) e uma idade mínima que aumenta seis meses por ano. A idade exigida é de 59 anos e meio para mulheres e 64 anos e meio para homens em 2026 e de 60 e 65 anos em 2027. Os homens chegam ao limite de 65 anos em 2027, e a idade das mulheres continua subindo até 62 anos, em 2031.",
             "Pedágio de 50%: vale para quem, em 13/11/2019, estava a no máximo dois anos de completar 30 (mulher) ou 35 (homem) anos de contribuição. Basta cumprir o tempo que faltava mais metade dele, sem idade mínima, mas o valor sofre a incidência do fator previdenciário.",
             "Pedágio de 100%: exige 57 anos de idade (mulher) ou 60 (homem), 30 ou 35 anos de contribuição e o dobro do tempo que faltava na data da reforma. O valor é de 100% da média salarial, o que pode compensar para quem ganha mais.",
             "Transição por idade: para quem já era segurado, a idade da mulher subiu de 60 para 62 anos até 2023 e a do homem permaneceu em 65, com 15 anos de contribuição."
@@ -1204,7 +1206,7 @@ export const blogArticles: BlogArticle[] = [
       "faq": [
         {
           "question": "Qual a idade mínima para se aposentar hoje?",
-          "answer": "Na regra definitiva, 62 anos para mulheres e 65 para homens. Nas regras de transição, a idade pode ser menor, como na idade progressiva (59 anos e meio para mulheres e 64 anos e meio para homens em 2026) ou no pedágio de 50%, que não tem idade mínima."
+          "answer": "Na regra definitiva, 62 anos para mulheres e 65 para homens. Nas regras de transição, a idade pode ser menor, como na idade progressiva (60 anos para mulheres e 65 para homens em 2027; em 2026, 59 anos e meio e 64 anos e meio) ou no pedágio de 50%, que não tem idade mínima."
         },
         {
           "question": "Ainda existe aposentadoria só por tempo de contribuição?",
@@ -1212,7 +1214,7 @@ export const blogArticles: BlogArticle[] = [
         },
         {
           "question": "O que é a regra dos pontos?",
-          "answer": "É a soma da idade com o tempo de contribuição. Em 2026, são exigidos 93 pontos para mulheres e 103 para homens, com mínimo de 30 e 35 anos de contribuição. A exigência sobe um ponto por ano."
+          "answer": "É a soma da idade com o tempo de contribuição. Em 2027, são exigidos 94 pontos para mulheres e 104 para homens (em 2026, 93 e 103), com mínimo de 30 e 35 anos de contribuição. A exigência sobe um ponto por ano, até 100 pontos para mulheres e 105 para homens."
         },
         {
           "question": "Quanto vou receber?",
@@ -1233,7 +1235,8 @@ export const blogArticles: BlogArticle[] = [
       "aposentadoria-especial",
       "revisao-aposentadoria"
     ],
-    "updatedAt": "2026-11-05"
+    "relacionadosFixos": ["previdenciario/aposentadoria-2026-regras"],
+    "updatedAt": "2026-12-29"
   },
   {
     id: 'auxilio-doenca',

@@ -5,13 +5,22 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:55:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:00:35 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
       <title>Riccio Advocacia</title>
       <link>https://riccioadvocacia.online</link>
     </image>
+    <item>
+      <title>Aposentadoria INSS: Idade, Pontos e Regras de Transição</title>
+      <link>https://riccioadvocacia.online/artigos/previdenciario/aposentadoria</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/previdenciario/aposentadoria</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>previdenciario</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Entenda as regras de aposentadoria após a Reforma de 2019: idade mínima, regra dos pontos, idade progressiva, pedágios de 50% e 100% e como pedir.</description>
+    </item>
     <item>
       <title>Home office em 2027: direitos, equipamentos e horas extras</title>
       <link>https://riccioadvocacia.online/artigos/trabalhista/home-office-teletrabalho-direitos</link>
@@ -452,15 +461,6 @@
       <category>blog</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Quer desistir do consórcio? Conheça seus direitos de cancelamento, como receber seu dinheiro de volta e os prazos envolvidos.</description>
-    </item>
-    <item>
-      <title>Divórcio Consensual em Cartório e Online | Passo a Passo</title>
-      <link>https://riccioadvocacia.online/artigos/familia/divorcio-consensual</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/familia/divorcio-consensual</guid>
-      <pubDate>Sat, 07 Nov 2026 12:00:00 GMT</pubDate>
-      <category>familia</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Divórcio consensual em cartório, inclusive online e, desde 2024, com filhos menores: requisitos, documentos, gratuidade, advogado e quando precisa de juiz.</description>
     </item>
   </channel>
 </rss>

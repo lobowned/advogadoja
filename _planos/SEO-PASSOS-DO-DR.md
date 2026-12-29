@@ -5,6 +5,8 @@ Tudo o que dependia do código já está no GitHub. Estes passos precisam da sua
 ## 2-A. Rodada de 28/12/2026 (loop do tráfego orgânico)
 Diagnóstico: o Google conhece as 373 páginas, mas só tem 12 indexadas e deu 8 impressões em 28 dias. Não é defeito técnico (122 páginas do foco conferidas, nenhuma com problema). É domínio novo sem links de fora: o Google só visitou o que foi pedido à mão em novembro. Em 28/12 foram pedidas 9 páginas do foco, e a aposta está em APOSTAS.md (conferir em 04/01/2027).
 
+Medido em 29/12/2026 03h47: o Google rastreou /advogado-trabalhista na hora do pedido de indexação e recusou de novo ("Rastreada, mas não indexada"). Ele leu a versão que está no ar, de 16/12; as melhorias desta lista estão só no GitHub.
+
 O que espera você:
 - **Publicar** (Lovable: Publicar no topo e depois o botão azul Publicar alterações; eu publico se você disser "publique"):
   - artigo da escala 6x1 atualizado para as 42 horas em vigor, com a decisão do STF de 15/12 e o Decreto 13.173/2026 (o texto no ar ainda fala da mudança no futuro).

@@ -538,6 +538,11 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       },
     ],
     links: [
+      // Os índices que o menu (Navbar) e os botões "Ver todos" da home (HomeDestaques) linkam. Até 29/12/2026 o HTML
+      // pronto da home não tinha esses links, e as calculadoras e 11 artigos do foco ficavam a 3 cliques da home.
+      { href: "/artigos", label: "Todos os artigos" },
+      { href: "/perguntas", label: "Todas as perguntas" },
+      { href: "/calculadoras", label: "Calculadoras" },
       { href: "/guias", label: "Guias jurídicos por área" },
       ...guias.map((g) => ({ href: `/guia/${g.slug}`, label: g.h1 })),
       ...Object.values(d.niches?.nicheData || {}).map((n: any) => ({ href: `/${n.slug}`, label: n.title })),

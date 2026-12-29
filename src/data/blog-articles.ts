@@ -89,7 +89,7 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['verbas-rescissorias', 'horas-extras'],
-    relacionadosFixos: ['trabalhista/pedido-demissao-vs-rescisao-acordo'],
+    relacionadosFixos: ['trabalhista/aviso-previo', 'trabalhista/pedido-demissao-vs-rescisao-acordo'],
     updatedAt: '2025-01-01',
   },
   {
@@ -410,6 +410,7 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['demissao-sem-justa-causa', 'horas-extras'],
+    relacionadosFixos: ['trabalhista/aviso-previo'],
     updatedAt: '2026-01-12',
   },
   {

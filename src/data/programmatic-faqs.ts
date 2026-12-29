@@ -135,7 +135,7 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
     relatedQuestions: ['trab-1', 'trab-5', 'trab-6'],
     metaDescription: 'Verbas rescisórias em cada tipo de saída: sem justa causa, pedido de demissão, acordo, justa causa e rescisão indireta. Prazo de 10 dias e multa do art. 477.',
     updatedAt: '2026-12-29',
-    artigosFixos: ['trabalhista/pedido-demissao-vs-rescisao-acordo'],
+    artigosFixos: ['trabalhista/aviso-previo', 'trabalhista/pedido-demissao-vs-rescisao-acordo'],
   },
   // Reescrita em 29/12/2026. Conferidos no Planalto: Constituição, art. 5º, XXXV, e art. 7º, XXIX; ADCT, art. 10, II;
   // CLT, arts. 459, § 1º, 482 e 483; Lei 8.213/1991, art. 118. No site do TST: Súmulas 308 e 357.
@@ -254,6 +254,7 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
     keywords: ['calcular rescisão', 'cálculo rescisão trabalhista', 'quanto vou receber demissão', 'simulador rescisão', 'cálculo aviso prévio proporcional', 'férias proporcionais cálculo', 'multa 40% FGTS cálculo'],
     relatedQuestions: ['trab-2', 'trab-4', 'trab-6'],
     metaDescription: 'Como calcular a rescisão: saldo de salário, aviso de 30 dias + 3 por ano, 13º e férias proporcionais e multa de 40% do FGTS. Exemplo com salário de R$ 3.000.',
+    artigosFixos: ['trabalhista/aviso-previo'],
     updatedAt: '2026-12-29',
   },
   {

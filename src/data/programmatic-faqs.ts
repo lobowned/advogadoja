@@ -1686,6 +1686,8 @@ O beneficiário pode ser condenado, mas a cobrança fica suspensa por 5 anos e s
 
   // NOVAS FAQS - EXPANSÃO SEO
   // TRABALHISTA (4 novas)
+  // Revisto em 29/12/2026: CLT, arts. 445, parágrafo único, 451, 479, 480 e 481, e Decreto 99.684/1990, art. 14
+  // (rescisão antecipada do contrato a termo equiparada à dispensa sem justa causa), conferidos no Planalto.
   {
     id: 'trab-7',
     slug: 'demitido-periodo-experiencia-direitos',
@@ -1699,6 +1701,7 @@ O beneficiário pode ser condenado, mas a cobrança fica suspensa por 5 anos e s
 - Saque do FGTS depositado
 - Multa de 40% do FGTS: a rescisão antecipada do contrato a prazo, sem justa causa, é equiparada à dispensa sem justa causa (Decreto 99.684/1990, art. 14)
 - **Indenização** de metade da remuneração que você receberia até o fim do contrato (CLT, art. 479)
+- Exemplo: contrato de experiência de 90 dias com salário de R$ 2.400 e dispensa no 30º dia. Faltavam 60 dias, que valeriam R$ 4.800; a indenização é a metade, R$ 2.400
 
 **Se você pediu demissão antes do prazo:**
 - Saldo de salário
@@ -1717,8 +1720,11 @@ Se o contrato tiver cláusula que permite encerrar antes do prazo, aplicam-se as
     area: 'trabalhista',
     keywords: ['demissão período experiência', 'contrato experiência direitos', 'demitido experiência', 'verbas rescisórias experiência'],
     relatedQuestions: ['trab-2', 'trab-5'],
-    metaDescription: 'Fui demitido no período de experiência, tenho direitos? Sim! Saiba quais verbas você deve receber e quando tem direito a indenização.'
+    metaDescription: 'Demitido na experiência? Você recebe saldo, férias e 13º proporcionais, FGTS com multa de 40% e metade da remuneração dos dias que faltavam (CLT, art. 479).',
+    updatedAt: '2026-12-29',
   },
+  // Revisto em 29/12/2026: Decreto 9.580/2018, art. 645, § 2º (limite de 20%), conferido no Planalto; o Decreto
+  // 10.854/2021 deu nova redação só ao § 1º. CLT, arts. 457, § 2º, e 462.
   {
     id: 'trab-8',
     slug: 'empresa-pode-descontar-vale-refeicao-salario',
@@ -1726,7 +1732,7 @@ Se o contrato tiver cláusula que permite encerrar antes do prazo, aplicam-se as
     answer: `**Sim, mas com limites.** O desconto do vale-refeição (VR) ou do vale-alimentação é permitido quando previsto, mas deve respeitar regras:
 
 **Se a empresa participa do PAT (Programa de Alimentação do Trabalhador):**
-- A participação (desconto) do trabalhador fica limitada a **20%** do custo direto da refeição (Decreto 9.580/2018, art. 645, §2º, com a redação do Decreto 10.854/2021)
+- A participação (desconto) do trabalhador fica limitada a **20%** do custo direto da refeição (Decreto 9.580/2018, art. 645, § 2º)
 - Exemplo: benefício que custa R$ 500 à empresa = desconto máximo de R$ 100
 - O benefício do PAT não tem natureza salarial
 
@@ -1750,7 +1756,8 @@ Você pode reclamar ao sindicato, denunciar ao Ministério do Trabalho (denuncia
     area: 'trabalhista',
     keywords: ['desconto vale refeição', 'empresa descontar VR', 'vale refeição desconto salário', 'PAT desconto'],
     relatedQuestions: ['trab-4', 'trab-5'],
-    metaDescription: 'A empresa pode descontar vale-refeição do salário? Sim, com limites: no PAT, até 20% do custo do benefício. Entenda as regras e o que é abusivo.'
+    metaDescription: 'A empresa pode descontar vale-refeição do salário? Sim, com limites: no PAT, até 20% do custo do benefício. Entenda as regras e o que é abusivo.',
+    updatedAt: '2026-12-29',
   },
   // Revisto em 29/12/2026: saque-rescisão x saque-aniversário conferidos na Lei 8.036/1990 (Planalto), arts. 20 (I, I-A e IX),
   // 20-A, 20-C e 20-D, § 7º; CLT, art. 484-A, § 1º.

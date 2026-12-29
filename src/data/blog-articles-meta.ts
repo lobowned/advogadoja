@@ -2326,10 +2326,13 @@ export const articlesMeta: ArticleMeta[] = [
    "salário paternidade inss",
    "lei 15.371",
    "licença paternidade estabilidade",
-   "licença paternidade empresa cidadã"
+   "licença paternidade empresa cidadã",
+   "decreto 13.213",
+   "salário paternidade aposentado",
+   "salário paternidade intermitente"
   ],
-  "updatedAt": "2026-12-28",
-  "readingTime": 12,
+  "updatedAt": "2026-12-29",
+  "readingTime": 16,
   "documentsCount": 7
  },
  {

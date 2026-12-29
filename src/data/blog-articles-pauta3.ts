@@ -329,6 +329,8 @@ export const pauta3Articles: BlogArticle[] = [
   // redação dos arts. 131, 134, 392, 392-A, 392-B, 392-D, 393 e 473 da CLT e dos arts. 71-B e 73-A a 73-H da
   // Lei 8.213/1991); Lei 11.770/2008, art. 1º; Constituição, art. 7º, XIX e XXIX; ADCT, art. 10, § 1º;
   // Decreto 13.219/2026 (salário mínimo de 2027).
+  // Atualizado em 29/12/2026: Decreto 13.213/2026 inteiro (arts. 1º a 4º, com os novos arts. 103-A a 103-R, 120, 167, 173 e 214 do
+  // Decreto 3.048/1999 e os arts. 137 e 182-I a 182-L do Decreto 10.854/2021), conferido no Planalto.
   // ============================================================
   {
     id: "licenca-paternidade",
@@ -347,12 +349,15 @@ export const pauta3Articles: BlogArticle[] = [
       "lei 15.371",
       "licença paternidade estabilidade",
       "licença paternidade empresa cidadã",
+      "decreto 13.213",
+      "salário paternidade aposentado",
+      "salário paternidade intermitente",
     ],
     excerpt:
       "A partir de 1º de janeiro de 2027, a licença-paternidade passa a 10 dias, paga como salário-paternidade da Previdência, com proteção contra demissão até 1 mês depois da licença. Sobe para 15 dias em 2028 e 20 em 2029.",
     content: {
       intro:
-        "Em resumo: a Lei 15.371, de 31 de março de 2026, entra em vigor em 1º de janeiro de 2027 e muda a licença-paternidade. Ela passa de 5 para 10 dias em 2027, 15 dias em 2028 e 20 dias em 2029; a etapa dos 20 dias depende do cumprimento da meta fiscal do governo. O pagamento vira um benefício da Previdência, o salário-paternidade: para quem tem carteira assinada em empresa, a empresa paga o salário integral dos dias de licença e depois é reembolsada; empregados domésticos, empregados de MEI, autônomos, MEIs, segurados especiais e desempregados que mantêm a qualidade de segurado recebem direto do INSS. O pai fica protegido contra demissão sem justa causa do início da licença até 1 mês depois do fim e deve avisar a empresa com 30 dias de antecedência.",
+        "Em resumo: a Lei 15.371, de 31 de março de 2026, entra em vigor em 1º de janeiro de 2027 e muda a licença-paternidade. Ela passa de 5 para 10 dias em 2027, 15 dias em 2028 e 20 dias em 2029; a etapa dos 20 dias depende do cumprimento da meta fiscal do governo. O pagamento vira um benefício da Previdência, o salário-paternidade: para quem tem carteira assinada em empresa, a empresa paga o salário integral dos dias de licença e depois é reembolsada; empregados domésticos, empregados de MEI, autônomos, MEIs, segurados especiais e desempregados que mantêm a qualidade de segurado recebem direto do INSS. O pai fica protegido contra demissão sem justa causa do início da licença até 1 mês depois do fim e deve avisar a empresa com 30 dias de antecedência. O salário-paternidade foi regulamentado pelo Decreto 13.213, de 23 de dezembro de 2026, que também vale a partir de 1º de janeiro de 2027.",
       whatIs:
         "A licença-paternidade é o direito do pai empregado de se afastar do trabalho, sem perder o emprego nem o salário, quando o filho nasce ou quando adota ou obtém a guarda judicial para adoção de uma criança ou de um adolescente (Lei 15.371/2026, art. 2º). A Constituição prevê esse direito desde 1988 (art. 7º, XIX), mas, sem lei própria, valia a regra provisória de 5 dias pagos pela empresa (Ato das Disposições Constitucionais Transitórias, art. 10, § 1º). A partir de 2027 a licença tem lei própria, e o pagamento passa a ser o salário-paternidade, um benefício da Previdência que segue, no que couber, as regras do salário-maternidade (Lei 8.213/1991, art. 73-A).",
       whenYouHaveRight: [
@@ -361,6 +366,7 @@ export const pauta3Articles: BlogArticle[] = [
         "Morte da mãe: quem assume legalmente os cuidados da criança tem licença por todo o período da licença-maternidade ou pelo tempo que faltava, o que for mais favorável (CLT, art. 392-B)",
         "Criança sem a mãe no registro de nascimento, ou adoção só pelo pai: a licença-paternidade fica igual à licença-maternidade, inclusive na duração e na estabilidade (CLT, art. 392-D)",
         "Filho com deficiência: a licença tem um terço a mais (Lei 15.371/2026, art. 12)",
+        "Aposentado que voltou a trabalhar: também tem direito ao salário-paternidade (Decreto 3.048/1999, arts. 103-O e 173, III, na redação do Decreto 13.213/2026)",
         "Internação da mãe ou do bebê por causa do parto: a licença é prorrogada pelo tempo da internação e volta a correr a partir da alta (CLT, art. 392, § 8º; Lei 8.213/1991, art. 73-G)",
         "Empresa que participa do Programa Empresa Cidadã: mais 15 dias além do prazo da lei, se o pai pedir em até 2 dias úteis após o parto (Lei 11.770/2008, art. 1º)",
       ],
@@ -414,12 +420,32 @@ export const pauta3Articles: BlogArticle[] = [
         {
           question: "Posso trabalhar durante a licença?",
           answer:
-            "Não. Durante o afastamento, o pai não pode exercer atividade remunerada e deve participar dos cuidados e da convivência com a criança (Lei 15.371/2026, art. 2º, § 2º). O salário-paternidade depende do afastamento do trabalho e é suspenso se ele não acontecer (Lei 8.213/1991, art. 73-C).",
+            "Não. Durante o afastamento, o pai não pode exercer atividade remunerada e deve participar dos cuidados e da convivência com a criança (Lei 15.371/2026, art. 2º, § 2º). O salário-paternidade depende do afastamento: sem ele, o pedido é negado, e se o pai trabalhar durante o período, o pagamento é suspenso (Lei 8.213/1991, art. 73-C; Decreto 3.048/1999, art. 103-B). Quem já tinha mais de um emprego antes da licença pode mantê-los, mas precisa se afastar de todos ao mesmo tempo (Decreto 10.854/2021, art. 182-J).",
         },
         {
           question: "A empresa do Programa Empresa Cidadã dá mais dias?",
           answer:
             "Sim. A empresa que participa do Programa Empresa Cidadã prorroga a licença-paternidade por 15 dias além do prazo da lei (Lei 11.770/2008, art. 1º, II, na redação da Lei 15.371/2026): em 2027, são 25 dias no total. O pai precisa pedir em até 2 dias úteis após o parto e comprovar que participou de atividade de orientação sobre paternidade responsável (art. 1º, § 1º, II).",
+        },
+        {
+          question: "Aposentado que voltou a trabalhar tem direito ao salário-paternidade?",
+          answer:
+            "Sim. A partir de 1º de janeiro de 2027, o Regulamento da Previdência Social garante o salário-paternidade ao aposentado que voltou à atividade (Decreto 3.048/1999, arts. 103-O e 173, III, na redação do Decreto 13.213/2026).",
+        },
+        {
+          question: "Empregado intermitente recebe salário-paternidade?",
+          answer:
+            "Sim, direto do INSS. O valor é a média das remunerações dos 12 meses anteriores ao nascimento, à adoção ou à guarda; quem tem mais de um contrato intermitente recebe um só benefício, com a média calculada sobre todos eles (Decreto 3.048/1999, art. 103-H).",
+        },
+        {
+          question: "Posso receber salário-paternidade e auxílio-doença ao mesmo tempo?",
+          answer:
+            "Não. Se o pai ficar incapaz para o trabalho durante o salário-paternidade, o auxílio por incapacidade fica suspenso enquanto durar o pagamento, ou começa no dia seguinte ao fim do salário-paternidade (Decreto 3.048/1999, arts. 103-R e 167, X).",
+        },
+        {
+          question: "Salário-paternidade dá direito ao 13º?",
+          answer:
+            "Sim. O Regulamento da Previdência Social incluiu o salário-paternidade entre os benefícios que dão direito ao abono anual, o 13º da Previdência (Decreto 3.048/1999, art. 120). Sobre o benefício também é descontada a contribuição do segurado ao INSS (art. 214, § 2º).",
         },
       ],
       sections: [
@@ -435,7 +461,7 @@ export const pauta3Articles: BlogArticle[] = [
           title: "Quanto o pai recebe de salário-paternidade",
           paragraphs: [
             "O valor depende do tipo de segurado. Empregado com carteira e trabalhador avulso recebem a remuneração integral, proporcional aos dias de licença (Lei 8.213/1991, art. 73-D). O empregado doméstico recebe o valor do último salário de contribuição; o segurado especial, como o pequeno produtor rural e o pescador artesanal, recebe um salário mínimo; o contribuinte individual, que inclui o autônomo e o MEI, e o segurado facultativo recebem 1/12 da soma dos 12 últimos salários de contribuição, apurados em até 15 meses (art. 73-E). O desempregado que ainda mantém a qualidade de segurado segue a mesma conta do contribuinte individual (art. 73-E, § 1º).",
-            "Em todos os casos, o valor é proporcional aos dias de licença e não pode ficar abaixo de um salário mínimo proporcional (art. 73-E, § 2º); a partir de 1º de janeiro de 2027, o salário mínimo é de R$ 1.743,00 (Decreto 13.219/2026). O trabalhador avulso, o empregado de MEI, o doméstico e os segurados que não são empregados de empresa recebem direto do INSS (arts. 73-D, § 3º, e 73-E). A lei deixa os detalhes do pedido para regulamento. Como o salário-paternidade segue, no que couber, as regras do salário-maternidade (art. 73-A, § 1º), quem recebe do INSS faz o pedido pelos canais do próprio INSS (Meu INSS ou telefone 135), com a certidão de nascimento, o termo de adoção ou o termo de guarda (art. 73-A, § 2º).",
+            "Em todos os casos, o valor é proporcional aos dias de licença e não pode ficar abaixo de um salário mínimo proporcional (art. 73-E, § 2º); a partir de 1º de janeiro de 2027, o salário mínimo é de R$ 1.743,00 (Decreto 13.219/2026). O trabalhador avulso, o empregado de MEI, o doméstico e os segurados que não são empregados de empresa recebem direto do INSS (arts. 73-D, § 3º, e 73-E). O regulamento saiu em 23 de dezembro de 2026, no Decreto 13.213/2026, e confirma quem paga: a empresa paga o empregado e é reembolsada, e o INSS paga direto o doméstico, o empregado de MEI, o avulso, o intermitente e o empregado de jornada parcial que ganha menos que o salário mínimo (Decreto 3.048/1999, arts. 103-E, 103-F, 103-H, 103-I e 103-J). Como o salário-paternidade segue, no que couber, as regras do salário-maternidade (Lei 8.213/1991, art. 73-A, § 1º), quem recebe do INSS faz o pedido pelos canais do próprio INSS (Meu INSS ou telefone 135), com a certidão de nascimento, o termo de adoção ou o termo de guarda judicial para adoção (art. 73-A, § 2º; Decreto 3.048/1999, art. 103-A, parágrafo único).",
           ],
         },
         {
@@ -461,6 +487,16 @@ export const pauta3Articles: BlogArticle[] = [
           ],
         },
         {
+          title: "O que o Decreto 13.213/2026 acrescentou",
+          paragraphs: [
+            "O decreto, publicado em 23 de dezembro de 2026 e em vigor a partir de 1º de janeiro de 2027 (art. 4º), levou as regras do salário-paternidade para o Regulamento da Previdência Social (Decreto 3.048/1999, arts. 103-A a 103-R) e as da licença-paternidade para o decreto que reúne normas trabalhistas (Decreto 10.854/2021, arts. 182-I a 182-L). A maior parte repete a lei; os pontos novos ou mais detalhados são estes.",
+            "Afastamento: sem ele, o pedido é negado, e se o pai trabalhar durante o período, o pagamento é suspenso (art. 103-B); quem tem mais de um emprego firmado antes da licença pode mantê-los, mas deve se afastar de todos ao mesmo tempo (Decreto 10.854/2021, art. 182-J). Adoção: o segurado ou a segurada que adotar ou obtiver a guarda para adoção tem direito ao benefício, e a adoção de mais de uma criança ao mesmo tempo dá direito a um só salário-paternidade (art. 103-C). Registro com dois pais e sem mãe: um recebe o salário-maternidade, pago direto pelo INSS, e o outro o salário-paternidade (art. 103-Q). Morte do pai: o benefício é pago, pelo período todo ou pelo que faltar, a quem assumir legalmente as responsabilidades com a criança, se essa pessoa for segurada do INSS e apresentar a decisão judicial (art. 103-D).",
+            "Quem recebe direto do INSS: além do doméstico, do empregado de MEI e do avulso, o empregado intermitente, que recebe a média das remunerações dos 12 meses anteriores ao nascimento, à adoção ou à guarda (art. 103-H), e o empregado de jornada parcial que ganha menos que o salário mínimo, que recebe um salário mínimo proporcional (art. 103-F). O aposentado que voltou a trabalhar também tem direito ao benefício (arts. 103-O e 173, III).",
+            "Acumulação: o salário-paternidade não é pago junto com o salário-maternidade à mesma pessoa pelo mesmo fato, nem a mais de uma pessoa pelo mesmo nascimento ou adoção, salvo as exceções do decreto (art. 103-P), e não se acumula com auxílio por incapacidade, que fica suspenso ou começa depois do fim do salário-paternidade (arts. 103-R e 167, X). O benefício entra no abono anual, o 13º da Previdência (art. 120), e sobre ele é descontada a contribuição do segurado (art. 214, § 2º).",
+            "Férias: a empresa pode antecipar as férias do empregado por causa do nascimento, da adoção ou da guarda, mesmo antes de completado o período aquisitivo, com no mínimo 5 dias corridos; se ele pedir demissão antes de completar esse período, as férias antecipadas são descontadas da rescisão (Decreto 10.854/2021, art. 182-K). Violência ou abandono: a suspensão, o fim ou a negativa do benefício dependem de medida protetiva concedida pelo juiz ou de ato da autoridade competente, do Ministério Público ou de decisão judicial que reconheça o abandono material (art. 103-N; Decreto 10.854/2021, art. 182-L).",
+          ],
+        },
+        {
           title: "Se a empresa negar a licença ou demitir",
           paragraphs: [
             "Guarde o aviso com a data, o atestado e as mensagens trocadas com a empresa. A recusa da licença, o desconto dos dias ou a demissão sem justa causa no período de proteção podem ser levados à Justiça do Trabalho, em até 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX). Para quem recebe direto do INSS e teve o salário-paternidade negado, cabe recurso à Junta de Recursos em 30 dias ou ação na Justiça Federal. Nos dois casos, a equipe do escritório pode analisar os documentos pelo WhatsApp e explicar os caminhos possíveis.",
@@ -469,7 +505,7 @@ export const pauta3Articles: BlogArticle[] = [
       ],
     },
     relatedActions: ["demissao-sem-justa-causa", "verbas-rescisorias"],
-    updatedAt: "2026-12-28",
+    updatedAt: "2026-12-29",
   },
   // ============================================================
   // ABONO SALARIAL PIS/PASEP 2027 (ano-base 2025)

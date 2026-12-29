@@ -3929,6 +3929,9 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
     relatedQuestions: ['bahia-21', 'bahia-22', 'bahia-2'],
     metaDescription: 'Procon em Vitória da Conquista: posto do Procon-BA no Boulevard Shopping Candeias (Av. Olívia Flores, 2500), seg. a sex., 9h às 18h. Procon municipal e alternativas.'
   },
+  // Revisto em 29/12/2026: Decreto 3.048/1999, art. 305, § 1º, e Lei 10.259/2001, art. 3º, conferidos no Planalto; acordo do RE 1.171.152 como no item 82;
+  // Subseção Judiciária de Vitória da Conquista em trf1.jus.br/sjba e DPU Vitória da Conquista em dpu.def.br/unidade-vitoria-conquista-ba;
+  // agência do INSS no serviço Encontre uma Agência do Meu INSS (código 04026070).
   {
     id: 'bahia-20',
     slug: 'inss-vitoria-conquista-aposentadoria',
@@ -3936,7 +3939,8 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
     answer: `Para dar entrada na **aposentadoria em Vitória da Conquista**, o caminho mais prático é o Meu INSS; o atendimento presencial, quando necessário, é agendado.
 
 **Agência do INSS em Vitória da Conquista:**
-- O endereço e o horário da agência são informados pelo Meu INSS e pela Central 135 no momento do agendamento
+- Agência da Previdência Social Vitória da Conquista: Av. Rosa Cruz, 6, Candeias, CEP 45028-045
+- Atendimento de segunda a sexta, das 7h às 13h, segundo o serviço "Encontre uma Agência" do Meu INSS (consultado em 29/12/2026)
 - Confira sempre o endereço que aparece no seu comprovante de agendamento
 
 **Como solicitar aposentadoria:**
@@ -3968,13 +3972,20 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
 - Por incapacidade permanente
 - Especial (atividade com exposição a agentes nocivos)
 
-**Prazo de análise:** A lei prevê o primeiro pagamento em até 45 dias após a entrega da documentação completa (Lei 8.213/1991, art. 41-A, §5º); na prática, o prazo pode variar.
+**Prazo de análise:** O primeiro pagamento deve sair em até 45 dias depois de entregue a documentação completa (Lei 8.213/1991, art. 41-A, § 5º), e o acordo homologado pelo STF no RE 1.171.152 fixa prazos máximos de análise que variam conforme o benefício e não passam de 90 dias.
 
-**Importante:** Procure um advogado previdenciário se tiver tempo especial ou rural não reconhecido. Para causas contra o INSS, a Defensoria Pública da União atende quem não pode pagar (dpu.def.br).`,
+**Se o INSS negar:**
+- Recurso em até 30 dias, pelo Meu INSS (Decreto 3.048/1999, art. 305, § 1º)
+- Justiça Federal em Vitória da Conquista, com Juizado Especial Federal para causas de até 60 salários mínimos (Lei 10.259/2001, art. 3º): Rua Ministro Hermes Lima, s/n, Cidade Universitária, CEP 45031-901, telefone (77) 3423-8900
+- Defensoria Pública da União em Vitória da Conquista, que atua também na área previdenciária: Rua Ministro Victor Nunes Leal, 96, Quadra N, Lote 04, Cidade Universitária, CEP 45031-903; atendimento ao público de segunda a sexta, das 8h às 14h, telefone (77) 98112-3241
+- Endereços e horários conforme os sites da Justiça Federal da Bahia e da DPU em 29/12/2026; confirme antes de ir
+
+**Importante:** Procure um advogado previdenciário se tiver tempo especial ou rural não reconhecido.`,
     area: 'previdenciario',
     keywords: ['aposentadoria vitória conquista', 'inss conquista endereço', 'dar entrada aposentadoria bahia', 'agência inss conquista'],
     relatedQuestions: ['prev-1', 'prev-2', 'bahia-6'],
-    metaDescription: 'Como dar entrada na aposentadoria em Vitória da Conquista: agência INSS, Meu INSS, 135. Documentos e tipos de aposentadoria.'
+    metaDescription: 'Aposentadoria em Vitória da Conquista: agência do INSS na Av. Rosa Cruz, 6, pedido pelo Meu INSS ou 135, documentos e, se negar, Justiça Federal e DPU.',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'bahia-21',

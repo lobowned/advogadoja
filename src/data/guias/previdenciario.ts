@@ -31,7 +31,7 @@ export const guiaPrevidenciario: Guia = {
       h2: "Aposentadoria especial e aposentadoria rural",
       paragrafos: [
         "A aposentadoria especial é destinada a quem trabalhou exposto a agentes nocivos à saúde, como ruído acima dos limites, agentes químicos, biológicos e eletricidade em determinados períodos. A comprovação é feita principalmente pelo Perfil Profissiográfico Previdenciário (PPP) e pelo laudo técnico (LTCAT) fornecidos pela empresa. Após a reforma, passou a existir também idade mínima, e o tempo especial anterior a 13/11/2019 pode, em regra, ser convertido em tempo comum com acréscimo.",
-        "O trabalhador rural em regime de economia familiar, o chamado segurado especial, pode se aposentar por idade aos 60 anos (homem) e 55 anos (mulher), comprovando 15 anos de atividade rural, ainda que de forma descontínua (art. 48, §§ 1º e 2º, da Lei 8.213/1991). A prova é feita com documentos que indiquem a atividade, como declaração de sindicato, notas de venda da produção, registros em cadastros rurais, certidões em que conste a profissão de lavrador, complementados por testemunhas.",
+        "O trabalhador rural em regime de economia familiar, o chamado segurado especial, pode se aposentar por idade aos 60 anos (homem) e 55 anos (mulher), comprovando 15 anos de atividade rural, ainda que de forma descontínua (art. 48, §§ 1º e 2º, da Lei 8.213/1991). A prova começa pela autodeclaração do segurado especial e é feita com documentos que indiquem a atividade, como notas de venda da produção, registros em cadastros rurais e certidões em que conste a profissão de lavrador, complementados por testemunhas (Lei 8.213/1991, art. 106).",
       ],
     },
     {

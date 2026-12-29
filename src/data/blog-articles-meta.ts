@@ -1071,7 +1071,7 @@ export const articlesMeta: ArticleMeta[] = [
    "aposentadoria agricultor",
    "prova rural"
   ],
-  "updatedAt": "2026-11-05",
+  "updatedAt": "2026-12-29",
   "readingTime": 5,
   "documentsCount": 6
  },

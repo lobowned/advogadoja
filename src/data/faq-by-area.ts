@@ -56,7 +56,7 @@ export const faqsByArea: Record<string, AreaFAQ[]> = {
     },
     {
       question: "Como comprovar tempo de trabalho rural?",
-      answer: "Com documentos como certidão de casamento com profissão, contratos de arrendamento, notas fiscais de venda de produtos, declaração de sindicato rural, e testemunhas que conheceram o trabalho."
+      answer: "Com a autodeclaração do segurado especial e documentos da época, como certidão de casamento com profissão, contratos de arrendamento e notas fiscais de venda da produção, além de testemunhas que conheceram o trabalho."
     }
   ],
   civil: [

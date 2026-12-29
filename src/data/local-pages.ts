@@ -1271,7 +1271,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Trabalhador rural do cacau e segurado especial",
         body:
-          "Quem trabalhou na lavoura cacaueira em regime de economia familiar, sem carteira, pode se aposentar por idade como segurado especial (art. 48, §1º, da Lei 8.213/1991), sem contribuição formal, comprovando a atividade rural pelo tempo exigido. Serve como prova notas de produtor, contratos de parceria, declaração do sindicato rural, registros do INCRA e testemunhas. Vassoura-de-bruxa, meeiros e empreiteiros do cacau têm histórico complexo e vale reconstruir com cuidado.",
+          "Quem trabalhou na lavoura cacaueira em regime de economia familiar, sem carteira, pode se aposentar por idade como segurado especial (art. 48, §1º, da Lei 8.213/1991), sem contribuição formal, comprovando a atividade rural pelo tempo exigido. A prova começa pela autodeclaração do segurado especial e é completada por notas de produtor, contratos de parceria, registros do INCRA e testemunhas. Vassoura-de-bruxa, meeiros e empreiteiros do cacau têm histórico complexo e vale reconstruir com cuidado.",
       },
       {
         h2: "Pescador artesanal",
@@ -1477,7 +1477,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Aposentadoria rural e segurado especial",
         body:
-          "O trabalhador rural em regime de economia familiar pode se aposentar por idade como segurado especial (art. 48 da Lei 8.213/1991), sem contribuição formal, comprovando a atividade pelo tempo exigido com notas de produtor, contratos de parceria, declaração do sindicato rural, registros do INCRA e testemunhas. Tempo de empreiteira do cacau, meação e diária na colheita pode e deve ser aproveitado.",
+          "O trabalhador rural em regime de economia familiar pode se aposentar por idade como segurado especial (art. 48 da Lei 8.213/1991), sem contribuição formal, comprovando a atividade pelo tempo exigido com a autodeclaração do segurado especial, notas de produtor, contratos de parceria, registros do INCRA e testemunhas. Tempo de empreiteira do cacau, meação e diária na colheita pode e deve ser aproveitado.",
       },
       {
         h2: "Incapacidade e BPC",
@@ -1683,7 +1683,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Aposentadoria rural e segurado especial",
         body:
-          "O trabalhador rural em regime de economia familiar pode se aposentar por idade como segurado especial (art. 48 da Lei 8.213/1991), sem contribuição formal, comprovando a atividade rural pelo tempo exigido. Serve como prova a nota de produtor, o contrato de arrendamento ou parceria, a declaração do sindicato rural, o cadastro no INCRA e as testemunhas. Diarista, bóia-fria e meeiro da fruticultura entram nessa lógica se a prova mostrar atividade rural habitual.",
+          "O trabalhador rural em regime de economia familiar pode se aposentar por idade como segurado especial (art. 48 da Lei 8.213/1991), sem contribuição formal, comprovando a atividade rural pelo tempo exigido. Servem como prova a autodeclaração do segurado especial, a nota de produtor, o contrato de arrendamento ou parceria, o cadastro no INCRA e as testemunhas. Diarista, bóia-fria e meeiro da fruticultura entram nessa lógica se a prova mostrar atividade rural habitual.",
       },
       {
         h2: "Salário-maternidade da trabalhadora rural",
@@ -1704,7 +1704,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
     faq: [
       {
         q: "Trabalhei a vida na fruticultura por diária. Posso aposentar?",
-        a: "Pode, como segurado especial, se comprovar a atividade rural pelo tempo exigido com documentos, caderneta de trabalho, declaração do sindicato rural e testemunhas.",
+        a: "Pode, como segurado especial, se comprovar a atividade rural pelo tempo exigido com a autodeclaração do segurado especial, documentos da época, caderneta de trabalho e testemunhas.",
       },
       {
         q: "Gestante que trabalha na roça tem direito a salário-maternidade?",
@@ -2100,7 +2100,7 @@ export const localPages: Record<LocalPageKey, LocalPageContent> = {
       {
         h2: "Aposentadoria rural e segurado especial",
         body:
-          "O trabalhador rural em regime de economia familiar pode se aposentar por idade como segurado especial (art. 48 da Lei 8.213/1991), sem contribuição formal, comprovando a atividade pelo tempo exigido com notas de produtor, contratos de parceria, declaração do sindicato rural, cadastro no INCRA e testemunhas. Safrista costuma ter CTPS com vários vínculos curtos; vale juntar FGTS, holerites e cadastros para fechar o tempo.",
+          "O trabalhador rural em regime de economia familiar pode se aposentar por idade como segurado especial (art. 48 da Lei 8.213/1991), sem contribuição formal, comprovando a atividade pelo tempo exigido com a autodeclaração do segurado especial, notas de produtor, contratos de parceria, cadastro no INCRA e testemunhas. Safrista costuma ter CTPS com vários vínculos curtos; vale juntar FGTS, holerites e cadastros para fechar o tempo.",
       },
       {
         h2: "Ação na Subseção Federal de Barreiras",

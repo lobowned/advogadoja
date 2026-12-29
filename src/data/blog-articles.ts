@@ -3581,7 +3581,7 @@ export const blogArticles: BlogArticle[] = [
         'Certidão de casamento com profissão rural',
         'Contratos de arrendamento ou parceria',
         'Notas de produtor rural',
-        'Declaração do sindicato rural',
+        'Autodeclaração do segurado especial (formulário do INSS)',
         'Carteira de trabalho (empregado rural)',
         'INCRA, ITR, cadastro de imóvel rural',
       ],
@@ -3606,7 +3606,7 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['aposentadoria', 'bpc-loas'],
-    updatedAt: '2025-01-01',
+    updatedAt: '2026-12-29',
   },
 
   // NOVOS ARTIGOS - CONSUMIDOR

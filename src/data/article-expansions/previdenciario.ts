@@ -310,8 +310,9 @@ const expansions: Record<string, ArticleExpansion> = {
     ],
   },
 
+  // Revisto em 29/12/2026: Lei 8.213/1991, arts. 38-B e 106 (Planalto), e IN PRES/INSS 128/2022, arts. 115 e 116 (Portal IN).
   "previdenciario/aposentadoria-rural": {
-    updatedAt: U,
+    updatedAt: "2026-12-29",
     sections: [
       {
         title: "Base legal e quem é segurado especial",
@@ -324,6 +325,7 @@ const expansions: Record<string, ArticleExpansion> = {
         title: "Como provar o trabalho rural",
         paragraphs: [
           "A lei exige início de prova material, ou seja, algum documento, e não aceita prova só com testemunhas (Súmula 149 do STJ). Mas não é preciso ter documento de cada ano: a Súmula 577 do STJ admite reconhecer tempo anterior ao documento mais antigo, desde que confirmado por testemunhas firmes.",
+          "Para o tempo de roça até 2022, o pedido parte da autodeclaração do segurado especial, um formulário do INSS que é conferido nas bases de dados do governo; a partir de 2023, a prova vem do cadastro do segurado especial (Lei 8.213/1991, art. 38-B, §§ 1º e 2º; Instrução Normativa PRES/INSS 128/2022, art. 115). A declaração do sindicato saiu da lista da lei em 2019 (Lei 13.846/2019). Os documentos completam a autodeclaração (Lei 8.213/1991, art. 106).",
           "Servem como prova: certidões de casamento ou de nascimento dos filhos com profissão de lavrador; ficha de sindicato rural; notas de venda de produção; documentos do imóvel (ITR, CCIR, escritura); contratos de parceria ou comodato; cadastro em programas como Garantia-Safra ou PRONAF; ficha de matrícula escolar dos filhos em escola rural; prontuário do posto de saúde informando zona rural; registro de pescador (RGP), entre outros. Documentos em nome do marido ou dos pais podem ser usados por quem trabalhava junto na família.",
         ],
       },

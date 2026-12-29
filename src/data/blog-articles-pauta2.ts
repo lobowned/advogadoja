@@ -160,14 +160,16 @@ export const pauta2Articles: BlogArticle[] = [
   // Lei 15.397/2026, em vigor em 04/05/2026, e a Lei 15.358/2026); Lei 8.072/1990 art. 1º, II;
   // CPP arts. 28-A, 226, 310 (com a Lei 15.358/2026), 322 e 323.
   // ============================================================
+  // 29/12/2026 (item 116 do SEO-LOOP): art. 157 do Código Penal conferido no Planalto; entrou o § 5º (Lei
+  // 15.358/2026, latrocínio por organização criminosa, 20 a 40 anos) e o ano do título passou a 2027.
   {
     id: "roubo",
     nicheId: "penal",
     slug: "roubo",
-    title: "Roubo: Pena em 2026, Causas de Aumento, Latrocínio e Como Funciona o Processo",
-    metaTitle: "Roubo (Art. 157): Pena em 2026, Aumentos e Latrocínio",
+    title: "Roubo: Pena em 2027, Causas de Aumento, Latrocínio e Como Funciona o Processo",
+    metaTitle: "Roubo (Art. 157): Pena em 2027, Aumentos e Latrocínio",
     metaDescription:
-      "Roubo (art. 157 do Código Penal) com as penas de 2026: 6 a 10 anos, aumentos por arma, celular e duas ou mais pessoas, latrocínio, crime hediondo e defesa.",
+      "Roubo (art. 157 do Código Penal) com as penas em 2027: 6 a 10 anos, aumentos por arma, celular e duas ou mais pessoas, latrocínio, crime hediondo e defesa.",
     keywords: [
       "roubo",
       "roubo pena",
@@ -176,7 +178,8 @@ export const pauta2Articles: BlogArticle[] = [
       "latrocínio pena",
       "roubo de celular pena",
       "roubo com arma de fogo",
-      "roubo 2026",
+      "roubo 2027",
+      "pena de roubo 2027",
     ],
     excerpt:
       "Roubo é tirar algo de alguém com violência ou grave ameaça. Desde 4 de maio de 2026 a pena é de 6 a 10 anos de reclusão, com aumentos por arma, por duas ou mais pessoas e pelo roubo de celular; o latrocínio vai de 24 a 30 anos.",
@@ -204,7 +207,7 @@ export const pauta2Articles: BlogArticle[] = [
         "O roubo é crime de ação pública incondicionada: o Ministério Público age sem depender da vítima, e não há prazo de representação. Quem é preso em flagrante deve ser apresentado ao juiz em até 24 horas, na audiência de custódia. Câmeras de comércios e de condomínios costumam guardar as imagens por poucos dias, por isso quem precisa delas, vítima ou acusado, deve pedir logo, por escrito.",
       faq: [
         {
-          question: "Qual a pena de roubo em 2026?",
+          question: "Qual a pena de roubo em 2027?",
           answer:
             "Reclusão de 6 a 10 anos e multa, desde 4 de maio de 2026. A pena aumenta de um terço até a metade com arma branca, duas ou mais pessoas, vítima mantida em poder do autor, roubo de celular ou computador e outras situações do § 2º; aumenta de dois terços com arma de fogo; e dobra com arma de fogo de uso restrito ou proibido. Para fatos anteriores, a pena básica é de 4 a 10 anos.",
         },
@@ -262,7 +265,7 @@ export const pauta2Articles: BlogArticle[] = [
         {
           title: "Lesão grave e latrocínio",
           paragraphs: [
-            "Se a violência do roubo causa lesão corporal grave, a pena é de reclusão de 7 a 18 anos e multa. Se causa morte, é o latrocínio, com pena de 24 a 30 anos e multa desde 4 de maio de 2026 (§ 3º). Antes dessa data, a pena do latrocínio era de 20 a 30 anos, e é ela que vale para os fatos anteriores.",
+            "Se a violência do roubo causa lesão corporal grave, a pena é de reclusão de 7 a 18 anos e multa. Se causa morte, é o latrocínio, com pena de 24 a 30 anos e multa desde 4 de maio de 2026 (§ 3º). Antes dessa data, a pena do latrocínio era de 20 a 30 anos, e é ela que vale para os fatos anteriores. Se o latrocínio é cometido por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação do grupo, a pena é de 20 a 40 anos (§ 5º, incluído pela Lei 15.358/2026).",
             "O latrocínio é crime contra o patrimônio, por isso é julgado por juiz criminal, e não pelo tribunal do júri (Súmula 603 do STF). Para o Supremo Tribunal Federal, há latrocínio quando a morte acontece, mesmo que o autor não consiga levar os bens (Súmula 610).",
           ],
         },
@@ -290,7 +293,7 @@ export const pauta2Articles: BlogArticle[] = [
       ],
     },
     relatedActions: ["crimes-patrimoniais", "defesa-flagrante"],
-    updatedAt: "2026-11-08",
+    updatedAt: "2026-12-29",
   },
 
   // ============================================================

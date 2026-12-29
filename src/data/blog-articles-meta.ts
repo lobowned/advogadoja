@@ -1976,9 +1976,9 @@ export const articlesMeta: ArticleMeta[] = [
   "id": "roubo",
   "nicheId": "penal",
   "slug": "roubo",
-  "title": "Roubo: Pena em 2026, Causas de Aumento, Latrocínio e Como Funciona o Processo",
+  "title": "Roubo: Pena em 2027, Causas de Aumento, Latrocínio e Como Funciona o Processo",
   "excerpt": "Roubo é tirar algo de alguém com violência ou grave ameaça. Desde 4 de maio de 2026 a pena é de 6 a 10 anos de reclusão, com aumentos por arma, por duas ou mais pessoas e pelo roubo de celular; o latrocínio vai de 24 a 30 anos.",
-  "metaDescription": "Roubo (art. 157 do Código Penal) com as penas de 2026: 6 a 10 anos, aumentos por arma, celular e duas ou mais pessoas, latrocínio, crime hediondo e defesa.",
+  "metaDescription": "Roubo (art. 157 do Código Penal) com as penas em 2027: 6 a 10 anos, aumentos por arma, celular e duas ou mais pessoas, latrocínio, crime hediondo e defesa.",
   "keywords": [
    "roubo",
    "roubo pena",
@@ -1987,9 +1987,10 @@ export const articlesMeta: ArticleMeta[] = [
    "latrocínio pena",
    "roubo de celular pena",
    "roubo com arma de fogo",
-   "roubo 2026"
+   "roubo 2027",
+   "pena de roubo 2027"
   ],
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-12-29",
   "readingTime": 9,
   "documentsCount": 5
  },

@@ -186,14 +186,16 @@ const expansions: Record<string, ArticleExpansion> = {
     ],
   },
 
+  // Revisto em 29/12/2026: carência do salário-maternidade para todas as seguradas, inclusive a rural
+  // (IN PRES/INSS 128/2022, arts. 195, VI, e 200, § 4º, incluídos pela IN 188/2025; Portal IN do INSS).
   "previdenciario/salario-maternidade": {
-    updatedAt: U,
+    updatedAt: "2026-12-29",
     sections: [
       {
         title: "Carência depois do julgamento do STF",
         paragraphs: [
-          "A Lei 8.213/1991 (art. 25, III) exigia 10 contribuições mensais da contribuinte individual (autônoma), da facultativa e da segurada especial. Em 2024, ao julgar as ADIs 2110 e 2111, o STF considerou inconstitucional exigir carência da contribuinte individual e da facultativa, igualando-as à empregada, que nunca precisou de carência.",
-          "Na prática, a autônoma, a MEI e a facultativa (por exemplo, dona de casa que contribui) precisam ter qualidade de segurada na data do parto, mas não precisam mais comprovar 10 meses de contribuição. Pedidos negados por falta de carência depois dessa decisão podem ser revistos. Para a segurada especial (trabalhadora rural em economia familiar), segue a necessidade de comprovar atividade rural nos 10 meses anteriores ao parto (art. 39, parágrafo único).",
+          "A Lei 8.213/1991 (art. 25, III) exigia 10 contribuições mensais da contribuinte individual (autônoma), da facultativa e da segurada especial. Em 2024, ao julgar as ADIs 2110 e 2111, o STF considerou inconstitucional essa exigência, igualando-as à empregada, que nunca precisou de carência. O INSS aplica a decisão a todas as seguradas, nos pedidos feitos desde 5 de abril de 2024 e nos que estavam pendentes nessa data (Instrução Normativa PRES/INSS 128/2022, arts. 195, VI, e 200, § 4º, incluídos pela IN 188/2025).",
+          "Na prática, a autônoma, a MEI e a facultativa (por exemplo, dona de casa que contribui) precisam ter qualidade de segurada na data do parto, mas não precisam mais comprovar 10 meses de contribuição. Pedidos negados por falta de carência depois dessa decisão podem ser revistos. A segurada especial (trabalhadora rural em economia familiar) também deixou de cumprir os 10 meses: ela precisa provar o trabalho rural que lhe dá a qualidade de segurada na data do parto, com documentos e, se preciso, testemunhas.",
         ],
       },
       {
@@ -228,7 +230,11 @@ const expansions: Record<string, ArticleExpansion> = {
     faq: [
       {
         question: "Autônoma ainda precisa de 10 contribuições para o salário-maternidade?",
-        answer: "Depois do julgamento das ADIs 2110 e 2111 pelo STF, em 2024, a exigência de carência para contribuinte individual e facultativa foi considerada inconstitucional. Ela precisa ter qualidade de segurada na data do fato gerador.",
+        answer: "Não. Depois do julgamento das ADIs 2110 e 2111 pelo STF, em 2024, a exigência de carência foi considerada inconstitucional, e o INSS não cobra mais as 10 contribuições de nenhuma segurada (Instrução Normativa PRES/INSS 128/2022, art. 195, VI). Ela precisa ter qualidade de segurada na data do fato gerador.",
+      },
+      {
+        question: "Trabalhadora rural ainda precisa de 10 meses de atividade para o salário-maternidade?",
+        answer: "Não. Desde a decisão do STF de 2024, o INSS concede o salário-maternidade sem carência também à segurada especial (Instrução Normativa PRES/INSS 128/2022, art. 195, VI). Ela precisa provar o trabalho rural em regime de economia familiar, que garante a qualidade de segurada na data do parto, com documentos e, se preciso, testemunhas.",
       },
       {
         question: "Quem está desempregada recebe salário-maternidade de quanto?",

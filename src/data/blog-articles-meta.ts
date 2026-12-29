@@ -1033,8 +1033,8 @@ export const articlesMeta: ArticleMeta[] = [
    "auxílio maternidade",
    "licença adoção"
   ],
-  "updatedAt": "2026-11-05",
-  "readingTime": 5,
+  "updatedAt": "2026-12-29",
+  "readingTime": 6,
   "documentsCount": 6
  },
  {

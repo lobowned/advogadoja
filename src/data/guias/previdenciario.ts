@@ -70,7 +70,7 @@ export const guiaPrevidenciario: Guia = {
       h2: "Salário-maternidade",
       paragrafos: [
         "O salário-maternidade é devido à segurada por 120 dias em caso de parto, inclusive de natimorto, e também em caso de adoção ou guarda judicial para fins de adoção (art. 71 e art. 71-A da Lei 8.213/1991). Em caso de aborto não criminoso comprovado por atestado médico, o benefício é de duas semanas.",
-        "Para a empregada, a empregada doméstica e a trabalhadora avulsa, a lei nunca exigiu carência. Para a contribuinte individual e a facultativa, a lei previa 10 contribuições, mas o Supremo Tribunal Federal, no julgamento das ADIs 2110 e 2111, considerou inconstitucional essa exigência; o essencial é ter qualidade de segurada na data do parto. A desempregada que ainda está no período de graça mantém o direito. A trabalhadora rural segurada especial deve comprovar atividade rural nos meses anteriores ao parto.",
+        "Para a empregada, a empregada doméstica e a trabalhadora avulsa, a lei nunca exigiu carência. Para a contribuinte individual e a facultativa, a lei previa 10 contribuições, mas o Supremo Tribunal Federal, no julgamento das ADIs 2110 e 2111, considerou inconstitucional essa exigência; o essencial é ter qualidade de segurada na data do parto. A desempregada que ainda está no período de graça mantém o direito. A trabalhadora rural segurada especial também não cumpre mais carência (Instrução Normativa PRES/INSS 128/2022, art. 195, VI): ela precisa provar o trabalho rural que lhe dá a qualidade de segurada na data do parto.",
         "O pedido pode ser feito pelo Meu INSS. A ação para cobrar salário-maternidade não pago observa o prazo de cinco anos para as parcelas, contado de cada uma, o que torna importante não deixar o tempo passar.",
       ],
     },
@@ -174,5 +174,5 @@ export const guiaPrevidenciario: Guia = {
     { href: "/advogado-previdenciario", label: "Direito Previdenciário — área de atuação" },
   ],
   whatsappText: "Olá! Li o guia do INSS e quero analisar meu benefício.",
-  atualizadoEm: "2026-11-08",
+  atualizadoEm: "2026-12-29",
 };

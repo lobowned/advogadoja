@@ -38,6 +38,7 @@ O que espera você:
   - página inicial com o bloco "Perguntas mais procuradas" (12 links para as perguntas revisadas). É a mudança que mais ajuda o Google a achar essas páginas, porque a home é a página que ele mais visita.
   - fim de cada artigo com 4 "Perguntas relacionadas" (os artigos que o Google já indexou passam a levar às perguntas); perguntas da experiência e do vale-refeição revisadas.
   - guias de área com a caixa de perguntas da área, e 7 páginas de cidade com as perguntas da própria cidade.
+  - pergunta "O INSS negou meu benefício" revisada; home pronta com os links de artigos, perguntas e calculadoras; links de triagem no HTML pronto das cidades e dos artigos.
 - **Proposta (decisão sua): tirar este site do Lovable, como o do CT em 22/12.** Hoje cada melhoria só entra no ar quando você clica em Publicar; em 28/12 ficaram 27 envios esperando (o site no ar é o de 16/12). No Cloudflare grátis, ligado ao GitHub, cada envio já publica sozinho em cerca de 2 minutos, o selo "Edit with Lovable" sai e os redirecionamentos viram 301 de verdade (melhor para o Google). O domínio continua seu, no mesmo lugar. Precisa do seu OK e do seu login no Cloudflare e no Lovable; a troca é de madrugada, com até 1 hora de erro intermitente (lição do CT).
 - **Links de fora** (é o que mais faz o Google visitar um domínio novo; só você pode criar):
   - Instagram @advoga_prev: pôr https://riccioadvocacia.online no link da bio. A bio aparece no Google com "Análise gratuita do seu caso"; no site evitamos a palavra "gratuita" pela regra da OAB que você pediu.

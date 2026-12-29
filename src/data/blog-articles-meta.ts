@@ -1226,7 +1226,7 @@ export const articlesMeta: ArticleMeta[] = [
   "slug": "empresa-faliu-nao-pagou-o-que-fazer",
   "title": "Empresa Faliu e Não Pagou: O Que Fazer Para Receber Seus Direitos",
   "excerpt": "Descubra como receber seus direitos trabalhistas quando a empresa faliu ou está em recuperação judicial.",
-  "metaDescription": "Sua empresa faliu e não pagou seus direitos trabalhistas? Saiba como receber verbas rescisórias, FGTS e seguro-desemprego mesmo com a falência.",
+  "metaDescription": "Empresa falida, em recuperação judicial ou que fechou: como cobrar verbas, salários e FGTS, quem mais responde e os prazos para não perder o crédito.",
   "keywords": [
    "empresa faliu não pagou trabalhador",
    "falência empresa direitos trabalhistas",
@@ -1234,8 +1234,8 @@ export const articlesMeta: ArticleMeta[] = [
    "receber direitos empresa falida",
    "crédito trabalhista falência"
   ],
-  "updatedAt": "2026-11-05",
-  "readingTime": 5,
+  "updatedAt": "2026-12-29",
+  "readingTime": 13,
   "documentsCount": 7
  },
  {

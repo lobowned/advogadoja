@@ -5006,61 +5006,169 @@ export const blogArticles: BlogArticle[] = [
   },
 
   // NOVOS ARTIGOS CAUDA LONGA - SEO EXPANSION
+  // Reescrito em 29/12/2026 (item 214 do SEO-LOOP), juntando a expansão de 05/11/2026 (que saiu de
+  // article-expansions/trabalhista.ts). Corrigido: "prioridade absoluta" (antes dos trabalhistas vêm os créditos
+  // extraconcursais do art. 84 da Lei 11.101/2005) e "o prazo de 2 anos continua correndo" (a falência e a recuperação
+  // judicial suspendem a prescrição das obrigações sujeitas a elas, art. 6º, I, e na falência há o prazo final de 3 anos
+  // para habilitar, art. 10, § 10). Saíram a orientação sem fonte de procurar o sindicato ou o Ministério para dar baixa,
+  // o "comprovante de endereço" e "Quando procurar ajuda". Título, palavras-chave e resumo ficaram iguais de propósito.
+  // Conferidos em 29/12/2026: no Planalto, Lei 11.101/2005, arts. 6º (caput, I a III, §§ 2º, 3º e 4º), 7º, § 1º, 10
+  // (§§ 1º, 3º e 10), 49, 54 (caput e §§ 1º e 2º), 83 (I a III e VI, c), 84 (caput, I-A e I-D), 141 (II e §§ 1º e 2º) e
+  // 151; CLT, arts. 2º, §§ 2º e 3º, 10-A, 11, 448, 448-A, 449, 467, 477, §§ 6º e 8º, e 855-A; Lei 8.036/1990, arts. 20,
+  // I e II, e 25; Lei 6.019/1974, arts. 5º-A, § 5º, e 16. No site do TST, as Súmulas 331 (itens IV e VI) e 388. A Lei
+  // 7.998/1990, arts. 2º, I, e 3º, foi conferida no Planalto no item 170, no mesmo dia.
   {
     id: 'empresa-faliu-nao-pagou',
     nicheId: 'trabalhista',
     slug: 'empresa-faliu-nao-pagou-o-que-fazer',
     title: 'Empresa Faliu e Não Pagou: O Que Fazer Para Receber Seus Direitos',
-    metaTitle: 'Empresa Faliu e Não Pagou | Como Receber Direitos',
-    metaDescription: 'Sua empresa faliu e não pagou seus direitos trabalhistas? Saiba como receber verbas rescisórias, FGTS e seguro-desemprego mesmo com a falência.',
+    metaTitle: "Empresa faliu e não pagou: como receber seus direitos",
+    metaDescription:
+      "Empresa falida, em recuperação judicial ou que fechou: como cobrar verbas, salários e FGTS, quem mais responde e os prazos para não perder o crédito.",
     keywords: ['empresa faliu não pagou trabalhador', 'falência empresa direitos trabalhistas', 'recuperação judicial trabalhador', 'receber direitos empresa falida', 'crédito trabalhista falência'],
     excerpt: 'Descubra como receber seus direitos trabalhistas quando a empresa faliu ou está em recuperação judicial.',
     content: {
-      intro: 'Quando uma empresa faliu e não pagou os funcionários, muitos trabalhadores acreditam que perderam seus direitos. Mas a lei brasileira protege o crédito trabalhista, que tem prioridade sobre outros credores na falência. Saiba exatamente o que fazer para receber o que é seu.',
-      whatIs: 'A falência é o processo judicial que declara a insolvência de uma empresa, ou seja, quando ela não consegue mais pagar suas dívidas. Já a recuperação judicial é uma tentativa de reorganização antes da falência. Em ambos os casos, os direitos trabalhistas são protegidos pela lei.',
+      intro:
+        "Em resumo: os direitos do contrato de trabalho continuam valendo mesmo com a falência, a recuperação judicial ou o fechamento da empresa (CLT, art. 449). O caminho depende da situação: se a empresa só fechou as portas, a cobrança é feita direto na Justiça do Trabalho; se há falência ou recuperação judicial, a ação trabalhista define o valor e o crédito entra na lista de credores do processo da empresa (Lei 11.101/2005, art. 6º, § 2º). Na falência, os créditos trabalhistas, até 150 salários mínimos por trabalhador, estão em primeiro lugar na classificação dos créditos (art. 83, I), que só é paga depois dos chamados créditos extraconcursais (art. 84). O prazo para entrar com a ação é de 2 anos depois do fim do contrato (CLT, art. 11).",
+      whatIs:
+        "Falência é o processo em que a Justiça reconhece que a empresa não consegue pagar as dívidas, vende os bens dela e paga os credores numa ordem fixada em lei. Recuperação judicial é o processo em que a empresa continua funcionando e apresenta um plano para pagar o que deve. Empresa que fechou as portas não está, só por isso, falida: a falência depende da sentença do juiz que a decreta. Em todos esses casos, os direitos que nasceram do contrato de trabalho continuam valendo (CLT, art. 449).",
       whenYouHaveRight: [
-        'Quando a empresa encerrou atividades sem pagar as verbas rescisórias',
-        'Quando a empresa entrou em recuperação judicial',
-        'Quando a empresa foi decretada falida judicialmente',
-        'Quando há salários, férias ou 13º atrasados',
-        'Quando o FGTS não foi depositado corretamente',
-        'Quando a empresa "sumiu" e fechou as portas',
+        "A empresa fechou as portas sem pagar a rescisão",
+        "A empresa teve a falência decretada",
+        "A empresa pediu ou obteve recuperação judicial",
+        "Há salários, férias ou 13º atrasados",
+        "O FGTS não foi depositado",
+        "A empresa sumiu sem dar baixa na carteira",
+        "Você trabalhava terceirizado ou como temporário dentro de outra empresa",
       ],
       documents: [
-        'Carteira de Trabalho (CTPS) física ou digital',
-        'Contracheques e comprovantes de pagamento',
-        'Contrato de trabalho',
-        'Extrato do FGTS',
-        'Termo de rescisão (se houver)',
-        'E-mails e comunicações da empresa',
-        'Comprovante de endereço para rescisão',
+        "Carteira de trabalho, física ou digital",
+        "Contracheques e comprovantes de pagamento",
+        "Extrato do FGTS",
+        "Termo de rescisão, se houver",
+        "Mensagens, e-mails e comunicados da empresa sobre o fechamento ou os atrasos",
+        "Número do processo de falência ou de recuperação judicial, se houver",
+        "Nome e endereço da empresa onde você prestava serviço, se era terceirizado ou temporário",
       ],
-      deadlines: 'Você tem 2 anos após o término do contrato para ajuizar ação trabalhista. Na falência, os créditos trabalhistas até 150 salários mínimos têm prioridade absoluta sobre outros credores.',
+      deadlines:
+        "O prazo para entrar com a ação trabalhista é de 2 anos depois do fim do contrato, cobrando os últimos 5 anos (CLT, art. 11). Com a falência decretada ou deferido o processamento da recuperação judicial, a lei suspende o curso da prescrição das obrigações da empresa sujeitas a esses processos (Lei 11.101/2005, art. 6º, I); na recuperação judicial, a suspensão dura 180 dias, prorrogáveis uma única vez, em caráter excepcional (art. 6º, § 4º). Na falência, o pedido de habilitação ou de reserva do crédito tem de ser feito em até 3 anos da publicação da sentença que decretou a falência, sob pena de perder o direito (art. 10, § 10). Como essas regras dependem de datas do processo da empresa, o mais seguro é contar os 2 anos desde o fim do contrato.",
       faq: [
         {
-          question: 'A empresa faliu. Perdi meus direitos?',
-          answer: 'Não! Os créditos trabalhistas têm prioridade na falência. Você deve habilitar seu crédito no processo falimentar ou ajuizar ação trabalhista.',
+          question: "A empresa faliu. Perdi meus direitos?",
+          answer:
+            "Não. A CLT diz que os direitos do contrato de trabalho continuam valendo em caso de falência ou de dissolução da empresa (art. 449). Na falência, os créditos trabalhistas, até 150 salários mínimos por trabalhador, estão em primeiro lugar na classificação dos créditos (Lei 11.101/2005, art. 83, I), paga depois dos créditos extraconcursais (art. 84). Quanto e quando se recebe depende do que for apurado com a venda dos bens da empresa.",
         },
         {
-          question: 'Como receber o FGTS se a empresa faliu?',
-          answer: 'Você pode sacar o FGTS depositado diretamente na Caixa. Para valores não depositados, deve incluir na ação trabalhista ou habilitação de crédito.',
+          question: "Empresa que fechou as portas está falida?",
+          answer:
+            "Não necessariamente. A falência depende de uma sentença do juiz que a decreta. Se a empresa só fechou, sem processo de falência, a cobrança é feita na Justiça do Trabalho contra a empresa e, conforme o caso, contra os sócios, as empresas do mesmo grupo ou a empresa onde você prestava serviço.",
         },
         {
-          question: 'Posso receber seguro-desemprego com a empresa falida?',
-          answer: 'Sim, desde que a rescisão seja formalizada. Se a empresa não deu baixa, procure o sindicato ou Ministério do Trabalho para regularizar.',
+          question: "Como saber se a empresa está em falência ou recuperação judicial?",
+          answer:
+            "Consulte a situação do CNPJ na Receita Federal e pesquise o nome ou o CNPJ da empresa nos sites dos tribunais de justiça. Nos processos de falência e de recuperação judicial é publicado um edital; depois dele, os credores têm 15 dias para apresentar ao administrador judicial a habilitação ou a divergência sobre os créditos relacionados (Lei 11.101/2005, art. 7º, § 1º).",
         },
         {
-          question: 'O que é habilitação de crédito na falência?',
-          answer: 'É o pedido formal para incluir sua dívida trabalhista no processo de falência, garantindo prioridade no recebimento quando houver recursos.',
+          question: "Preciso entrar com ação trabalhista se a empresa faliu?",
+          answer:
+            "A lei permite pedir ao administrador judicial a habilitação de crédito trabalhista, mas as ações trabalhistas continuam na Justiça do Trabalho até a apuração do valor, que depois é inscrito no quadro-geral de credores pelo valor fixado na sentença (Lei 11.101/2005, art. 6º, § 2º). O juiz da ação pode mandar reservar no processo da empresa o valor que estimar devido (art. 6º, § 3º).",
+        },
+        {
+          question: "Perdi o prazo para habilitar o crédito. E agora?",
+          answer:
+            "A habilitação apresentada depois do prazo do edital é recebida como retardatária (Lei 11.101/2005, art. 10). Na falência, o credor retardatário perde os rateios já feitos e paga custas (art. 10, § 3º). E há um limite final: o pedido de habilitação ou de reserva do crédito tem de ser feito em até 3 anos da publicação da sentença que decretou a falência, sob pena de perder o direito (art. 10, § 10).",
+        },
+        {
+          question: "Quanto tempo demora para receber de uma empresa falida?",
+          answer:
+            "Não há prazo fixo: depende da venda dos bens e da ordem de pagamento. Os salários dos 3 meses anteriores à falência, até 5 salários mínimos por trabalhador, devem ser pagos assim que houver dinheiro em caixa (Lei 11.101/2005, art. 151). O restante segue a ordem da lei: primeiro os créditos extraconcursais (art. 84), depois os trabalhistas até 150 salários mínimos por trabalhador (art. 83, I). O que passar desse limite entra com os credores quirografários, que não têm preferência (art. 83, VI, c).",
+        },
+        {
+          question: "Na recuperação judicial, em quanto tempo a empresa tem de pagar?",
+          answer:
+            "O plano de recuperação não pode prever mais de 1 ano para pagar os créditos trabalhistas vencidos até a data do pedido (Lei 11.101/2005, art. 54). Os salários dos 3 meses anteriores ao pedido, até 5 salários mínimos por trabalhador, têm de ser pagos em até 30 dias (art. 54, § 1º). O prazo de 1 ano só pode ir a até 2 anos se o plano der garantias aceitas pelo juiz, for aprovado pelos credores trabalhistas e garantir o pagamento integral dos créditos trabalhistas (art. 54, § 2º).",
+        },
+        {
+          question: "A multa por atraso na rescisão vale contra empresa falida?",
+          answer:
+            "Contra a massa falida, não. Pela Súmula 388 do TST, a massa falida não paga a multa do art. 477, § 8º, da CLT (rescisão paga depois dos 10 dias do fim do contrato, art. 477, § 6º) nem o acréscimo de 50% do art. 467 (verbas rescisórias sem discussão não pagas no comparecimento à Justiça do Trabalho). A súmula fala da massa falida, isto é, da empresa com falência decretada.",
+        },
+        {
+          question: "Posso cobrar dos sócios da empresa que fechou?",
+          answer:
+            "Pode ser possível. A CLT manda aplicar ao processo do trabalho o incidente de desconsideração da personalidade jurídica do Código de Processo Civil (art. 855-A), que é o caminho para atingir os bens dos sócios. O sócio que saiu da empresa responde pelas dívidas do período em que era sócio, depois da empresa e dos sócios atuais, e só em ações ajuizadas até 2 anos depois de registrada a mudança no contrato social; se houver fraude na saída, responde junto com os demais (art. 10-A).",
+        },
+        {
+          question: "Trabalhava terceirizado. A empresa onde eu prestava serviço paga?",
+          answer:
+            "Na terceirização, a empresa contratante responde de forma subsidiária pelas obrigações trabalhistas do período em que você prestou serviço para ela (Lei 6.019/1974, art. 5º-A, § 5º). Pela Súmula 331 do TST, essa responsabilidade alcança todas as verbas da condenação daquele período, desde que a contratante tenha participado do processo e conste da condenação (itens IV e VI). No trabalho temporário, se a agência falir, a empresa tomadora responde junto pela remuneração e pela indenização do período em que você trabalhou para ela (Lei 6.019/1974, art. 16).",
+        },
+        {
+          question: "A empresa sumiu e não deu baixa na carteira. Como sacar o FGTS?",
+          answer:
+            "O FGTS pode ser sacado na dispensa sem justa causa, inclusive a indireta (Lei 8.036/1990, art. 20, I), e na extinção total da empresa ou no fechamento do estabelecimento que leve ao fim do contrato, comprovados por declaração escrita da empresa ou, quando for o caso, por decisão judicial transitada em julgado (art. 20, II). Se a empresa sumiu sem dar a declaração, a reclamação trabalhista pode pedir o reconhecimento do fim do contrato, a baixa na carteira e a liberação do FGTS. Se faltam depósitos, a lei permite cobrar a empresa na Justiça do Trabalho (art. 25).",
+        },
+        {
+          question: "Quem comprou a empresa falida paga as dívidas trabalhistas?",
+          answer:
+            "Na venda feita dentro da falência, não: o comprador não assume as dívidas trabalhistas da falida, e os empregados que ele contratar entram com contrato novo (Lei 11.101/2005, art. 141, II e § 2º). Isso não vale se o comprador for sócio da falida, parente do falido ou de sócio, ou alguém agindo pelo falido para fraudar a sucessão (art. 141, § 1º). Fora da falência, a mudança de dono não afeta os contratos de trabalho e, caracterizada a sucessão, quem sucedeu a empresa responde pelas obrigações trabalhistas, inclusive as anteriores (CLT, arts. 448 e 448-A).",
         },
       ],
+      sections: [
+        {
+          title: "Primeiro passo: descobrir a situação da empresa",
+          paragraphs: [
+            "Empresa que fechou as portas não é, só por isso, empresa falida: a falência depende de sentença do juiz. Consulte a situação do CNPJ na Receita Federal e pesquise o nome ou o CNPJ da empresa nos sites dos tribunais de justiça para saber se há processo de falência ou de recuperação judicial.",
+            "Essa informação muda o caminho. Sem falência nem recuperação, a cobrança é feita direto na Justiça do Trabalho, contra a empresa e, conforme o caso, contra outros responsáveis. Com a falência decretada ou deferido o processamento da recuperação judicial, ficam suspensas as execuções contra a empresa e proibidas as penhoras sobre os bens dela pelas dívidas sujeitas a esses processos (Lei 11.101/2005, art. 6º, II e III); a ação trabalhista continua na Justiça do Trabalho até definir o valor, e o crédito é inscrito no quadro-geral de credores (art. 6º, § 2º).",
+          ],
+        },
+        {
+          title: "Ordem de pagamento na falência",
+          paragraphs: [
+            "Antes de todos os outros, são pagos os créditos extraconcursais (Lei 11.101/2005, art. 84). Entre eles estão os salários dos 3 meses anteriores à falência, até 5 salários mínimos por trabalhador, que devem ser pagos assim que houver dinheiro em caixa (arts. 84, I-A, e 151), e os créditos trabalhistas de serviços prestados depois da decretação da falência (art. 84, I-D).",
+            "Depois vem a classificação do art. 83. Em primeiro lugar estão os créditos trabalhistas, limitados a 150 salários mínimos por trabalhador, e os de acidente de trabalho (art. 83, I); em seguida, os créditos com garantia real e os tributários (art. 83, II e III). O que o trabalhador tiver a receber acima de 150 salários mínimos entra entre os créditos quirografários, que não têm preferência (art. 83, VI, c).",
+            "Contra a massa falida não incidem a multa por atraso na rescisão (CLT, art. 477, § 8º) nem o acréscimo de 50% sobre as verbas rescisórias sem discussão (CLT, art. 467), conforme a Súmula 388 do TST.",
+          ],
+        },
+        {
+          title: "Recuperação judicial: o que muda para o trabalhador",
+          paragraphs: [
+            "Na recuperação judicial, a empresa continua funcionando e apresenta um plano de pagamento. Entram na recuperação os créditos que já existiam na data do pedido, ainda que não vencidos (Lei 11.101/2005, art. 49); o que a empresa passa a dever depois do pedido não entra no plano.",
+            "Para os créditos trabalhistas, o plano não pode prever mais de 1 ano de prazo, e os salários dos 3 meses anteriores ao pedido, até 5 salários mínimos por trabalhador, têm de ser pagos em até 30 dias (art. 54 e § 1º). O prazo de 1 ano só pode chegar a 2 anos com garantias aceitas pelo juiz, aprovação dos credores trabalhistas e garantia do pagamento integral desses créditos (art. 54, § 2º).",
+            "Durante 180 dias contados do deferimento do processamento, prorrogáveis uma única vez, em caráter excepcional, ficam suspensas as execuções contra a empresa pelas dívidas sujeitas à recuperação (art. 6º, § 4º). A ação trabalhista continua até definir o valor. Fique atento aos editais e à assembleia de credores: o trabalhador que habilitou o crédito fora do prazo mantém o direito a voto, ao contrário dos outros credores retardatários (art. 10, § 1º).",
+          ],
+        },
+        {
+          title: "Quem mais pode ser cobrado",
+          paragraphs: [
+            "Empresas do mesmo grupo econômico respondem juntas pelas dívidas trabalhistas (CLT, art. 2º, § 2º). Só ter os mesmos sócios não basta para formar grupo: a lei exige interesse integrado, comunhão de interesses e atuação conjunta das empresas (art. 2º, § 3º).",
+            "Os sócios podem ser chamados a responder por meio do incidente de desconsideração da personalidade jurídica (CLT, art. 855-A). O sócio que saiu responde pelo período em que era sócio, depois da empresa e dos sócios atuais, em ações ajuizadas até 2 anos depois de registrada a saída; com fraude, responde junto com os demais (art. 10-A).",
+            "Quem trabalhava terceirizado pode cobrar também a empresa contratante, que responde de forma subsidiária pelo período em que recebeu o serviço (Lei 6.019/1974, art. 5º-A, § 5º; Súmula 331 do TST, itens IV e VI). No trabalho temporário, a falência da agência deixa a empresa tomadora responsável junto pela remuneração e pela indenização do período (Lei 6.019/1974, art. 16).",
+            "Se houver sucessão fora da falência (a empresa foi vendida ou trocou de dono), quem a sucedeu responde pelas obrigações trabalhistas, inclusive as de antes da troca, e a empresa sucedida responde junto se houver fraude na transferência (CLT, arts. 448 e 448-A). Na venda feita dentro da falência, o comprador não assume essas dívidas, salvo nos casos de sócio, parente ou fraude (Lei 11.101/2005, art. 141, II e § 1º).",
+          ],
+        },
+        {
+          title: "FGTS, baixa na carteira e seguro-desemprego",
+          paragraphs: [
+            "O FGTS depositado pode ser sacado na dispensa sem justa causa, inclusive a indireta, e na extinção da empresa ou no fechamento do estabelecimento que leve ao fim do contrato, comprovados por declaração escrita da empresa ou, quando for o caso, por decisão judicial transitada em julgado (Lei 8.036/1990, art. 20, I e II). Os depósitos que faltam podem ser cobrados da empresa na Justiça do Trabalho (art. 25).",
+            "O seguro-desemprego é para quem foi dispensado sem justa causa, inclusive na rescisão indireta, e depende dos requisitos da Lei 7.998/1990 (arts. 2º, I, e 3º). Se a empresa sumiu sem registrar a dispensa nem dar baixa na carteira, a reclamação trabalhista pode pedir o reconhecimento do fim do contrato, a baixa na carteira e a liberação do FGTS e do seguro-desemprego.",
+          ],
+        },
+        {
+          title: "Quando vale pedir uma análise",
+          paragraphs: [
+            "Vale olhar o caso com documentos quando a empresa fechou sem pagar e não se sabe se há falência ou recuperação judicial, quando já há edital publicado e prazos de habilitação correndo, quando havia terceirização, trabalho temporário ou outras empresas do mesmo grupo, ou quando o fim do contrato está perto de completar 2 anos. A análise confere os prazos de cada caminho e contra quem cobrar antes de entrar com a ação ou com a habilitação.",
+          ],
+        },
+      ],
+      titulos: { quando: "Situações em que dá para cobrar", documentos: "O que reunir", prazos: "Prazos para não perder o crédito" },
     },
     relatedActions: ['demissao-sem-justa-causa', 'verbas-rescissorias'],
     // Item 189 (29/12/2026): a agência de trabalho temporário que fale deixa a empresa tomadora responsável junto.
     // Item 199 (29/12/2026): o artigo de salário atrasado em 2º; a página da baixa na carteira continua entre as 3 que o React
     // mostra; sai demissão sem justa causa, que segue com links de muitas outras páginas.
     relacionadosFixos: ['trabalhista/contrato-temporario-direitos', 'trabalhista/salario-atrasado-o-que-fazer', 'trabalhista/empresa-nao-deu-baixa-na-carteira-o-que-fazer', 'trabalhista/horas-extras'],
-    updatedAt: '2025-01-01',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'aposentadoria-especial-motorista',

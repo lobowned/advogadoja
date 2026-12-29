@@ -5,7 +5,7 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:15:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:26:13 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
@@ -110,6 +110,15 @@
       <category>previdenciario</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Trabalhou na roça? Conheça a aposentadoria rural: idade reduzida (55/60 anos), documentos aceitos e como provar atividade rural.</description>
+    </item>
+    <item>
+      <title>Empresa faliu e não pagou: como receber seus direitos</title>
+      <link>https://riccioadvocacia.online/artigos/trabalhista/empresa-faliu-nao-pagou-o-que-fazer</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/trabalhista/empresa-faliu-nao-pagou-o-que-fazer</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 GMT</pubDate>
+      <category>trabalhista</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Empresa falida, em recuperação judicial ou que fechou: como cobrar verbas, salários e FGTS, quem mais responde e os prazos para não perder o crédito.</description>
     </item>
     <item>
       <title>Nova lei do consórcio em 2027: o que mudou? | Riccio</title>
@@ -452,15 +461,6 @@
       <category>penal</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Familiar preso em flagrante? Entenda os direitos do preso, a audiência de custódia, a fiança, a liberdade provisória e o que fazer nas primeiras horas.</description>
-    </item>
-    <item>
-      <title>Estelionato e Golpes | Como Denunciar Fraude</title>
-      <link>https://riccioadvocacia.online/artigos/penal/estelionato-golpes-fraudes</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/penal/estelionato-golpes-fraudes</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-      <category>penal</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Caiu em golpe ou fraude? Saiba o que fazer: como denunciar, recuperar dinheiro e processar criminalmente. Pix, internet, WhatsApp.</description>
     </item>
   </channel>
 </rss>

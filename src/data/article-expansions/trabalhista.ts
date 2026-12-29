@@ -353,65 +353,6 @@ const expansions: Record<string, ArticleExpansion> = {
     ],
     updatedAt: U,
   },
-
-  "trabalhista/empresa-faliu-nao-pagou-o-que-fazer": {
-    sections: [
-      {
-        title: "Primeiro passo: descobrir a situação real da empresa",
-        paragraphs: [
-          "Empresa que fechou as portas não é, necessariamente, empresa falida. A falência só existe quando decretada por um juiz. Consulte o CNPJ na Receita Federal e pesquise o nome da empresa nos sites dos tribunais de justiça para saber se há processo de falência ou de recuperação judicial.",
-          "Essa informação muda o caminho. Se não há falência, a cobrança é feita diretamente na Justiça do Trabalho, inclusive contra sócios e outras empresas do mesmo grupo. Se há falência ou recuperação, o processo trabalhista define o valor e depois ele é habilitado no processo da empresa.",
-        ],
-      },
-      {
-        title: "Ordem de pagamento na falência",
-        paragraphs: [
-          "Na falência, os créditos trabalhistas têm preferência até o limite de 150 salários mínimos por trabalhador (art. 83, I, da Lei 11.101/2005). O que passar desse limite entra junto com os credores comuns.",
-          "Os salários dos 3 meses anteriores à falência, até o limite de 5 salários mínimos por trabalhador, devem ser pagos assim que houver dinheiro em caixa (art. 151 da mesma lei). Na falência, não incidem as multas dos arts. 467 e 477 da CLT (Súmula 388 do TST).",
-        ],
-      },
-      {
-        title: "Recuperação judicial: o que muda para o trabalhador",
-        paragraphs: [
-          "Na recuperação judicial, a empresa continua funcionando e apresenta um plano de pagamento. Pela lei, o plano não pode prever prazo maior que 1 ano para pagar os créditos trabalhistas, com possibilidade de extensão em condições específicas (art. 54 da Lei 11.101/2005).",
-          "A ação trabalhista continua na Justiça do Trabalho até o valor ser definido. Depois, o crédito é incluído na lista de credores. Fique atento aos editais e à assembleia de credores, porque o plano aprovado pode mudar a forma de pagamento.",
-        ],
-      },
-      {
-        title: "Quem mais pode ser cobrado",
-        paragraphs: [
-          "Se você trabalhava como terceirizado, a empresa tomadora do serviço responde de forma subsidiária pelas verbas do período em que se beneficiou do seu trabalho (Súmula 331 do TST e art. 5º-A, §5º, da Lei 6.019/1974).",
-          "Empresas do mesmo grupo econômico respondem juntas (art. 2º, §2º, da CLT). Os sócios podem ser chamados a pagar quando os bens da empresa não bastam, por meio da desconsideração da personalidade jurídica. O sócio que saiu responde pelas dívidas do período em que era sócio, se a ação for proposta em até 2 anos da saída dele (art. 10-A da CLT).",
-        ],
-      },
-      {
-        title: "Passo a passo prático e quando procurar ajuda",
-        paragraphs: [
-          "Reúna a carteira de trabalho, holerites, extrato do FGTS e qualquer comunicação da empresa. Tente sacar o FGTS depositado: a extinção da empresa permite o saque. Se a empresa não deu baixa na carteira, a Justiça do Trabalho pode reconhecer o fim do contrato e determinar a liberação das guias.",
-          "Não espere a falência terminar para agir. O prazo de 2 anos para a ação trabalhista continua correndo. Um advogado pode ajuizar a ação, pedir o bloqueio de bens e habilitar o crédito no momento certo.",
-        ],
-      },
-    ],
-    faq: [
-      {
-        question: "Quanto tempo demora para receber de uma empresa falida?",
-        answer: "Não há prazo certo. Depende da venda dos bens da massa falida e do número de credores. Pode levar anos. Por isso, vale também buscar outros responsáveis, como tomadores de serviço e empresas do grupo.",
-      },
-      {
-        question: "Posso cobrar dos sócios da empresa que fechou?",
-        answer: "Sim, quando a empresa não tem bens suficientes. A Justiça do Trabalho pode desconsiderar a personalidade jurídica e atingir o patrimônio dos sócios, seguindo o procedimento previsto em lei.",
-      },
-      {
-        question: "A empresa sumiu e não deu baixa na carteira. O que fazer?",
-        answer: "Você pode entrar com reclamação trabalhista para reconhecer o fim do contrato, liberar o FGTS e as guias do seguro-desemprego e cobrar as verbas. A Justiça pode tentar localizar a empresa e os sócios.",
-      },
-      {
-        question: "Preciso de advogado para habilitar crédito na falência?",
-        answer: "A habilitação é um procedimento técnico, com prazos e documentos próprios. Em regra, o valor é definido primeiro na Justiça do Trabalho, e a orientação de um advogado evita perder prazos.",
-      },
-    ],
-    updatedAt: U,
-  },
 };
 
 export default expansions;

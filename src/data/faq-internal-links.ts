@@ -1,7 +1,9 @@
 // Internal linking helpers for FAQ pages - Maps FAQs to calculators and articles
 
 import { calculatorInfo, CalculatorType } from './calculator-config';
-import { blogArticles, BlogArticle } from './blog-articles';
+// Índice leve (sem o texto dos artigos, e sem os endereços redirecionados): a página da pergunta não
+// baixa o texto de todos os artigos.
+import { liveArticlesMeta } from './blog-articles-meta';
 import { ProgrammaticFAQ } from './programmatic-faqs';
 
 // Area to calculator mapping
@@ -118,7 +120,7 @@ export function getRelatedArticlesForFAQ(faq: ProgrammaticFAQ): RelatedArticle[]
   const textToCheck = `${faq.question} ${faq.answer} ${faq.keywords.join(' ')}`.toLowerCase();
   
   // First, add articles from the same area
-  const sameAreaArticles = blogArticles.filter(article => {
+  const sameAreaArticles = liveArticlesMeta.filter(article => {
     // Map FAQ area to article nicheId
     const areaToNiche: Record<string, string> = {
       trabalhista: 'trabalhista',

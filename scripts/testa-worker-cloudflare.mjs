@@ -3,7 +3,7 @@
 // Uso: node scripts/testa-worker-cloudflare.mjs   (depois de um build). Item 139 do SEO-LOOP, 29/12/2026.
 import fs from "node:fs";
 import path from "node:path";
-import worker, { pareceArquivo } from "../worker/index.js";
+import worker, { pareceArquivo, soComHtmlPronto } from "../worker/index.js";
 
 const DIST = path.resolve("dist");
 
@@ -37,6 +37,15 @@ const casos = [
   ["/questionario/trabalhista/demissao", 200, "app"],
   ["/selecionar-acao/trabalhista", 200, "app"],
   ["/pagina-que-nao-existe-xyz", 200, "app"],
+  ["/guias", 200, "arquivo"],
+  ["/noticias/trabalhista", 200, "app"],
+  ["/artigos/consumidor/voo-cancelado-guarulhos", 200, "app"],
+  ["/artigos/trabalhista/artigo-que-nao-existe", 404, "app sem cache"],
+  ["/artigos/area-que-nao-existe", 404, "app sem cache"],
+  ["/blog/post-que-nao-existe", 404, "app sem cache"],
+  ["/perguntas/pergunta-que-nao-existe", 404, "app sem cache"],
+  ["/guia/guia-que-nao-existe", 404, "app sem cache"],
+  ["/artigos/consumidor/x/y", 404, "app sem cache"],
   ["/wp-login.php", 404, "app sem cache"],
   ["/.env", 404, "app sem cache"],
   ["/assets/nao-existe-123.js", 302, "tentar de novo"],
@@ -56,6 +65,9 @@ for (const [caminho, esperado, tipo] of casos) {
 }
 for (const [c, e] of [["/x.php", true], ["/a/b.min.js", true], ["/artigos/trabalhista/aviso-previo", false], ["/blog/lei-14.905", false]]) {
   if (pareceArquivo(c) !== e) { falhas++; console.log(`FALHA pareceArquivo(${c})`); }
+}
+for (const [c, e] of [["/artigos/consumidor/voo-cancelado-guarulhos", false], ["/artigos", false], ["/guias", false], ["/perguntas/x", true]]) {
+  if (soComHtmlPronto(c) !== e) { falhas++; console.log(`FALHA soComHtmlPronto(${c})`); }
 }
 console.log(falhas ? `${falhas} falha(s).` : "Tudo certo.");
 process.exit(falhas ? 1 : 0);

@@ -9,9 +9,12 @@
  *    de novo (?r=1, ?r=2...). Esgotadas as tentativas, 404 sem cache.
  * 2. Endereço com extensão de arquivo (/wp-login.php, /.env, /foto.jpg): 404 de verdade, sem cache, mostrando o
  *    site. Hoje, no Lovable, esses endereços recebem a página inicial com código 200.
- * 3. Qualquer outro endereço: o app (index.html) com código 200, como o Lovable faz hoje. As rotas do funil
+ * 3. Artigo, área de artigos, pergunta, post do blog ou guia que não existe: 404 sem cache, mostrando o site, que
+ *    exibe a tela de página não encontrada (item 141). Nesses endereços toda página que existe tem HTML pronto.
+ * 4. Qualquer outro endereço: o app (index.html) com código 200, como o Lovable faz hoje. As rotas do funil
  *    (/questionario/..., /selecionar-acao/...), /noticias e as páginas internas não têm HTML pronto e dependem disso.
- *    O 404 de verdade para página que não existe fica para uma versão seguinte, com a lista das rotas do App.tsx.
+ *
+ * Em todos os 404 o corpo é o próprio site: quem visita vê a página normal; só o buscador lê o código.
  */
 // O navegador aceita até 20 redirecionamentos seguidos; o site do CT usa 16 (medido em 23/12/2026).
 export const TENTATIVAS = 16;
@@ -24,6 +27,17 @@ export const ESPERA_MS = 400;
 export function pareceArquivo(caminho) {
   const ultimo = caminho.split("/").pop() || "";
   return /\.(?=[A-Za-z0-9]*[A-Za-z])[A-Za-z0-9]{1,8}$/.test(ultimo);
+}
+
+/**
+ * Endereços em que toda página que existe tem HTML pronto: conferido em 29/12/2026 (6 áreas, 125 artigos, 12 posts,
+ * 117 perguntas e 5 guias, todos no dist). Fica de fora /artigos/consumidor/<nome>: os 14 artigos locais de fora da
+ * Bahia abrem só pelo app, sem HTML pronto e com noindex. O build da Cloudflare para se uma página do sitemap ficar
+ * sem HTML (scripts/confere-sitemap-cloudflare.mjs).
+ */
+export function soComHtmlPronto(caminho) {
+  if (/^\/artigos\/consumidor\/[^/]+$/.test(caminho)) return false;
+  return /^\/(artigos|blog|perguntas|guia)\/./.test(caminho);
 }
 
 export default {
@@ -50,7 +64,7 @@ export default {
     // A página inicial pronta (dist/index.html) abre o app em qualquer endereço.
     const metodo = request.method === "HEAD" ? "HEAD" : "GET";
     const pagina = await env.ASSETS.fetch(new Request(new URL("/", url), { method: metodo }));
-    if (!pareceArquivo(url.pathname)) return pagina;
+    if (!pareceArquivo(url.pathname) && !soComHtmlPronto(url.pathname)) return pagina;
 
     const headers = new Headers(pagina.headers);
     headers.set("Cache-Control", "no-store");

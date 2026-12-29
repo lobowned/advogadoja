@@ -428,7 +428,7 @@ export const blogArticles: BlogArticle[] = [
         {
           "title": "Horário noturno de cada categoria",
           "paragraphs": [
-            "Para o trabalhador urbano, o horário noturno vai das 22h às 5h. No trabalho rural, a Lei 5.889/1973 define horários diferentes: das 21h às 5h na lavoura (agricultura) e das 20h às 4h na pecuária. No meio rural, o adicional é de 25% e não há hora reduzida. Empregados domésticos seguem a regra urbana, conforme a Lei Complementar 150/2015."
+            "Para o trabalhador urbano, o horário noturno vai das 22h às 5h. No trabalho rural, a Lei 5.889/1973 define horários diferentes: das 21h às 5h na lavoura (agricultura) e das 20h às 4h na pecuária. No meio rural, o adicional é de 25% e não há hora reduzida. Empregados domésticos seguem a regra urbana, conforme a Lei Complementar 150/2015. Na indústria petroquímica, no refino e no transporte de petróleo por dutos, o trabalho noturno segue a Lei 5.811/1972: o adicional é de pelo menos 20%, mas não há hora reduzida (Súmula 112 do TST)."
           ]
         },
         {

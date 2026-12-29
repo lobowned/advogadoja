@@ -51,6 +51,8 @@ type Page = {
   noCanonical?: boolean;
   /** Ex.: "noindex, follow" quando a página React também é noindex (não mandar sinal contrário). */
   robots?: string;
+  /** Dados com que o React monta a página sem baixar o acervo (artigos: src/data/article-data.ts). */
+  dados?: object;
 };
 
 /**
@@ -417,6 +419,10 @@ function renderHtml(base: string, p: Page): string {
   html = html.replace(/<meta\s+property="og:image"\s+content="[^"]*"\s*\/?>\s*/i, "");
   html = html.replace(/<\/head>/i, `    ${head}\n  </head>`);
   html = html.replace(/<div id="root">\s*<\/div>/i, `<div id="root">${renderBody(p)}</div>`);
+  // Fora do #root, para o React não apagar antes de ler
+  if (p.dados) {
+    html = html.replace(/<\/body>/i, `  <script type="application/json" id="dados-artigo">${jsonForScript(p.dados)}</script>\n  </body>`);
+  }
   return html;
 }
 
@@ -651,6 +657,11 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
 
   const articles: any[] = d.articles?.blogArticles || [];
   const niches: any[] = d.articles?.niches || [];
+  // Cartões dos relacionados para o React: do índice leve; se ele estiver velho (o build avisa), o artigo inteiro
+  const metaPorChave = new Map<string, any>(
+    ((d.articlesMeta?.articlesMeta || []) as any[]).map((m) => [`${m.nicheId}/${m.slug}`, m]),
+  );
+  const cartaoDoArtigo = (r: any) => metaPorChave.get(`${r.nicheId}/${r.slug}`) ?? r;
   for (const a of articles) {
     const route = `/artigos/${a.nicheId}/${a.slug}`;
     const c = a.content || {};
@@ -669,9 +680,12 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
     const niche = niches.find((n) => n.id === a.nicheId);
     // Mesmos relacionados da página React (por assunto em comum), também no HTML estático
     const relacionados: any[] = d.articles?.getRelatedArticles?.(a, 4) || [];
+    // A página React mostra 3 relacionados (getRelatedArticles com o limite padrão)
+    const relacionadosReact: any[] = d.articles?.getRelatedArticles?.(a) || [];
     pages.push({
       route,
       ogType: "article",
+      dados: { article: a, related: relacionadosReact.map(cartaoDoArtigo) },
       title: a.metaTitle || a.title,
       description: a.metaDescription || a.excerpt,
       h1: a.title,

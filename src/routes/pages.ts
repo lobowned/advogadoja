@@ -12,6 +12,7 @@
  */
 import { lazyPage } from "@/lib/lazyPage";
 import { LOCAL_PAGE_KEYS } from "@/data/local-page-keys";
+import { carregarDadosDoArtigo, dadosDoArtigoProntos } from "@/data/article-data";
 
 // Área /prev
 export const PrevHome = lazyPage(() => import("@/pages/prev/PrevHome"));
@@ -174,6 +175,19 @@ const ROUTE_PRELOADS: Array<[RegExp, Preloadable[]]> = [
 
 const LOCAL_KEYS = new Set<string>(LOCAL_PAGE_KEYS);
 
+/**
+ * Dados do artigo para o primeiro render: os do HTML pré-renderizado; sem eles, o acervo completo.
+ * Em /artigos/consumidor/ não adianta o acervo, porque o endereço também serve as páginas locais;
+ * se for artigo do blog, o BlogPost carrega.
+ */
+function preloadArtigo(path: string): Promise<unknown> | undefined {
+  const m = /^\/artigos\/([^/]+)\/([^/]+)$/.exec(path);
+  if (!m) return undefined;
+  const [, nicheId, slug] = m;
+  if (dadosDoArtigoProntos(nicheId, slug) !== undefined || nicheId === "consumidor") return undefined;
+  return carregarDadosDoArtigo(nicheId, slug);
+}
+
 /** Carrega o código da página de `pathname`. Endereço sem página própria: nada a carregar. */
 export function preloadRoute(pathname: string): Promise<unknown> {
   const path = pathname.replace(/\/+$/, "") || "/";
@@ -181,7 +195,10 @@ export function preloadRoute(pathname: string): Promise<unknown> {
     return CityNicheLanding.preload();
   }
   for (const [re, pages] of ROUTE_PRELOADS) {
-    if (re.test(path)) return Promise.all(pages.map((p) => p.preload()));
+    if (re.test(path)) {
+      const artigo = preloadArtigo(path);
+      return Promise.all([...pages.map((p) => p.preload()), ...(artigo ? [artigo] : [])]);
+    }
   }
   return Promise.resolve();
 }

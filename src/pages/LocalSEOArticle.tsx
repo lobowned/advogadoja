@@ -32,7 +32,8 @@ import {
   LocalSEOArticle as LocalSEOArticleType,
   isIndexableLocalSEOArticle,
 } from "@/data/local-seo-articles";
-import { getArticleBySlug } from "@/data/blog-articles";
+// Índice leve (sem o texto dos artigos): basta saber se o artigo do blog existe
+import { articlesMeta } from "@/data/blog-articles-meta";
 import { LOCAL_PAGE_KEYS } from "@/data/local-page-keys";
 import { isNoindexPath } from "@/data/noindex-paths";
 import BlogPost from "@/pages/BlogPost";
@@ -67,7 +68,7 @@ const LocalSEOArticle = () => {
   if (!article) {
     // /artigos/consumidor/:slug também serve os artigos do blog do nicho consumidor
     // (esta rota ranqueia acima de /artigos/:nicheId/:slug no React Router v6).
-    if (localSlug && getArticleBySlug("consumidor", localSlug)) {
+    if (localSlug && articlesMeta.some((a) => a.nicheId === "consumidor" && a.slug === localSlug)) {
       return <BlogPost nicheIdOverride="consumidor" slugOverride={localSlug} />;
     }
     return <Navigate to="/404" replace />;

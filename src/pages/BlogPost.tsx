@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { Link, useParams, Navigate } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { ArrowLeft, Scale, Clock, CheckCircle, FileText, AlertCircle, MessageCircle } from "lucide-react";
@@ -15,7 +16,9 @@ import NewsletterSignup from "@/components/blog/NewsletterSignup";
 import Breadcrumbs from "@/components/seo/Breadcrumbs";
 import { OG_IMAGE } from "@/lib/seo/schema";
 import PageTransition from "@/components/motion/PageTransition";
-import { getArticleBySlug, getNicheInfo, getRelatedArticles } from "@/data/blog-articles";
+// Sem importar o acervo: o artigo vem do HTML pré-renderizado ou é carregado sob demanda (article-data.ts)
+import { getNicheInfo } from "@/data/article-niches";
+import { carregarDadosDoArtigo, dadosDoArtigoProntos } from "@/data/article-data";
 import { getArticleReadingTime } from "@/utils/reading-time";
 import AuthorBox, { authorSchema } from "@/components/blog/AuthorBox";
 
@@ -60,19 +63,43 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
   const params = useParams();
   const nicheId = nicheIdOverride ?? params.nicheId;
   const slug = slugOverride ?? params.slug;
-  
+  const dados = nicheId && slug ? dadosDoArtigoProntos(nicheId, slug) : null;
+  const [, setCargas] = useState(0);
+  useEffect(() => {
+    if (!nicheId || !slug || dados !== undefined) return;
+    let ativo = true;
+    const atualizar = () => {
+      if (ativo) setCargas((n) => n + 1);
+    };
+    carregarDadosDoArtigo(nicheId, slug).then(atualizar, atualizar);
+    return () => {
+      ativo = false;
+    };
+  }, [nicheId, slug, dados]);
+
   if (!nicheId || !slug) {
     return <Navigate to="/artigos" replace />;
   }
-  
-  const article = getArticleBySlug(nicheId, slug);
+
+  // Só ao passar de um artigo para outro dentro do site (ou no modo de desenvolvimento)
+  if (dados === undefined) {
+    return (
+      <div className="min-h-screen bg-background">
+        <Navbar />
+        <p role="status" className="container mx-auto px-4 py-24 text-center text-muted-foreground">
+          Carregando o artigo…
+        </p>
+      </div>
+    );
+  }
+
   const nicheInfo = getNicheInfo(nicheId);
-  
-  if (!article || !nicheInfo) {
+
+  if (!dados || !nicheInfo) {
     return <Navigate to="/artigos" replace />;
   }
-  
-  const relatedArticles = getRelatedArticles(article);
+
+  const { article, related: relatedArticles } = dados;
   const area = AREA_BY_NICHE[nicheId] ?? AREA_BY_NICHE.consumidor;
   const extraSections = article.content.sections ?? [];
   const readingTime = getArticleReadingTime(article.content);

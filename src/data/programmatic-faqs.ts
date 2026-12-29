@@ -55,33 +55,61 @@ Quanto aos direitos que podem ser cobrados, a lei permite reivindicar verbas dos
     relatedQuestions: ['trab-2', 'trab-3', 'trab-4'],
     metaDescription: 'Saiba o prazo para entrar com processo trabalhista: 2 anos após o fim do contrato, podendo cobrar os últimos 5 anos de direitos. Consulte um advogado.'
   },
+  // Reescrita em 29/12/2026. Conferidos no Planalto: CLT, arts. 146, 147, 477 (§§ 6º, 8º e 10), 483, 484-A e 487;
+  // Lei 12.506/2011, art. 1º; Lei 8.036/1990, arts. 18 e 20; Lei 4.090/1962, arts. 1º e 3º; Decreto 10.854/2021,
+  // art. 82; Decreto 99.684/1990, art. 9º, § 1º. No site do TST: Súmulas 14, 157, 171, 261 e 328.
   {
     id: 'trab-2',
     slug: 'o-que-sao-verbas-rescisorias',
     question: 'O que são verbas rescisórias e quais tenho direito?',
-    answer: `Verbas rescisórias são os valores devidos ao trabalhador quando o contrato de trabalho termina. Os direitos variam conforme o tipo de demissão:
+    answer: `Verbas rescisórias são os valores que a empresa deve pagar quando o contrato de trabalho termina. O que entra na conta depende de **como o contrato acabou**: dispensa sem justa causa, pedido de demissão, acordo, justa causa ou rescisão indireta.
 
-**Demissão sem justa causa:**
-- Saldo de salário (dias trabalhados no mês)
-- Aviso prévio (trabalhado ou indenizado)
-- Férias vencidas e proporcionais + 1/3
-- 13º salário proporcional
-- Multa de 40% sobre o FGTS
-- Liberação do FGTS
-- Guias para seguro-desemprego
+**Dispensa sem justa causa**
+- Saldo de salário (os dias trabalhados no mês)
+- Aviso prévio, trabalhado ou indenizado: 30 dias para quem tem até 1 ano de empresa, mais 3 dias por ano de serviço, até o total de 90 dias (Lei 12.506/2011); o período do aviso conta como tempo de serviço (CLT, art. 487, § 1º)
+- Férias vencidas e proporcionais, sempre com o acréscimo de 1/3 (CLT, arts. 146 e 147; Súmula 328 do TST)
+- 13º salário proporcional: 1/12 por mês trabalhado no ano, contando como mês inteiro a fração de 15 dias ou mais (Lei 4.090/1962, arts. 1º e 3º)
+- Depósito do FGTS do mês da rescisão e do anterior, se ainda não foi feito, e multa de 40% sobre todos os depósitos do contrato (Lei 8.036/1990, art. 18)
+- Saque do FGTS e guias do seguro-desemprego, para quem cumpre os requisitos (Lei 8.036/1990, art. 20, I)
 
-**Pedido de demissão:**
+**Pedido de demissão**
 - Saldo de salário
-- Férias vencidas e proporcionais + 1/3
-- 13º salário proporcional
-- Aviso prévio (pode ser descontado se não cumprido)
+- Férias vencidas e proporcionais com 1/3, mesmo com menos de 1 ano de empresa (Súmula 261 do TST)
+- 13º salário proporcional (Súmula 157 do TST)
+- Não há multa de 40%, o FGTS não pode ser sacado por causa da saída (Lei 8.036/1990, art. 20) e não há seguro-desemprego
+- Quem pede demissão deve dar aviso prévio; se não cumprir, a empresa pode descontar o salário do período (CLT, art. 487, § 2º)
 
-**Demissão por justa causa:**
-- Apenas saldo de salário e férias vencidas + 1/3`,
+**Acordo entre empregado e empresa (CLT, art. 484-A)**
+- Metade do aviso prévio, se indenizado, e metade da multa do FGTS, ou seja, 20%
+- As demais verbas por inteiro: saldo de salário, férias com 1/3 e 13º proporcional
+- Saque de até 80% do FGTS (§ 1º)
+- Não dá direito ao seguro-desemprego (§ 2º)
+
+**Dispensa por justa causa**
+- Saldo de salário e férias vencidas com 1/3 (CLT, art. 146)
+- Não há férias proporcionais (Súmula 171 do TST) nem 13º proporcional (Decreto 10.854/2021, art. 82)
+
+**Rescisão indireta (falta grave da empresa)**
+- Quando a empresa descumpre o contrato (por exemplo, atrasa salários ou não deposita o FGTS), trata o empregado com rigor excessivo, o expõe a perigo ou o ofende, o empregado pode pedir na Justiça do Trabalho o fim do contrato (CLT, art. 483)
+- Reconhecida a falta, recebe como na dispensa sem justa causa: aviso prévio (CLT, art. 487, § 4º), multa de 40% e saque do FGTS (Decreto 99.684/1990, art. 9º, § 1º; Lei 8.036/1990, art. 20, I) e as demais verbas
+- Se o motivo for o descumprimento do contrato ou a redução do trabalho pago por peça ou tarefa, o empregado pode continuar trabalhando até a decisão (CLT, art. 483, § 3º)
+
+**Culpa recíproca**
+- Quando a Justiça reconhece que empregado e empresa erraram, o empregado recebe metade do aviso prévio, do 13º e das férias proporcionais (Súmula 14 do TST), e a multa do FGTS cai para 20% (Lei 8.036/1990, art. 18, § 2º)
+
+**Prazo e multa por atraso**
+- A empresa tem 10 dias, contados do fim do contrato, para pagar as verbas e entregar os documentos que comprovam a comunicação da dispensa (CLT, art. 477, § 6º)
+- Se atrasar, deve ao empregado uma multa equivalente a um salário, salvo se o próprio trabalhador causou o atraso (CLT, art. 477, § 8º)
+- A baixa na carteira serve para pedir o seguro-desemprego e sacar o FGTS, desde que a empresa tenha comunicado a dispensa aos órgãos competentes (CLT, art. 477, § 10)
+
+**Se a empresa não pagar**
+- Guarde o termo de rescisão (TRCT), os contracheques e o extrato do FGTS
+- O prazo para cobrar na Justiça do Trabalho é de até 2 anos depois do fim do contrato, alcançando os últimos 5 anos (Constituição, art. 7º, XXIX)`,
     area: 'trabalhista',
-    keywords: ['verbas rescisórias', 'direitos demissão', 'rescisão trabalhista', 'o que receber na demissão'],
+    keywords: ['verbas rescisórias', 'quais verbas rescisórias tenho direito', 'verbas rescisórias pedido de demissão', 'verbas rescisórias justa causa', 'rescisão por acordo 484-a', 'rescisão indireta verbas', 'prazo pagamento rescisão 10 dias', 'multa artigo 477'],
     relatedQuestions: ['trab-1', 'trab-5', 'trab-6'],
-    metaDescription: 'Entenda o que são verbas rescisórias e quais você tem direito: saldo de salário, aviso prévio, férias, 13º, FGTS e seguro-desemprego.'
+    metaDescription: 'Verbas rescisórias em cada tipo de saída: sem justa causa, pedido de demissão, acordo, justa causa e rescisão indireta. Prazo de 10 dias e multa do art. 477.',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'trab-3',

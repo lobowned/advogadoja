@@ -27,6 +27,7 @@ O que espera você:
   - auxílio-reclusão com o valor de 2027 (R$ 1.743,00, um salário mínimo).
   - BPC/LOAS com o valor de 2027 (R$ 1.743,00) e o limite de renda por pessoa (R$ 435,75): é a busca que mais cresce em janeiro no INSS.
   - artigo novo do abono salarial PIS 2027: a consulta abre em 5/2/2027 e o pagamento começa em 15/2; precisa estar no ar e indexado antes disso para pegar a busca.
+  - artigo novo do calendário de pagamentos do INSS de 2027, com a tabela oficial do INSS mês a mês pelo final do benefício (até um salário mínimo e acima do piso): as datas do benefício de dezembro de 2026 vão até 8/1/2027 e as de janeiro começam em 25/1.
   - pergunta dos trabalhadores do Polo Petroquímico de Camaçari com erro corrigido: dizia que todos têm a hora noturna reduzida e turno de 6 horas, mas na petroquímica vale a Lei 5.811/1972 (turno de 8 horas, sem a hora reduzida, Súmulas 112 e 391 do TST); a página de Camaçari ganhou a mesma ressalva.
   - pergunta do seguro-desemprego com a tabela de parcelas certa para cada solicitação (antes dava 3 parcelas com 6 meses de trabalho também na 1ª solicitação, quando o mínimo é 12 meses); artigo de horas extras e do adicional noturno com ajustes de 2027.
   - pergunta "O que são verbas rescisórias" refeita: agora cobre o acordo do art. 484-A, a rescisão indireta, a culpa recíproca, o aviso prévio proporcional e o prazo de 10 dias com a multa do art. 477.

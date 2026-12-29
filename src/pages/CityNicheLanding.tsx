@@ -17,25 +17,8 @@ import { PERGUNTAS_DA_CIDADE } from "@/data/perguntas-da-cidade";
 
 const WHATSAPP_NUMBER = "5571997036269";
 
-// Áreas com página de triagem própria (quiz de 3 perguntas antes do WhatsApp).
-const TRIAGEM: Record<string, { evento: "whatsapp_click_prev" | "whatsapp_click_trab"; links: { href: string; label: string }[] }> = {
-  trabalhista: {
-    evento: "whatsapp_click_trab",
-    links: [
-      { href: "/trabalhista/demissao-verbas-rescisorias", label: "Fui demitido e a rescisão veio errada ou não veio" },
-      { href: "/trabalhista/sem-carteira-assinada", label: "Trabalhei sem carteira assinada" },
-      { href: "/calculadora-trabalhista", label: "Simular as verbas da rescisão" },
-    ],
-  },
-  previdenciario: {
-    evento: "whatsapp_click_prev",
-    links: [
-      { href: "/prev/auxilio-doenca", label: "O INSS negou ou cortou o auxílio-doença" },
-      { href: "/prev/bpc-loas", label: "O INSS negou o BPC/LOAS" },
-      { href: "/prev/aposentadorias", label: "Quero me aposentar" },
-    ],
-  },
-};
+// Áreas com página de triagem própria (quiz de 3 perguntas antes do WhatsApp); o HTML pronto leva os mesmos links.
+import { TRIAGEM_DA_CIDADE as TRIAGEM } from "@/data/triagem-cidade";
 
 interface CityNicheLandingProps {
   nicheSlug?: string;

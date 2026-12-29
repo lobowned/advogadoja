@@ -465,6 +465,8 @@ async function loadData(root: string) {
       articlesMeta: await load("src/data/blog-articles-meta.ts"),
       faqsMeta: await load("src/data/faqs-meta.ts"),
       perguntasDaCidade: await load("src/data/perguntas-da-cidade.ts"),
+      triagemDaCidade: await load("src/data/triagem-cidade.ts"),
+      triagemDoArtigo: await load("src/lib/triagem-por-artigo.ts"),
       perguntasDoArtigo: await load("src/lib/perguntas-do-artigo.ts"),
       componentSources: Object.fromEntries(
         COMPONENT_PAGES.map((c) => {
@@ -630,7 +632,12 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       sections: (p.sections || []).map((s: any) => ({ h2: s.h2, paragraphs: [s.body] })),
       faq,
       linkGroups: perguntasCidade.length ? [{ h2: `Perguntas sobre ${city}`, links: perguntasCidade }] : [],
-      links: [p.areaLink, { href: "/guias", label: "Guias jurídicos por área" }].filter(Boolean),
+      // Os links de triagem que a página React mostra em "Qual é a sua situação?" (src/data/triagem-cidade.ts)
+      links: [
+        p.areaLink,
+        ...((d.triagemDaCidade?.TRIAGEM_DA_CIDADE?.[r.nicheSlug]?.links || []) as { href: string; label: string }[]),
+        { href: "/guias", label: "Guias jurídicos por área" },
+      ].filter(Boolean),
       jsonLd: [
         {
           "@context": "https://schema.org",
@@ -718,6 +725,8 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
     const relacionadosReact: any[] = d.articles?.getRelatedArticles?.(a) || [];
     // As mesmas perguntas que a página React mostra no fim do artigo (src/lib/perguntas-do-artigo.ts)
     const perguntasRel: any[] = d.perguntasDoArtigo?.perguntasDoArtigo?.(a, d.faqsMeta?.faqsMeta || []) || [];
+    // O mesmo destino de triagem que a página React (BlogPost) mostra no artigo
+    const triagemArt = d.triagemDoArtigo?.triagemDoArtigo?.(a.nicheId, a.slug) || null;
     pages.push({
       route,
       ogType: "article",
@@ -732,6 +741,7 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
         { h2: "Perguntas relacionadas", links: perguntasRel.map((f) => ({ href: `/perguntas/${f.slug}`, label: f.question })) },
       ],
       links: [
+        ...(triagemArt ? [{ href: triagemArt.href, label: triagemArt.titulo }] : []),
         ...relacionados.map((r) => ({ href: `/artigos/${r.nicheId}/${r.slug}`, label: r.title })),
         { href: `/artigos/${a.nicheId}`, label: niche?.name || "Artigos" },
         { href: "/guias", label: "Guias jurídicos por área" },

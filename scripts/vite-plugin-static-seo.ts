@@ -635,6 +635,7 @@ async function loadData(root: string) {
       calcSchemas: await load("src/data/calculator-schemas.ts"),
       calcIndice: await load("src/data/calculadoras-indice.ts"),
       autorPagina: await load("src/data/autor-pagina.ts"),
+      bahiaPagina: await load("src/data/bahia-pagina.ts"),
       redirects: await load("src/data/article-redirects.ts"),
       routeRedirects: await load("src/data/route-redirects.ts"),
       noindex: await load("src/data/noindex-paths.ts"),
@@ -1086,7 +1087,6 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
   const indexedCities = allCities.filter((c) => isIndexable(c.slug));
   const cityMeta = d.cityPage?.cityPageMeta;
   const cityFaqOf = d.cityPage?.cityFaq;
-  const nichePages = Object.values(d.niches?.nicheData || {}) as any[];
   if (cityMeta && cityFaqOf) {
     for (const c of indexedCities) {
       const route = `/advogado/${c.slug}`;
@@ -1132,19 +1132,44 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
     }
   }
   const bahiaCities = indexedCities.filter((c) => c.stateCode === "BA");
-  if (bahiaCities.length) {
+  // Texto da página em src/data/bahia-pagina.ts, o mesmo que a página mostra (item 159, 29/12/2026).
+  // Até aqui o HTML pronto listava as 6 áreas e a descrição falava em consumidor; a página mostra só trabalho e INSS.
+  const bp = d.bahiaPagina;
+  if (bahiaCities.length && !bp?.BAHIA_AREAS) console.warn("[static-seo] aviso: src/data/bahia-pagina.ts não carregou; /advogado-bahia fica sem HTML estático.");
+  if (bahiaCities.length && bp?.BAHIA_AREAS) {
+    const perguntasBahia: any[] = bp.perguntasDaBahia((d.faqs?.programmaticFAQs || []) as any[]);
+    const htmlBahia = [
+      `<h2>${esc(bp.BAHIA_CIDADES.titulo)}</h2>`,
+      `<p>${esc(bp.BAHIA_CIDADES.texto)}</p>`,
+      `<ul>${bahiaCities.map((c) => `<li><a href="/advogado/${esc(c.slug)}">Advogado em ${esc(c.name)}</a></li>`).join("")}</ul>`,
+      `<h2>${esc(bp.BAHIA_AREAS.titulo)}</h2>`,
+      `<p>${esc(bp.BAHIA_AREAS.texto)}</p>`,
+      `<ul>${(bp.BAHIA_AREAS.areas as any[]).map((a) => `<li><a href="/advogado-${esc(a.id)}">Advogado ${esc(a.name)}</a>: ${esc(a.text)}</li>`).join("")}</ul>`,
+      `<h2>${esc(bp.BAHIA_INFO.titulo)}</h2>`,
+      ...(bp.BAHIA_INFO.itens as any[]).map(
+        (i) =>
+          `<h3>${esc(i.titulo)}</h3>` +
+          (i.nome ? `<p>Nome: ${esc(i.nome)}</p>` : "") +
+          `<p>Site oficial: <a href="${esc(i.site.href)}">${esc(i.site.texto)}</a></p>` +
+          (i.nota ? `<p>${esc(i.nota)}</p>` : ""),
+      ),
+      ...(perguntasBahia.length
+        ? [
+            `<h2>${esc(bp.BAHIA_PERGUNTAS.titulo)}</h2>`,
+            `<p>${esc(bp.BAHIA_PERGUNTAS.texto)}</p>`,
+            `<ul>${perguntasBahia.map((f) => `<li><a href="/perguntas/${esc(f.slug)}">${esc(f.question)}</a></li>`).join("")}<li><a href="/perguntas">Ver todas as perguntas</a></li></ul>`,
+          ]
+        : []),
+      `<h2>${esc(bp.BAHIA_FECHO.titulo)}</h2>`,
+      `<p>${esc(bp.BAHIA_FECHO.texto)}</p>`,
+    ].join("\n");
     pages.push({
       route: "/advogado-bahia",
-      title: "Advogado Online na Bahia | Salvador, Feira de Santana e Mais | Riccio",
-      description:
-        "Advogado online na Bahia: Salvador, Feira de Santana, Vitória da Conquista e todas as cidades baianas. Direito do consumidor, trabalhista, previdenciário. Atendimento online.",
+      title: bp.BAHIA_TITULO,
+      description: bp.BAHIA_DESCRICAO,
       h1: "Advogado Online na Bahia",
-      intro:
-        "Atendimento online para Salvador, Feira de Santana, Vitória da Conquista e qualquer cidade baiana, com o Dr. Gilberto Riccio (OAB/BA 46.638).",
-      linkGroups: [
-        { h2: "Atendimento por cidade", links: bahiaCities.map((c) => ({ href: `/advogado/${c.slug}`, label: `Advogado em ${c.name}` })) },
-        { h2: "Áreas de atuação", links: nichePages.map((n) => ({ href: `/${n.slug}`, label: n.title })) },
-      ],
+      intro: bp.BAHIA_INTRO,
+      html: htmlBahia,
       jsonLd: [
         {
           "@context": "https://schema.org",

@@ -12,32 +12,38 @@ import Navbar from "@/components/Navbar";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import { programmaticFAQs } from "@/data/programmatic-faqs";
 import { brazilianCities, isCityIndexable } from "@/data/cities";
+import {
+  BAHIA_AREAS,
+  BAHIA_CIDADES,
+  BAHIA_DESCRICAO,
+  BAHIA_FECHO,
+  BAHIA_INFO,
+  BAHIA_INTRO,
+  BAHIA_PERGUNTAS,
+  BAHIA_TITULO,
+  perguntasDaBahia,
+  type AreaDaBahia,
+  type InfoDaBahia,
+} from "@/data/bahia-pagina";
 
 // As mesmas cidades indexáveis do sitemap (cada uma tem /advogado/<cidade>)
 const bahiaCities = brazilianCities.filter((c) => c.stateCode === "BA" && isCityIndexable(c.slug));
 
 const WHATSAPP_URL = `https://wa.me/5571997036269?text=${encodeURIComponent("Olá, vim pelo site (página da Bahia) e quero falar sobre um caso.")}`;
 
-const legalAreas = [
-  { id: "trabalhista", name: "Trabalhista", icon: Briefcase, color: "text-blue-600 bg-blue-50", text: "Rescisão, horas extras, FGTS, vínculo sem carteira e acidente de trabalho." },
-  { id: "previdenciario", name: "Previdenciário", icon: Shield, color: "text-purple-600 bg-purple-50", text: "Aposentadoria, auxílio-doença, BPC/LOAS, pensão por morte e revisão." }];
+// Os textos ficam em src/data/bahia-pagina.ts (lidos também pelo HTML pronto); aqui só ícone e cor.
+const VISUAL_AREA: Record<AreaDaBahia["id"], { icon: typeof Briefcase; color: string }> = {
+  trabalhista: { icon: Briefcase, color: "text-blue-600 bg-blue-50" },
+  previdenciario: { icon: Shield, color: "text-purple-600 bg-purple-50" },
+};
 
-const localInfo = {
-  procon: {
-    // procon.ba.gov.br saiu do ar; os postos do Procon-BA estão no portal da Secretaria de Justiça
-    site: "ba.gov.br/justica"
-  },
-  tjba: {
-    name: "Tribunal de Justiça da Bahia",
-    site: "tjba.jus.br"
-  },
-  trt5: {
-    name: "Tribunal Regional do Trabalho da 5ª Região",
-    site: "trt5.jus.br"
-  },
-  defensoria: {
-    site: "defensoria.ba.def.br"
-  }
+const legalAreas = BAHIA_AREAS.areas.map((a) => ({ ...a, ...VISUAL_AREA[a.id] }));
+
+const ICONE_INFO: Record<InfoDaBahia["id"], typeof Users> = {
+  inss: Users,
+  tjba: Scale,
+  trt5: Briefcase,
+  defensoria: Users,
 };
 
 const stats = [
@@ -52,10 +58,8 @@ const AdvogadoBahia = () => {
     { label: "Advogado Bahia" }
   ];
 
-  // Get Bahia FAQs
-  const bahiaFaqs = programmaticFAQs
-    .filter(faq => faq.id.startsWith('bahia-') && (faq.area === 'trabalhista' || faq.area === 'previdenciario'))
-    .slice(0, 6);
+  // As 6 primeiras perguntas da Bahia de trabalho e INSS (a mesma regra do HTML pronto)
+  const bahiaFaqs = perguntasDaBahia(programmaticFAQs);
 
   const schema = {
     "@context": "https://schema.org",
@@ -99,8 +103,8 @@ const AdvogadoBahia = () => {
   return (
     <PageTransition>
       <Helmet>
-        <title>Advogado Online na Bahia | Salvador, Feira de Santana e Mais | Riccio</title>
-        <meta name="description" content="Advogado online na Bahia: Salvador, Feira de Santana, Vitória da Conquista e todas as cidades baianas. Trabalhista e INSS. Atendimento online pelo WhatsApp." />
+        <title>{BAHIA_TITULO}</title>
+        <meta name="description" content={BAHIA_DESCRICAO} />
         <meta name="keywords" content="advogado bahia, advogado salvador, advogado feira de santana, advogado online bahia, advogado trabalhista bahia, advogado INSS bahia" />
         <link rel="canonical" href="https://riccioadvocacia.online/advogado-bahia" />
         
@@ -133,8 +137,7 @@ const AdvogadoBahia = () => {
               </h1>
               
               <p className="text-xl text-muted-foreground mb-8 max-w-2xl mx-auto">
-                Atendimento online para Salvador, Feira de Santana, Vitória da Conquista e qualquer cidade
-                baiana, com o Dr. Gilberto Riccio (OAB/BA 46.638).
+                {BAHIA_INTRO}
               </p>
 
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
@@ -163,11 +166,10 @@ const AdvogadoBahia = () => {
         <section className="py-16 bg-muted/30">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-bold text-center mb-4">
-              Atendimento online em toda a Bahia
+              {BAHIA_CIDADES.titulo}
             </h2>
             <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-              Escolha a sua cidade para ver onde o caso tramita e as áreas atendidas. Se a sua cidade não
-              está na lista, o atendimento é o mesmo: online, pelo WhatsApp.
+              {BAHIA_CIDADES.texto}
             </p>
 
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">
@@ -205,10 +207,10 @@ const AdvogadoBahia = () => {
         <section className="py-16">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-bold text-center mb-4">
-              Áreas de Atuação na Bahia
+              {BAHIA_AREAS.titulo}
             </h2>
             <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-              O escritório atende direito do trabalho e INSS, online, para qualquer cidade da Bahia.
+              {BAHIA_AREAS.texto}
             </p>
 
             <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
@@ -244,61 +246,28 @@ const AdvogadoBahia = () => {
         <section className="py-16 bg-muted/30">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-bold text-center mb-12">
-              Informações Úteis - Bahia
+              {BAHIA_INFO.titulo}
             </h2>
 
             <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-              <Card>
-                <CardHeader>
-                  <CardTitle className="flex items-center gap-2">
-                    <Users className="w-5 h-5 text-primary" />
-                    INSS
-                  </CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-2">
-                  <p className="text-sm"><strong>Site oficial:</strong> <a href="https://meu.inss.gov.br" target="_blank" rel="noopener noreferrer" className="underline">meu.inss.gov.br</a></p>
-                  <p className="text-sm text-muted-foreground">Pedidos, perícia e extrato de contribuições pelo Meu INSS ou pela Central 135.</p>
-                </CardContent>
-              </Card>
-
-              <Card>
-                <CardHeader>
-                  <CardTitle className="flex items-center gap-2">
-                    <Scale className="w-5 h-5 text-primary" />
-                    TJBA
-                  </CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-2">
-                  <p className="text-sm"><strong>Nome:</strong> {localInfo.tjba.name}</p>
-                  <p className="text-sm"><strong>Site oficial:</strong> <a href={`https://www.${localInfo.tjba.site}`} target="_blank" rel="noopener noreferrer" className="underline">{localInfo.tjba.site}</a></p>
-                  <p className="text-sm text-muted-foreground">Juizados Especiais em todas as comarcas</p>
-                </CardContent>
-              </Card>
-
-              <Card>
-                <CardHeader>
-                  <CardTitle className="flex items-center gap-2">
-                    <Briefcase className="w-5 h-5 text-primary" />
-                    TRT-5
-                  </CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-2">
-                  <p className="text-sm"><strong>Nome:</strong> {localInfo.trt5.name}</p>
-                  <p className="text-sm"><strong>Site oficial:</strong> <a href={`https://www.${localInfo.trt5.site}`} target="_blank" rel="noopener noreferrer" className="underline">{localInfo.trt5.site}</a></p>
-                </CardContent>
-              </Card>
-
-              <Card>
-                <CardHeader>
-                  <CardTitle className="flex items-center gap-2">
-                    <Users className="w-5 h-5 text-primary" />
-                    Defensoria Pública
-                  </CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-2">
-                  <p className="text-sm"><strong>Site oficial:</strong> <a href={`https://www.${localInfo.defensoria.site}`} target="_blank" rel="noopener noreferrer" className="underline">{localInfo.defensoria.site}</a></p>
-                </CardContent>
-              </Card>
+              {BAHIA_INFO.itens.map((item) => {
+                const Icon = ICONE_INFO[item.id];
+                return (
+                  <Card key={item.id}>
+                    <CardHeader>
+                      <CardTitle className="flex items-center gap-2">
+                        <Icon className="w-5 h-5 text-primary" />
+                        {item.titulo}
+                      </CardTitle>
+                    </CardHeader>
+                    <CardContent className="space-y-2">
+                      {item.nome && <p className="text-sm"><strong>Nome:</strong> {item.nome}</p>}
+                      <p className="text-sm"><strong>Site oficial:</strong> <a href={item.site.href} target="_blank" rel="noopener noreferrer" className="underline">{item.site.texto}</a></p>
+                      {item.nota && <p className="text-sm text-muted-foreground">{item.nota}</p>}
+                    </CardContent>
+                  </Card>
+                );
+              })}
             </div>
           </div>
         </section>
@@ -307,10 +276,10 @@ const AdvogadoBahia = () => {
         <section className="py-16">
           <div className="container mx-auto px-4">
             <h2 className="text-3xl font-bold text-center mb-4">
-              Perguntas Frequentes - Bahia
+              {BAHIA_PERGUNTAS.titulo}
             </h2>
             <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-              Dúvidas comuns sobre questões jurídicas no estado da Bahia.
+              {BAHIA_PERGUNTAS.texto}
             </p>
 
             <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
@@ -345,11 +314,10 @@ const AdvogadoBahia = () => {
         <section className="py-16 bg-primary text-primary-foreground">
           <div className="container mx-auto px-4 text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Precisa de Advogado na Bahia?
+              {BAHIA_FECHO.titulo}
             </h2>
             <p className="text-xl opacity-90 mb-8 max-w-2xl mx-auto">
-              Conte o que aconteceu pelo WhatsApp: a equipe organiza as informações e o advogado
-              responsável analisa o caso. Segunda a sexta, das 8h às 18h.
+              {BAHIA_FECHO.texto}
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

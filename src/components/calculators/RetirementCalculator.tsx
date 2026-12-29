@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { TETO_INSS } from "@/data/valores-vigentes";
+import { PISO_INSS, ANO_SALARIO_MINIMO, TETO_INSS, ANO_TETO_INSS, brl } from "@/data/valores-vigentes";
+import { valorDaAposentadoria, regraGeral } from "@/lib/calculo-aposentadoria";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
@@ -37,23 +38,15 @@ const RetirementCalculator = () => {
     const tempoNum = parseNumber(tempoContribuicao);
     const salarioNum = parseValue(salarioMedio);
 
-    // Regras simplificadas pós-reforma 2019
-    const idadeMinima = sexo === "masculino" ? 65 : 62;
-    // EC 103/2019: art. 18 (já filiado até 13/11/2019) pede 15 anos para ambos os sexos;
-    // art. 19 (filiado depois) pede 15 da mulher e 20 do homem.
-    const tempoMinimo = sexo === "masculino" && filiadoAntes === "nao" ? 20 : 15;
-    // Art. 26, § 2º e § 5º: os 2% contam acima de 20 anos (homem) ou 15 (mulher), nas duas regras.
-    const tempoDoAcrescimo = sexo === "masculino" ? 20 : 15;
-
-    let elegivel = idadeNum >= idadeMinima && tempoNum >= tempoMinimo;
-    
-    // Cálculo simplificado do benefício
-    const anosExcedentes = Math.max(0, tempoNum - tempoDoAcrescimo);
-    const percentual = Math.min(100, 60 + (anosExcedentes * 2));
-    
-    const valorEstimado = elegivel ? (salarioNum * percentual) / 100 : 0;
-    const tetoINSS = TETO_INSS;
-    const valorFinal = Math.min(valorEstimado, tetoINSS);
+    // Conta em src/lib/calculo-aposentadoria.ts, conferida no Planalto (item 148 do SEO-LOOP): Emenda
+    // Constitucional 103/2019, arts. 18 e 19 (idade e tempo) e art. 26 (média de todos os salários desde julho de
+    // 1994, limitada ao teto; 60% + 2 pontos por ano acima de 20 anos, homem, ou 15, mulher); Lei 8.213/1991,
+    // art. 33 (piso e teto: o percentual pode passar de 100%, o teto é que limita).
+    const sexoConta = sexo === "feminino" ? "F" : "M";
+    const { idadeMinima, tempoMinimo, elegivel } = regraGeral(idadeNum, tempoNum, sexoConta, filiadoAntes !== "nao");
+    const aposentadoria = valorDaAposentadoria(salarioNum, tempoNum, sexoConta, false, PISO_INSS, TETO_INSS);
+    const percentual = aposentadoria.percentual;
+    const valorFinal = elegivel ? aposentadoria.valor : 0;
 
     setTimeout(() => {
       setResult({
@@ -74,15 +67,29 @@ const RetirementCalculator = () => {
             value: tempoMinimo, 
             description: `${tempoNum} anos (necessário: ${tempoMinimo})`, format: "count" as const 
           },
-          { 
-            label: "Percentual do Benefício", 
-            value: percentual, 
-            description: `${percentual}% da média salarial`, format: "percent" as const 
+          {
+            label: "Média Salarial Informada",
+            value: aposentadoria.media,
+            description: aposentadoria.mediaLimitada
+              ? `Limitada ao teto do INSS (${brl(TETO_INSS)} em ${ANO_TETO_INSS}) antes do percentual (Emenda Constitucional 103/2019, art. 26, § 1º)`
+              : "Média de todos os salários de contribuição desde julho de 1994",
           },
-          { 
-            label: "Estimativa Mensal", 
-            value: valorFinal, 
-            description: elegivel ? "Valor aproximado do benefício" : "Procure um advogado para análise completa" 
+          {
+            label: "Percentual do Benefício",
+            value: percentual,
+            description: `60% da média + 2 pontos por ano acima de ${sexoConta === "F" ? 15 : 20} anos de contribuição (Emenda Constitucional 103/2019, art. 26)`,
+            format: "percent" as const,
+          },
+          {
+            label: "Estimativa Mensal",
+            value: valorFinal,
+            description: !elegivel
+              ? "Procure um advogado para análise completa"
+              : aposentadoria.ajuste === "piso"
+                ? `Elevada ao salário mínimo (${brl(PISO_INSS)} em ${ANO_SALARIO_MINIMO}): nenhuma aposentadoria fica abaixo dele`
+                : aposentadoria.ajuste === "teto"
+                  ? `Limitada ao teto do INSS (${brl(TETO_INSS)} em ${ANO_TETO_INSS})`
+                  : "Valor aproximado do benefício",
           },
         ],
       });
@@ -170,11 +177,11 @@ const RetirementCalculator = () => {
 
           <CalculatorInput
             id="salario"
-            label="Média Salarial (últimos anos)"
+            label="Média Salarial desde 07/1994"
             value={salarioMedio}
             onChange={setSalarioMedio}
             placeholder="R$ 0,00"
-            tooltip="Média dos seus maiores salários de contribuição"
+            tooltip="Média de todos os seus salários de contribuição desde julho de 1994, corrigidos, e não só os maiores. Os salários aparecem no extrato do CNIS, no Meu INSS"
             type="currency"
           />
 
@@ -206,7 +213,7 @@ const RetirementCalculator = () => {
           <ul className="text-xs text-muted-foreground space-y-1">
             <li>• Homens: 65 anos de idade + 15 anos de contribuição (20 anos para quem começou a contribuir depois de 13/11/2019)</li>
             <li>• Mulheres: 62 anos de idade + 15 anos de contribuição</li>
-            <li>• Benefício: 60% da média + 2% por ano acima de 20 anos (homem) ou 15 anos (mulher)</li>
+            <li>• Benefício: 60% da média de todos os salários desde julho de 1994, mais 2 pontos por ano acima de 20 anos de contribuição (homem) ou 15 (mulher); pode passar de 100% da média, mas não do teto do INSS ({brl(TETO_INSS)} em {ANO_TETO_INSS}), e nunca fica abaixo do salário mínimo ({brl(PISO_INSS)} em {ANO_SALARIO_MINIMO})</li>
           </ul>
         </Card>
       </Card>

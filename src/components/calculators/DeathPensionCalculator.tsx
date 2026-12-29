@@ -234,9 +234,12 @@ const DeathPensionCalculator = () => {
                   </SelectTrigger>
                   <SelectContent>
                     <SelectItem value="nao">Não</SelectItem>
-                    <SelectItem value="sim">Sim, ou por doença profissional ou do trabalho (100% da média)</SelectItem>
+                    <SelectItem value="sim">Sim (100% da média)</SelectItem>
                   </SelectContent>
                 </Select>
+                <p className="text-xs text-muted-foreground">
+                  Inclui doença profissional ou do trabalho (Emenda Constitucional 103/2019, art. 26, § 3º, II).
+                </p>
               </div>
             </>
           )}
@@ -294,9 +297,12 @@ const DeathPensionCalculator = () => {
                 </SelectTrigger>
                 <SelectContent>
                   <SelectItem value="nao">Não</SelectItem>
-                  <SelectItem value="sim">Sim: inválido ou com deficiência intelectual, mental ou grave (100%)</SelectItem>
+                  <SelectItem value="sim">Sim (pensão de 100%)</SelectItem>
                 </SelectContent>
               </Select>
+              <p className="text-xs text-muted-foreground">
+                Vale para dependente inválido ou com deficiência intelectual, mental ou grave (Emenda Constitucional 103/2019, art. 23, § 2º).
+              </p>
             </div>
           )}
         </div>

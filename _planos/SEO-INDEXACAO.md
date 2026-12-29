@@ -14,6 +14,15 @@ Pedidos aceitos em 28/12, por volta das 21h (o 10º deu "tente novamente em algu
 - [x] https://riccioadvocacia.online/artigos/previdenciario/inss-negou-beneficio-o-que-fazer (pedido em 28/12)
 - [x] https://riccioadvocacia.online/artigos/trabalhista/verbas-rescisorias-o-que-voce-tem-direito (pedido em 28/12)
 - [x] https://riccioadvocacia.online/prev/bpc-loas (pedido em 28/12)
+Já estiveram na 1ª ou 2ª página do Google em novembro e saíram do índice (medição de 29/12 em SEO-MEDICAO.md). Na noite de 29/12, pedir meio a meio: estas 5 e as 5 primeiras de "Próximos" (aposta de 29/12 em APOSTAS.md); as 3 últimas entram depois:
+- [ ] https://riccioadvocacia.online/advogado-gilberto-riccio (posição 4,2; 2 dos 3 cliques do site em 3 meses)
+- [ ] https://riccioadvocacia.online/artigos/consumidor/conta-de-luz-coelba-alta (posição 7,5; 56 impressões)
+- [ ] https://riccioadvocacia.online/artigos/consumidor/terminei-de-pagar-consorcio-e-agora (posição 12,3; 60 impressões; 1 clique)
+- [ ] https://riccioadvocacia.online/artigos/previdenciario/pericia-inss (posição 12,5; reforçada no item 55)
+- [ ] https://riccioadvocacia.online/advogado-bahia (posição 4,5)
+- [ ] https://riccioadvocacia.online/artigos/previdenciario/aposentadoria-2026-regras (posição 10)
+- [ ] https://riccioadvocacia.online/advogado-consumidor-salvador (posição 9,3)
+- [ ] https://riccioadvocacia.online/blog/problemas-telecomunicacoes-cobranca-indevida (posição 10)
 Próximos (as 9 primeiras estão no ar desde 15/12, mas ficaram fora do sitemap publicado; IndexNow feito em 28/12):
 - [ ] https://riccioadvocacia.online/trabalhista/demissao-verbas-rescisorias
 - [ ] https://riccioadvocacia.online/trabalhista/sem-carteira-assinada

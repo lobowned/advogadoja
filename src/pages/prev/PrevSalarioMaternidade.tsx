@@ -34,7 +34,7 @@ export default function PrevSalarioMaternidade() {
       whoItems={[
         "Empregada com carteira assinada (até doméstica) — recebe direto pelo empregador, sem carência.",
         "MEI, contribuinte individual e facultativa — sem carência: depois da decisão do STF, o INSS deixou de exigir as 10 contribuições (Instrução Normativa 188/2025). É preciso ser segurada na data do parto.",
-        "Trabalhadora rural / segurada especial — precisa comprovar 10 meses de atividade rural nos últimos meses antes do parto.",
+        "Trabalhadora rural / segurada especial — também sem carência: o INSS deixou de exigir os 10 meses de atividade rural (Instrução Normativa 188/2025). Precisa provar o trabalho na roça na época do parto.",
         "Desempregada com qualidade de segurada — quem perdeu o emprego recentemente e ainda está no período de graça do INSS pode pedir.",
         "Adotantes (qualquer idade da criança) e guardiãs judiciais também têm direito.",
         "Em caso de natimorto ou aborto não criminoso, também há direito (a partir de 23 semanas é maternidade integral; antes disso pode ser auxílio-doença).",

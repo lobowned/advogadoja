@@ -122,7 +122,7 @@ export const PREV_AREAS = [
     title: "Salário-Maternidade",
     short: "Licença remunerada de 120 dias",
     description:
-      "Gestante, adotante ou guardiã tem direito ao salário-maternidade do INSS durante 120 dias. Vale pra empregada, autônoma, MEI, doméstica, segurada especial e desempregada (com carência).",
+      "Gestante, adotante ou guardiã tem direito ao salário-maternidade do INSS durante 120 dias. Vale pra empregada, autônoma, MEI, doméstica, segurada especial e desempregada no período de graça.",
     icon: "Baby",
     imageKey: "salarioMaternidade",
   },

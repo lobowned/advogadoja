@@ -171,7 +171,7 @@ export const guiaConsumidor: Guia = {
     { href: "/advogado/lauro-de-freitas", label: "Advogado em Lauro de Freitas" },
     { href: "/advogado-negativacao-indevida", label: "Negativação indevida" },
     { href: "/advogado-plano-saude-cobertura-negada", label: "Plano de saúde negou cobertura" },
-    { href: "/advogado-voo-cancelado-atrasado", label: "Voo cancelado ou atrasado" },
+    { href: "/advogado-problemas-voo", label: "Voo cancelado ou atrasado" },
   ],
   whatsappText: "Olá! Li o guia do consumidor e quero analisar meu problema.",
   atualizadoEm: "2026-11-04",

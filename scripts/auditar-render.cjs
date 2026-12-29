@@ -20,7 +20,7 @@ const BASE = (process.argv[2] || "https://riccioadvocacia.online").replace(/\/$/
 // Domínio que o canonical deve ter (permite testar uma cópia local do site com o canonical de produção).
 const SITE = (process.env.SITE || "https://riccioadvocacia.online").replace(/\/$/, "");
 const LIMIT = Number(process.argv[3]) || Infinity;
-const CONCURRENCY = 4;
+const CONCURRENCY = Number(process.env.CONCURRENCY) || 4; // CONCURRENCY=2 quando a memória livre estiver baixa (o PC também serve a clínica)
 const BLOCK = /googletagmanager|google-analytics|googleadservices|doubleclick|facebook|connect\.facebook|\/~flock\.js|\/~api\/analytics|\/__l5e\//i;
 
 function loadPuppeteer() {

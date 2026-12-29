@@ -77,7 +77,7 @@ export const HOME_PASSOS: { titulo: string; texto: string }[] = [
 /** Artigos mais procurados das duas áreas, linkados da página inicial (a página mais forte do site). */
 export const HOME_DESTAQUES: { href: string; area: string; label: string }[] = [
   // 29/12/2026: o artigo que junta as mudanças de 2027, o calendário de pagamentos do INSS de 2027 e o BPC com os
-  // valores de 2027. São 18 itens (a grade tem 2 colunas: manter a conta par); nenhum dos de antes saiu.
+  // valores de 2027. Eram 18 itens; com o item 186, 20 (a grade tem 2 colunas: manter a conta par); nenhum dos de antes saiu.
   {
     href: "/artigos/previdenciario/o-que-muda-em-2027-inss-e-trabalho",
     area: "INSS e trabalho",
@@ -107,6 +107,18 @@ export const HOME_DESTAQUES: { href: string; area: string; label: string }[] = [
     href: "/artigos/previdenciario/bpc-loas",
     area: "INSS",
     label: "BPC/LOAS em 2027: valor de R$ 1.743,00 e renda de até R$ 435,75 por pessoa",
+  },
+  // Item 186 (29/12/2026): o artigo do INSS do autônomo e do MEI em 2027 (procura forte em janeiro, com o salário mínimo
+  // novo) e o de qualidade de segurado e carência, que ele cita. Os dois ficam fora das apostas abertas (APOSTAS.md).
+  {
+    href: "/artigos/previdenciario/contribuicao-inss-autonomo-mei",
+    area: "INSS",
+    label: "INSS do autônomo e do MEI em 2027: quanto pagar nos planos de 20%, 11% e 5% e os prazos",
+  },
+  {
+    href: "/artigos/previdenciario/qualidade-de-segurado-carencia",
+    area: "INSS",
+    label: "Qualidade de segurado e carência: período de graça e como não perder o direito ao INSS",
   },
   // Artigos do foco publicados em 14/12/2026: até 28/12 nenhuma página que o Google visita levava a eles.
   {

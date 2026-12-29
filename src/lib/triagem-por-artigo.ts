@@ -32,6 +32,8 @@ const WHATSAPP_DIRETO: Record<string, { titulo: string; area: "trab" | "prev" }>
   "trabalhista/alta-do-inss-empresa-nao-aceita-de-volta": { titulo: "A empresa não aceitou você de volta depois da alta do INSS?", area: "trab" },
   "trabalhista/audiencia-trabalhista-o-que-esperar": { titulo: "Tem audiência trabalhista marcada?", area: "trab" },
   "trabalhista/assedio-moral": { titulo: "Está passando por assédio no trabalho?", area: "trab" },
+  // Item 188: sem isso o botão levaria a /trabalhista/demissao-verbas-rescisorias, página da aposta de 29/12 (veredito em 05/01/2027).
+  "trabalhista/contrato-temporario-direitos": { titulo: "O contrato temporário acabou e ficou algo sem pagar?", area: "trab" },
 };
 
 export function triagemDoArtigo(nicheId: string, slug: string): DestinoTriagem | null {

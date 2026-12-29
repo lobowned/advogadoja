@@ -2492,6 +2492,32 @@ export const articlesMeta: ArticleMeta[] = [
   "foraDasSugestoes": true
  },
  {
+  "id": "contrato-temporario-direitos",
+  "nicheId": "trabalhista",
+  "slug": "contrato-temporario-direitos",
+  "title": "Contrato Temporário: Direitos, Prazo de 180 Dias e o Que Receber Quando Acaba",
+  "excerpt": "O que o trabalhador temporário recebe quando o contrato acaba, quanto tempo ele pode durar, quando a efetivação é permitida e quem paga se a agência não pagar.",
+  "metaDescription": "No fim do contrato temporário: saldo de salário, 13º e férias proporcionais com 1/3 e saque do FGTS, sem multa de 40% nem seguro-desemprego. Prazo e efetivação.",
+  "keywords": [
+   "contrato temporário direitos",
+   "trabalho temporário direitos",
+   "direitos do trabalhador temporário",
+   "contrato temporário de fim de ano",
+   "temporário tem direito a seguro-desemprego",
+   "temporário tem direito a 13º",
+   "temporário tem direito a férias",
+   "temporário saca FGTS",
+   "multa de 40% contrato temporário",
+   "contrato temporário 180 dias",
+   "temporário pode ser efetivado",
+   "Lei 6.019 trabalho temporário"
+  ],
+  "updatedAt": "2026-12-29",
+  "readingTime": 9,
+  "documentsCount": 6,
+  "foraDasSugestoes": true
+ },
+ {
   "id": "rpv-precatorio-inss-falecido-quem-recebe",
   "nicheId": "previdenciario",
   "slug": "rpv-precatorio-inss-falecido-quem-recebe",

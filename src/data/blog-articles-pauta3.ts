@@ -1488,4 +1488,156 @@ export const pauta3Articles: BlogArticle[] = [
     foraDasSugestoes: true,
     updatedAt: "2026-12-29",
   },
+  // ============================================================
+  // CONTRATO TEMPORÁRIO (29/12/2026, item 188 do SEO-LOOP): direitos do trabalhador temporário, o que recebe no fim do
+  // contrato, prazo de 180 + 90 dias, efetivação e volta à mesma empresa. Assunto de janeiro, quando acabam os contratos
+  // de fim de ano do comércio.
+  // Conferido em 29/12/2026 no Planalto: Lei 6.019/1974, arts. 2º e § 1º, 4º, 9º, §§ 1º e 2º, 10, §§ 1º, 2º e 4º a 7º,
+  // 11 e parágrafo único, 12, a e § 1º, 16, 18 e 19; Decreto 10.854/2021, arts. 43, IV, V e parágrafo único, 60 a 64, 66,
+  // 67 e 70; Lei 8.036/1990, arts. 18, § 1º, 20, I e IX, e 20-A, § 2º, II; Decreto 99.684/1990 (regulamento do FGTS),
+  // arts. 9º e 14; Lei 4.090/1962, arts. 1º e 3º; Lei 7.998/1990, art. 3º; CLT, arts. 479 e 487; Constituição, art. 7º,
+  // XVI, XVII e XXIX. No TST: Súmula 328 (terço também nas férias proporcionais).
+  // Gravidez e acidente durante o contrato ficam só como caso para análise: o texto não afirma estabilidade.
+  // Até o veredito das apostas (15/01/2027, item 184): só as perguntas fixas e fora dos relacionados automáticos.
+  // ============================================================
+  {
+    id: "contrato-temporario-direitos",
+    nicheId: "trabalhista",
+    slug: "contrato-temporario-direitos",
+    title: "Contrato Temporário: Direitos, Prazo de 180 Dias e o Que Receber Quando Acaba",
+    metaTitle: "Contrato temporário: direitos e o que receber no fim",
+    metaDescription:
+      "No fim do contrato temporário: saldo de salário, 13º e férias proporcionais com 1/3 e saque do FGTS, sem multa de 40% nem seguro-desemprego. Prazo e efetivação.",
+    keywords: [
+      "contrato temporário direitos",
+      "trabalho temporário direitos",
+      "direitos do trabalhador temporário",
+      "contrato temporário de fim de ano",
+      "temporário tem direito a seguro-desemprego",
+      "temporário tem direito a 13º",
+      "temporário tem direito a férias",
+      "temporário saca FGTS",
+      "multa de 40% contrato temporário",
+      "contrato temporário 180 dias",
+      "temporário pode ser efetivado",
+      "Lei 6.019 trabalho temporário",
+    ],
+    excerpt:
+      "O que o trabalhador temporário recebe quando o contrato acaba, quanto tempo ele pode durar, quando a efetivação é permitida e quem paga se a agência não pagar.",
+    content: {
+      intro:
+        "Em resumo: o trabalhador temporário é contratado por uma agência, a empresa de trabalho temporário, para trabalhar em outra empresa, como as lojas no fim de ano, por até 180 dias, com uma prorrogação de até 90 (Lei 6.019/1974, art. 10, §§ 1º e 2º). Durante o contrato, tem salário igual ao dos empregados da mesma categoria da empresa, carteira assinada como temporário, FGTS e INSS (Decreto 10.854/2021, art. 60). Quando o contrato acaba na data combinada, recebe o saldo de salário, as férias proporcionais com o terço e o 13º proporcional, e pode sacar o FGTS, salvo quem aderiu ao saque-aniversário. Não há aviso prévio, multa de 40% do FGTS nem seguro-desemprego, porque não houve dispensa sem justa causa; se a agência encerra o contrato antes da data, a conta muda.",
+      whatIs:
+        "O trabalho temporário envolve três partes. A agência, que a lei chama de empresa de trabalho temporário e que precisa de registro no Ministério do Trabalho, contrata o trabalhador e assina a carteira; a empresa onde o serviço é feito, chamada de tomadora ou cliente, recebe o trabalhador por um contrato escrito com a agência, que informa o motivo e o prazo (Lei 6.019/1974, arts. 4º e 9º). A lei só permite o temporário em dois casos: para substituir um empregado afastado, por férias ou licença, por exemplo, ou para atender a um aumento de serviço que a empresa não esperava ou que se repete em certas épocas, como o fim de ano no comércio (Lei 6.019/1974, art. 2º; Decreto 10.854/2021, art. 43, IV e V). Não vale para serviço contínuo, para a abertura de filial nem para substituir quem está em greve (Lei 6.019/1974, art. 2º, § 1º; Decreto 10.854/2021, art. 43, parágrafo único). Quem foi contratado direto pela loja, sem agência, não é temporário dessa lei: o contrato com data para acabar, nesse caso, é o de experiência ou o por prazo determinado da CLT, que têm regras próprias e não se confundem com o temporário (Decreto 10.854/2021, art. 70).",
+      whenYouHaveRight: [
+        "Salário igual ao dos empregados da mesma categoria na empresa tomadora, calculado por hora e nunca abaixo do salário mínimo (Lei 6.019/1974, art. 12, a; Decreto 10.854/2021, art. 60, I)",
+        "Carteira de trabalho assinada pela agência, com a anotação de trabalhador temporário (Lei 6.019/1974, art. 12, § 1º; Decreto 10.854/2021, art. 60, VI)",
+        "Jornada de até 8 horas por dia, salvo quando a empresa tomadora usa uma jornada específica, e horas extras com pelo menos 50% a mais (Decreto 10.854/2021, art. 61; Constituição, art. 7º, XVI)",
+        "Adicional noturno de pelo menos 20% e descanso semanal remunerado (Decreto 10.854/2021, arts. 62 e 63)",
+        "FGTS depositado todo mês, contribuição ao INSS, com os benefícios da Previdência, e seguro contra acidente de trabalho (Decreto 10.854/2021, art. 60, III a V)",
+        "O mesmo atendimento médico, ambulatorial e de refeição que a empresa tomadora oferece aos próprios empregados no local, e condições de segurança e higiene garantidas por ela (Lei 6.019/1974, art. 9º, §§ 1º e 2º)",
+        "Nenhuma cobrança da agência: ela não pode cobrar valor algum do trabalhador, nem pela intermediação da vaga, e só pode fazer os descontos previstos em lei (Lei 6.019/1974, art. 18)",
+      ],
+      documents: [
+        "Contrato de trabalho temporário assinado, que precisa ser escrito e trazer os direitos do trabalhador (Lei 6.019/1974, art. 11)",
+        "Carteira de trabalho digital, com a anotação do contrato temporário e as datas de início e de fim",
+        "Contracheques e registros de ponto, inclusive das horas extras e do trabalho à noite",
+        "Extrato do FGTS no aplicativo do FGTS, para conferir os depósitos de cada mês",
+        "Termo de rescisão e comprovante do pagamento das verbas do fim do contrato",
+        "Crachá, escala, mensagens ou fotos que mostrem em qual empresa e em que função o serviço foi feito",
+      ],
+      deadlines:
+        "O contrato temporário pode durar até 180 dias com o mesmo empregador e ser prorrogado uma vez, por até 90 dias, se continuar o motivo que justificou a contratação (Lei 6.019/1974, art. 10, §§ 1º e 2º; Decreto 10.854/2021, art. 66). Depois de cumprir esse período, o trabalhador só pode voltar à mesma empresa em novo contrato temporário 90 dias após o fim do anterior; a volta antes disso cria vínculo de emprego direto com a empresa tomadora (Lei 6.019/1974, art. 10, §§ 5º e 6º; Decreto 10.854/2021, art. 67). Para cobrar na Justiça do Trabalho o que não foi pago, o prazo é de 2 anos depois do fim do contrato, alcançando os últimos 5 anos (Constituição, art. 7º, XXIX; Lei 6.019/1974, art. 19).",
+      faq: [
+        {
+          question: "Temporário tem direito a seguro-desemprego?",
+          answer:
+            "No fim do contrato na data combinada, não. A lei dá o seguro-desemprego a quem é dispensado sem justa causa (Lei 7.998/1990, art. 3º), e o fim do contrato no prazo não é uma dispensa: a lei do FGTS trata as duas situações em incisos separados (Lei 8.036/1990, art. 20, I e IX). Se a agência encerra o contrato antes da data, sem justa causa, o pedido pode ser feito por quem tem os meses de salário exigidos: 12 nos últimos 18 meses no primeiro pedido, 9 nos últimos 12 no segundo e cada um dos 6 meses anteriores nos demais, contando os salários de outros empregos dentro desse período (Lei 7.998/1990, art. 3º, I).",
+        },
+        {
+          question: "Temporário recebe 13º salário?",
+          answer:
+            "Recebe, proporcional aos meses trabalhados no ano: um doze avos por mês, contando como mês inteiro a fração de 15 dias ou mais. A lei do 13º manda pagá-lo de forma proporcional quando termina um contrato com prazo, mesmo antes de dezembro (Lei 4.090/1962, art. 1º, §§ 1º a 3º). Quem trabalhou de 1º de novembro de 2026 a 31 de janeiro de 2027, por exemplo, tem direito a 2/12 do 13º de 2026 e a 1/12 do 13º de 2027.",
+        },
+        {
+          question: "Temporário tem direito a férias?",
+          answer:
+            "Tem direito às férias proporcionais: um doze avos do último salário por mês trabalhado, contando como mês inteiro a fração de 15 dias ou mais. Elas são pagas no fim normal do contrato, na dispensa sem justa causa e também no pedido de demissão (Decreto 10.854/2021, art. 60, II e parágrafo único). O valor leva o acréscimo de um terço, que vale também para as férias proporcionais (Constituição, art. 7º, XVII; Súmula 328 do TST).",
+        },
+        {
+          question: "O temporário pode sacar o FGTS quando o contrato acaba?",
+          answer:
+            "Pode. O fim normal do contrato com prazo, inclusive o do temporário, é uma das situações de saque do FGTS (Lei 8.036/1990, art. 20, IX). A exceção é quem aderiu ao saque-aniversário: nessa modalidade, o fim do contrato não libera o saldo da conta (Lei 8.036/1990, art. 20-A, § 2º, II).",
+        },
+        {
+          question: "Contrato temporário tem multa de 40% do FGTS?",
+          answer:
+            "No fim do contrato na data combinada, não: a multa de 40% é paga na despedida sem justa causa (Lei 8.036/1990, art. 18, § 1º). Se a agência encerra o contrato antes da data, sem justa causa, o regulamento do FGTS equipara essa saída à despedida sem justa causa, e a multa passa a ser devida (Decreto 99.684/1990, arts. 9º, § 1º, e 14).",
+        },
+        {
+          question: "Temporário tem direito a aviso prévio?",
+          answer:
+            "No fim do contrato na data combinada, não. O aviso prévio da CLT é para o contrato sem prazo (art. 487), e o temporário já começa com data para acabar. A indenização de metade dos salários que faltariam até o fim do prazo, que a CLT prevê quando o empregador encerra antes da hora um contrato com prazo (art. 479), também não se aplica ao temporário (Decreto 10.854/2021, art. 64, II).",
+        },
+        {
+          question: "A empresa pode me efetivar depois do contrato temporário?",
+          answer:
+            "Pode. É nula a cláusula que proíbe a empresa tomadora de contratar o trabalhador ao fim do contrato temporário (Lei 6.019/1974, art. 11, parágrafo único). Se a empresa contratar, não pode fazer contrato de experiência com quem já trabalhou lá como temporário (Lei 6.019/1974, art. 10, § 4º; Decreto 10.854/2021, art. 64, I).",
+        },
+        {
+          question: "Quem paga se a agência não pagar?",
+          answer:
+            "A empresa onde o trabalho foi feito responde de forma subsidiária pelas obrigações trabalhistas do período: se a agência não pagar, a cobrança pode chegar a ela (Lei 6.019/1974, art. 10, § 7º). Se a agência falir, a empresa tomadora responde junto, de forma solidária, pelo salário e pelas contribuições ao INSS do tempo em que o trabalhador esteve sob suas ordens (art. 16).",
+        },
+      ],
+      sections: [
+        {
+          title: "O que o temporário recebe quando o contrato acaba",
+          paragraphs: [
+            "A conta depende de como o contrato terminou. No fim normal, na data combinada, as duas partes já sabiam quando ele acabaria, e por isso não entram as verbas ligadas à dispensa: aviso prévio, multa de 40% do FGTS e seguro-desemprego. Quando a agência encerra o contrato antes da data, sem justa causa, a saída passa a ser tratada como dispensa.",
+            "As férias e o 13º contam por mês trabalhado, e a fração de 15 dias ou mais vale como mês inteiro (Decreto 10.854/2021, art. 60, parágrafo único; Lei 4.090/1962, art. 1º, § 2º). Um contrato de 1º de novembro a 31 de janeiro, por exemplo, soma 3/12 de férias, com o terço.",
+          ],
+          tabela: {
+            colunas: ["Verba", "Fim na data combinada", "Agência encerra antes, sem justa causa"],
+            linhas: [
+              ["Saldo de salário", "Sim", "Sim"],
+              ["Férias proporcionais com um terço", "Sim", "Sim"],
+              ["13º salário proporcional", "Sim", "Sim"],
+              ["Saque do saldo do FGTS", "Sim, salvo no saque-aniversário", "Sim, salvo no saque-aniversário"],
+              ["Multa de 40% do FGTS", "Não", "Sim"],
+              ["Seguro-desemprego", "Não", "Pode ser pedido, se cumprir os requisitos"],
+            ],
+          },
+        },
+        {
+          title: "Quando o contrato temporário é irregular",
+          paragraphs: [
+            "O contrato temporário tem limites, e passar deles muda a situação do trabalhador. Alguns exemplos: o temporário usado para serviço contínuo ou para a abertura de uma filial, o contrato que passa do prazo de 180 dias e da prorrogação, a falta de contrato escrito, o salário menor que o dos empregados da mesma categoria e a volta à mesma empresa como temporário antes de 90 dias (Lei 6.019/1974, arts. 2º, 10 e 11; Decreto 10.854/2021, art. 43, parágrafo único).",
+            "No último caso, a própria lei diz que a contratação cria vínculo de emprego direto com a empresa tomadora (Lei 6.019/1974, art. 10, § 6º). Nos outros, o caso pode levar ao reconhecimento do vínculo com a empresa tomadora ou à cobrança das diferenças, e precisa ser analisado com os documentos do contrato.",
+          ],
+        },
+        {
+          title: "Quando vale pedir uma análise",
+          paragraphs: [
+            "Vale conferir quando a agência não pagou as verbas do fim do contrato ou pagou menos, quando o salário era menor que o dos empregados da mesma categoria, quando o contrato passou do prazo, quando a empresa chamou o trabalhador de volta como temporário antes de 90 dias ou quando o serviço era permanente. Gravidez, acidente de trabalho ou afastamento pelo INSS durante o contrato também pedem a leitura dos documentos, porque a resposta depende das datas e de como o contrato foi feito. O prazo para cobrar na Justiça do Trabalho é de 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX).",
+          ],
+        },
+      ],
+      titulos: { quando: "Direitos durante o contrato", documentos: "Documentos para conferir o que foi pago", prazos: "Prazo do contrato e prazo para cobrar" },
+    },
+    relatedActions: ["verbas-rescisorias", "demissao-sem-justa-causa"],
+    relacionadosFixos: [
+      "trabalhista/decimo-terceiro-salario",
+      "trabalhista/ferias-nao-pagas-como-receber",
+      "trabalhista/empresa-nao-depositou-fgts-o-que-fazer",
+      "trabalhista/empresa-faliu-nao-pagou-o-que-fazer",
+    ],
+    perguntasFixas: ["o-que-e-justica-gratuita", "quanto-tempo-demora-processo-judicial"],
+    perguntasSoFixas: true,
+    // Fora dos relacionados automáticos até o veredito das apostas (15/01/2027, item 184), como o artigo do item 182:
+    // as 16 perguntas trabalhistas estão todas na aposta do item 72, e as páginas trabalhistas das apostas de 28 e 29/12
+    // não podem ganhar nem perder link.
+    foraDasSugestoes: true,
+    updatedAt: "2026-12-29",
+  },
 ];

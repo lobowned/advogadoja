@@ -1164,6 +1164,7 @@ export const pauta3Articles: BlogArticle[] = [
     relacionadosFixos: [
       "trabalhista/verbas-rescisorias-o-que-voce-tem-direito",
       "trabalhista/pedido-demissao-vs-rescisao-acordo",
+      "trabalhista/contrato-temporario-direitos",
       "trabalhista/demissao-sem-justa-causa",
     ],
     perguntasFixas: ["o-que-sao-verbas-rescisorias", "como-calcular-rescisao-trabalhista"],
@@ -1318,6 +1319,7 @@ export const pauta3Articles: BlogArticle[] = [
     relacionadosFixos: [
       "trabalhista/verbas-rescisorias-o-que-voce-tem-direito",
       "trabalhista/aviso-previo",
+      "trabalhista/contrato-temporario-direitos",
       "trabalhista/ferias-nao-pagas-como-receber",
     ],
     perguntasFixas: ["o-que-sao-verbas-rescisorias", "como-calcular-rescisao-trabalhista"],

@@ -1942,7 +1942,7 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['verbas-rescissorias', 'demissao-sem-justa-causa', 'multa-477-atraso-rescisao'],
-    relacionadosFixos: ['trabalhista/revisao-fgts-correcao-ipca'],
+    relacionadosFixos: ['trabalhista/revisao-fgts-correcao-ipca', 'trabalhista/contrato-temporario-direitos'],
     updatedAt: '2026-12-14',
   },
 
@@ -4257,6 +4257,8 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['demissao-sem-justa-causa', 'verbas-rescissorias'],
+    // Item 189 (29/12/2026): a agência de trabalho temporário que fale deixa a empresa tomadora responsável junto.
+    relacionadosFixos: ['trabalhista/contrato-temporario-direitos'],
     updatedAt: '2025-01-01',
   },
   {

@@ -14,17 +14,22 @@ import { Calculator } from "lucide-react";
 import CalculatorInput from "./CalculatorInput";
 import CalculatorResult from "./CalculatorResult";
 import CalculatorDisclaimer from "./CalculatorDisclaimer";
+import { brl } from "@/data/valores-vigentes";
+import { calcularRescisao, type FeriasVencidas, type TipoRescisao } from "@/lib/calculo-rescisao";
+
+const MESES = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"];
 
 interface CalculationResult {
   total: number;
-  items: { label: string; value: number; description?: string }[];
+  items: { label: string; value: number; description?: string; format?: "currency" | "count" | "percent" | "text" }[];
 }
 
 const LaborCalculator = () => {
   const [salario, setSalario] = useState("");
   const [mesesTrabalhados, setMesesTrabalhados] = useState("");
   const [tipoRescisao, setTipoRescisao] = useState("");
-  const [feriasVencidas, setFeriasVencidas] = useState(false);
+  const [feriasVencidas, setFeriasVencidas] = useState("nao");
+  const [mesSaida, setMesSaida] = useState("");
   const [decimoTerceiro, setDecimoTerceiro] = useState(true);
   const [fgtsNaoDepositado, setFgtsNaoDepositado] = useState(false);
   const [avisoPrevio, setAvisoPrevio] = useState("");
@@ -40,132 +45,76 @@ const LaborCalculator = () => {
     setIsCalculating(true);
     
     setTimeout(() => {
-      const salarioNum = parseValue(salario);
-      const meses = parseNumber(mesesTrabalhados);
-      const horasExtrasNum = parseNumber(horasExtras);
-
-      const items: { label: string; value: number; description?: string }[] = [];
-
-      // Saldo de salário (15 dias em média)
-      const saldoSalario = (salarioNum / 30) * 15;
-      items.push({ 
-        label: "Saldo de Salário", 
-        value: saldoSalario,
-        description: "Suposição: 15 dias trabalhados no mês da saída"
+      const tipo = tipoRescisao as TipoRescisao;
+      const horas = parseNumber(horasExtras);
+      // Conta em src/lib/calculo-rescisao.ts, conferida no Planalto (item 149 do SEO-LOOP). Itens com valor 0
+      // não aparecem no resultado.
+      const r = calcularRescisao({
+        salario: parseValue(salario),
+        meses: parseNumber(mesesTrabalhados),
+        tipo,
+        avisoIndenizado: avisoPrevio === "indenizado",
+        mesSaida: parseNumber(mesSaida),
+        feriasVencidas: feriasVencidas as FeriasVencidas,
+        decimoTerceiro,
+        horasExtrasMes: horas,
       });
 
-      // Aviso prévio proporcional
-      if (avisoPrevio === "indenizado" && (tipoRescisao === "sem-justa-causa" || tipoRescisao === "acordo")) {
-        const anosCompletos = Math.floor(meses / 12);
-        const diasAvisoPrevio = Math.min(90, 30 + (anosCompletos * 3));
-        const avisoPrevioValor = tipoRescisao === "acordo" 
-          ? ((salarioNum / 30) * diasAvisoPrevio) / 2 
-          : (salarioNum / 30) * diasAvisoPrevio;
-        items.push({ 
-          label: "Aviso Prévio Indenizado", 
-          value: avisoPrevioValor,
-          description: `${diasAvisoPrevio} dias${tipoRescisao === "acordo" ? " (50% no acordo)" : ""}`
-        });
-      }
-
-      // 13º proporcional
-      // Na justa causa não há 13º proporcional nem férias proporcionais
-      const justaCausa = tipoRescisao === "justa-causa";
-      if (decimoTerceiro && !justaCausa) {
-        const mesesNoAno = meses % 12 || 12;
-        const decimoTerceiroValor = (salarioNum / 12) * Math.min(mesesNoAno, 12);
-        items.push({ 
-          label: "13º Salário Proporcional", 
-          value: decimoTerceiroValor,
-          description: `${Math.min(mesesNoAno, 12)}/12 (suposição: meses contados desde o aniversário do contrato)`
-        });
-      }
-
-      // Férias proporcionais + 1/3
-      const mesesDesdeFerias = meses % 12 || 12;
-      const feriasProporcionais = ((salarioNum / 12) * mesesDesdeFerias) * 4 / 3;
-      if (!justaCausa) items.push({ 
-        label: "Férias Proporcionais + 1/3", 
-        value: feriasProporcionais,
-        description: `${mesesDesdeFerias}/12`
-      });
-
-      // Férias vencidas + 1/3 (em dobro)
-      if (feriasVencidas) {
-        const feriasVencidasValor = salarioNum * (4 / 3) * 2;
-        items.push({ 
-          label: "Férias Vencidas + 1/3 (em dobro)", 
-          value: feriasVencidasValor,
-          description: "Suposição: um período vencido, já fora do prazo para a empresa conceder (art. 137 da CLT)"
-        });
-      }
-
-      // FGTS
-      const fgtsTotal = salarioNum * 0.08 * meses;
-      // No pedido de demissão e na justa causa o saldo do FGTS não é sacado: fica fora da soma
-      if (tipoRescisao !== "pedido-demissao" && !justaCausa) items.push({ 
-        label: "FGTS do período (estimativa)", 
-        value: fgtsTotal,
-        description: tipoRescisao === "acordo"
-          ? "8% do salário por mês; no acordo o saque é de até 80% do saldo"
-          : "8% do salário por mês; é o que deveria estar na sua conta do FGTS"
-      });
-
-      // Multa 40% FGTS
-      if (tipoRescisao === "sem-justa-causa") {
-        const multa40 = fgtsTotal * 0.4;
-        items.push({ 
-          label: "Multa 40% FGTS", 
-          value: multa40,
-          description: "Demissão sem justa causa"
-        });
-      } else if (tipoRescisao === "acordo") {
-        const multa20 = fgtsTotal * 0.2;
-        items.push({ 
-          label: "Multa 20% FGTS", 
-          value: multa20,
-          description: "Acordo (Art. 484-A CLT)"
-        });
-      }
-
-      // FGTS não depositado
+      const items: CalculationResult["items"] = [
+        { label: "Saldo de Salário", value: r.saldoSalario, description: "Suposição: 15 dias trabalhados no mês da saída" },
+        {
+          label: "Aviso Prévio Indenizado",
+          value: r.aviso,
+          description: `${r.diasAviso} dias: 30, mais 3 por ano completo, até 90 (Lei 12.506/2011)${tipo === "acordo" ? "; pela metade no acordo (CLT, art. 484-A)" : ""}`,
+        },
+        { label: "13º Salário Proporcional", value: r.decimo, description: `${r.mesesDecimo}/12: meses trabalhados no ano da saída (Lei 4.090/1962)` },
+        { label: "Férias Proporcionais + 1/3", value: r.feriasProporcionais, description: `${r.mesesFerias}/12: meses desde o último aniversário do contrato; devidas em toda saída, menos na justa causa (Súmulas 171 e 261 do TST)` },
+        {
+          label: feriasVencidas === "dobro" ? "Férias Vencidas + 1/3 (em dobro)" : "Férias Vencidas + 1/3",
+          value: r.feriasVencidas,
+          description: feriasVencidas === "dobro"
+            ? "Em dobro porque passou o prazo de 12 meses para a empresa conceder (CLT, art. 137)"
+            : "Um período completo sem tirar férias, pago na saída (CLT, art. 146)",
+        },
+        {
+          label: tipo === "acordo" ? "FGTS que pode sacar: 80% (estimativa)" : "FGTS do período (estimativa)",
+          value: r.fgts,
+          description: tipo === "acordo"
+            ? "80% dos depósitos de 8% do salário por mês; no acordo, o resto fica na conta (CLT, art. 484-A, § 1º)"
+            : "8% do salário por mês; é o que deveria estar na sua conta do FGTS",
+        },
+        {
+          label: tipo === "acordo" ? "Multa de 20% do FGTS" : "Multa de 40% do FGTS",
+          value: r.multaFgts,
+          description: tipo === "acordo" ? "Metade da multa, no acordo (CLT, art. 484-A)" : "Demissão sem justa causa (Lei 8.036/1990, art. 18, § 1º)",
+        },
+        {
+          label: "Horas Extras (50%)",
+          value: r.horasExtras,
+          description: `${horas} h/mês x ${r.mesesHorasExtras} meses (só os últimos 5 anos podem ser cobrados). Suposição: jornada de 44 h semanais (salário ÷ 220), o limite até 15/12/2026; para horas feitas desde 16/12/2026, o divisor é 210 (Decreto 13.173/2026)`,
+        },
+      ];
       if (fgtsNaoDepositado) {
-        const fgtsNaoDepositadoValor = fgtsTotal * 0.5; // Estimativa 50%
-        items.push({ 
-          label: "FGTS Não Depositado (estimativa)", 
-          value: fgtsNaoDepositadoValor,
-          description: "Suposição: metade dos depósitos não foi feita; confira no extrato do FGTS"
+        items.push({
+          label: "FGTS não depositado",
+          value: 0,
+          format: "text",
+          description: "Confira no extrato do FGTS (aplicativo FGTS) os meses sem depósito: a empresa deve depositar o que faltar, e a multa é calculada sobre o total que deveria estar na conta. O FGTS acima já conta todos os meses.",
         });
       }
+      items.push({
+        label: "Multa do art. 477 (só se a empresa atrasar)",
+        value: 0,
+        format: "text",
+        description: `Se a rescisão não for paga em até 10 dias depois do fim do contrato, a empresa deve uma multa de um salário, ${brl(r.multa477)} (CLT, art. 477, §§ 6º e 8º). Não está somada ao total.`,
+      });
 
-      // Horas extras
-      if (horasExtrasNum > 0) {
-        const valorHora = salarioNum / 220;
-        const valorHoraExtra = valorHora * 1.5 * horasExtrasNum * meses;
-        items.push({ 
-          label: "Horas Extras (50%)", 
-          value: valorHoraExtra,
-          description: `${horasExtrasNum}h/mês x ${meses} meses. Suposição: jornada de 44 h semanais (salário ÷ 220), o limite até 15/12/2026; para horas feitas desde 16/12/2026, o divisor é 210 (Decreto 13.173/2026)`
-        });
-      }
-
-      // Multa Art. 477 CLT (atraso pagamento)
-      if (tipoRescisao === "sem-justa-causa" || tipoRescisao === "acordo") {
-        items.push({ 
-          label: "Multa Art. 477 CLT (potencial)", 
-          value: salarioNum,
-          description: "Se houver atraso no pagamento das verbas"
-        });
-      }
-
-      const total = items.reduce((acc, item) => acc + item.value, 0);
-
-      setResult({ total, items });
+      setResult({ total: r.total, items });
       setIsCalculating(false);
     }, 500);
   };
 
-  const isFormValid = salario && mesesTrabalhados && tipoRescisao;
+  const isFormValid = salario && mesesTrabalhados && tipoRescisao && mesSaida;
 
   return (
     <div className="space-y-6">
@@ -191,6 +140,21 @@ const LaborCalculator = () => {
             type="number"
             max={600}
           />
+
+          <div className="space-y-2">
+            <Label htmlFor="mesSaida">Mês da Saída</Label>
+            <Select value={mesSaida} onValueChange={setMesSaida}>
+              <SelectTrigger id="mesSaida">
+                <SelectValue placeholder="Selecione..." />
+              </SelectTrigger>
+              <SelectContent>
+                {MESES.map((nome, i) => (
+                  <SelectItem key={nome} value={String(i + 1)}>{nome}</SelectItem>
+                ))}
+              </SelectContent>
+            </Select>
+            <p className="text-xs text-muted-foreground">O 13º conta os meses trabalhados no ano da saída.</p>
+          </div>
 
           <div className="space-y-2">
             <Label>Tipo de Rescisão</Label>
@@ -233,19 +197,24 @@ const LaborCalculator = () => {
             max={200}
           />
 
+          <div className="space-y-2">
+            <Label htmlFor="feriasVencidas">Férias Vencidas</Label>
+            <Select value={feriasVencidas} onValueChange={setFeriasVencidas}>
+              <SelectTrigger id="feriasVencidas">
+                <SelectValue />
+              </SelectTrigger>
+              <SelectContent>
+                <SelectItem value="nao">Não</SelectItem>
+                <SelectItem value="simples">Sim, no prazo (simples)</SelectItem>
+                <SelectItem value="dobro">Sim, fora do prazo (dobro)</SelectItem>
+              </SelectContent>
+            </Select>
+            <p className="text-xs text-muted-foreground">Período de 12 meses completo sem tirar férias. A empresa tem os 12 meses seguintes para conceder; depois disso, paga em dobro (CLT, arts. 134 e 137).</p>
+          </div>
+
           <div className="space-y-4">
             <Label>Situações Adicionais</Label>
             <div className="space-y-3">
-              <div className="flex items-center gap-2">
-                <Checkbox 
-                  id="feriasVencidas" 
-                  checked={feriasVencidas}
-                  onCheckedChange={(checked) => setFeriasVencidas(checked === true)}
-                />
-                <Label htmlFor="feriasVencidas" className="text-sm font-normal cursor-pointer">
-                  Férias vencidas (não gozadas)
-                </Label>
-              </div>
               <div className="flex items-center gap-2">
                 <Checkbox 
                   id="decimoTerceiro" 

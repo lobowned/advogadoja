@@ -181,15 +181,16 @@ No entanto, é importante considerar:
 4. Não estar recebendo benefício previdenciário (exceto pensão por morte e auxílio-acidente)
 5. Ter trabalhado o tempo mínimo exigido
 
-**Tempo mínimo de trabalho:**
-- 1ª solicitação: 12 meses nos últimos 18 meses
-- 2ª solicitação: 9 meses nos últimos 12 meses
-- 3ª solicitação em diante: 6 meses antes da demissão
+**Tempo mínimo de trabalho (Lei 7.998/1990, art. 3º, I):**
+- 1ª solicitação: salário em pelo menos 12 dos últimos 18 meses antes da demissão
+- 2ª solicitação: salário em pelo menos 9 dos últimos 12 meses
+- 3ª solicitação em diante: salário em cada um dos 6 meses anteriores à demissão
 
-**Número de parcelas:**
-- 6-11 meses: 3 parcelas
-- 12-23 meses: 4 parcelas
-- 24+ meses: 5 parcelas
+**Número de parcelas (art. 4º, §§ 2º e 3º):**
+- Conta o trabalho com carteira nos 36 meses antes da demissão, sem repetir vínculos já usados em pedidos anteriores; a fração de 15 dias ou mais vale como mês inteiro
+- 1ª solicitação: 4 parcelas com 12 a 23 meses; 5 parcelas com 24 meses ou mais
+- 2ª solicitação: 3 parcelas com 9 a 11 meses; 4 com 12 a 23; 5 com 24 ou mais
+- 3ª solicitação em diante: 3 parcelas com 6 a 11 meses; 4 com 12 a 23; 5 com 24 ou mais
 
 **Prazo para solicitar:** 7 a 120 dias após a demissão
 
@@ -197,7 +198,10 @@ No entanto, é importante considerar:
     area: 'trabalhista',
     keywords: ['seguro desemprego requisitos', 'quem tem direito seguro desemprego', 'como pedir seguro desemprego'],
     relatedQuestions: ['trab-2', 'trab-5'],
-    metaDescription: 'Descubra quem tem direito ao seguro-desemprego: requisitos, tempo mínimo de trabalho, número de parcelas e como solicitar.'
+    metaDescription: 'Quem tem direito ao seguro-desemprego: 12 meses na 1ª solicitação, 9 na 2ª e 6 nas demais; de 3 a 5 parcelas conforme o tempo de trabalho (Lei 7.998/1990).',
+    // 29/12/2026: parcelas por solicitação conferidas na Lei 7.998/1990, arts. 3º e 4º (Planalto); antes a tabela
+    // de parcelas não dizia que 6 a 11 meses só valem da 3ª solicitação em diante.
+    updatedAt: '2026-12-29',
   },
 
   // FAMÍLIA

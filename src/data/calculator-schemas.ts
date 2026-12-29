@@ -134,7 +134,9 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
   aposentadoria: {
     id: "aposentadoria",
     name: "Calculadora de Aposentadoria INSS",
-    description: "Verifique se você pode se aposentar e estime o valor do benefício. Regras atualizadas pós-reforma da previdência 2019.",
+    // Título e descrição usados também pela página React (item 124 do SEO-LOOP, 29/12/2026).
+    seoTitle: "Calculadora de Aposentadoria INSS: requisitos e valor",
+    description: "Veja se você já pode se aposentar pelo INSS na regra da reforma de 2019 (62 anos para mulheres e 65 para homens) e estime o valor do benefício.",
     url: `${BASE_URL}/calculadora-aposentadoria`,
     category: "previdenciario",
     features: ["Idade Mínima", "Tempo Contribuição", "Valor Benefício", "Regras Pós-Reforma"],
@@ -147,6 +149,8 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
   "pensao-morte": {
     id: "pensao-morte",
     name: "Calculadora de Pensão por Morte",
+    // Título e descrição usados também pela página React (item 124 do SEO-LOOP, 29/12/2026).
+    seoTitle: `Calculadora de Pensão por Morte ${ANO_SALARIO_MINIMO}: valor do benefício`,
     // Mesma descrição na página React (item 122 do SEO-LOOP, 29/12/2026).
     description: "Calcule a pensão por morte do INSS pelas regras da reforma de 2019 (cota de 50% mais 10% por dependente) e veja quanto e por quanto tempo cada um recebe.",
     url: `${BASE_URL}/calculadora-pensao-morte`,
@@ -161,6 +165,8 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
   "auxilio-doenca": {
     id: "auxilio-doenca",
     name: "Calculadora de Auxílio-Doença",
+    // Título e descrição usados também pela página React (item 124 do SEO-LOOP, 29/12/2026).
+    seoTitle: `Calculadora de Auxílio-Doença ${ANO_SALARIO_MINIMO}: valor do benefício`,
     // Mesma descrição na página React (item 122 do SEO-LOOP, 29/12/2026).
     description: `Calcule o auxílio-doença (benefício por incapacidade temporária) do INSS, comum ou acidentário, com o piso (salário mínimo de ${ANO_SALARIO_MINIMO}) e o teto de ${ANO_TETO_INSS}.`,
     url: `${BASE_URL}/calculadora-auxilio-doenca`,
@@ -175,7 +181,9 @@ export const calculatorSchemas: Record<string, CalculatorSchemaData> = {
   "bpc-loas": {
     id: "bpc-loas",
     name: "Calculadora BPC/LOAS",
-    description: "Verifique se você ou seu familiar tem direito ao Benefício de Prestação Continuada (BPC/LOAS) de 1 salário mínimo.",
+    // Título e descrição usados também pela página React (item 124 do SEO-LOOP, 29/12/2026).
+    seoTitle: `Calculadora BPC/LOAS ${ANO_SALARIO_MINIMO}: veja se você tem direito`,
+    description: "Veja se você ou seu familiar idoso ou com deficiência tem direito ao BPC/LOAS de 1 salário mínimo, pela renda por pessoa da família.",
     url: `${BASE_URL}/calculadora-bpc-loas`,
     category: "previdenciario",
     features: ["Renda Per Capita", "Idoso 65+", "Deficiência", "Documentos"],

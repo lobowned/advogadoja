@@ -6,7 +6,7 @@ import RetirementCalculator from "@/components/calculators/RetirementCalculator"
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
-import { getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
+import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema, tituloDaCalculadora } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
 
 const CalculadoraAposentadoria = () => {
@@ -21,10 +21,10 @@ const CalculadoraAposentadoria = () => {
   return (
     <>
       <Helmet>
-        <title>Calculadora de Aposentadoria INSS | Verifique Sua Elegibilidade</title>
+        <title>{tituloDaCalculadora(calculatorSchemas.aposentadoria)}</title>
         <meta 
           name="description" 
-          content="Calculadora de aposentadoria INSS. Verifique se você atende aos requisitos e estime o valor do seu benefício. Regras atualizadas pós-reforma." 
+          content={calculatorSchemas.aposentadoria.description}
         />
         <meta name="keywords" content="calculadora aposentadoria, INSS, reforma previdência, tempo contribuição, idade mínima, benefício INSS" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-aposentadoria" />

@@ -4,9 +4,8 @@ import { HandHeart } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import BPCLOASCalculator from "@/components/calculators/BPCLOASCalculator";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
-import { getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
+import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema, tituloDaCalculadora } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
-import { ANO_SALARIO_MINIMO } from "@/data/valores-vigentes";
 
 const CalculadoraBPCLOAS = () => {
   const scrollToChat = () => {
@@ -20,8 +19,8 @@ const CalculadoraBPCLOAS = () => {
   return (
     <>
       <Helmet>
-        <title>{`Calculadora BPC/LOAS ${ANO_SALARIO_MINIMO}: veja se você tem direito`}</title>
-        <meta name="description" content="Verifique se você tem direito ao BPC/LOAS. Calculadora de renda per capita e elegibilidade para idosos e pessoas com deficiência." />
+        <title>{tituloDaCalculadora(calculatorSchemas["bpc-loas"])}</title>
+        <meta name="description" content={calculatorSchemas["bpc-loas"].description} />
         <meta name="keywords" content="calculadora bpc loas, benefício assistencial, renda per capita bpc, bpc idoso, bpc deficiente" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-bpc-loas" />
         {webAppSchema && <script type="application/ld+json">{JSON.stringify(webAppSchema)}</script>}

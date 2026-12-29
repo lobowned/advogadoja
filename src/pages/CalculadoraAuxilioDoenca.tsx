@@ -4,9 +4,8 @@ import { Stethoscope } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import SicknessAidCalculator from "@/components/calculators/SicknessAidCalculator";
 import { BreadcrumbNav } from "@/components/BreadcrumbNav";
-import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema } from "@/data/calculator-schemas";
+import { calculatorSchemas, getWebApplicationSchema, getFAQPageSchema, getBreadcrumbSchema, tituloDaCalculadora } from "@/data/calculator-schemas";
 import RelatedContent from "@/components/RelatedContent";
-import { ANO_SALARIO_MINIMO, ANO_TETO_INSS } from "@/data/valores-vigentes";
 
 const CalculadoraAuxilioDoenca = () => {
   const scrollToChat = () => {
@@ -20,7 +19,7 @@ const CalculadoraAuxilioDoenca = () => {
   return (
     <>
       <Helmet>
-        <title>{`Calculadora de Auxílio-Doença ${ANO_SALARIO_MINIMO}: valor do benefício`}</title>
+        <title>{tituloDaCalculadora(calculatorSchemas["auxilio-doenca"])}</title>
         <meta name="description" content={calculatorSchemas["auxilio-doenca"].description} />
         <meta name="keywords" content="calculadora auxílio doença, auxílio doença inss, valor auxílio doença, benefício incapacidade inss" />
         <link rel="canonical" href="https://riccioadvocacia.online/calculadora-auxilio-doenca" />

@@ -3124,7 +3124,8 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
     answer: `A Justiça do Trabalho na Bahia é o **TRT da 5ª Região (TRT5)**. Em Salvador, o tribunal inaugurou em novembro de 2025 a nova sede, o Fórum Trabalhista 2 de Julho.
 
 **Sede do TRT5 em Salvador:**
-- **Endereço:** Fórum 2 de Julho, Rua Ivonne Silveira, bairro de Narandiba (região da Avenida Paralela)
+- **Endereço:** Fórum 2 de Julho, Rua Ivonne Silveira, 248, bairro de Narandiba (região da Avenida Paralela), Salvador/BA, CEP 41.192-007
+- **Atendimento do TRT5:** das 8h às 15h, telefone (71) 3284-6560 ou 3284-6570, e-mail atendimento@trt5.jus.br (dados do site do TRT5, consultado em 29/12/2026)
 - **Site:** trt5.jus.br
 - **Antes de ir:** confira no site do TRT5 o endereço e o horário da sua Vara, porque as unidades da capital mudaram de endereço
 
@@ -3149,9 +3150,10 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
 
 **Dica:** Honorários de advogado são combinados por escrito e devem respeitar a tabela da OAB da Bahia. Desconfie de promessas de resultado ou de valores garantidos.`,
     area: 'trabalhista',
-    keywords: ['vara trabalho salvador', 'trt5 endereço', 'justiça trabalho bahia', 'processar empresa trabalhista salvador'],
+    keywords: ['vara trabalho salvador', 'trt5 endereço', 'fórum 2 de julho endereço', 'trt5 telefone', 'justiça trabalho bahia', 'processar empresa trabalhista salvador'],
     relatedQuestions: ['trab-1', 'trab-2', 'bahia-8'],
-    metaDescription: 'Justiça do Trabalho em Salvador (TRT5): sede no Fórum 2 de Julho, Rua Ivonne Silveira, Narandiba. Prazos, justiça gratuita e como ajuizar a ação.'
+    metaDescription: 'Justiça do Trabalho em Salvador (TRT5): sede no Fórum 2 de Julho, Rua Ivonne Silveira, Narandiba. Prazos, justiça gratuita e como ajuizar a ação.',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'bahia-5',
@@ -3593,16 +3595,20 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
     relatedQuestions: ['bahia-13', 'bahia-15', 'bahia-3'],
     metaDescription: 'Juizados Especiais de Feira de Santana: Av. Presidente Dutra, s/n, Santa Mônica, (75) 3615-1900. Como entrar com ação, custos (sem custas no 1º grau) e documentos.'
   },
+  // 29/12/2026: endereço, telefone e códigos das 6 Varas conferidos no site do TRT5 (página Agenda > Varas do Trabalho do
+  // Interior). O texto anterior dizia que o endereço não tinha sido confirmado.
   {
     id: 'bahia-15',
     slug: 'vara-trabalho-feira-de-santana',
     question: 'Onde fica a Vara do Trabalho de Feira de Santana?',
     answer: `As **Varas do Trabalho de Feira de Santana** pertencem ao TRT da 5ª Região (TRT5) e julgam as ações trabalhistas da cidade e de municípios da região.
 
-**Endereço e contatos:**
-- Não conseguimos confirmar em fonte oficial atualizada o endereço e o telefone das Varas do Trabalho de Feira de Santana
-- Endereço, telefone e lista de municípios atendidos: site oficial do TRT5, trt5.jus.br
-- As ações são propostas pelo sistema eletrônico PJe
+**Endereço e contatos (site do TRT5, consultado em 29/12/2026):**
+- **Endereço:** Fórum José Martins Catharino, Av. João Durval Carneiro, 2768, Ponto Central, Feira de Santana/BA, CEP 44.075-196, onde funcionam a 1ª, a 2ª, a 3ª, a 4ª, a 5ª e a 6ª Varas do Trabalho
+- **Telefone:** 0800 071 0429, com ramal próprio para cada Vara
+- **E-mail:** cada Vara tem o seu, listado no site do TRT5 (por exemplo, 1avarafsa@trt5.jus.br, da 1ª Vara)
+- **No número do processo**, o código da Vara vai de 0191 (1ª Vara) a 0196 (6ª Vara)
+- As ações são propostas pelo sistema eletrônico PJe; antes de ir ao fórum, confira no site do TRT5 (trt5.jus.br) o horário e a forma de atendimento da sua Vara
 
 **Como ajuizar ação trabalhista:**
 1. Procure advogado ou o sindicato da sua categoria
@@ -3632,9 +3638,10 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
 
 **Denúncia de irregularidades (Ministério do Trabalho):** Pela internet, em denuncia.sit.trabalho.gov.br, ou pelo telefone Alô Trabalho 158.`,
     area: 'trabalhista',
-    keywords: ['vara trabalho feira santana', 'trt feira de santana', 'processo trabalhista feira', 'justiça trabalho feira'],
+    keywords: ['vara trabalho feira santana', 'endereço vara do trabalho feira de santana', 'fórum josé martins catharino', 'trt feira de santana', 'telefone vara do trabalho feira de santana', 'processo trabalhista feira', 'justiça trabalho feira'],
     relatedQuestions: ['bahia-16', 'bahia-4', 'trab-1'],
-    metaDescription: 'Vara do Trabalho de Feira de Santana: onde conferir o endereço oficial (TRT5), prazos, justiça gratuita, documentos e assistência gratuita pelo sindicato.'
+    metaDescription: 'Varas do Trabalho de Feira de Santana: Fórum José Martins Catharino, Av. João Durval Carneiro, 2768, Ponto Central. Telefone, prazos e como entrar com a ação.',
+    updatedAt: '2026-12-29',
   },
   {
     id: 'bahia-16',

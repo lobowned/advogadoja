@@ -33,6 +33,7 @@ O que espera você:
   - pergunta "posso processar a empresa ainda trabalhando" refeita: prazo de 5 anos correndo, rescisão indireta, estabilidades e testemunha colega.
   - pergunta "O que é BPC/LOAS" com os valores de 2027 (R$ 1.743 e limite de R$ 435,75 por pessoa), iguais aos do artigo do BPC.
   - pergunta do saque do FGTS na demissão com o aviso do saque-aniversário (quem optou só recebe a multa de 40%, não o saldo).
+  - perguntas das Varas do Trabalho de Feira de Santana e de Salvador com endereço, telefone e horário oficiais do TRT5 (a de Feira dizia que o endereço não tinha sido confirmado).
 - **Proposta (decisão sua): tirar este site do Lovable, como o do CT em 22/12.** Hoje cada melhoria só entra no ar quando você clica em Publicar; em 28/12 ficaram 27 envios esperando (o site no ar é o de 16/12). No Cloudflare grátis, ligado ao GitHub, cada envio já publica sozinho em cerca de 2 minutos, o selo "Edit with Lovable" sai e os redirecionamentos viram 301 de verdade (melhor para o Google). O domínio continua seu, no mesmo lugar. Precisa do seu OK e do seu login no Cloudflare e no Lovable; a troca é de madrugada, com até 1 hora de erro intermitente (lição do CT).
 - **Links de fora** (é o que mais faz o Google visitar um domínio novo; só você pode criar):
   - Instagram @advoga_prev: pôr https://riccioadvocacia.online no link da bio. A bio aparece no Google com "Análise gratuita do seu caso"; no site evitamos a palavra "gratuita" pela regra da OAB que você pediu.

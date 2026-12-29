@@ -3,7 +3,7 @@ import { Briefcase, HeartPulse, ArrowRight, Check } from "lucide-react";
 import { trackWhatsappClick } from "@/lib/whatsapp-track";
 import { HOME_AREAS, HOME_INTRO, type HomeArea } from "@/data/home-content";
 
-const WHATSAPP_NUMBER = "5571997036269";
+const WHATSAPP_NUMBER = "5571996335109";
 
 const areaIcons: Record<HomeArea["id"], typeof Briefcase> = {
   trabalhista: Briefcase,

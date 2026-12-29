@@ -1,7 +1,7 @@
 import { HOME_AREAS, HOME_PASSOS } from "@/data/home-content";
 import { trackWhatsappClick } from "@/lib/whatsapp-track";
 
-const WHATSAPP_NUMBER = "5571997036269";
+const WHATSAPP_NUMBER = "5571996335109";
 
 /** Como funciona o atendimento, em três passos, e a chamada final para o WhatsApp. */
 const HomePassos = () => {

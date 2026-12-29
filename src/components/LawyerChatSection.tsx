@@ -539,7 +539,7 @@ const LawyerChatSection = ({ defaultLawyerId, area }: LawyerChatSectionProps = {
                   Continuar no WhatsApp
                 </a>
                 <p className="text-[11px] text-center text-muted-foreground mt-1.5">
-                  (71) 99703-6269 · Dr. Gilberto Riccio, OAB/BA 46.638
+                  (71) 99633-5109 · Dr. Gilberto Riccio, OAB/BA 46.638
                 </p>
               </div>
             )}

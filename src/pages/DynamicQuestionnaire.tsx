@@ -180,7 +180,7 @@ const DynamicQuestionnaire = () => {
                 <p className="font-medium text-foreground">Suas respostas não chegaram ao escritório.</p>
                 <p className="mt-1 text-muted-foreground">O envio pelo site falhou. Para não perder tempo, fale com a equipe pelo WhatsApp.</p>
                 <a
-                  href={`https://wa.me/5571997036269?text=${encodeURIComponent("Olá, tentei enviar o questionário do site riccioadvocacia.online e não consegui.")}`}
+                  href={`https://wa.me/5571996335109?text=${encodeURIComponent("Olá, tentei enviar o questionário do site riccioadvocacia.online e não consegui.")}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-3 inline-flex min-h-[44px] items-center rounded-md bg-primary px-4 py-2 font-medium text-primary-foreground hover:bg-primary/90"

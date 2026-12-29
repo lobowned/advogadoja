@@ -102,7 +102,7 @@ const orchestrateResponseTool = {
         },
         extracted_phone: {
           type: "string",
-          description: "Telefone extraído da mensagem do usuário (formato com DDD: 5571997036269)"
+          description: "Telefone extraído da mensagem do usuário (formato com DDD: 5571996335109)"
         },
         extracted_email: {
           type: "string",
@@ -693,7 +693,7 @@ PREVIDENCIÁRIO:
 🤖 Msg 2 (save_contact_data + request_phone):
    "Beleza, Gilberto! Me passa seu WhatsApp pra eu te mandar o resumo depois? 📱"
 
-👤 "71997036269"
+👤 "71996335109"
 
 🤖 Msg 3 (save_contact_data + normal_response):
    "Anotei! Agora me conta: o que tá acontecendo?"

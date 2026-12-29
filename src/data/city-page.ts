@@ -16,7 +16,7 @@ export const cityPageMeta = (city: CityRef) => ({
 export const cityFaq = (city: CityRef) => [
   {
     q: `Como encontrar um advogado em ${city.name}?`,
-    a: `O escritório atende casos trabalhistas e do INSS de quem mora em ${city.name}, pelo WhatsApp (71) 99703-6269, de segunda a sexta, das 8h às 18h. Basta escrever e contar o que aconteceu.`,
+    a: `O escritório atende casos trabalhistas e do INSS de quem mora em ${city.name}, pelo WhatsApp (71) 99633-5109, de segunda a sexta, das 8h às 18h. Basta escrever e contar o que aconteceu.`,
   },
   {
     q: `Qual o valor de uma consulta com advogado em ${city.name}?`,

@@ -1334,7 +1334,7 @@ export const qaScenarios: TestScenario[] = [
     conversationHistory: [
       { role: 'assistant', content: 'Qual seu telefone?' }
     ],
-    userMessage: '71997036269',
+    userMessage: '71996335109',
     assertions: [
       { type: 'lead_field_saved', value: 'phone', message: 'Deve salvar telefone com 55' }
     ],
@@ -1349,7 +1349,7 @@ export const qaScenarios: TestScenario[] = [
     conversationHistory: [
       { role: 'assistant', content: 'Qual seu telefone?' }
     ],
-    userMessage: '5571997036269',
+    userMessage: '5571996335109',
     assertions: [
       { type: 'lead_field_saved', value: 'phone', message: 'Deve salvar telefone' }
     ],
@@ -1364,7 +1364,7 @@ export const qaScenarios: TestScenario[] = [
     conversationHistory: [
       { role: 'assistant', content: 'Qual seu telefone?' }
     ],
-    userMessage: '(71) 99703-6269',
+    userMessage: '(71) 99633-5109',
     assertions: [
       { type: 'lead_field_saved', value: 'phone', message: 'Deve limpar formatação e salvar' }
     ],
@@ -1454,7 +1454,7 @@ export const qaScenarios: TestScenario[] = [
     conversationHistory: [
       { role: 'assistant', content: 'Para dar continuidade, preciso de algumas informações...' }
     ],
-    userMessage: 'João Silva, 71997036269',
+    userMessage: 'João Silva, 71996335109',
     assertions: [
       { type: 'lead_field_saved', value: 'name', message: 'Deve salvar nome' },
       { type: 'lead_field_saved', value: 'phone', message: 'Deve salvar telefone' }
@@ -1485,7 +1485,7 @@ export const qaScenarios: TestScenario[] = [
     conversationHistory: [
       { role: 'assistant', content: 'Preciso de seus dados...' }
     ],
-    userMessage: 'João Silva, joao@email.com, 71997036269',
+    userMessage: 'João Silva, joao@email.com, 71996335109',
     assertions: [
       { type: 'lead_field_saved', value: 'name', message: 'Deve salvar nome' },
       { type: 'lead_field_saved', value: 'email', message: 'Deve salvar email' },

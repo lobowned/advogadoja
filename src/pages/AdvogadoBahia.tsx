@@ -29,7 +29,7 @@ import {
 // As mesmas cidades indexáveis do sitemap (cada uma tem /advogado/<cidade>)
 const bahiaCities = brazilianCities.filter((c) => c.stateCode === "BA" && isCityIndexable(c.slug));
 
-const WHATSAPP_URL = `https://wa.me/5571997036269?text=${encodeURIComponent("Olá, vim pelo site (página da Bahia) e quero falar sobre um caso.")}`;
+const WHATSAPP_URL = `https://wa.me/5571996335109?text=${encodeURIComponent("Olá, vim pelo site (página da Bahia) e quero falar sobre um caso.")}`;
 
 // Os textos ficam em src/data/bahia-pagina.ts (lidos também pelo HTML pronto); aqui só ícone e cor.
 const VISUAL_AREA: Record<AreaDaBahia["id"], { icon: typeof Briefcase; color: string }> = {
@@ -67,7 +67,7 @@ const AdvogadoBahia = () => {
     "name": "Riccio Advocacia",
     "description": "Atendimento jurídico online em toda a Bahia: Salvador, Feira de Santana, Vitória da Conquista e demais cidades baianas. Dr. Gilberto Riccio, OAB/BA 46.638.",
     "url": "https://riccioadvocacia.online/advogado-bahia",
-    "telephone": "+55-71-99703-6269",
+    "telephone": "+55-71-99633-5109",
     "areaServed": {
       "@type": "State",
       "name": "Bahia",
@@ -144,7 +144,7 @@ const AdvogadoBahia = () => {
                 <Button asChild size="lg" className="w-full sm:w-auto">
                   <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
                     <MessageCircle className="w-5 h-5 mr-2" />
-                    WhatsApp (71) 99703-6269
+                    WhatsApp (71) 99633-5109
                   </a>
                 </Button>
               </div>

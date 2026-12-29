@@ -24,7 +24,7 @@ import { trackWhatsAppConversion } from "@/lib/trackWhatsApp";
  * Copy sóbria (OAB/Prov. 205/2021): sem promessa de resultado nem honorário como isca.
  */
 
-const WHATSAPP = "5571997036269";
+const WHATSAPP = "5571996335109";
 const waLink = (msg: string) =>
   `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
 const MSG_PADRAO =
@@ -475,7 +475,7 @@ export default function RiccioAdvocacia() {
               </p>
               <p className="flex items-center gap-2">
                 <MessageCircle className="h-4 w-4 text-[#c9a227]" /> WhatsApp
-                (71) 99703-6269
+                (71) 99633-5109
               </p>
               <p className="flex items-center gap-2">
                 <ShieldCheck className="h-4 w-4 text-[#c9a227]" /> OAB/BA 46.638

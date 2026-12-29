@@ -62,7 +62,7 @@ const NicheLanding = () => {
     return <Navigate to="/" replace />;
   }
 
-  const whatsappUrl = `https://wa.me/5571997036269?text=${encodeURIComponent(data.whatsappText)}`;
+  const whatsappUrl = `https://wa.me/5571996335109?text=${encodeURIComponent(data.whatsappText)}`;
   // Trabalhista e previdenciário: sem chat; triagem própria e conversão da campanha da área.
   const triagem = nicheId === "trabalhista" ? { evento: "whatsapp_click_trab" as const, href: "/trabalhista/demissao-verbas-rescisorias" }
     : nicheId === "previdenciario" ? { evento: "whatsapp_click_prev" as const, href: "/prev" } : null;

@@ -17,7 +17,7 @@ const CriminalLanding = () => {
     "description":
       "Advocacia criminal: inquérito policial, ação penal, Tribunal do Júri, habeas corpus, execução penal e recursos. Atendimento em todo o Brasil. OAB/BA 46.638.",
     "url": "https://riccioadvocacia.online/criminal",
-    "telephone": "+55-71-99703-6269",
+    "telephone": "+55-71-99633-5109",
     "areaServed": { "@type": "Country", "name": "Brasil" },
     "serviceType": [
       "Defesa Criminal",
@@ -158,7 +158,7 @@ const CriminalLanding = () => {
               <div className="flex flex-col items-center md:items-end gap-3">
                 <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4">
                   <a
-                    href="https://wa.me/5571997036269?text=Olá!%20Preciso%20de%20advogado%20criminalista."
+                    href="https://wa.me/5571996335109?text=Olá!%20Preciso%20de%20advogado%20criminalista."
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={trackWhatsAppConversion}

@@ -3,7 +3,7 @@
  * (origem "site: <título>" na planilha do atendimento, skill atendimento-riccio). Usada pelo botão verde
  * flutuante e pelo botão do meio dos artigos que não têm questionário do mesmo assunto.
  */
-export const WHATSAPP_ESCRITORIO = "5571997036269";
+export const WHATSAPP_ESCRITORIO = "5571996335109";
 
 /** "Olá! Li no site a página "<título>" e <pedido>"; o título perde o que vem depois de " | ". Vazio sem título. */
 export function mensagemDaPagina(tituloDaAba: string, pedido: string): string {

@@ -15,7 +15,7 @@ import { cityFaq, cityPageMeta } from "@/data/city-page";
 import { CityLocalGuide } from "@/components/CityLocalGuide";
 import { trackWhatsappClick } from "@/lib/whatsapp-track";
 
-const WHATSAPP = "5571997036269";
+const WHATSAPP = "5571996335109";
 const BOTAO_VERDE = "inline-flex min-h-[52px] items-center justify-center gap-2 rounded-md bg-[#1faa59] hover:bg-[#1b9750] px-6 py-3 text-base font-semibold text-white transition-colors";
 
 const CityLanding = () => {
@@ -80,7 +80,7 @@ const CityLanding = () => {
     "name": "Riccio Advocacia",
     "description": `Atendimento online em direito do trabalho e INSS para quem mora em ${city.name}, ${city.state}. Riccio Advocacia, OAB/BA 46.638.`,
     "url": canonicalUrl,
-    "telephone": "+55-71-99703-6269",
+    "telephone": "+55-71-99633-5109",
     "areaServed": {
       "@type": "City",
       "name": city.name,

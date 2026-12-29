@@ -36,7 +36,7 @@ type UseLawyerChatOptions = {
 };
 
 // WhatsApp do escritório (o mesmo dos botões do site).
-const WHATSAPP_ESCRITORIO = '5571997036269';
+const WHATSAPP_ESCRITORIO = '5571996335109';
 
 export const useLawyerChat = (options: UseLawyerChatOptions = {}) => {
   const { defaultLawyerId, area } = options;

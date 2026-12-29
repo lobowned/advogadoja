@@ -3,7 +3,7 @@ import { ArrowRight, ShieldCheck, Clock, MapPin } from "lucide-react";
 import { HOME_AREAS, HOME_H1 } from "@/data/home-content";
 import { trackWhatsappClick } from "@/lib/whatsapp-track";
 
-const WHATSAPP_NUMBER = "5571997036269";
+const WHATSAPP_NUMBER = "5571996335109";
 
 const link = (message: string) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 

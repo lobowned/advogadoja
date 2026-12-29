@@ -33,7 +33,7 @@ const schemaData = {
       "name": "Advogado Cartão Consignado - Desconto RMC RCC Indevido | Riccio Advocacia",
       "description": "Desconto indevido de cartão consignado no INSS? Advogado que atua em RMC e RCC. Restituição em dobro + indenização.",
       "url": "https://riccioadvocacia.online/advogado-cartao-consignado",
-      "telephone": "+5571997036269",
+      "telephone": "+5571996335109",
       "areaServed": "BR",
       "serviceType": ["Direito do Consumidor", "Cartão Consignado Indevido", "RMC RCC INSS"],
     },

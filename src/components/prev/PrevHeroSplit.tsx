@@ -34,7 +34,7 @@ interface PrevHeroSplitProps {
 const DEFAULTS = {
   experienceLabel: "Advogado responsável pelos casos",
   clientsCount: "Atendimento online na Bahia",
-  urgencyText: "WhatsApp (71) 99703-6269",
+  urgencyText: "WhatsApp (71) 99633-5109",
   onlineLabel: "Atendimento online",
   whatsappButtonText: "Conversar agora pelo WhatsApp",
 };

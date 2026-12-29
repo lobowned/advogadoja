@@ -76,7 +76,7 @@ const NotFound = () => {
             </p>
             <Button asChild size="lg" className="w-full gap-2 bg-[#1faa59] hover:bg-[#1b9750] text-white">
               <a
-                href={`https://wa.me/5571997036269?text=${encodeURIComponent("Olá! Preciso falar com um advogado.")}`}
+                href={`https://wa.me/5571996335109?text=${encodeURIComponent("Olá! Preciso falar com um advogado.")}`}
                 target="_blank"
                 rel="noopener noreferrer"
               >

@@ -12,7 +12,7 @@ import PageTransition from "@/components/motion/PageTransition";
 // O pedido vai pelo WhatsApp do escritório: a própria mensagem enviada pela pessoa é o registro
 // da solicitação (data, hora, texto do aceite e versão).
 
-const WHATSAPP = "5571997036269";
+const WHATSAPP = "5571996335109";
 const ACEITE_VERSAO = "v1 (11/12/2026)";
 const ACEITE_TEXTO =
   "Solicito que o escritório Riccio Advocacia verifique, nos canais públicos dos tribunais, se existe precatório, RPV ou processo judicial em nome do familiar falecido que indiquei, e autorizo que entre em contato comigo, por este WhatsApp, para me comunicar o resultado. Li o aviso de privacidade.";
@@ -165,7 +165,7 @@ const PedidoVerificacao = () => {
         dados não são vendidos nem repassados a terceiros e não são usados para envio de propaganda. Se não houver
         contratação, os dados de contato são apagados em até 12 meses; a mensagem com o pedido e a autorização é
         guardada por 5 anos, para comprovar que o contato foi solicitado. Para corrigir ou excluir seus dados, ou
-        retirar a autorização, escreva para o WhatsApp (71) 99703-6269. Responsável: Gilberto Riccio, OAB/BA 46.638.
+        retirar a autorização, escreva para o WhatsApp (71) 99633-5109. Responsável: Gilberto Riccio, OAB/BA 46.638.
       </p>
       <Button type="submit" disabled={!pronto} className="min-h-[44px]">
         Enviar pedido
@@ -333,7 +333,7 @@ const PrecatorioFamiliarFalecido = () => (
 
         <footer className="border-t pt-4 text-sm text-muted-foreground space-y-1">
           <p>Riccio Advocacia. Responsável: Gilberto Riccio, advogado, OAB/BA 46.638.</p>
-          <p>WhatsApp (71) 99703-6269.</p>
+          <p>WhatsApp (71) 99633-5109.</p>
           <p>Conteúdo de caráter informativo, que não substitui a análise de cada caso.</p>
         </footer>
       </main>

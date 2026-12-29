@@ -80,7 +80,7 @@ const PrivacyPolicy = () => {
                   <strong className="text-foreground">CNPJ:</strong> 50.947.818/0001-94<br />
                   <strong className="text-foreground">Registro OAB:</strong> OAB/BA 46.638<br />
                   <strong className="text-foreground">Endereço:</strong> Salvador, Bahia, Brasil<br />
-                  <strong className="text-foreground">Contato do Encarregado (DPO):</strong> WhatsApp (71) 99703-6269
+                  <strong className="text-foreground">Contato do Encarregado (DPO):</strong> WhatsApp (71) 99633-5109
                 </p>
               </CardContent>
             </Card>
@@ -172,7 +172,7 @@ const PrivacyPolicy = () => {
                   <li><strong className="text-foreground">Oposição:</strong> opor-se ao tratamento realizado com base no legítimo interesse</li>
                 </ul>
                 <p className="mt-4">
-                  Para exercer seus direitos, entre em contato pelo WhatsApp: <strong className="text-foreground">(71) 99703-6269</strong>
+                  Para exercer seus direitos, entre em contato pelo WhatsApp: <strong className="text-foreground">(71) 99633-5109</strong>
                 </p>
               </CardContent>
             </Card>
@@ -255,7 +255,7 @@ const PrivacyPolicy = () => {
                 <p>Para dúvidas, solicitações ou exercício de direitos, entre em contato:</p>
                 <div className="flex flex-col sm:flex-row gap-4 mt-4">
                   <a 
-                    href="https://wa.me/5571997036269"
+                    href="https://wa.me/5571996335109"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 text-primary hover:underline"

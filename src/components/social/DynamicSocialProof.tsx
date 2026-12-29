@@ -6,7 +6,7 @@ import { brazilianCities } from "@/data/cities";
 import { useIsMobile } from "@/hooks/use-mobile";
 import { trackWhatsAppConversion } from "@/lib/trackWhatsApp";
 
-const WHATSAPP_NUMBER = "5571997036269";
+const WHATSAPP_NUMBER = "5571996335109";
 const DISMISS_KEY = "social_proof_dismissed";
 const HIDE_PREFIXES = ["/admin", "/concluido", "/questionario", "/prev", "/conversao"];
 

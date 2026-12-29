@@ -25,7 +25,7 @@ interface Props {
   faqs?: FaqItem[];
 }
 
-const WHATSAPP = "5571997036269";
+const WHATSAPP = "5571996335109";
 
 const SimpleConsumerLanding = ({
   seo,

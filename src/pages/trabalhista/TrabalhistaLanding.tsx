@@ -25,7 +25,7 @@ import { m, useReducedMotion } from "framer-motion";
 import PageTransition from "@/components/motion/PageTransition";
 import Navbar from "@/components/Navbar";
 
-const WHATSAPP_NUMBER = "5571997036269";
+const WHATSAPP_NUMBER = "5571996335109";
 
 const createWhatsAppLink = (message: string) =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
@@ -93,7 +93,7 @@ const schemaData = {
       "name": "Advogado Trabalhista Online - Riccio Advocacia",
       "description": "Advogado trabalhista que atua em demissão, horas extras, assédio moral e acidente de trabalho. Atendimento online. OAB/BA 46.638.",
       "url": "https://riccioadvocacia.online/advogado-trabalhista-online",
-      "telephone": "+55 71 99703-6269",
+      "telephone": "+55 71 99633-5109",
       "areaServed": { "@type": "Country", "name": "Brasil" },
       "serviceType": ["Direito Trabalhista", "Ação Trabalhista"],
     },

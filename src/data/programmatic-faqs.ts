@@ -1587,7 +1587,7 @@ export const programmaticFAQs: ProgrammaticFAQ[] = [
     id: 'geral-1',
     slug: 'como-funciona-atendimento-advogado-ja',
     question: 'Como funciona o atendimento do Riccio Advocacia?',
-    answer: `O escritório atende casos de direito do trabalho e do INSS, e tudo é feito pelo WhatsApp (71) 99703-6269, de segunda a sexta, das 8h às 18h.
+    answer: `O escritório atende casos de direito do trabalho e do INSS, e tudo é feito pelo WhatsApp (71) 99633-5109, de segunda a sexta, das 8h às 18h.
 
 **Como funciona:**
 1. **Primeiro contato:** você escreve pelo WhatsApp e conta o que aconteceu

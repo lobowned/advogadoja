@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import SiteLinks from "@/components/SiteLinks";
 
-export const WHATSAPP_GUIAS = "5571997036269";
+export const WHATSAPP_GUIAS = "5571996335109";
 export const waLink = (texto: string) =>
   `https://wa.me/${WHATSAPP_GUIAS}?text=${encodeURIComponent(texto)}`;
 

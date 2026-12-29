@@ -20,7 +20,7 @@ export const AUTOR_ATENDIMENTO =
   "A Riccio Advocacia não tem endereço para atendimento presencial: é um escritório digital. Tudo é feito online, para pessoas de toda a Bahia.";
 
 export const AUTOR_PASSOS = [
-  "Você conta o caso pelo WhatsApp (71) 99703-6269.",
+  "Você conta o caso pelo WhatsApp (71) 99633-5109.",
   "Envia os documentos por foto ou PDF, pelo próprio WhatsApp.",
   "Recebe a explicação do caminho possível, dos prazos e do que ainda falta reunir.",
   "Se decidir seguir, os honorários e a forma de pagamento são combinados por escrito, em contrato, antes de qualquer trabalho.",

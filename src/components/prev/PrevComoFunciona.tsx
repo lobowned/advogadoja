@@ -82,7 +82,7 @@ export default function PrevComoFunciona() {
               Cuidado com golpes
             </h3>
             <p className="text-prev-navy/80 text-[15px] leading-[1.7]">
-              O único WhatsApp do escritório é o <strong className="whitespace-nowrap">(71) 99703-6269</strong>. O
+              O único WhatsApp do escritório é o <strong className="whitespace-nowrap">(71) 99633-5109</strong>. O
               escritório nunca pede Pix para liberar benefício ou processo e nunca pede a senha do gov.br. Se alguém
               pedir em nosso nome, não pague e avise por esse número.
             </p>

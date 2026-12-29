@@ -15,7 +15,7 @@ import { isNoindexPath } from "@/data/noindex-paths";
 import { faqsMeta } from "@/data/faqs-meta";
 import { PERGUNTAS_DA_CIDADE } from "@/data/perguntas-da-cidade";
 
-const WHATSAPP_NUMBER = "5571997036269";
+const WHATSAPP_NUMBER = "5571996335109";
 
 // Áreas com página de triagem própria (quiz de 3 perguntas antes do WhatsApp); o HTML pronto leva os mesmos links.
 import { TRIAGEM_DA_CIDADE as TRIAGEM } from "@/data/triagem-cidade";
@@ -69,7 +69,7 @@ function LocalNichePage({
     "name": "Riccio Advocacia",
     "description": local.metaDescription,
     "url": canonicalUrl,
-    "telephone": "+55-71-99703-6269",
+    "telephone": "+55-71-99633-5109",
     "serviceType": `Direito ${areaName}`,
     "areaServed": {
       "@type": "City",

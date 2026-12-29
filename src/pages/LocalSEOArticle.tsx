@@ -134,7 +134,7 @@ const LocalSEOArticle = () => {
     "name": "Riccio Advocacia",
     "description": `Atendimento online em direito do consumidor para quem mora em ${article.cityName}, ${article.state}. Dr. Gilberto Riccio, OAB/BA 46.638.`,
     "url": `https://riccioadvocacia.online/artigos/consumidor/${article.slug}`,
-    "telephone": "+55-71-99703-6269",
+    "telephone": "+55-71-99633-5109",
     // Escritório digital: só a cidade atendida, sem coordenadas nem endereço
     "areaServed": { "@type": "City", "name": article.cityName }
   };
@@ -170,7 +170,7 @@ const LocalSEOArticle = () => {
     ]
   };
 
-  const whatsappLink = `https://wa.me/5571997036269?text=${encodeURIComponent(`Olá! Vi o artigo sobre ${article.problemLabel} em ${article.cityName} e gostaria de falar com um advogado.`)}`;
+  const whatsappLink = `https://wa.me/5571996335109?text=${encodeURIComponent(`Olá! Vi o artigo sobre ${article.problemLabel} em ${article.cityName} e gostaria de falar com um advogado.`)}`;
 
   return (
     <>

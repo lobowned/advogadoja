@@ -108,7 +108,7 @@ const FAQ_ANTES_DE_CHAMAR = [
   },
   {
     q: "Como sei que estou falando com o escritório de verdade?",
-    a: "O único WhatsApp do escritório é o (71) 99703-6269. O escritório nunca pede Pix para liberar benefício ou processo, nem a senha do gov.br.",
+    a: "O único WhatsApp do escritório é o (71) 99633-5109. O escritório nunca pede Pix para liberar benefício ou processo, nem a senha do gov.br.",
   },
 ];
 

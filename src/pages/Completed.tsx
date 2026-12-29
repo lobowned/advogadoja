@@ -14,7 +14,7 @@ const Completed = () => {
   if (!protocolId) return <Navigate to="/" replace />;
 
   const handleWhatsAppClick = () => {
-    const phoneNumber = "5571997036269";
+    const phoneNumber = "5571996335109";
     const message = encodeURIComponent(
       "Olá! Acabei de preencher o formulário no site e gostaria de agendar uma consulta."
     );
@@ -92,12 +92,12 @@ const Completed = () => {
                   <span className="font-medium">Documentos do caso:</span>
                 </div>
                 <a
-                  href="https://wa.me/5571997036269"
+                  href="https://wa.me/5571996335109"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-primary hover:underline"
                 >
-                  WhatsApp (71) 99703-6269
+                  WhatsApp (71) 99633-5109
                 </a>
                 <p className="mt-2 text-sm text-muted-foreground">
                   Envie fotos ou PDFs dos documentos pela mesma conversa.

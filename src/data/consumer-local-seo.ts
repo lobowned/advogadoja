@@ -157,7 +157,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado do consumidor no Rio de Janeiro?",
-        answer: "No Advogado Online, a consulta inicial é gratuita. Para ações judiciais, muitos advogados trabalham com honorários apenas em caso de êxito, sem custos antecipados para o cliente."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       },
       {
         question: "O PROCON-RJ resolve meu problema ou preciso ir à Justiça?",
@@ -344,7 +344,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em Campinas?",
-        answer: "No Advogado Online, a consulta é gratuita. Trabalhamos com honorários apenas em caso de êxito, sem custos iniciais para o consumidor."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-22.9099", longitude: "-47.0626" },
@@ -523,7 +523,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado do consumidor em Ribeirão Preto?",
-        answer: "No Advogado Online, a consulta é gratuita. Trabalhamos sem custos iniciais, cobrando apenas em caso de sucesso na ação."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       },
       {
         question: "O hospital me cobrou valor diferente do combinado. Tenho direitos?",
@@ -649,7 +649,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado do consumidor em Vitória?",
-        answer: "No Advogado Online, a consulta é gratuita e trabalhamos sem custos iniciais, cobrando apenas em caso de êxito."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-20.2976", longitude: "-40.2958" },
@@ -834,7 +834,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado do consumidor em Floripa?",
-        answer: "No Advogado Online, a consulta é gratuita e trabalhamos sem custos iniciais ao cliente."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-27.5969", longitude: "-48.5495" },
@@ -895,7 +895,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em Joinville?",
-        answer: "No Advogado Online, a consulta é gratuita e trabalhamos apenas com honorários em caso de êxito."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-26.3044", longitude: "-48.8464" },
@@ -956,7 +956,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado do consumidor em Londrina?",
-        answer: "No Advogado Online, a consulta é gratuita e trabalhamos sem custos iniciais."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-23.3045", longitude: "-51.1696" },
@@ -1263,7 +1263,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em João Pessoa?",
-        answer: "No Advogado Online, a consulta é gratuita e trabalhamos sem custos iniciais."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-7.1195", longitude: "-34.8450" },
@@ -1446,7 +1446,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em Aracaju?",
-        answer: "No Advogado Online, a consulta é gratuita e trabalhamos sem custos iniciais."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-10.9472", longitude: "-37.0731" },
@@ -1938,7 +1938,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em Osasco?",
-        answer: "No Advogado Online, a consulta é gratuita. Trabalhamos com honorários apenas em caso de êxito."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       },
       {
         question: "Fui vítima de golpe online. Tenho direitos?",
@@ -2064,7 +2064,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em Mauá?",
-        answer: "No Advogado Online, a consulta é gratuita e trabalhamos com êxito."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-23.6678", longitude: "-46.4608" },
@@ -2186,7 +2186,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em Taboão?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-23.6269", longitude: "-46.7914" },
@@ -2247,7 +2247,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em Barueri?",
-        answer: "No Advogado Online, a consulta é gratuita e trabalhamos com êxito."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-23.5114", longitude: "-46.8761" },
@@ -2371,7 +2371,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em Niterói?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-22.8833", longitude: "-43.1036" },
@@ -2493,7 +2493,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em Nova Iguaçu?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-22.7556", longitude: "-43.4503" },
@@ -2554,7 +2554,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-22.8268", longitude: "-43.0634" },
@@ -2615,7 +2615,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em Petrópolis?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-22.5050", longitude: "-43.1784" },
@@ -2678,7 +2678,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em Sorocaba?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-23.5015", longitude: "-47.4526" },
@@ -2739,7 +2739,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em Jundiaí?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-23.1857", longitude: "-46.8978" },
@@ -2800,7 +2800,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em SJC?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-23.1791", longitude: "-45.8872" },
@@ -2861,7 +2861,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em Santos?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-23.9608", longitude: "-46.3336" },
@@ -2922,7 +2922,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em Piracicaba?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-22.7255", longitude: "-47.6492" },
@@ -2983,7 +2983,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em Bauru?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-22.3246", longitude: "-49.0871" },
@@ -3044,7 +3044,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em Franca?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-20.5387", longitude: "-47.4008" },
@@ -3105,7 +3105,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em Rio Preto?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-20.8113", longitude: "-49.3758" },
@@ -3168,7 +3168,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-19.9318", longitude: "-44.0539" },
@@ -3229,7 +3229,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-19.9678", longitude: "-44.1983" },
@@ -3290,7 +3290,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado em JF?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-21.7642", longitude: "-43.3496" },
@@ -3351,7 +3351,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-16.7350", longitude: "-43.8617" },
@@ -3412,7 +3412,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-19.7472", longitude: "-47.9381" },
@@ -3475,7 +3475,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-26.9194", longitude: "-49.0661" },
@@ -3536,7 +3536,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-26.9078", longitude: "-48.6619" },
@@ -3597,7 +3597,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-26.9906", longitude: "-48.6348" },
@@ -3658,7 +3658,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-23.4205", longitude: "-51.9333" },
@@ -3719,7 +3719,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-24.9556", longitude: "-53.4553" },
@@ -3780,7 +3780,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-25.0945", longitude: "-50.1633" },
@@ -3841,7 +3841,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-29.1634", longitude: "-51.1797" },
@@ -3902,7 +3902,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-29.9178", longitude: "-51.1836" },
@@ -3963,7 +3963,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-31.7649", longitude: "-52.3371" },
@@ -4024,7 +4024,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-27.1006", longitude: "-52.6152" },
@@ -4087,7 +4087,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-8.2760", longitude: "-35.9819" },
@@ -4148,7 +4148,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-12.2667", longitude: "-38.9667" },
@@ -4209,7 +4209,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-7.2306", longitude: "-35.8811" },
@@ -4270,7 +4270,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-5.1878", longitude: "-37.3442" },
@@ -4331,7 +4331,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-5.5264", longitude: "-47.4919" },
@@ -4392,7 +4392,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-9.3917", longitude: "-40.5086" },
@@ -4453,7 +4453,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-7.2131", longitude: "-39.3154" },
@@ -4514,7 +4514,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-14.8661", longitude: "-40.8372" },
@@ -4577,7 +4577,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-8.7612", longitude: "-63.9039" },
@@ -4638,7 +4638,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-9.9753", longitude: "-67.8106" },
@@ -4699,7 +4699,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "0.0356", longitude: "-51.0705" },
@@ -4760,7 +4760,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "2.8197", longitude: "-60.6733" },
@@ -4821,7 +4821,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-10.2406", longitude: "-48.3558" },
@@ -4882,7 +4882,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-16.3281", longitude: "-48.9534" },
@@ -4943,7 +4943,7 @@ export const consumerCityData: ConsumerCityData[] = [
       },
       {
         question: "Quanto custa um advogado?",
-        answer: "No Advogado Online, a consulta é gratuita."
+        answer: "O valor depende de cada caso e é combinado antes, em contrato escrito. A Riccio Advocacia atende online, pelo WhatsApp."
       }
     ],
     coordinates: { latitude: "-16.4673", longitude: "-54.6372" },

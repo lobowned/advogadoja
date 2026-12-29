@@ -20,7 +20,7 @@ export const LAWYER = {
   yearsOfExperience: 0, // número de anos atuando — só preencher com dado confirmado pelo Dr.
 
   // ---- CONTATO ----
-  whatsappNumber: "5571997036269",
+  whatsappNumber: "5571996335109",
   email: "contato@advogadoja.com.br",
   addressLine: "" as string, // escritório digital, sem endereço físico
 

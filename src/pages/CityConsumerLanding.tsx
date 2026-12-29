@@ -61,7 +61,7 @@ const CityConsumerLanding = () => {
     return <Navigate to="/advogado-consumidor" replace />;
   }
 
-  const whatsappNumber = "5571997036269";
+  const whatsappNumber = "5571996335109";
   const whatsappMessage = `Olá! Preciso de ajuda com um problema de consumidor em ${cityData.cityName}. Pode me ajudar?`;
   const whatsappLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 
@@ -76,7 +76,7 @@ const CityConsumerLanding = () => {
     "name": `Advogado do Consumidor em ${cityData.cityName}`,
     "description": `Atuação em Direito do Consumidor em ${cityData.cityName}, ${cityData.stateCode}. Atendimento online.`,
     "url": pageUrl,
-    "telephone": "+55-71-99703-6269",
+    "telephone": "+55-71-99633-5109",
     "areaServed": {
       "@type": "City",
       "name": cityData.cityName,
@@ -277,7 +277,7 @@ const CityConsumerLanding = () => {
                   </a>
                 </Button>
                 <Button size="lg" variant="outline" className="gap-2 text-lg px-8" asChild>
-                  <a href="tel:+5571997036269">
+                  <a href="tel:+5571996335109">
                     <Phone className="w-5 h-5" />
                     Ligar Agora
                   </a>

@@ -28,7 +28,7 @@ import {
  * o título e a descrição ficam aqui no Helmet, de onde o plugin static-seo os lê.
  */
 
-const WHATSAPP_URL = `https://wa.me/5571997036269?text=${encodeURIComponent("Olá, vim pela página do Dr. Gilberto no site e quero falar sobre um caso.")}`;
+const WHATSAPP_URL = `https://wa.me/5571996335109?text=${encodeURIComponent("Olá, vim pela página do Dr. Gilberto no site e quero falar sobre um caso.")}`;
 
 const AdvogadoGilbertoRiccio = () => {
   const breadcrumbs = [

@@ -38,7 +38,7 @@ const Index = () => {
     },
     "image": "https://riccioadvocacia.online/og-image.png",
     "description": "Escritório de advocacia online que atua em direito do trabalho e em benefícios do INSS. Atendimento pelo WhatsApp.",
-    "telephone": "+55-71-99703-6269",
+    "telephone": "+55-71-99633-5109",
     "legalName": "Riccio Advocacia",
     "taxID": "50.947.818/0001-94",
     "founder": {
@@ -56,7 +56,7 @@ const Index = () => {
     "contactPoint": [
       {
         "@type": "ContactPoint",
-        "telephone": "+55-71-99703-6269",
+        "telephone": "+55-71-99633-5109",
         "contactType": "customer service",
         "availableLanguage": "Portuguese",
         "areaServed": "BR"
@@ -68,7 +68,7 @@ const Index = () => {
       }
     ],
     "sameAs": [
-      "https://wa.me/5571997036269"
+      "https://wa.me/5571996335109"
     ]
   };
 
@@ -81,7 +81,7 @@ const Index = () => {
     "image": "https://riccioadvocacia.online/og-image.png",
     "description": "Escritório de advocacia online: direito do trabalho e benefícios do INSS. Atendimento pelo WhatsApp na Bahia.",
     "url": "https://riccioadvocacia.online",
-    "telephone": "+55-71-99703-6269",
+    "telephone": "+55-71-99633-5109",
     "currenciesAccepted": "BRL",
     "paymentAccepted": "Pix, Cartão de Crédito, Boleto",
     "areaServed": {
@@ -98,7 +98,7 @@ const Index = () => {
     "name": "Riccio Advocacia - Escritório de Advocacia Online",
     "description": "Escritório que atua em direito do trabalho e em benefícios do INSS. Atendimento pelo WhatsApp na Bahia.",
     "url": "https://riccioadvocacia.online",
-    "telephone": "+55-71-99703-6269",
+    "telephone": "+55-71-99633-5109",
     "areaServed": {
       "@type": "Country",
       "name": "Brasil"
@@ -249,7 +249,7 @@ const Index = () => {
               <div className="flex flex-col items-center md:items-end gap-3">
                 <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4">
                   <a 
-                    href="https://wa.me/5571997036269?text=Olá!%20Preciso%20de%20ajuda%20jurídica.%20Pode%20me%20atender%3F" 
+                    href="https://wa.me/5571996335109?text=Olá!%20Preciso%20de%20ajuda%20jurídica.%20Pode%20me%20atender%3F" 
                     target="_blank" 
                     rel="noopener noreferrer"
                     className="hover:text-[#25D366] transition-all duration-200 hover:scale-110 flex items-center gap-2 py-2 min-h-[48px]"

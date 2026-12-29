@@ -8,7 +8,7 @@ interface NewsletterSignupProps {
 
 // Este cartão pedia o e-mail do visitante para um boletim semanal que o escritório não envia.
 // Enquanto não houver envio de verdade, ele não coleta nada: leva ao WhatsApp do escritório.
-const WHATSAPP = "5571997036269";
+const WHATSAPP = "5571996335109";
 const TEXTO = "Olá, li um artigo no site riccioadvocacia.online e fiquei com uma dúvida.";
 
 // Nas duas áreas anunciadas o botão leva à página da área, que faz a triagem e conta a conversão.

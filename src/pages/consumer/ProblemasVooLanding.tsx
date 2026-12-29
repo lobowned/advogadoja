@@ -29,7 +29,7 @@ const schemaData = {
       "name": "Advogado para Problemas Aéreos | Riccio Advocacia",
       "description": "Indenização por voo cancelado, atrasado, overbooking, bagagem extraviada e outros problemas aéreos.",
       "url": "https://riccioadvocacia.online/advogado-problemas-voo",
-      "telephone": "+5571997036269",
+      "telephone": "+5571996335109",
       "areaServed": "BR",
       "serviceType": ["Direito do Consumidor", "Direitos do Passageiro Aéreo", "Indenização Voo Cancelado"],
     },

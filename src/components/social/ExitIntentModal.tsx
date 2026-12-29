@@ -8,7 +8,7 @@ import { useExitIntent } from "@/hooks/useExitIntent";
 import { hasSessionFlag, setSessionFlag } from "@/hooks/useSessionFlag";
 import { trackGAEvent, trackWhatsAppConversion, WHATSAPP_CLICKED_FLAG } from "@/lib/trackWhatsApp";
 
-const WHATSAPP_NUMBER = "5571997036269";
+const WHATSAPP_NUMBER = "5571996335109";
 const EXIT_SHOWN_FLAG = "exit_intent_shown";
 const HIDE_PREFIXES = ["/admin", "/concluido", "/questionario", "/prev", "/conversao"];
 

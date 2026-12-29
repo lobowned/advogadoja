@@ -4,7 +4,7 @@ import { trackWhatsAppConversion } from '@/lib/trackWhatsApp';
 import { trackWhatsappClick } from '@/lib/whatsapp-track';
 import { mensagemDaPagina } from '@/lib/mensagem-da-pagina';
 
-const WHATSAPP_NUMBER = '5571997036269';
+const WHATSAPP_NUMBER = '5571996335109';
 const DEFAULT_MESSAGE = 'Olá! Vi o site de vocês e preciso de orientação jurídica.';
 
 export const FloatingWhatsApp = () => {

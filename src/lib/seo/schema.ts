@@ -9,7 +9,7 @@ export const FIRM = {
   name: "Riccio Advocacia",
   attorney: "Gilberto Riccio",
   oab: "OAB/BA 46.638",
-  telephone: "+55-71-99703-6269",
+  telephone: "+55-71-99633-5109",
   locality: "Salvador",
   region: "BA",
   country: "BR",

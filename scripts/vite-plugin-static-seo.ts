@@ -19,7 +19,7 @@ const OG_IMAGE = `${SITE}/og-image.png`;
 const BRAND = "Riccio Advocacia";
 const LAWYER = "Gilberto Riccio";
 const OAB = "OAB/BA 46.638";
-const WHATSAPP = "5571997036269";
+const WHATSAPP = "5571996335109";
 /** Página do advogado (mesmo endereço de src/data/author.ts). */
 const AUTHOR_ROUTE = "/advogado-gilberto-riccio";
 const AUTHOR_PERSON = {

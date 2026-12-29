@@ -4,6 +4,7 @@ import { Helmet } from "react-helmet-async";
 import { Scale } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import PageTransition from "@/components/motion/PageTransition";
+import { leiaTambemPrecatorio } from "@/data/leia-tambem-precatorio";
 
 // Guia informativo sobre venda (cessão) de precatório + pedido de análise (13/12/2026).
 // Regra ética (Provimento OAB 205/2021; CED arts. 5º, 7º e 39 a 46): a página só informa.
@@ -295,6 +296,19 @@ const VenderPrecatorio = () => (
             </div>
           ))}
         </section>
+
+        <nav aria-label="Leia também" className="space-y-3">
+          <h2 className="text-xl font-semibold">Leia também</h2>
+          <ul className="list-disc pl-6 space-y-1">
+            {leiaTambemPrecatorio("/vender-precatorio-o-que-saber-antes").map((l) => (
+              <li key={l.href}>
+                <Link to={l.href} className="text-primary underline underline-offset-4">
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
 
         <footer className="border-t pt-4 text-sm text-muted-foreground space-y-1">
           <p>Riccio Advocacia. Responsável: Gilberto Riccio, advogado, OAB/BA 46.638.</p>

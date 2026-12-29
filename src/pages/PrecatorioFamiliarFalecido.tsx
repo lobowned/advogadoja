@@ -4,6 +4,7 @@ import { Helmet } from "react-helmet-async";
 import { Scale } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import PageTransition from "@/components/motion/PageTransition";
+import { leiaTambemPrecatorio } from "@/data/leia-tambem-precatorio";
 
 // Guia informativo + pedido de verificação (11/12/2026).
 // Regra ética (Provimento OAB 205/2021 e Anexo Único; CED arts. 7º, 40 VI e 46 p.ú.):
@@ -330,6 +331,19 @@ const PrecatorioFamiliarFalecido = () => (
             </div>
           ))}
         </section>
+
+        <nav aria-label="Leia também" className="space-y-3">
+          <h2 className="text-xl font-semibold">Leia também</h2>
+          <ul className="list-disc pl-6 space-y-1">
+            {leiaTambemPrecatorio("/como-conferir-precatorio-de-familiar-falecido").map((l) => (
+              <li key={l.href}>
+                <Link to={l.href} className="text-primary underline underline-offset-4">
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
 
         <footer className="border-t pt-4 text-sm text-muted-foreground space-y-1">
           <p>Riccio Advocacia. Responsável: Gilberto Riccio, advogado, OAB/BA 46.638.</p>

@@ -643,6 +643,7 @@ async function loadData(root: string) {
     return {
       home: await load("src/data/home-content.ts"),
       guias: await load("src/data/guias.ts"),
+      leiaTambem: await load("src/data/leia-tambem-precatorio.ts"),
       local: await load("src/data/local-pages.ts"),
       niches: await load("src/data/niche-pages.ts"),
       articles: await load("src/data/blog-articles.ts"),
@@ -1436,6 +1437,10 @@ function buildPages(d: Awaited<ReturnType<typeof loadData>>, baseTitle: string, 
       html: corpo,
       sections: info.rights.length ? [{ h2: info.rightsTitle, paragraphs: [], list: info.rights }] : undefined,
       faq: info.faq,
+      // "Leia também" dos guias de precatório, o mesmo bloco que a página React mostra depois das perguntas (item 165)
+      linkGroups: ((d.leiaTambem?.LEIA_TAMBEM_PRECATORIO || []) as { href: string }[]).some((l) => l.href === c.route)
+        ? [{ h2: "Leia também", links: d.leiaTambem.leiaTambemPrecatorio(c.route) }]
+        : undefined,
       links: AREA_LINKS[c.area] || [],
       robots: info.noindex ? "noindex, follow" : undefined,
       jsonLd: [

@@ -2234,11 +2234,13 @@ export const articlesMeta: ArticleMeta[] = [
   "id": "auxilio-reclusao",
   "nicheId": "previdenciario",
   "slug": "auxilio-reclusao",
-  "title": "Auxílio-Reclusão em 2026: Quem Tem Direito, Limite de Renda, Valor e Como Pedir",
-  "excerpt": "O auxílio-reclusão é pago pelo INSS à família do segurado de baixa renda preso em regime fechado. Em 2026, a média salarial do preso nos 12 meses antes da prisão deve ser de até R$ 1.980,38, e o benefício é de R$ 1.621,00.",
-  "metaDescription": "Auxílio-reclusão em 2026: limite de renda de R$ 1.980,38, valor de R$ 1.621,00, 24 contribuições, regime fechado e como pedir no Meu INSS.",
+  "title": "Auxílio-Reclusão 2027: Valor, Limite de Renda, Quem Tem Direito e Como Pedir",
+  "excerpt": "O auxílio-reclusão é pago pelo INSS à família do segurado de baixa renda preso em regime fechado. A partir de 1º de janeiro de 2027, o benefício é de R$ 1.743,00, um salário mínimo; em 2026, era R$ 1.621,00, com limite de renda do preso de R$ 1.980,38.",
+  "metaDescription": "Auxílio-reclusão: R$ 1.743,00 a partir de 1º/1/2027 (R$ 1.621,00 em 2026), limite de renda, 24 contribuições, regime fechado e como pedir no Meu INSS.",
   "keywords": [
    "auxílio-reclusão",
+   "auxílio reclusão 2027",
+   "valor auxílio reclusão 2027",
    "auxílio reclusão 2026",
    "auxílio-reclusão quem tem direito",
    "auxílio-reclusão valor",
@@ -2246,8 +2248,8 @@ export const articlesMeta: ArticleMeta[] = [
    "auxílio-reclusão regime semiaberto",
    "como pedir auxílio-reclusão"
   ],
-  "updatedAt": "2026-11-09",
-  "readingTime": 10,
+  "updatedAt": "2026-12-28",
+  "readingTime": 11,
   "documentsCount": 6
  },
  {

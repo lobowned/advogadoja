@@ -14,16 +14,16 @@ O que espera você:
   - os 12 posts do blog com o texto limpo para quem lê sem JavaScript (antes saíam as marcas do código no meio do texto).
   - /advogado-trabalhista com título próprio ("Advogado Trabalhista na Bahia"); antes tinha o mesmo título de /advogado-trabalhista-online e as duas disputavam a mesma busca.
   - home com 12 artigos em destaque (eram 4), incluindo os 7 de trabalhista e INSS de 14/12: a home é a página que o Google mais visita e não levava a eles.
-  - páginas mais leves no celular: calculadoras, perguntas, /advogado-trabalhista, /advogado-previdenciario, guias e /artigos deixam de baixar o texto de todos os artigos (277 KB comprimidos); só a página do próprio artigo ainda baixa.
+  - páginas mais leves no celular: calculadoras, perguntas, /advogado-trabalhista, /advogado-previdenciario, guias, /artigos e agora também a página de cada artigo deixam de baixar o texto de todos os artigos (288 KB comprimidos).
   - calculadoras de trabalho, INSS e consumidor passam a mostrar 3 perguntas da área no fim (por um defeito, nunca mostravam nenhuma).
   - salário mínimo de 2027 (R$ 1.743,00, Decreto 13.219/2026): as calculadoras trocam sozinhas à 0h de 1º/1/2027. O teto do INSS e a tabela do seguro-desemprego de 2027 saem em janeiro; eu atualizo quando saírem.
   - artigo de regras de aposentadoria com 2027 na frente (94 e 104 pontos, idade mínima de 60 e 65 anos, tabela ano a ano): é em janeiro que se busca "aposentadoria 2027". O Google tinha visitado a versão de 2026 e não indexou.
   - perícia do INSS com o que fazer na Bahia se negarem (Juizado Federal, as 15 cidades com Justiça Federal no interior) e o valor do auxílio com o mínimo de 2027.
   - artigo novo da licença-paternidade de 10 dias, que começa a valer em 1º/1/2027 (Lei 15.371/2026): quanto mais cedo no ar, melhor, porque a busca por esse assunto cresce na virada do ano.
   - auxílio-acidente reforçado: sequela pequena também dá direito (tese do STJ), CAT quando a empresa se recusa, estabilidade de 12 meses no acidente do trabalho e onde entrar com a ação na Bahia;
-  - artigos abrem mais rápido: quem chega pelo Google não baixa mais o texto de todos os 120 artigos.
   - pergunta "Posso me recusar a fazer hora extra?" reescrita só com o que a CLT diz, com os limites da jornada de 2027.
-- **Proposta (decisão sua): tirar este site do Lovable, como o do CT em 22/12.** Hoje cada melhoria só entra no ar quando você clica em Publicar; em 28/12 ficaram 19 envios esperando (o site no ar é o de 16/12). No Cloudflare grátis, ligado ao GitHub, cada envio já publica sozinho em cerca de 2 minutos, o selo "Edit with Lovable" sai e os redirecionamentos viram 301 de verdade (melhor para o Google). O domínio continua seu, no mesmo lugar. Precisa do seu OK e do seu login no Cloudflare e no Lovable; a troca é de madrugada, com até 1 hora de erro intermitente (lição do CT).
+  - auxílio-reclusão com o valor de 2027 (R$ 1.743,00, um salário mínimo).
+- **Proposta (decisão sua): tirar este site do Lovable, como o do CT em 22/12.** Hoje cada melhoria só entra no ar quando você clica em Publicar; em 28/12 ficaram 27 envios esperando (o site no ar é o de 16/12). No Cloudflare grátis, ligado ao GitHub, cada envio já publica sozinho em cerca de 2 minutos, o selo "Edit with Lovable" sai e os redirecionamentos viram 301 de verdade (melhor para o Google). O domínio continua seu, no mesmo lugar. Precisa do seu OK e do seu login no Cloudflare e no Lovable; a troca é de madrugada, com até 1 hora de erro intermitente (lição do CT).
 - **Links de fora** (é o que mais faz o Google visitar um domínio novo; só você pode criar):
   - Instagram @advoga_prev: pôr https://riccioadvocacia.online no link da bio. A bio aparece no Google com "Análise gratuita do seu caso"; no site evitamos a palavra "gratuita" pela regra da OAB que você pediu.
   - Perfis que já aparecem no Google quando se busca "Riccio Advocacia": Correspondentes na Web e Jurídico Certo. Pôr o endereço do site em cada um.
@@ -130,7 +130,8 @@ No JusBrasil, publique 1 artigo por mês (pode ser a versão resumida de um guia
 ## Para decidir
 - Velocidade no celular: os códigos do Google Ads e do GTM pesam uns 490 KB e atrasam a página. Dá para carregá-los alguns segundos depois, mas isso mexe na medição dos anúncios. Só faço com o seu "pode".
 - Página do advogado (/advogado-gilberto-riccio): se tiver perfil profissional no LinkedIn, no JusBrasil ou no Instagram, me passe os endereços para ligar à página (o Google usa isso para confirmar quem é o autor).
-- Horário de atendimento: a página inicial diz seg–sex 8h–20h e a área do INSS (/prev) diz 9h–18h. Qual vale?
+- Horário de atendimento: a página inicial diz seg–sex 8h–20h, a área do INSS (/prev) diz 9h–18h e a /prev/invalidez diz 8h–18h. Qual vale?
+- A imagem do topo da /riccioadvocacia (a página do anúncio) traz o lema "Direitos. Dignidade. Resultados.". O Provimento 205/2021 veda prometer resultado; "Resultados" solto num lema pode ser lido assim. Se quiser, troco a imagem por uma sem a palavra (é página de anúncio, por isso não mexo sem o seu "pode").
 - O rodapé da página /criminal cita Camaçari; o resto do site cita Salvador.
 - A página /criminal diz que o escritório atua em "tribunais superiores". Se não for o caso, eu tiro.
 

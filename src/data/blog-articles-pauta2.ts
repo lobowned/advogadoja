@@ -1929,17 +1929,21 @@ export const pauta2Articles: BlogArticle[] = [
   // Portaria Interministerial MPS/MF nº 13, de 9/1/2026, art. 5º (DOU de 12/01/2026, seção 1, p. 58).
   // Página do INSS sobre o valor limite (atualizada em 06/02/2026) e serviço "Solicitar Auxílio-Reclusão
   // Urbano" no gov.br (modificado em 12/08/2026): canais, documentos, semiaberto até 17/01/2019, 45 dias.
+  // 28/12/2026: valor de 2027 pelo Decreto 13.219/2026 (salário mínimo de R$ 1.743,00), EC 103/2019, art. 27
+  // (caput e § 1º), e Constituição, art. 201, § 2º, conferidos no Planalto. Limite de renda de 2027: portaria de janeiro.
   // ============================================================
   {
     id: "auxilio-reclusao",
     nicheId: "previdenciario",
     slug: "auxilio-reclusao",
-    title: "Auxílio-Reclusão em 2026: Quem Tem Direito, Limite de Renda, Valor e Como Pedir",
-    metaTitle: "Auxílio-Reclusão 2026: Quem Tem Direito e Como Pedir",
+    title: "Auxílio-Reclusão 2027: Valor, Limite de Renda, Quem Tem Direito e Como Pedir",
+    metaTitle: "Auxílio-Reclusão 2027: Valor, Limite de Renda e Como Pedir",
     metaDescription:
-      "Auxílio-reclusão em 2026: limite de renda de R$ 1.980,38, valor de R$ 1.621,00, 24 contribuições, regime fechado e como pedir no Meu INSS.",
+      "Auxílio-reclusão: R$ 1.743,00 a partir de 1º/1/2027 (R$ 1.621,00 em 2026), limite de renda, 24 contribuições, regime fechado e como pedir no Meu INSS.",
     keywords: [
       "auxílio-reclusão",
+      "auxílio reclusão 2027",
+      "valor auxílio reclusão 2027",
       "auxílio reclusão 2026",
       "auxílio-reclusão quem tem direito",
       "auxílio-reclusão valor",
@@ -1948,16 +1952,16 @@ export const pauta2Articles: BlogArticle[] = [
       "como pedir auxílio-reclusão",
     ],
     excerpt:
-      "O auxílio-reclusão é pago pelo INSS à família do segurado de baixa renda preso em regime fechado. Em 2026, a média salarial do preso nos 12 meses antes da prisão deve ser de até R$ 1.980,38, e o benefício é de R$ 1.621,00.",
+      "O auxílio-reclusão é pago pelo INSS à família do segurado de baixa renda preso em regime fechado. A partir de 1º de janeiro de 2027, o benefício é de R$ 1.743,00, um salário mínimo; em 2026, era R$ 1.621,00, com limite de renda do preso de R$ 1.980,38.",
     content: {
       intro:
-        "Em resumo: o auxílio-reclusão é o benefício do INSS pago aos dependentes de quem foi preso em regime fechado, quando o preso era segurado de baixa renda. Em 2026, a média dos salários de contribuição do preso nos 12 meses anteriores à prisão precisa ser de até R$ 1.980,38, e o benefício é de R$ 1.621,00 por mês, dividido entre os dependentes (Portaria Interministerial MPS/MF nº 13/2026, art. 5º). O preso precisa ter 24 contribuições e não pode receber salário nem outro benefício durante a prisão (art. 80 da Lei 8.213/1991). O pedido é feito pelo Meu INSS, sem ir a uma agência.",
+        "Em resumo: o auxílio-reclusão é o benefício do INSS pago aos dependentes de quem foi preso em regime fechado, quando o preso era segurado de baixa renda. Em 2026, a média dos salários de contribuição do preso nos 12 meses anteriores à prisão precisa ser de até R$ 1.980,38, e o benefício é de R$ 1.621,00 por mês, dividido entre os dependentes (Portaria Interministerial MPS/MF nº 13/2026, art. 5º). A partir de 1º de janeiro de 2027, o valor passa a R$ 1.743,00, o novo salário mínimo (Decreto 13.219/2026), e o limite de renda de 2027 é fixado na portaria anual de reajuste, em janeiro. O preso precisa ter 24 contribuições e não pode receber salário nem outro benefício durante a prisão (art. 80 da Lei 8.213/1991). O pedido é feito pelo Meu INSS, sem ir a uma agência.",
       whatIs:
         "O auxílio-reclusão é um benefício da Previdência Social pago à família, não ao preso. Ele substitui a renda que o segurado levava para casa e segue as regras da pensão por morte (art. 80 da Lei 8.213/1991). Só existe para quem era segurado do INSS na data da prisão: quem contribuía como empregado, doméstico, autônomo, MEI ou facultativo, o segurado especial rural e quem ainda estava no período de graça depois de parar de contribuir. Se o preso nunca contribuiu, a família não tem direito a esse benefício.",
       whenYouHaveRight: [
         "O preso era segurado do INSS na data da prisão, contribuindo ou ainda no período de graça, que em regra dura 12 meses depois da última contribuição (art. 15 da Lei 8.213/1991)",
         "Ele tinha pelo menos 24 contribuições mensais, a carência do benefício (art. 25, IV); quem perdeu a qualidade de segurado e voltou a contribuir precisa de 12 contribuições a partir da volta (art. 27-A)",
-        "A média dos salários de contribuição dos 12 meses anteriores ao mês da prisão foi de até R$ 1.980,38 em 2026, sem contar 13º salário e terço de férias; quem estava sem salário nesse período, mas ainda era segurado, é considerado de baixa renda",
+        "A média dos salários de contribuição dos 12 meses anteriores ao mês da prisão foi de até R$ 1.980,38 em 2026 (para prisões a partir de 1º/1/2027, vale o limite da portaria de reajuste de janeiro de 2027), sem contar 13º salário e terço de férias; quem estava sem salário nesse período, mas ainda era segurado, é considerado de baixa renda",
         "Ele está preso em regime fechado; o regime semiaberto só dá direito para quem foi preso até 17/01/2019",
         "Durante a prisão, ele não recebe salário da empresa nem auxílio por incapacidade, pensão por morte, salário-maternidade, aposentadoria ou abono de permanência",
         "Quem pede é dependente: cônjuge ou companheiro, filho menor de 21 anos ou inválido ou com deficiência e, se não houver nenhum deles, os pais e depois os irmãos nas mesmas condições dos filhos (art. 16)",
@@ -1979,14 +1983,14 @@ export const pauta2Articles: BlogArticle[] = [
             "Os dependentes do segurado do INSS de baixa renda preso em regime fechado: cônjuge ou companheiro e filhos menores de 21 anos ou inválidos ou com deficiência; se não houver nenhum deles, os pais; e, na falta dos pais, os irmãos nas mesmas condições dos filhos (art. 16 da Lei 8.213/1991). Enteado e menor sob tutela ou sob guarda judicial são equiparados a filho, mediante declaração do segurado, se não tiverem como se sustentar (art. 16, § 2º).",
         },
         {
-          question: "Qual o valor do auxílio-reclusão em 2026?",
+          question: "Qual o valor do auxílio-reclusão em 2027?",
           answer:
-            "R$ 1.621,00 por mês, desde 1º de janeiro de 2026 (Portaria Interministerial MPS/MF nº 13/2026, art. 5º). O cálculo segue o da pensão por morte, e o valor não pode passar de um salário mínimo (Emenda Constitucional 103/2019, art. 27, § 1º). Com mais de um dependente, o valor é dividido em partes iguais, e a parte de quem deixa de ter direito passa para os outros (art. 77 da Lei 8.213/1991).",
+            "R$ 1.743,00 por mês a partir de 1º de janeiro de 2027, que é o salário mínimo do ano (Decreto 13.219/2026). Em 2026, era R$ 1.621,00 (Portaria Interministerial MPS/MF nº 13/2026, art. 5º). O cálculo segue o da pensão por morte, e o valor não pode passar de um salário mínimo (Emenda Constitucional 103/2019, art. 27, § 1º); como substitui a renda do segurado, também não fica abaixo dele (Constituição, art. 201, § 2º). Com mais de um dependente, o valor é dividido em partes iguais, e a parte de quem deixa de ter direito passa para os outros (art. 77 da Lei 8.213/1991).",
         },
         {
-          question: "Qual o limite de renda do auxílio-reclusão em 2026?",
+          question: "Qual o limite de renda do auxílio-reclusão?",
           answer:
-            "A média dos salários de contribuição do preso nos 12 meses anteriores ao mês da prisão deve ser de até R$ 1.980,38 (Portaria Interministerial MPS/MF nº 13/2026, art. 5º, parágrafo único). Conta a renda do preso, não a da família (art. 80, §§ 3º e 4º). Segundo o INSS, 13º salário e terço de férias ficam fora da conta, e quem estava sem salário nesse período, mas ainda era segurado, é considerado de baixa renda.",
+            "Em 2026, a média dos salários de contribuição do preso nos 12 meses anteriores ao mês da prisão deve ser de até R$ 1.980,38 (Portaria Interministerial MPS/MF nº 13/2026, art. 5º, parágrafo único). O limite é corrigido todo ano pelo mesmo índice dos benefícios do INSS (Emenda Constitucional 103/2019, art. 27); para prisões a partir de 1º de janeiro de 2027, vale o valor que a portaria de reajuste fixar em janeiro de 2027. Conta a renda do preso, não a da família (art. 80, §§ 3º e 4º). Segundo o INSS, 13º salário e terço de férias ficam fora da conta, e quem estava sem salário nesse período, mas ainda era segurado, é considerado de baixa renda.",
         },
         {
           question: "Preso em regime semiaberto tem direito?",
@@ -2021,23 +2025,23 @@ export const pauta2Articles: BlogArticle[] = [
       ],
       sections: [
         {
-          title: "Requisitos do auxílio-reclusão em 2026",
+          title: "Requisitos do auxílio-reclusão",
           paragraphs: [
-            "São cinco condições ao mesmo tempo: o preso precisa ser segurado do INSS na data da prisão; ter 24 contribuições mensais; ser de baixa renda, com média dos salários de contribuição dos 12 meses anteriores à prisão de até R$ 1.980,38; estar em regime fechado; e não receber salário nem outro benefício do INSS durante a prisão (arts. 25, IV, e 80 da Lei 8.213/1991 e Portaria Interministerial MPS/MF nº 13/2026).",
+            "São cinco condições ao mesmo tempo: o preso precisa ser segurado do INSS na data da prisão; ter 24 contribuições mensais; ser de baixa renda, com média dos salários de contribuição dos 12 meses anteriores à prisão de até R$ 1.980,38 em 2026 (o limite de 2027 sai na portaria de janeiro); estar em regime fechado; e não receber salário nem outro benefício do INSS durante a prisão (arts. 25, IV, e 80 da Lei 8.213/1991 e Portaria Interministerial MPS/MF nº 13/2026).",
             "Quem já tinha parado de contribuir ainda pode gerar o benefício se estava no período de graça, que em regra vai até 12 meses depois da última contribuição e pode chegar a 24 ou 36 meses em alguns casos (art. 15). Se a qualidade de segurado foi perdida e a pessoa voltou a contribuir, a lei exige 12 contribuições a partir da volta (art. 27-A).",
           ],
         },
         {
           title: "Como o INSS confere a baixa renda",
           paragraphs: [
-            "O INSS faz a média dos salários de contribuição do preso nos 12 meses anteriores ao mês da prisão (art. 80, § 4º). Conta a renda de quem foi preso, não a dos dependentes. Em 2026, a média precisa ser igual ou menor que R$ 1.980,38; em 2025, o limite era R$ 1.906,04.",
+            "O INSS faz a média dos salários de contribuição do preso nos 12 meses anteriores ao mês da prisão (art. 80, § 4º). Conta a renda de quem foi preso, não a dos dependentes. Em 2026, a média precisa ser igual ou menor que R$ 1.980,38; em 2025, o limite era R$ 1.906,04. O limite é corrigido pelo mesmo índice dos benefícios do INSS (Emenda Constitucional 103/2019, art. 27), e o de 2027 sai na portaria de reajuste publicada em janeiro.",
             "Segundo a página oficial do INSS, 13º salário e terço de férias não entram na média. Se a pessoa não teve salário de contribuição nesses 12 meses, por estar desempregada, mas ainda tinha qualidade de segurado, ela é considerada de baixa renda. Quem recebeu auxílio por incapacidade nesse período tem esses meses contados pelo valor que serviu de base para o benefício (art. 80, § 6º).",
           ],
         },
         {
           title: "Valor e divisão entre os dependentes",
           paragraphs: [
-            "Em 2026, o auxílio-reclusão é de R$ 1.621,00 por mês (Portaria Interministerial MPS/MF nº 13/2026, art. 5º). A Emenda Constitucional 103/2019 manda calcular o benefício como a pensão por morte e proíbe que ele passe de um salário mínimo (art. 27, § 1º).",
+            "A partir de 1º de janeiro de 2027, o auxílio-reclusão é de R$ 1.743,00 por mês, o novo salário mínimo (Decreto 13.219/2026); em 2026, era R$ 1.621,00 (Portaria Interministerial MPS/MF nº 13/2026, art. 5º). A Emenda Constitucional 103/2019 manda calcular o benefício como a pensão por morte e proíbe que ele passe de um salário mínimo (art. 27, § 1º), e a Constituição proíbe que benefício que substitui a renda do segurado fique abaixo do mínimo (art. 201, § 2º): por isso o valor acompanha o salário mínimo.",
             "Havendo mais de um dependente, o valor é dividido em partes iguais. Quando um deles perde o direito, como o filho que completa 21 anos sem ser inválido nem ter deficiência, a parte dele passa para os demais (art. 77 da Lei 8.213/1991).",
           ],
         },
@@ -2058,6 +2062,6 @@ export const pauta2Articles: BlogArticle[] = [
       ],
     },
     relatedActions: ["pensao-morte", "bpc-loas"],
-    updatedAt: "2026-11-09",
+    updatedAt: "2026-12-28",
   },
 ];

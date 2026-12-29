@@ -10,6 +10,7 @@ Diagnóstico: o Google conhece as 373 páginas, mas só tem 12 indexadas e deu 8
 Medido em 29/12/2026 03h47: o Google rastreou /advogado-trabalhista na hora do pedido de indexação e recusou de novo ("Rastreada, mas não indexada"). Ele leu a versão que está no ar, de 16/12; as melhorias desta lista estão só no GitHub.
 
 O que espera você:
+- **Antes de publicar, uma escolha (achado de 29/12, 8h):** o espaço do Lovable está sem créditos. Publicar assim recoloca o selo "Edit with Lovable" no rodapé de todas as páginas, como aconteceu no site do CT em 22/12, e o aviso não cancela a publicação. Por isso eu não clico em Publicar enquanto estiver assim. Há dois caminhos: regularizar o plano do Lovable e publicar, ou tirar o site do Lovable como foi feito com o site do CT (Cloudflare ligada ao GitHub: cada gravação entra no ar sozinha, sem botão, sem crédito e sem selo). Recomendo o segundo. O levantamento e o passo a passo estão em _planos/SAIR-DO-LOVABLE.md; eu preparo a configuração e testo antes, e a troca dos servidores de nome se faz de madrugada, porque o site do CT teve cerca de 1 hora de erro intermitente depois da troca.
 - **Publicar** (Lovable: Publicar no topo e depois o botão azul Publicar alterações; eu publico se você disser "publique"):
   - artigo da escala 6x1 atualizado para as 42 horas em vigor, com a decisão do STF de 15/12 e o Decreto 13.173/2026 (o texto no ar ainda fala da mudança no futuro).
   - sitemap e RSS novos: 9 páginas de trabalhista e INSS criadas em 14/12 estão no ar, mas o Google não as recebe pelo sitemap publicado.

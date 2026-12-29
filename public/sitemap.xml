@@ -1302,7 +1302,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- ===== PERGUNTAS FREQUENTES (FAQs) (34 URLs) ===== -->
+  <!-- ===== PERGUNTAS FREQUENTES (FAQs) (36 URLs) ===== -->
   <url>
     <loc>https://riccioadvocacia.online/perguntas/quanto-tempo-para-entrar-com-processo-trabalhista</loc>
     <changefreq>monthly</changefreq>
@@ -1419,6 +1419,11 @@
     <priority>0.65</priority>
   </url>
   <url>
+    <loc>https://riccioadvocacia.online/perguntas/cobranca-indevida-devolucao-em-dobro</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
     <loc>https://riccioadvocacia.online/perguntas/vara-trabalho-salvador-endereco</loc>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
@@ -1465,6 +1470,11 @@
   </url>
   <url>
     <loc>https://riccioadvocacia.online/perguntas/direitos-trabalhadores-turismo-ilheus</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://riccioadvocacia.online/perguntas/fraude-bancaria-ilheus</loc>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>

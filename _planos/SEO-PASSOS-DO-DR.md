@@ -11,6 +11,11 @@ O que espera você:
   - sitemap e RSS novos: 9 páginas de trabalhista e INSS criadas em 14/12 estão no ar, mas o Google não as recebe pelo sitemap publicado.
   - calculadora de horas extras com a jornada de 42 horas (divisor 210, Decreto 13.173/2026) e textos de horas extras e adicional noturno com o divisor novo.
   - 117 páginas fora do foco (perguntas de consumidor, família, cível e penal; áreas por cidade fora de Salvador; artigos de consumidor por cidade) saem do Google com noindex e do sitemap, para o Google gastar a visita com trabalhista e INSS. Continuam no ar. Volta atrás em minutos se quiser.
+- **Links de fora** (é o que mais faz o Google visitar um domínio novo; só você pode criar):
+  - Instagram @advoga_prev: pôr https://riccioadvocacia.online no link da bio. A bio aparece no Google com "Análise gratuita do seu caso"; no site evitamos a palavra "gratuita" pela regra da OAB que você pediu.
+  - Perfis que já aparecem no Google quando se busca "Riccio Advocacia": Correspondentes na Web e Jurídico Certo. Pôr o endereço do site em cada um.
+  - JusBrasil e LinkedIn: perfil com o site (o texto de apresentação está na seção 4, abaixo).
+  - O Perfil da Empresa no Google está certo: verificado e com o site. Nada a fazer nele.
 - **Bing Webmaster**: está deslogado no Chrome e o login é seu. Basta entrar uma vez em bing.com/webmasters com a sua conta; depois eu meço e mando os 100 endereços por dia.
 
 ## 0. Dados de clientes: RESOLVIDO (07/11)

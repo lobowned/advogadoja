@@ -3,16 +3,17 @@
 // para o Google concentrar a visita nas páginas do foco. Lista do inventário de 28/12/2026
 // (_planos/INVENTARIO-PAGINAS.md, todas com menos de 500 palavras de texto principal, salvo os artigos
 // locais, decididos juntos). Ficaram fora da lista: as páginas de área de Salvador, a pergunta da troca
-// sem nota fiscal e o artigo do plano de saúde em Camaçari (os dois tiveram visitas) e as liminares.
+// sem nota fiscal e o artigo do plano de saúde em Camaçari (os dois tiveram visitas), as liminares e as
+// 12 páginas que o Google já tinha indexado em 28/12/2026 (entre elas, as perguntas da cobrança indevida
+// em dobro e da fraude bancária em Ilhéus).
 // Reversível: tirar o endereço daqui, rodar scripts/generate-sitemap.ts e publicar.
 export const NOINDEX_PATHS: ReadonlySet<string> = new Set([
-  // Perguntas de consumidor, cível, família e penal (82)
+  // Perguntas de consumidor, cível, família e penal (80)
   "/perguntas/atraso-entrega-produto-comprado-online",
   "/perguntas/bagagem-extraviada-indenizacao",
   "/perguntas/bagagem-extraviada-quanto-receber",
   "/perguntas/cartao-clonado-quem-paga",
   "/perguntas/cobranca-divida-prescrita-prazo",
-  "/perguntas/cobranca-indevida-devolucao-em-dobro",
   "/perguntas/cobranca-indevida-feira-santana",
   "/perguntas/cobranca-indevida-juazeiro-bahia",
   "/perguntas/como-calcular-pensao-alimenticia",
@@ -28,7 +29,6 @@ export const NOINDEX_PATHS: ReadonlySet<string> = new Set([
   "/perguntas/divorcio-cartorio-salvador",
   "/perguntas/empresa-pode-cobrar-taxa-cancelamento",
   "/perguntas/fiador-pode-sair-contrato-aluguel",
-  "/perguntas/fraude-bancaria-ilheus",
   "/perguntas/fui-chamado-delegacia-preciso-advogado",
   "/perguntas/garantia-produto-prazo-legal",
   "/perguntas/golpe-pix-banco-devolve-dinheiro",

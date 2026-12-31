@@ -2,8 +2,9 @@ import { useState } from "react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
-import { Scale, Info } from "lucide-react";
-import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
+import { Scale } from "lucide-react";
+import { TooltipProvider } from "@/components/ui/tooltip";
+import AjudaCampo from "./AjudaCampo";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import CalculatorResult from "./CalculatorResult";
 import CalculatorDisclaimer from "./CalculatorDisclaimer";
@@ -100,14 +101,7 @@ const MoralDamagesCalculator = () => {
           <div className="space-y-2">
             <div className="flex items-center gap-2">
               <Label>Tipo de Dano</Label>
-              <Tooltip>
-                <TooltipTrigger>
-                  <Info className="w-4 h-4 text-muted-foreground" />
-                </TooltipTrigger>
-                <TooltipContent>
-                  <p className="max-w-xs">Selecione o tipo de situação que causou o dano</p>
-                </TooltipContent>
-              </Tooltip>
+              <AjudaCampo><p className="max-w-xs">Selecione o tipo de situação que causou o dano</p></AjudaCampo>
             </div>
             <Select value={tipoDano} onValueChange={setTipoDano}>
               <SelectTrigger>
@@ -127,14 +121,7 @@ const MoralDamagesCalculator = () => {
           <div className="space-y-2">
             <div className="flex items-center gap-2">
               <Label>Gravidade</Label>
-              <Tooltip>
-                <TooltipTrigger>
-                  <Info className="w-4 h-4 text-muted-foreground" />
-                </TooltipTrigger>
-                <TooltipContent>
-                  <p className="max-w-xs">Intensidade do dano sofrido</p>
-                </TooltipContent>
-              </Tooltip>
+              <AjudaCampo><p className="max-w-xs">Intensidade do dano sofrido</p></AjudaCampo>
             </div>
             <Select value={gravidade} onValueChange={setGravidade}>
               <SelectTrigger>
@@ -152,14 +139,7 @@ const MoralDamagesCalculator = () => {
           <div className="space-y-2">
             <div className="flex items-center gap-2">
               <Label>Repercussão</Label>
-              <Tooltip>
-                <TooltipTrigger>
-                  <Info className="w-4 h-4 text-muted-foreground" />
-                </TooltipTrigger>
-                <TooltipContent>
-                  <p className="max-w-xs">Alcance do dano na sua vida</p>
-                </TooltipContent>
-              </Tooltip>
+              <AjudaCampo><p className="max-w-xs">Alcance do dano na sua vida</p></AjudaCampo>
             </div>
             <Select value={repercussao} onValueChange={setRepercussao}>
               <SelectTrigger>
@@ -177,14 +157,7 @@ const MoralDamagesCalculator = () => {
           <div className="space-y-2">
             <div className="flex items-center gap-2">
               <Label>Causador do Dano</Label>
-              <Tooltip>
-                <TooltipTrigger>
-                  <Info className="w-4 h-4 text-muted-foreground" />
-                </TooltipTrigger>
-                <TooltipContent>
-                  <p className="max-w-xs">Quem causou o dano afeta o valor da indenização</p>
-                </TooltipContent>
-              </Tooltip>
+              <AjudaCampo><p className="max-w-xs">Quem causou o dano afeta o valor da indenização</p></AjudaCampo>
             </div>
             <Select value={causador} onValueChange={setCausador}>
               <SelectTrigger>

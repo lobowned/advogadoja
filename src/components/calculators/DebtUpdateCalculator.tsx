@@ -3,8 +3,9 @@ import { useState } from "react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
-import { TrendingUp, Info } from "lucide-react";
-import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
+import { TrendingUp } from "lucide-react";
+import { TooltipProvider } from "@/components/ui/tooltip";
+import AjudaCampo from "./AjudaCampo";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import CalculatorInput from "./CalculatorInput";
 import CalculatorResult from "./CalculatorResult";
@@ -122,14 +123,7 @@ const DebtUpdateCalculator = () => {
           <div className="space-y-2">
             <div className="flex items-center gap-2">
               <Label>Índice de Correção</Label>
-              <Tooltip>
-                <TooltipTrigger>
-                  <Info className="w-4 h-4 text-muted-foreground" />
-                </TooltipTrigger>
-                <TooltipContent>
-                  <p className="max-w-xs">Índice utilizado para atualizar o valor da dívida</p>
-                </TooltipContent>
-              </Tooltip>
+              <AjudaCampo><p className="max-w-xs">Índice utilizado para atualizar o valor da dívida</p></AjudaCampo>
             </div>
             <Select value={indice} onValueChange={setIndice}>
               <SelectTrigger>

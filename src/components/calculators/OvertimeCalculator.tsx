@@ -3,8 +3,9 @@ import { useState } from "react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
-import { Clock, Info } from "lucide-react";
-import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
+import { Clock } from "lucide-react";
+import { TooltipProvider } from "@/components/ui/tooltip";
+import AjudaCampo from "./AjudaCampo";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Switch } from "@/components/ui/switch";
 import CalculatorInput from "./CalculatorInput";
@@ -101,14 +102,7 @@ const OvertimeCalculator = () => {
           <div className="space-y-2">
             <div className="flex items-center gap-2">
               <Label>Jornada semanal na época das horas extras</Label>
-              <Tooltip>
-                <TooltipTrigger>
-                  <Info className="w-4 h-4 text-muted-foreground" />
-                </TooltipTrigger>
-                <TooltipContent>
-                  <p className="max-w-xs">Define o divisor do salário: 220 para 44 horas, 210 para 42 horas e 200 para 40 horas (Decreto 13.173/2026)</p>
-                </TooltipContent>
-              </Tooltip>
+              <AjudaCampo><p className="max-w-xs">Define o divisor do salário: 220 para 44 horas, 210 para 42 horas e 200 para 40 horas (Decreto 13.173/2026)</p></AjudaCampo>
             </div>
             <Select value={jornada} onValueChange={setJornada}>
               <SelectTrigger>
@@ -161,14 +155,7 @@ const OvertimeCalculator = () => {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <Label htmlFor="noturno">Trabalhou à noite (22h-5h)?</Label>
-              <Tooltip>
-                <TooltipTrigger>
-                  <Info className="w-4 h-4 text-muted-foreground" />
-                </TooltipTrigger>
-                <TooltipContent>
-                  <p className="max-w-xs">Adicional de 20% sobre as horas noturnas</p>
-                </TooltipContent>
-              </Tooltip>
+              <AjudaCampo><p className="max-w-xs">Adicional de 20% sobre as horas noturnas</p></AjudaCampo>
             </div>
             <Switch
               id="noturno"
@@ -180,14 +167,7 @@ const OvertimeCalculator = () => {
           <div className="space-y-2">
             <div className="flex items-center gap-2">
               <Label>Banco de Horas</Label>
-              <Tooltip>
-                <TooltipTrigger>
-                  <Info className="w-4 h-4 text-muted-foreground" />
-                </TooltipTrigger>
-                <TooltipContent>
-                  <p className="max-w-xs">Banco de horas sem acordo válido pode mudar o cálculo das horas extras</p>
-                </TooltipContent>
-              </Tooltip>
+              <AjudaCampo><p className="max-w-xs">Banco de horas sem acordo válido pode mudar o cálculo das horas extras</p></AjudaCampo>
             </div>
             <Select value={bancodeHoras} onValueChange={setBancoDeHoras}>
               <SelectTrigger>

@@ -2,8 +2,9 @@ import { useState } from "react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
-import { Stethoscope, Info, FileWarning, AlertTriangle, Clock, CheckCircle } from "lucide-react";
-import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
+import { Stethoscope, FileWarning, AlertTriangle, Clock, CheckCircle } from "lucide-react";
+import { TooltipProvider } from "@/components/ui/tooltip";
+import AjudaCampo from "./AjudaCampo";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Badge } from "@/components/ui/badge";
@@ -206,14 +207,7 @@ const LiminarCirurgiaCalculator = () => {
           <div className="space-y-2">
             <div className="flex items-center gap-2">
               <Label>Tipo de cirurgia negada</Label>
-              <Tooltip>
-                <TooltipTrigger>
-                  <Info className="w-4 h-4 text-muted-foreground" />
-                </TooltipTrigger>
-                <TooltipContent>
-                  <p className="max-w-xs">Cada tipo de cirurgia tem taxa de sucesso diferente</p>
-                </TooltipContent>
-              </Tooltip>
+              <AjudaCampo><p className="max-w-xs">Cada tipo de cirurgia tem taxa de sucesso diferente</p></AjudaCampo>
             </div>
             <Select value={tipoCirurgia} onValueChange={setTipoCirurgia}>
               <SelectTrigger>

@@ -2,8 +2,9 @@ import { useState } from "react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
-import { Shield, Info, FileWarning } from "lucide-react";
-import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
+import { Shield, FileWarning } from "lucide-react";
+import { TooltipProvider } from "@/components/ui/tooltip";
+import AjudaCampo from "./AjudaCampo";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Checkbox } from "@/components/ui/checkbox";
 import CalculatorInput from "./CalculatorInput";
@@ -153,14 +154,7 @@ const FraudeBancariaCalculator = () => {
           <div className="space-y-2">
             <div className="flex items-center gap-2">
               <Label>Qual tipo de fraude?</Label>
-              <Tooltip>
-                <TooltipTrigger>
-                  <Info className="w-4 h-4 text-muted-foreground" />
-                </TooltipTrigger>
-                <TooltipContent>
-                  <p className="max-w-xs">Selecione o tipo de golpe ou fraude que sofreu</p>
-                </TooltipContent>
-              </Tooltip>
+              <AjudaCampo><p className="max-w-xs">Selecione o tipo de golpe ou fraude que sofreu</p></AjudaCampo>
             </div>
             <Select value={tipoFraude} onValueChange={setTipoFraude}>
               <SelectTrigger>

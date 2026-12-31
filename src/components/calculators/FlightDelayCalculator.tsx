@@ -2,8 +2,9 @@ import { useState } from "react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
-import { Plane, Info, AlertTriangle } from "lucide-react";
-import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
+import { Plane, AlertTriangle } from "lucide-react";
+import { TooltipProvider } from "@/components/ui/tooltip";
+import AjudaCampo from "./AjudaCampo";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Checkbox } from "@/components/ui/checkbox";
 import CalculatorResult from "./CalculatorResult";
@@ -148,14 +149,7 @@ const FlightDelayCalculator = () => {
           <div className="space-y-2">
             <div className="flex items-center gap-2">
               <Label>Qual foi o problema?</Label>
-              <Tooltip>
-                <TooltipTrigger>
-                  <Info className="w-4 h-4 text-muted-foreground" />
-                </TooltipTrigger>
-                <TooltipContent>
-                  <p className="max-w-xs">Selecione o tipo de problema que você enfrentou</p>
-                </TooltipContent>
-              </Tooltip>
+              <AjudaCampo><p className="max-w-xs">Selecione o tipo de problema que você enfrentou</p></AjudaCampo>
             </div>
             <Select value={tipoProblema} onValueChange={setTipoProblema}>
               <SelectTrigger>
@@ -173,14 +167,7 @@ const FlightDelayCalculator = () => {
           <div className="space-y-2">
             <div className="flex items-center gap-2">
               <Label>Quanto tempo de atraso/espera?</Label>
-              <Tooltip>
-                <TooltipTrigger>
-                  <Info className="w-4 h-4 text-muted-foreground" />
-                </TooltipTrigger>
-                <TooltipContent>
-                  <p className="max-w-xs">Tempo entre o horário previsto e a chegada real</p>
-                </TooltipContent>
-              </Tooltip>
+              <AjudaCampo><p className="max-w-xs">Tempo entre o horário previsto e a chegada real</p></AjudaCampo>
             </div>
             <Select value={tempoAtraso} onValueChange={setTempoAtraso}>
               <SelectTrigger>

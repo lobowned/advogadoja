@@ -1,8 +1,7 @@
 import { useState } from "react";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import { HelpCircle } from "lucide-react";
+import AjudaCampo from "./AjudaCampo";
 
 interface CalculatorInputProps {
   id: string;
@@ -76,14 +75,7 @@ const CalculatorInput = ({
           {label}
         </Label>
         {tooltip && (
-          <Tooltip>
-            <TooltipTrigger asChild>
-              <HelpCircle className="w-4 h-4 text-muted-foreground cursor-help" />
-            </TooltipTrigger>
-            <TooltipContent className="max-w-[250px]">
-              <p className="text-sm">{tooltip}</p>
-            </TooltipContent>
-          </Tooltip>
+          <AjudaCampo campo={label}><p className="text-sm">{tooltip}</p></AjudaCampo>
         )}
       </div>
       <Input

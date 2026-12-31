@@ -1,5 +1,8 @@
-import { useQuery } from "@tanstack/react-query";
+import { QueryClient, useQuery } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
+
+// Fica aqui, e não no App: só as páginas de notícias e de artigos usam, e as outras não precisam baixar.
+const clienteDeNoticias = new QueryClient();
 
 export interface NewsArticle {
   id: string;
@@ -56,7 +59,7 @@ export const useNews = (options: UseNewsOptions = {}) => {
       return data as NewsArticle[];
     },
     staleTime: 5 * 60 * 1000, // 5 minutes
-  });
+  }, clienteDeNoticias);
 };
 
 export const useRecentNews = (limit = 5) => {
@@ -78,7 +81,7 @@ export const useRecentNews = (limit = 5) => {
       return data as NewsArticle[];
     },
     staleTime: 5 * 60 * 1000,
-  });
+  }, clienteDeNoticias);
 };
 
 export const useNewsByNiche = () => {
@@ -111,5 +114,5 @@ export const useNewsByNiche = () => {
       return grouped;
     },
     staleTime: 5 * 60 * 1000,
-  });
+  }, clienteDeNoticias);
 };

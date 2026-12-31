@@ -1,8 +1,6 @@
 import React, { Suspense } from "react";
-import { Toaster } from "@/components/ui/toaster";
-import { Toaster as Sonner } from "@/components/ui/sonner";
+import AvisosNaTela from "@/components/AvisosNaTela";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   BrowserRouter,
   Routes,
@@ -95,8 +93,6 @@ import {
 // Components
 import { FloatingWhatsApp } from "./components/FloatingWhatsApp";
 import TemaDaRota from "./components/TemaDaRota";
-
-const queryClient = new QueryClient();
 
 /**
  * Esconde o FloatingWhatsApp original quando o usuário está
@@ -425,12 +421,10 @@ const AnimatedRoutes = () => {
 const App = () => (
   <React.StrictMode>
     <HelmetProvider>
-      <QueryClientProvider client={queryClient}>
         <LazyMotion features={domAnimation}>
           <TooltipProvider>
             <LawyerPresenceProvider>
-              <Toaster />
-              <Sonner />
+              <AvisosNaTela />
               <BrowserRouter
                 future={{ v7_startTransition: true, v7_relativeSplatPath: true }}
               >
@@ -441,7 +435,6 @@ const App = () => (
             </LawyerPresenceProvider>
           </TooltipProvider>
         </LazyMotion>
-      </QueryClientProvider>
     </HelmetProvider>
   </React.StrictMode>
 );

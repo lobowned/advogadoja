@@ -66,7 +66,7 @@ const CalculadoraTrabalhista = () => {
 
             <div className="flex flex-col md:flex-row gap-8 items-start">
               <div className="flex-1">
-                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-500 flex items-center justify-center mb-6">
+                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-500 hidden md:flex items-center justify-center mb-6">
                   <Briefcase className="w-8 h-8 text-white" />
                 </div>
                 <h1 className="text-3xl md:text-4xl font-bold mb-4">
@@ -77,7 +77,7 @@ const CalculadoraTrabalhista = () => {
                   O resultado é uma simulação, não um valor garantido.
                 </p>
 
-                <div className="flex flex-wrap gap-3 mb-6">
+                <div className="hidden md:flex flex-wrap gap-3 mb-6">
                   {["Aviso Prévio", "FGTS + 40%", "13º Salário", "Férias + 1/3", "Multas CLT"].map((item) => (
                     <span 
                       key={item}
@@ -90,7 +90,7 @@ const CalculadoraTrabalhista = () => {
                 </div>
               </div>
 
-              <Card className="p-4 bg-amber-50 dark:bg-amber-950/30 border-amber-200 dark:border-amber-800 md:max-w-xs">
+              <Card className="hidden md:block p-4 bg-amber-50 dark:bg-amber-950/30 border-amber-200 dark:border-amber-800 md:max-w-xs">
                 <h3 className="font-semibold text-amber-800 dark:text-amber-200 mb-2">
                   Dica Importante
                 </h3>
@@ -108,6 +108,16 @@ const CalculadoraTrabalhista = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto">
               <LaborCalculator />
+              {/* No celular a dica vem depois da conta, para o primeiro campo aparecer logo */}
+              <Card className="md:hidden mt-6 p-4 bg-amber-50 dark:bg-amber-950/30 border-amber-200 dark:border-amber-800">
+                <h3 className="font-semibold text-amber-800 dark:text-amber-200 mb-2">
+                  Dica Importante
+                </h3>
+                <p className="text-sm text-amber-700 dark:text-amber-300">
+                  Guarde todos os documentos: contracheques, carteira de trabalho, termo de rescisão 
+                  e comprovantes de depósito do FGTS.
+                </p>
+              </Card>
             </div>
           </div>
         </section>

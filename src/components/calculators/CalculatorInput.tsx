@@ -88,6 +88,8 @@ const CalculatorInput = ({
       </div>
       <Input
         id={id}
+        inputMode={type === "text" ? undefined : "numeric"} // valor e número: abre o teclado numérico no celular
+        autoComplete="off"
         value={displayValue}
         onChange={handleChange}
         placeholder={placeholder}

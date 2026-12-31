@@ -61,7 +61,7 @@ const CalculadoraPensao = () => {
 
             <div className="flex flex-col md:flex-row gap-8 items-start">
               <div className="flex-1">
-                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-amber-500 to-amber-500 flex items-center justify-center mb-6">
+                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-amber-500 to-amber-500 hidden md:flex items-center justify-center mb-6">
                   <Users className="w-8 h-8 text-white" />
                 </div>
                 <h1 className="text-3xl md:text-4xl font-bold mb-4">
@@ -72,7 +72,7 @@ const CalculadoraPensao = () => {
                   e nas necessidades dos dependentes.
                 </p>
 
-                <div className="flex flex-wrap gap-3 mb-6">
+                <div className="hidden md:flex flex-wrap gap-3 mb-6">
                   {["% sobre Renda", "Múltiplos Filhos", "Custos Especiais", "13ª Pensão", "Valor Anual"].map((item) => (
                     <span 
                       key={item}
@@ -85,7 +85,7 @@ const CalculadoraPensao = () => {
                 </div>
               </div>
 
-              <Card className="p-4 bg-amber-50 dark:bg-amber-950/30 border-amber-200 dark:border-amber-800 md:max-w-xs">
+              <Card className="hidden md:block p-4 bg-amber-50 dark:bg-amber-950/30 border-amber-200 dark:border-amber-800 md:max-w-xs">
                 <h3 className="font-semibold text-amber-800 dark:text-amber-200 mb-2">
                   Você Sabia?
                 </h3>
@@ -103,6 +103,16 @@ const CalculadoraPensao = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto">
               <AlimonyCalculator />
+              {/* No celular a dica vem depois da conta, para o primeiro campo aparecer logo */}
+              <Card className="md:hidden mt-6 p-4 bg-amber-50 dark:bg-amber-950/30 border-amber-200 dark:border-amber-800">
+                <h3 className="font-semibold text-amber-800 dark:text-amber-200 mb-2">
+                  Você Sabia?
+                </h3>
+                <p className="text-sm text-amber-700 dark:text-amber-300">
+                  A pensão alimentícia é um direito constitucional. Mesmo desempregado, 
+                  o alimentante deve contribuir com base no salário mínimo.
+                </p>
+              </Card>
             </div>
           </div>
         </section>

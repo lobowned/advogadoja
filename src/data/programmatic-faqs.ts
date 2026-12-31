@@ -1,3 +1,4 @@
+import { buscarArtigos } from "../lib/busca-artigos";
 // Programmatic FAQs for SEO - Each question becomes its own indexable page
 
 export interface ProgrammaticFAQ {
@@ -5056,10 +5057,12 @@ export function getAllFAQSlugs(): string[] {
 }
 
 export function searchFAQs(query: string): ProgrammaticFAQ[] {
-  const normalizedQuery = query.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  return programmaticFAQs.filter(faq => {
-    const normalizedQuestion = faq.question.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-    const normalizedKeywords = faq.keywords.join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-    return normalizedQuestion.includes(normalizedQuery) || normalizedKeywords.includes(normalizedQuery);
-  });
+  const buscaveis = programmaticFAQs.map((faq) => ({
+    faq,
+    title: faq.question,
+    keywords: faq.keywords,
+    excerpt: faq.answer,
+    metaDescription: faq.metaDescription ?? "",
+  }));
+  return buscarArtigos(buscaveis, query, 30).map((b) => b.faq);
 }

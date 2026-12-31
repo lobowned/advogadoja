@@ -50,9 +50,8 @@ const FAQIndex = () => {
       faqs = searchFAQs(searchQuery);
       if (selectedArea) {
         faqs = faqs.filter(f => f.area === selectedArea);
-      } else if (soDuasAreas) {
-        faqs = faqs.filter(f => ehDasDuas(f.area));
       }
+      // Sem área escolhida, a busca olha todas: "pensão alimentícia" não pode voltar vazia.
     }
     
     return faqs;
@@ -170,6 +169,8 @@ const FAQIndex = () => {
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
               <Input
                 type="text"
+                inputMode="search"
+                aria-label="Buscar perguntas"
                 placeholder="Buscar perguntas..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}

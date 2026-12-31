@@ -1,5 +1,7 @@
 # Tirar o site riccioadvocacia.online do Lovable
 
+> **FEITO em 31/12/2026, por outro caminho:** o Dr. escolheu o computador de casa, não o Worker. O que vale é `Desktop\code\site-em-casa\LEIA-ME.md`. O texto abaixo fica só como histórico.
+
 Levantado em 29/12/2026 (item 138 do SEO-LOOP). Nada foi mudado na hospedagem: isto é o levantamento e o passo a passo.
 
 ## Por que

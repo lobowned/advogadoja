@@ -16,19 +16,19 @@ Pedidos aceitos em 28/12, por volta das 21h (o 10º deu "tente novamente em algu
 - [x] https://riccioadvocacia.online/artigos/trabalhista/verbas-rescisorias-o-que-voce-tem-direito (pedido em 28/12)
 - [x] https://riccioadvocacia.online/prev/bpc-loas (pedido em 28/12)
 Já estiveram na 1ª ou 2ª página do Google em novembro e saíram do índice (medição de 29/12 em SEO-MEDICAO.md). Na noite de 29/12, pedir meio a meio: estas 5 e as 5 primeiras de "Próximos" (aposta de 29/12 em APOSTAS.md); as 3 últimas entram depois:
-- [ ] https://riccioadvocacia.online/advogado-gilberto-riccio (posição 4,2; 2 dos 3 cliques do site em 3 meses)
-- [ ] https://riccioadvocacia.online/artigos/consumidor/conta-de-luz-coelba-alta (posição 7,5; 56 impressões)
-- [ ] https://riccioadvocacia.online/artigos/consumidor/terminei-de-pagar-consorcio-e-agora (posição 12,3; 60 impressões; 1 clique)
-- [ ] https://riccioadvocacia.online/artigos/previdenciario/pericia-inss (posição 12,5; reforçada no item 55)
-- [ ] https://riccioadvocacia.online/advogado-bahia (posição 4,5)
+- [x] https://riccioadvocacia.online/advogado-gilberto-riccio (posição 4,2; 2 dos 3 cliques do site em 3 meses) (pedido em 31/12; lida pelo Googlebot em minutos)
+- [x] https://riccioadvocacia.online/artigos/consumidor/conta-de-luz-coelba-alta (posição 7,5; 56 impressões) (pedido em 31/12; lida pelo Googlebot em minutos)
+- [x] https://riccioadvocacia.online/artigos/consumidor/terminei-de-pagar-consorcio-e-agora (posição 12,3; 60 impressões; 1 clique) (pedido em 31/12; lida pelo Googlebot em minutos)
+- [x] https://riccioadvocacia.online/artigos/previdenciario/pericia-inss (posição 12,5; reforçada no item 55) (pedido em 31/12; lida pelo Googlebot em minutos)
+- [x] https://riccioadvocacia.online/advogado-bahia (posição 4,5) (pedido em 31/12; lida pelo Googlebot em minutos)
 - [ ] https://riccioadvocacia.online/artigos/previdenciario/aposentadoria-2026-regras (posição 10)
 - [ ] https://riccioadvocacia.online/advogado-consumidor-salvador (posição 9,3)
 - [ ] https://riccioadvocacia.online/blog/problemas-telecomunicacoes-cobranca-indevida (posição 10)
 Próximos (as 9 primeiras estão no ar desde 15/12, mas ficaram fora do sitemap publicado; IndexNow feito em 28/12):
-- [ ] https://riccioadvocacia.online/trabalhista/demissao-verbas-rescisorias
-- [ ] https://riccioadvocacia.online/trabalhista/sem-carteira-assinada
-- [ ] https://riccioadvocacia.online/artigos/trabalhista/trabalhei-sem-carteira-assinada-como-provar
-- [ ] https://riccioadvocacia.online/artigos/previdenciario/inss-negou-auxilio-doenca-o-que-fazer
+- [x] https://riccioadvocacia.online/trabalhista/demissao-verbas-rescisorias (pedido em 31/12; lida pelo Googlebot em minutos)
+- [x] https://riccioadvocacia.online/trabalhista/sem-carteira-assinada (pedido em 31/12; lida pelo Googlebot em minutos)
+- [x] https://riccioadvocacia.online/artigos/trabalhista/trabalhei-sem-carteira-assinada-como-provar (pedido em 31/12; lida pelo Googlebot em minutos)
+- [x] https://riccioadvocacia.online/artigos/previdenciario/inss-negou-auxilio-doenca-o-que-fazer (pedido em 31/12; lida pelo Googlebot em minutos)
 - [ ] https://riccioadvocacia.online/artigos/previdenciario/bpc-loas-negado-o-que-fazer
 - [ ] https://riccioadvocacia.online/artigos/trabalhista/empresa-nao-depositou-fgts-o-que-fazer
 - [ ] https://riccioadvocacia.online/artigos/trabalhista/empresa-nao-deu-baixa-na-carteira-o-que-fazer
@@ -113,6 +113,7 @@ Próximos (as 9 primeiras estão no ar desde 15/12, mas ficaram fora do sitemap 
 - 09/11/2026: 100 endereços ("Success: 100 URLs submitted"): /riccioadvocacia, os 10 corrigidos, escala 6x1, jovem aprendiz, antecedentes, páginas com visita do Google, área /prev, calculadoras, páginas de consumidor, cidades da Bahia e páginas por área e cidade. Lista em `scripts/pauta/bing-enviados-2026-11-09.txt`. Faltam 167 do sitemap.
 
 ## Registro
+- 31/12/2026, 11h50 a 12h08: os pedidos da noite de 29/12 NÃO tinham sido feitos (nada registrado em 29 e 30/12). Feitos agora: 11 aceitos (calendário INSS 2027, o que muda em 2027, autor, demissão e verbas, perícia, sem carteira (página e artigo), advogado-bahia, Coelba, auxílio-doença negado, consórcio) e "cota excedida" no 12º (/artigos/previdenciario/bpc-loas-negado-o-que-fazer: começar por ele). O registro do nosso servidor mostra o Googlebot lendo as 11 em minutos, com 200. Antes do pedido: 6 "O Google não reconhece o URL"; 5 "Rastreada, mas não indexada", com última leitura entre 06 e 08/11. **A cota volta por volta das 12h10 de 01/01: antes disso não tentar.**
 - 29/12/2026, 14h04: o Dr. disse "publique" e o site foi publicado no Lovable (commit 2e0ea46, itens 163 a 175 do SEO-LOOP). Conferido no ar: "CODEFAT" na pergunta do seguro-desemprego, "Ivonne Silveira" na /advogado-trabalhista-salvador, "noindex, follow" na /advogado/salvador e sitemap.xml com 262 URLs (sitemap-foco.xml com 138). IndexNow (scripts/indexnow.ts com os caminhos) aceitou as 19 páginas mudadas: as 12 /advogado/cidade, as perguntas do seguro-desemprego e do vale-refeição, a /advogado-trabalhista-salvador e as 4 de precatório (HTTP 200). Search Console, 14h07: sitemap.xml reenviado e lido na hora (262). Os pedidos de indexação de hoje à noite já leem esta versão.
 - 29/12/2026, 13h05: o site foi publicado de novo depois das 12h56, com o número novo do escritório (outra sessão). No Search Console: sitemap-foco.xml enviado (138) e sitemap.xml reenviado (274), os dois processados na hora; o sitemap.xml não era lido desde 14/12. IndexNow das 274 de novo (HTTP 200). As 12 perguntas da lista do item 52 entraram no fim de "Próximos".
 - 29/12/2026: o Dr. disse "publique vamos" e o site foi publicado às 12h21 (versão 39e924b). IndexNow aceitou as 274 URLs do sitemap (HTTP 200) às 12h25. Google: a cota volta perto das 21h (os 9 pedidos de 28/12 foram entre 21h e 21h45). Ordem para os pedidos de hoje à noite, primeiro as páginas que só agora existem no ar e que a virada do ano faz procurar: /artigos/previdenciario/calendario-inss-2027, /artigos/previdenciario/o-que-muda-em-2027-inss-e-trabalho, /artigos/trabalhista/licenca-paternidade, /artigos/trabalhista/abono-salarial-pis-pasep, /perguntas/perdao-das-dividas-do-mei; depois as que já tiveram posição: /advogado-gilberto-riccio, /advogado-bahia, /artigos/previdenciario/pericia-inss, /artigos/consumidor/conta-de-luz-coelba-alta, /artigos/consumidor/terminei-de-pagar-consorcio-e-agora; e então o começo de "Próximos".

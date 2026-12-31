@@ -18,3 +18,5 @@ Grupos da aposta de 29/12 sobre o bloco da home (item 72 do SEO-LOOP), endereço
 **31/12/2026, correção jurídica (sem aposta):** idade mínima da aposentadoria especial derrubada pelo STF (ADI 6309, 03/06/2026). Corrigidos os artigos aposentadoria-especial-atividades-insalubres e aposentadoria-especial-motorista-onibus, a pergunta do Polo de Camaçari e o guia previdenciário. Rever depois de 05/02/2027, fim do julgamento dos embargos.
 
 **31/12/2026, 11h10, visual novo no ar em todo o site (menos anúncios), a pedido do Dr.:** entra no meio das apostas com veredito em 04, 05 e 15/01/2027. Ao dar cada veredito, dizer que a mudança de visual se misturou; em caso de dúvida, "inconclusivo".
+
+**31/12/2026, aposta de 29/12 "já esteve bem posicionada x nunca indexada":** os pedidos só saíram em 31/12, das 11h50 às 12h08, e não na noite de 29/12. Pedidas as 5 que já tiveram posição e 4 das 5 nunca indexadas (faltou BPC negado, por cota). Para manter os mesmos 7 dias de espera, o veredito passa de 05/01 para **07/01/2027**, decidido antes de ver qualquer resultado. A meta não muda.

@@ -59,8 +59,8 @@ const CalculadoraAposentadoria = () => {
               ]}
               className="mb-8"
             />
-            <div className="text-center max-w-3xl mx-auto mb-12">
-              <div className="inline-flex items-center gap-2 bg-amber-500/10 text-amber-600 dark:text-amber-400 px-4 py-2 rounded-full text-sm font-medium mb-6">
+            <div className="text-center max-w-3xl mx-auto mb-4 md:mb-12">
+              <div className="hidden md:inline-flex items-center gap-2 bg-amber-500/10 text-amber-600 dark:text-amber-400 px-4 py-2 rounded-full text-sm font-medium mb-6">
                 <Calculator className="w-4 h-4" />
                 Previdenciário
               </div>
@@ -73,7 +73,7 @@ const CalculadoraAposentadoria = () => {
               </p>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-4 max-w-3xl mx-auto mb-12">
+            <div className="hidden md:grid md:grid-cols-3 gap-4 max-w-3xl mx-auto mb-12">
               {[
                 { icon: CheckCircle, text: "Regras pós-reforma 2019" },
                 { icon: Clock, text: "Resultado instantâneo" },

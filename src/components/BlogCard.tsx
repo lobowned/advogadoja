@@ -47,7 +47,7 @@ const BlogCard = ({ article, variant = "default" }: BlogCardProps) => {
               {isNew && (
                 <Badge className="bg-marca text-white text-xs px-1.5 py-0">
                   <Sparkles className="w-3 h-3 mr-0.5" />
-                  Novo
+                  Atualizado
                 </Badge>
               )}
             </div>
@@ -79,7 +79,7 @@ const BlogCard = ({ article, variant = "default" }: BlogCardProps) => {
               {isNew && (
                 <Badge className="bg-marca text-white text-xs px-1.5 py-0">
                   <Sparkles className="w-3 h-3 mr-0.5" />
-                  Novo
+                  Atualizado
                 </Badge>
               )}
             </div>
@@ -130,7 +130,7 @@ const BlogCard = ({ article, variant = "default" }: BlogCardProps) => {
             {isNew && (
               <Badge className="bg-marca text-white text-xs px-1.5 py-0">
                 <Sparkles className="w-3 h-3 mr-0.5" />
-                Novo
+                Atualizado
               </Badge>
             )}
           </div>

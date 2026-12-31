@@ -189,7 +189,7 @@ const Blog = () => {
           {featuredArticles.length > 0 && (
             <section className="mb-12">
               <h2 className="text-xl font-semibold mb-6">
-                {selectedNiche ? "Artigos em Destaque" : "Mais Lidos"}
+                {selectedNiche ? "Artigos em Destaque" : "Comece por aqui"}
               </h2>
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {featuredArticles.map((article) => (

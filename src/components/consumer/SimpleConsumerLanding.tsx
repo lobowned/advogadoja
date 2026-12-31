@@ -68,7 +68,7 @@ const SimpleConsumerLanding = ({
             )}
             <h1 className="text-3xl md:text-5xl font-bold mb-5 leading-tight">{title}</h1>
             <p className="text-lg md:text-xl text-muted-foreground mb-8">{subtitle}</p>
-            <Button asChild size="lg" className="bg-emerald-600 hover:bg-emerald-700 text-white text-lg py-6 px-8">
+            <Button asChild size="lg" className="bg-emerald-600 hover:bg-emerald-700 text-white h-auto max-w-full whitespace-normal text-base sm:text-lg py-4 px-5 sm:px-8">
               <a href={waLink} target="_blank" rel="noopener noreferrer">
                 <MessageCircle className="w-5 h-5 mr-2" />
                 {ctaLabel}

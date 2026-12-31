@@ -1,3 +1,4 @@
+import LinkWhatsapp from "@/components/LinkWhatsapp";
 import { useEffect, useState } from "react";
 import { Link, useParams, Navigate } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
@@ -505,8 +506,10 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
                         >
                           {triagem.botao}
                         </a>
+                      ) : triagem?.href ? (
+                        <Link to={triagem.href}>{triagem.botao}</Link>
                       ) : (
-                        <Link to={triagem?.href || "/"}>{triagem ? triagem.botao : "Falar com advogado"}</Link>
+                        <LinkWhatsapp>Falar com advogado</LinkWhatsapp>
                       )}
                     </Button>
                   </CardContent>

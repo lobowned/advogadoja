@@ -88,16 +88,16 @@ const CalculadoraFraudeBancaria = () => {
 
       <main className="min-h-screen bg-background pt-20">
         {/* Hero */}
-        <section className="py-8 md:py-12 bg-gradient-to-b from-blue-500/10 to-background">
+        <section className="painel-topo py-8 md:py-12 bg-gradient-to-b from-amber-500/10 to-background">
           <div className="container mx-auto px-4">
             <BackButton to="/calculadoras" label="Voltar às calculadoras" className="mb-6" />
             <div className="max-w-3xl mx-auto text-center mb-8">
-              <div className="inline-flex items-center gap-2 bg-blue-500/10 text-blue-600 dark:text-blue-400 px-4 py-2 rounded-full text-sm font-medium mb-4">
+              <div className="inline-flex items-center gap-2 bg-amber-500/10 text-amber-600 dark:text-amber-400 px-4 py-2 rounded-full text-sm font-medium mb-4">
                 <Shield className="w-4 h-4" />
                 Responsabilidade do Banco
               </div>
               <h1 className="text-3xl md:text-4xl font-bold mb-4">
-                Calculadora <span className="text-blue-500">Fraude Bancária</span>
+                Calculadora <span className="text-amber-500">Fraude Bancária</span>
               </h1>
               <p className="text-lg text-muted-foreground">
                 Sofreu golpe do PIX, teve cartão clonado ou empréstimo não autorizado? 
@@ -149,15 +149,15 @@ const CalculadoraFraudeBancaria = () => {
               </Card>
 
               <Card className="p-6">
-                <div className="w-12 h-12 rounded-xl bg-purple-500/10 flex items-center justify-center mb-4">
-                  <CreditCard className="w-6 h-6 text-purple-500" />
+                <div className="w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center mb-4">
+                  <CreditCard className="w-6 h-6 text-amber-500" />
                 </div>
                 <h3 className="font-semibold mb-2">Cartão Clonado</h3>
                 <p className="text-sm text-muted-foreground">
                   Compras não reconhecidas no cartão? O banco e a administradora têm responsabilidade 
                   objetiva e devem cancelar as cobranças.
                 </p>
-                <p className="text-xs text-purple-500 mt-2 font-medium">Indenização: valor + danos morais</p>
+                <p className="text-xs text-amber-500 mt-2 font-medium">Indenização: valor + danos morais</p>
               </Card>
 
               <Card className="p-6">
@@ -216,10 +216,10 @@ const CalculadoraFraudeBancaria = () => {
         </section>
 
         {/* CTA */}
-        <section className="py-12 md:py-16 bg-gradient-to-b from-background to-blue-500/10">
+        <section className="py-12 md:py-16 bg-gradient-to-b from-background to-amber-500/10">
           <div className="container mx-auto px-4">
-            <Card className="max-w-2xl mx-auto p-8 text-center bg-gradient-to-br from-blue-500/10 to-indigo-500/10 border-blue-500/20">
-              <ShieldCheck className="w-12 h-12 text-blue-500 mx-auto mb-4" />
+            <Card className="max-w-2xl mx-auto p-8 text-center bg-gradient-to-br from-amber-500/10 to-amber-500/10 border-amber-500/20">
+              <ShieldCheck className="w-12 h-12 text-amber-500 mx-auto mb-4" />
               <h2 className="text-2xl font-bold mb-4">Quer recuperar seu dinheiro?</h2>
               <p className="text-muted-foreground mb-6">
                 Nossos advogados que atuam em fraudes bancárias podem te ajudar a 

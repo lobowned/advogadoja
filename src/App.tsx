@@ -349,7 +349,7 @@ const AnimatedRoutes = () => {
         <Route
           path="/riccioadvocacia"
           element={
-            <Suspense fallback={<div className="min-h-screen bg-tinta" />}>
+            <Suspense fallback={<div className="min-h-screen bg-[#0b0b0d]" />}>
               <RiccioAdvocacia />
             </Suspense>
           }

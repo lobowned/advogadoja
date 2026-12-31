@@ -144,23 +144,23 @@ const TrabalhistaLanding = () => {
         <Navbar />
 
         {/* Topo no padrão da página inicial: chamada direta e botão para o WhatsApp */}
-        <section className="relative overflow-hidden bg-tinta text-claro">
+        <section className="relative overflow-hidden bg-[#0f0d0c] text-[#f5efe0]">
           <video autoPlay muted loop playsInline preload="metadata" poster="/videos/hero-poster.jpg" aria-hidden="true" className="absolute inset-0 w-full h-full object-cover opacity-30">
             <source media="(max-width: 767px)" src="/videos/hero-background-mobile.mp4" type="video/mp4" />
             <source src="/videos/hero-background.mp4" type="video/mp4" />
           </video>
-          <div className="absolute inset-0 bg-gradient-to-r from-tinta via-tinta/85 to-tinta/40" aria-hidden="true" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0f0d0c] via-[#0f0d0c]/85 to-[#0f0d0c]/40" aria-hidden="true" />
           <div className="relative z-10 container mx-auto px-5 pt-20 pb-12 md:pt-40 md:pb-24">
             <div className="max-w-3xl">
-              <p className="inline-flex items-center gap-3 text-[11px] sm:text-xs font-sans font-semibold tracking-[0.22em] uppercase text-marca-clara mb-4 md:mb-6">
-                <span className="h-px w-8 bg-marca-clara" />
+              <p className="inline-flex items-center gap-3 text-[11px] sm:text-xs font-sans font-semibold tracking-[0.22em] uppercase text-[#e3bd55] mb-4 md:mb-6">
+                <span className="h-px w-8 bg-[#e3bd55]" />
                 Direito do trabalho · OAB/BA 46.638
               </p>
               <h1 className="font-display font-medium text-[2.15rem] leading-[1.08] sm:text-6xl lg:text-7xl tracking-[-0.01em]">
                 Demitido?{" "}
-                <span className="block text-marca-clara">Entenda os seus direitos</span>
+                <span className="block text-[#e3bd55]">Entenda os seus direitos</span>
               </h1>
-              <p className="mt-4 md:mt-6 text-base sm:text-xl leading-relaxed text-claro max-w-2xl font-sans">
+              <p className="mt-4 md:mt-6 text-base sm:text-xl leading-relaxed text-[#e9e1cf] max-w-2xl font-sans">
                 Rescisão que não fechou, trabalho sem carteira, horas extras, FGTS. Conte o que aconteceu pelo
                 WhatsApp e a equipe do escritório explica os caminhos possíveis.
               </p>
@@ -176,7 +176,7 @@ const TrabalhistaLanding = () => {
                   Falar pelo WhatsApp
                 </a>
               </div>
-              <p className="mt-6 text-sm font-sans text-claro-2">
+              <p className="mt-6 text-sm font-sans text-[#cfc6b3]">
                 A ação trabalhista tem prazo de 2 anos depois do fim do contrato (Constituição, art. 7º, XXIX).
                 Atendimento online na Bahia, de segunda a sexta, das 8h às 18h.
               </p>
@@ -193,7 +193,7 @@ const TrabalhistaLanding = () => {
             <div className="grid sm:grid-cols-2 gap-4 max-w-4xl mx-auto">
               <Link
                 to="/trabalhista/demissao-verbas-rescisorias"
-                className="block rounded-xl border border-marca-media/40 bg-zinc-900 p-5 sm:p-6 hover:border-marca-media transition-colors"
+                className="block rounded-xl border border-[#D4AF37]/40 bg-zinc-900 p-5 sm:p-6 hover:border-[#D4AF37] transition-colors"
               >
                 <span className="block text-lg font-semibold text-white mb-1">
                   Fui demitido e não recebi tudo
@@ -201,13 +201,13 @@ const TrabalhistaLanding = () => {
                 <span className="block text-sm text-zinc-300">
                   Rescisão atrasada ou menor, FGTS sem depósito, multa de 40%.
                 </span>
-                <span className="mt-3 inline-block text-sm font-semibold text-marca-media">
+                <span className="mt-3 inline-block text-sm font-semibold text-[#D4AF37]">
                   Ver como funciona
                 </span>
               </Link>
               <Link
                 to="/trabalhista/sem-carteira-assinada"
-                className="block rounded-xl border border-marca-media/40 bg-zinc-900 p-5 sm:p-6 hover:border-marca-media transition-colors"
+                className="block rounded-xl border border-[#D4AF37]/40 bg-zinc-900 p-5 sm:p-6 hover:border-[#D4AF37] transition-colors"
               >
                 <span className="block text-lg font-semibold text-white mb-1">
                   Trabalhei sem carteira assinada
@@ -215,7 +215,7 @@ const TrabalhistaLanding = () => {
                 <span className="block text-sm text-zinc-300">
                   Reconhecimento do vínculo, registro na carteira e o que ficou sem pagar.
                 </span>
-                <span className="mt-3 inline-block text-sm font-semibold text-marca-media">
+                <span className="mt-3 inline-block text-sm font-semibold text-[#D4AF37]">
                   Ver como funciona
                 </span>
               </Link>
@@ -232,7 +232,7 @@ const TrabalhistaLanding = () => {
           <div className="container mx-auto px-4">
             <div className="text-center mb-8 sm:mb-12">
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-3 sm:mb-4">
-                Qual é o Seu <span className="text-marca-media">Problema?</span>
+                Qual é o Seu <span className="text-[#D4AF37]">Problema?</span>
               </h2>
               <p className="text-zinc-400 text-sm sm:text-base md:text-lg max-w-2xl mx-auto">
                 Atuamos nestas situações. Se a sua não está aqui, fale com a gente.
@@ -246,12 +246,12 @@ const TrabalhistaLanding = () => {
               {problems.map((problem, index) => (
                 <MotionDiv key={index} {...(!prefersReducedMotion && { variants: itemVariants })}>
                   <div className="group block h-full">
-                    <Card className="h-full bg-zinc-900 border-marca-media/20 hover:border-marca-media transition-all duration-300 hover:shadow-lg hover:shadow-marca-media/10 hover:-translate-y-1 active:scale-[0.98] border-l-4 border-l-marca-media">
+                    <Card className="h-full bg-zinc-900 border-[#D4AF37]/20 hover:border-[#D4AF37] transition-all duration-300 hover:shadow-lg hover:shadow-[#D4AF37]/10 hover:-translate-y-1 active:scale-[0.98] border-l-4 border-l-[#D4AF37]">
                       <CardContent className="p-4 sm:p-6">
                         {/* Mobile: Layout vertical, Desktop: horizontal */}
                         <div className="flex flex-col sm:flex-row sm:items-start gap-3 sm:gap-4">
                           <div className="flex justify-center sm:justify-start">
-                            <div className="p-2.5 sm:p-3 rounded-lg sm:rounded-xl bg-marca-media/10 text-marca-media group-hover:bg-marca-media group-hover:text-black transition-colors">
+                            <div className="p-2.5 sm:p-3 rounded-lg sm:rounded-xl bg-[#D4AF37]/10 text-[#D4AF37] group-hover:bg-[#D4AF37] group-hover:text-black transition-colors">
                               <problem.icon className="h-5 w-5 sm:h-6 sm:w-6" />
                             </div>
                           </div>
@@ -280,14 +280,14 @@ const TrabalhistaLanding = () => {
             <div className="max-w-4xl mx-auto">
               <div className="text-center mb-8 sm:mb-12">
                 <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-3 sm:mb-4">
-                  Dúvidas <span className="text-marca-media">Frequentes</span>
+                  Dúvidas <span className="text-[#D4AF37]">Frequentes</span>
                 </h2>
               </div>
 
               <Accordion type="single" collapsible className="w-full mb-8 sm:mb-12">
                 {faqs.map((faq, index) => (
                   <AccordionItem key={index} value={`item-${index}`} className="border-zinc-800">
-                    <AccordionTrigger className="text-left text-white hover:text-marca-media py-4 sm:py-5 text-sm sm:text-base min-h-[56px] focus-visible:ring-2 focus-visible:ring-marca-media focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950">
+                    <AccordionTrigger className="text-left text-white hover:text-[#D4AF37] py-4 sm:py-5 text-sm sm:text-base min-h-[56px] focus-visible:ring-2 focus-visible:ring-[#D4AF37] focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950">
                       {faq.question}
                     </AccordionTrigger>
                     <AccordionContent className="text-zinc-400 pb-4 text-sm sm:text-base">
@@ -310,9 +310,9 @@ const TrabalhistaLanding = () => {
                 <span className="text-zinc-400 text-xs sm:text-sm">Advocacia Trabalhista Online</span>
               </div>
               <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-xs sm:text-sm text-zinc-400">
-                <Link to="/privacidade" className="hover:text-marca-media transition-colors active:scale-95">Privacidade</Link>
-                <Link to="/termos-de-uso" className="hover:text-marca-media transition-colors active:scale-95">Termos</Link>
-                <Link to="/calculadoras" className="hover:text-marca-media transition-colors active:scale-95">Calculadoras</Link>
+                <Link to="/privacidade" className="hover:text-[#D4AF37] transition-colors active:scale-95">Privacidade</Link>
+                <Link to="/termos-de-uso" className="hover:text-[#D4AF37] transition-colors active:scale-95">Termos</Link>
+                <Link to="/calculadoras" className="hover:text-[#D4AF37] transition-colors active:scale-95">Calculadoras</Link>
               </div>
             </div>
             <div className="mt-4 sm:mt-6 pt-4 sm:pt-6 border-t border-zinc-900 text-center text-xs sm:text-sm text-zinc-400">

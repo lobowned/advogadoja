@@ -140,7 +140,7 @@ const FraudeBancariaCalculator = () => {
     <TooltipProvider>
       <Card className="p-6 md:p-8 bg-card">
         <div className="flex items-center gap-3 mb-6">
-          <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-500 to-indigo-500 flex items-center justify-center">
+          <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-500 to-amber-500 flex items-center justify-center">
             <Shield className="w-6 h-6 text-white" />
           </div>
           <div>
@@ -255,7 +255,7 @@ const FraudeBancariaCalculator = () => {
           <Button
             onClick={handleCalculate}
             disabled={!isValid || isCalculating}
-            className="w-full bg-blue-500 hover:bg-blue-600"
+            className="w-full bg-amber-500 hover:bg-amber-600"
             size="lg"
           >
             {isCalculating ? "Calculando..." : "Calcular Minha Indenização"}
@@ -275,9 +275,9 @@ const FraudeBancariaCalculator = () => {
 
         <CalculatorDisclaimer />
 
-        <Card className="mt-6 p-4 bg-blue-500/5 border-blue-500/20">
+        <Card className="mt-6 p-4 bg-amber-500/5 border-amber-500/20">
           <h3 className="font-semibold mb-2 text-sm flex items-center gap-2">
-            <FileWarning className="w-4 h-4 text-blue-500" />
+            <FileWarning className="w-4 h-4 text-amber-500" />
             Documentos Importantes
           </h3>
           <ul className="text-xs text-muted-foreground space-y-1">

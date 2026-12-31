@@ -72,7 +72,7 @@ const CalculadoraDevolucaoEmDobro = () => {
 
       <main className="min-h-screen bg-background pt-20">
         {/* Hero */}
-        <section className="py-8 md:py-12 bg-gradient-to-b from-orange-500/10 to-background">
+        <section className="painel-topo py-8 md:py-12 bg-gradient-to-b from-orange-500/10 to-background">
           <div className="container mx-auto px-4">
             <BackButton to="/calculadoras" label="Voltar às calculadoras" className="mb-6" />
             <div className="max-w-3xl mx-auto text-center mb-8">

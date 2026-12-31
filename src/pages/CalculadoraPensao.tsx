@@ -48,7 +48,7 @@ const CalculadoraPensao = () => {
 
       <main className="min-h-screen bg-background pt-20">
         {/* Hero Section */}
-        <section className="py-8 md:py-12 bg-gradient-to-b from-blue-500/10 to-background">
+        <section className="painel-topo py-8 md:py-12 bg-gradient-to-b from-amber-500/10 to-background">
           <div className="container mx-auto px-4">
             <BreadcrumbNav 
               items={[
@@ -61,11 +61,11 @@ const CalculadoraPensao = () => {
 
             <div className="flex flex-col md:flex-row gap-8 items-start">
               <div className="flex-1">
-                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-500 flex items-center justify-center mb-6">
+                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-amber-500 to-amber-500 flex items-center justify-center mb-6">
                   <Users className="w-8 h-8 text-white" />
                 </div>
                 <h1 className="text-3xl md:text-4xl font-bold mb-4">
-                  Calculadora de <span className="text-blue-600">Pensão Alimentícia</span>
+                  Calculadora de <span className="text-amber-600">Pensão Alimentícia</span>
                 </h1>
                 <p className="text-lg text-muted-foreground mb-6">
                   Descubra o valor estimado da pensão alimentícia baseado na renda 
@@ -76,7 +76,7 @@ const CalculadoraPensao = () => {
                   {["% sobre Renda", "Múltiplos Filhos", "Custos Especiais", "13ª Pensão", "Valor Anual"].map((item) => (
                     <span 
                       key={item}
-                      className="inline-flex items-center gap-1 text-sm bg-blue-100 dark:bg-blue-900/30 text-blue-800 dark:text-blue-200 px-3 py-1 rounded-full"
+                      className="inline-flex items-center gap-1 text-sm bg-amber-100 dark:bg-amber-900/30 text-amber-800 dark:text-amber-200 px-3 py-1 rounded-full"
                     >
                       <CheckCircle className="w-3 h-3" />
                       {item}
@@ -85,11 +85,11 @@ const CalculadoraPensao = () => {
                 </div>
               </div>
 
-              <Card className="p-4 bg-blue-50 dark:bg-blue-950/30 border-blue-200 dark:border-blue-800 md:max-w-xs">
-                <h3 className="font-semibold text-blue-800 dark:text-blue-200 mb-2">
+              <Card className="p-4 bg-amber-50 dark:bg-amber-950/30 border-amber-200 dark:border-amber-800 md:max-w-xs">
+                <h3 className="font-semibold text-amber-800 dark:text-amber-200 mb-2">
                   Você Sabia?
                 </h3>
-                <p className="text-sm text-blue-700 dark:text-blue-300">
+                <p className="text-sm text-amber-700 dark:text-amber-300">
                   A pensão alimentícia é um direito constitucional. Mesmo desempregado, 
                   o alimentante deve contribuir com base no salário mínimo.
                 </p>
@@ -153,7 +153,7 @@ const CalculadoraPensao = () => {
         {/* CTA Section */}
         <section className="py-12 md:py-16">
           <div className="container mx-auto px-4">
-            <Card className="max-w-3xl mx-auto p-8 text-center bg-gradient-to-br from-blue-500/10 to-indigo-500/10 border-blue-200 dark:border-blue-800">
+            <Card className="max-w-3xl mx-auto p-8 text-center bg-gradient-to-br from-amber-500/10 to-amber-500/10 border-amber-200 dark:border-amber-800">
               <h2 className="text-2xl md:text-3xl font-bold mb-4">
                 Precisa de ajuda com pensão alimentícia?
               </h2>

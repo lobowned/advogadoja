@@ -23,7 +23,7 @@ const Breadcrumbs = ({ items, className }: BreadcrumbsProps) => {
             return (
               <li key={`${it.name}-${i}`} className="flex items-center gap-1.5">
                 {it.href && !last ? (
-                  <Link to={it.href} className="hover:text-foreground hover:underline underline-offset-2">
+                  <Link to={it.href} className="inline-flex items-center hover:text-foreground hover:underline underline-offset-2">
                     {it.name}
                   </Link>
                 ) : (

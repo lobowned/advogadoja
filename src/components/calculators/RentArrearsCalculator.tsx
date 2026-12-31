@@ -69,7 +69,7 @@ const RentArrearsCalculator = () => {
     <TooltipProvider>
       <Card className="p-6 md:p-8 bg-card">
         <div className="flex items-center gap-3 mb-6">
-          <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-yellow-500 to-amber-500 flex items-center justify-center">
+          <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-500 to-amber-500 flex items-center justify-center">
             <Building2 className="w-6 h-6 text-white" />
           </div>
           <div>

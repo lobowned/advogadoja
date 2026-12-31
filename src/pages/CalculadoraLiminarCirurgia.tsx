@@ -97,16 +97,16 @@ const CalculadoraLiminarCirurgia = () => {
 
       <main className="min-h-screen bg-background pt-20">
         {/* Hero */}
-        <section className="py-8 md:py-12 bg-gradient-to-b from-red-500/10 to-background">
+        <section className="painel-topo py-8 md:py-12 bg-gradient-to-b from-amber-500/10 to-background">
           <div className="container mx-auto px-4">
             <BackButton to="/calculadoras" label="Voltar às calculadoras" className="mb-6" />
             <div className="max-w-3xl mx-auto text-center mb-8">
-              <div className="inline-flex items-center gap-2 bg-red-500/10 text-red-600 dark:text-red-400 px-4 py-2 rounded-full text-sm font-medium mb-4">
+              <div className="inline-flex items-center gap-2 bg-amber-500/10 text-amber-600 dark:text-amber-400 px-4 py-2 rounded-full text-sm font-medium mb-4">
                 <Stethoscope className="w-4 h-4" />
                 Liminar em 24-48h
               </div>
               <h1 className="text-3xl md:text-4xl font-bold mb-4">
-                Calculadora <span className="text-red-500">Liminar Cirurgia</span>
+                Calculadora <span className="text-amber-500">Liminar Cirurgia</span>
               </h1>
               <p className="text-lg text-muted-foreground">
                 Sua cirurgia foi negada pelo plano de saúde? 
@@ -147,7 +147,7 @@ const CalculadoraLiminarCirurgia = () => {
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 max-w-5xl mx-auto">
               {surgeryStats.map((stat, index) => (
                 <Card key={index} className="p-4 text-center">
-                  <div className="text-2xl font-bold text-emerald-600 mb-1">{stat.success}</div>
+                  <div className="text-2xl font-bold text-amber-600 mb-1">{stat.success}</div>
                   <div className="text-sm font-medium mb-2">{stat.type}</div>
                   <div className="flex items-center justify-center gap-1 text-xs text-muted-foreground">
                     <Clock className="w-3 h-3" />
@@ -168,8 +168,8 @@ const CalculadoraLiminarCirurgia = () => {
             <h2 className="text-2xl font-bold text-center mb-8">Como Funciona a Liminar</h2>
             <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
               <Card className="p-6">
-                <div className="w-12 h-12 rounded-xl bg-red-500/10 flex items-center justify-center mb-4">
-                  <Scale className="w-6 h-6 text-red-500" />
+                <div className="w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center mb-4">
+                  <Scale className="w-6 h-6 text-amber-500" />
                 </div>
                 <h3 className="font-semibold mb-2">O que é Liminar?</h3>
                 <p className="text-sm text-muted-foreground">
@@ -190,8 +190,8 @@ const CalculadoraLiminarCirurgia = () => {
               </Card>
 
               <Card className="p-6">
-                <div className="w-12 h-12 rounded-xl bg-emerald-500/10 flex items-center justify-center mb-4">
-                  <ShieldCheck className="w-6 h-6 text-emerald-500" />
+                <div className="w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center mb-4">
+                  <ShieldCheck className="w-6 h-6 text-amber-500" />
                 </div>
                 <h3 className="font-semibold mb-2">E se Não Cumprir?</h3>
                 <p className="text-sm text-muted-foreground">
@@ -244,10 +244,10 @@ const CalculadoraLiminarCirurgia = () => {
         </section>
 
         {/* CTA */}
-        <section className="py-12 md:py-16 bg-gradient-to-b from-background to-red-500/10">
+        <section className="py-12 md:py-16 bg-gradient-to-b from-background to-amber-500/10">
           <div className="container mx-auto px-4">
-            <Card className="max-w-2xl mx-auto p-8 text-center bg-gradient-to-br from-red-500/10 to-rose-500/10 border-red-500/20">
-              <AlertTriangle className="w-12 h-12 text-red-500 mx-auto mb-4" />
+            <Card className="max-w-2xl mx-auto p-8 text-center bg-gradient-to-br from-amber-500/10 to-amber-500/10 border-amber-500/20">
+              <AlertTriangle className="w-12 h-12 text-amber-500 mx-auto mb-4" />
               <h2 className="text-2xl font-bold mb-4">Sua cirurgia foi negada?</h2>
               <p className="text-muted-foreground mb-6">
                 Não espere mais. Nossa equipe de advogados pode conseguir 

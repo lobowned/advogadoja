@@ -252,7 +252,7 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
         <Navbar />
 
         {/* Breadcrumb (Início › Artigos › Área › título) */}
-        <nav className="border-b bg-muted/30 pt-16 md:pt-20">
+        <nav className="pt-20 md:pt-24">
           <div className="container mx-auto px-4 py-3">
             <Breadcrumbs items={breadcrumbItems} className="font-sans" />
           </div>
@@ -270,7 +270,7 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
               <header className="mb-8">
                 <Link 
                   to={`/artigos/${nicheId}`}
-                  className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground mb-4"
+                  className="flex w-fit items-center gap-1 text-sm text-muted-foreground hover:text-foreground mb-2"
                 >
                   <ArrowLeft className="w-4 h-4" />
                   Voltar para {nicheInfo.name}

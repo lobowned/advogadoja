@@ -47,7 +47,7 @@ const TableOfContents = ({ items }: TableOfContentsProps) => {
   return (
     <>
       {/* Desktop TOC */}
-      <nav className="hidden lg:block sticky top-24 w-64 flex-shrink-0">
+      <nav className="hidden lg:block sticky top-28 w-64 flex-shrink-0 self-start max-h-[calc(100vh-8rem)] overflow-y-auto scrollbar-hide">
         <div className="bg-muted/30 rounded-lg p-4 border">
           <h3 className="font-semibold text-sm mb-3 flex items-center gap-2">
             <List className="w-4 h-4" />
@@ -74,7 +74,7 @@ const TableOfContents = ({ items }: TableOfContentsProps) => {
       </nav>
 
       {/* Mobile TOC */}
-      <div className="lg:hidden sticky top-0 z-40 bg-background/95 backdrop-blur border-b">
+      <div className="lg:hidden bg-card border rounded-3xl">
         <div className="container mx-auto px-4 py-2">
           <Button
             variant="ghost"

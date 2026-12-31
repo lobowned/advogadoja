@@ -94,11 +94,11 @@ const CalculatorResult = ({ total, items, specialty, calculatorType, totalLabel 
 
   const bgGradient = specialty === "trabalhista" 
     ? "from-amber-500/20 to-orange-500/10" 
-    : "from-blue-500/20 to-indigo-500/10";
+    : "from-amber-500/20 to-amber-500/10";
 
   const accentColor = specialty === "trabalhista" 
     ? "text-amber-600" 
-    : "text-blue-600";
+    : "text-amber-600";
 
   return (
     <m.div

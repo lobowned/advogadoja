@@ -49,7 +49,7 @@ const CalculadoraHorasExtras = () => {
       <Navbar onCtaClick={scrollToChat} />
 
       <main className="min-h-screen bg-background pt-20">
-        <section className="py-12 md:py-20 bg-gradient-to-b from-amber-500/10 to-background">
+        <section className="painel-topo py-12 md:py-20 bg-gradient-to-b from-amber-500/10 to-background">
           <div className="container mx-auto px-4">
             <BreadcrumbNav 
               items={[

@@ -190,7 +190,7 @@ const InventoryCalculator = () => {
 
       <CalculatorDisclaimer />
 
-      <Card className="p-6 bg-blue-50 dark:bg-blue-950/20 border-blue-200 dark:border-blue-800">
+      <Card className="p-6 bg-amber-50 dark:bg-amber-950/20 border-amber-200 dark:border-amber-800">
         <h3 className="font-semibold mb-3">Tipos de Inventário</h3>
         <div className="grid gap-4 md:grid-cols-2 text-sm">
           <div>

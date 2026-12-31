@@ -118,9 +118,9 @@ const GuiaPage = () => {
         <Navbar />
 
         {/* Cabeçalho editorial */}
-        <header className="bg-primary text-primary-foreground">
+        <header className="painel-topo bg-primary text-white">
           <div className="container mx-auto px-4 py-14 sm:py-20 max-w-4xl">
-            <nav aria-label="Trilha" className="text-xs text-primary-foreground/70 mb-6">
+            <nav aria-label="Trilha" className="text-xs text-white/80 mb-6">
               <Link to="/" className="hover:text-accent">Início</Link>
               <span className="mx-2">/</span>
               <Link to="/guias" className="hover:text-accent">Guias</Link>
@@ -130,8 +130,8 @@ const GuiaPage = () => {
             <p className="font-roman tracking-[0.25em] uppercase text-xs text-accent mb-4">Guia · {guia.area}</p>
             <h1 className="font-display text-4xl sm:text-5xl md:text-6xl leading-tight">{guia.h1}</h1>
             <div className="h-px w-24 bg-accent my-6" />
-            <p className="guia-intro font-sans text-base sm:text-lg text-primary-foreground/85 leading-relaxed">{guia.intro}</p>
-            <p className="mt-6 text-sm text-primary-foreground/70">
+            <p className="guia-intro font-sans text-base sm:text-lg text-white/90 leading-relaxed">{guia.intro}</p>
+            <p className="mt-6 text-sm text-white/80">
               Por Dr. Gilberto Riccio, OAB/BA 46.638 · Atualizado em{" "}
               {new Date(guia.atualizadoEm + "T12:00:00").toLocaleDateString("pt-BR")}
             </p>
@@ -141,7 +141,7 @@ const GuiaPage = () => {
         <div className="container mx-auto px-4 py-10 sm:py-14 max-w-6xl grid lg:grid-cols-[260px_1fr] gap-10">
           {/* Sumário */}
           <aside className="lg:sticky lg:top-24 self-start">
-            <nav aria-label="Sumário" className="border border-border rounded p-5 bg-card">
+            <nav aria-label="Sumário" className="border border-border rounded-3xl p-5 bg-card">
               <p className="font-roman text-xs tracking-[0.2em] uppercase mb-3 text-foreground">Sumário</p>
               <ol className="space-y-2 text-sm list-decimal list-inside text-muted-foreground">
                 {guia.secoes.map((s) => (
@@ -176,12 +176,12 @@ const GuiaPage = () => {
                       </p>
                       <div className="flex flex-wrap gap-3">
                         {triagem ? (
-                          <Link to={triagem.href} className="inline-flex items-center min-h-[44px] px-5 rounded bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90">
+                          <Link to={triagem.href} className="inline-flex items-center min-h-[44px] px-5 rounded-full bg-primary text-primary-foreground text-sm font-semibold hover:opacity-90">
                             Contar o meu caso
                           </Link>
                         ) : null}
                         <a href={whatsapp} target="_blank" rel="noopener noreferrer" onClick={contarWhatsapp}
-                          className="inline-flex items-center min-h-[44px] px-5 rounded border border-foreground text-foreground text-sm font-semibold hover:bg-foreground hover:text-background">
+                          className="inline-flex items-center min-h-[44px] px-5 rounded-full border border-foreground text-foreground text-sm font-semibold hover:bg-foreground hover:text-background">
                           Falar no WhatsApp
                         </a>
                       </div>
@@ -206,7 +206,7 @@ const GuiaPage = () => {
             {/* Links do cluster */}
             <section className="grid md:grid-cols-2 gap-6 mb-12">
               {artigos.length > 0 && (
-                <div className="border border-border rounded p-6 bg-card">
+                <div className="border border-border rounded-3xl p-6 bg-card">
                   <h2 className="font-display text-2xl mb-4">Artigos sobre {guia.area.toLowerCase()}</h2>
                   <ul className="space-y-2 text-sm">
                     {artigos.map((a) => (
@@ -217,7 +217,7 @@ const GuiaPage = () => {
                   </ul>
                 </div>
               )}
-              <div className="border border-border rounded p-6 bg-card">
+              <div className="border border-border rounded-3xl p-6 bg-card">
                 <h2 className="font-display text-2xl mb-4">Atendimento na sua cidade</h2>
                 <ul className="space-y-2 text-sm">
                   {guia.paginasLocais.map((p) => (
@@ -231,7 +231,7 @@ const GuiaPage = () => {
             </section>
 
             {perguntas.length > 0 && (
-              <section className="border border-border rounded p-6 bg-card mb-12">
+              <section className="border border-border rounded-3xl p-6 bg-card mb-12">
                 <h2 className="font-display text-2xl mb-4">Perguntas sobre {guia.area.toLowerCase()}</h2>
                 <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-2 text-sm">
                   {perguntas.map((p) => (

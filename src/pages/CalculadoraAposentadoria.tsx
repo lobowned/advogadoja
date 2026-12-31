@@ -49,7 +49,7 @@ const CalculadoraAposentadoria = () => {
       <Navbar onCtaClick={scrollToChat} />
 
       <main className="min-h-screen bg-background pt-20">
-        <section className="py-12 md:py-20 bg-gradient-to-b from-emerald-500/10 to-background">
+        <section className="painel-topo py-12 md:py-20 bg-gradient-to-b from-amber-500/10 to-background">
           <div className="container mx-auto px-4">
             <BreadcrumbNav 
               items={[
@@ -60,12 +60,12 @@ const CalculadoraAposentadoria = () => {
               className="mb-8"
             />
             <div className="text-center max-w-3xl mx-auto mb-12">
-              <div className="inline-flex items-center gap-2 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 px-4 py-2 rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center gap-2 bg-amber-500/10 text-amber-600 dark:text-amber-400 px-4 py-2 rounded-full text-sm font-medium mb-6">
                 <Calculator className="w-4 h-4" />
                 Previdenciário
               </div>
               <h1 className="text-3xl md:text-5xl font-bold mb-4">
-                Calculadora de <span className="text-emerald-500">Aposentadoria</span>
+                Calculadora de <span className="text-amber-500">Aposentadoria</span>
               </h1>
               <p className="text-lg text-muted-foreground">
                 Verifique se você já pode se aposentar e estime o valor do seu benefício 
@@ -80,7 +80,7 @@ const CalculadoraAposentadoria = () => {
                 { icon: Calculator, text: "Sem cadastro" },
               ].map((item, i) => (
                 <div key={i} className="flex items-center justify-center gap-2 text-sm text-muted-foreground">
-                  <item.icon className="w-4 h-4 text-emerald-500" />
+                  <item.icon className="w-4 h-4 text-amber-500" />
                   {item.text}
                 </div>
               ))}
@@ -98,7 +98,7 @@ const CalculadoraAposentadoria = () => {
 
         <section className="py-12 bg-muted/30">
           <div className="container mx-auto px-4">
-            <Card className="max-w-3xl mx-auto p-8 text-center bg-gradient-to-br from-emerald-500/10 to-teal-500/5 border-emerald-500/20">
+            <Card className="max-w-3xl mx-auto p-8 text-center bg-gradient-to-br from-amber-500/10 to-teal-500/5 border-amber-500/20">
               <h2 className="text-2xl md:text-3xl font-bold mb-4">
                 Dúvidas sobre sua aposentadoria?
               </h2>

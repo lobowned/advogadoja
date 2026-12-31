@@ -78,7 +78,7 @@ const AdvogadoGilbertoRiccio = () => {
       <Navbar onCtaClick={() => window.open(WHATSAPP_URL, "_blank")} />
 
       <main className="min-h-screen bg-background">
-        <section className="bg-gradient-to-b from-primary/10 via-primary/5 to-background py-12 md:py-20">
+        <section className="painel-topo bg-gradient-to-b from-primary/10 via-primary/5 to-background py-12 md:py-20">
           <div className="container mx-auto px-4">
             <BreadcrumbNav items={breadcrumbs} className="mb-8" />
             <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center md:items-start gap-8">

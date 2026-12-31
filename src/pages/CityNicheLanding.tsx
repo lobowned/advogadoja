@@ -109,7 +109,7 @@ function LocalNichePage({
 
         <Navbar onCtaClick={() => { contarClique(); window.location.href = waUrl; }} />
 
-        <header className="bg-tinta text-claro pt-24 md:pt-32 pb-10 md:pb-14">
+        <header className="painel-topo bg-tinta text-claro pt-24 md:pt-32 pb-10 md:pb-14">
           <div className="container mx-auto px-4 max-w-3xl">
             <nav className="flex flex-wrap items-center gap-2 text-sm text-claro-2 mb-6">
               <Link to="/" className="hover:text-marca-clara">Início</Link>

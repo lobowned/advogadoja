@@ -124,7 +124,7 @@ const NicheLanding = () => {
         </header>
 
         {/* Hero Section */}
-        <section className="bg-gradient-to-b from-primary/10 to-background py-16 md:py-24">
+        <section className="painel-topo bg-gradient-to-b from-primary/10 to-background py-16 md:py-24">
           <div className="container mx-auto px-4">
             <BackButton to="/" label="Voltar ao início" className="mb-6" />
             <div className="max-w-4xl mx-auto text-center">
@@ -295,7 +295,7 @@ const NicheLanding = () => {
                   {triagem ? "Contar o meu caso" : "Iniciar Conversa"}
                 </Link>
               </Button>
-              <Button asChild size="lg" variant="outline" className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10">
+              <Button asChild size="lg" variant="outline" className="border-primary-foreground/30 bg-transparent text-primary-foreground hover:bg-primary-foreground/10">
                 <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" onClick={contarClique}>
                   <Phone className="w-5 h-5 mr-2" />
                   WhatsApp

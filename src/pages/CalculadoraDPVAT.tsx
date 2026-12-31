@@ -47,7 +47,7 @@ const CalculadoraDPVAT = () => {
       <Navbar onCtaClick={scrollToChat} />
 
       <main className="min-h-screen bg-background pt-20">
-        <section className="py-8 md:py-12 bg-gradient-to-b from-purple-500/10 to-background">
+        <section className="painel-topo py-8 md:py-12 bg-gradient-to-b from-amber-500/10 to-background">
           <div className="container mx-auto px-4">
             <BreadcrumbNav 
               items={[
@@ -59,7 +59,7 @@ const CalculadoraDPVAT = () => {
             />
             
             <div className="flex items-center gap-4 mb-6">
-              <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center">
+              <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-500 to-amber-500 flex items-center justify-center">
                 <Car className="w-7 h-7 text-white" />
               </div>
               <div>

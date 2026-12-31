@@ -36,7 +36,7 @@ export default {
         'display': ['var(--letra-titulo)'],
         'serif': ['var(--letra-titulo)'],
         'sans': ['var(--letra-texto)'],
-        'roman': ['Cinzel', 'Georgia', 'serif'],
+        'roman': ['var(--letra-selo)'],
       },
       colors: {
         // Laranja do desenho antigo remapeado para o dourado da marca (calculadoras e selos).

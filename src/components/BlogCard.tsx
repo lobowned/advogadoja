@@ -45,7 +45,7 @@ const BlogCard = ({ article, variant = "default" }: BlogCardProps) => {
                 {nicheInfo?.name}
               </Badge>
               {isNew && (
-                <Badge className="bg-green-500 text-white text-xs px-1.5 py-0">
+                <Badge className="bg-marca text-white text-xs px-1.5 py-0">
                   <Sparkles className="w-3 h-3 mr-0.5" />
                   Novo
                 </Badge>
@@ -77,7 +77,7 @@ const BlogCard = ({ article, variant = "default" }: BlogCardProps) => {
                 {nicheInfo?.name}
               </Badge>
               {isNew && (
-                <Badge className="bg-green-500 text-white text-xs px-1.5 py-0">
+                <Badge className="bg-marca text-white text-xs px-1.5 py-0">
                   <Sparkles className="w-3 h-3 mr-0.5" />
                   Novo
                 </Badge>
@@ -128,7 +128,7 @@ const BlogCard = ({ article, variant = "default" }: BlogCardProps) => {
               {nicheInfo?.name}
             </Badge>
             {isNew && (
-              <Badge className="bg-green-500 text-white text-xs px-1.5 py-0">
+              <Badge className="bg-marca text-white text-xs px-1.5 py-0">
                 <Sparkles className="w-3 h-3 mr-0.5" />
                 Novo
               </Badge>

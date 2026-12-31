@@ -35,12 +35,12 @@ const GuiasIndex = () => {
       <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
         <Navbar />
 
-        <header className="bg-primary text-primary-foreground">
+        <header className="painel-topo bg-primary text-white">
           <div className="container mx-auto px-4 py-14 sm:py-20 max-w-4xl">
             <p className="font-roman tracking-[0.25em] uppercase text-xs text-accent mb-4">Biblioteca</p>
             <h1 className="font-display text-4xl sm:text-5xl md:text-6xl leading-tight">Guias jurídicos por área</h1>
             <div className="h-px w-24 bg-accent my-6" />
-            <p className="font-sans text-base sm:text-lg text-primary-foreground/85 leading-relaxed">
+            <p className="font-sans text-base sm:text-lg text-white/90 leading-relaxed">
               Explicações completas, em linguagem direta, sobre os temas que mais chegam ao escritório. Cada guia traz a base legal, os prazos e as perguntas que as pessoas mais fazem.
             </p>
           </div>
@@ -52,7 +52,7 @@ const GuiasIndex = () => {
               <li key={g.slug}>
                 <Link
                   to={`/guia/${g.slug}`}
-                  className="block h-full border border-border rounded p-6 bg-card hover:shadow-elegant transition-shadow"
+                  className="block h-full border border-border rounded-3xl p-6 bg-card hover:shadow-elegant transition-shadow"
                 >
                   <p className="font-roman text-xs tracking-[0.2em] uppercase text-muted-foreground mb-2">{g.area}</p>
                   <h2 className="font-display text-2xl leading-snug mb-3">{g.h1}</h2>
@@ -64,7 +64,7 @@ const GuiasIndex = () => {
             <li>
               <Link
                 to="/como-conferir-precatorio-de-familiar-falecido"
-                className="block h-full border border-border rounded p-6 bg-card hover:shadow-elegant transition-shadow"
+                className="block h-full border border-border rounded-3xl p-6 bg-card hover:shadow-elegant transition-shadow"
               >
                 <p className="font-roman text-xs tracking-[0.2em] uppercase text-muted-foreground mb-2">Família e sucessões</p>
                 <h2 className="font-display text-2xl leading-snug mb-3">Como conferir se um familiar falecido deixou precatório ou RPV</h2>
@@ -77,7 +77,7 @@ const GuiasIndex = () => {
             <li>
               <Link
                 to="/vender-precatorio-o-que-saber-antes"
-                className="block h-full border border-border rounded p-6 bg-card hover:shadow-elegant transition-shadow"
+                className="block h-full border border-border rounded-3xl p-6 bg-card hover:shadow-elegant transition-shadow"
               >
                 <p className="font-roman text-xs tracking-[0.2em] uppercase text-muted-foreground mb-2">Precatórios</p>
                 <h2 className="font-display text-2xl leading-snug mb-3">Vender precatório: o que saber antes de assinar</h2>

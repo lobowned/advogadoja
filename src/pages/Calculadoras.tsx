@@ -26,17 +26,17 @@ const VISUAL: Record<string, { icon: LucideIcon; color: string; bgLight: string 
   "seguro-desemprego": { icon: Briefcase, color: "from-amber-500 to-orange-500", bgLight: "bg-amber-50 dark:bg-amber-950/20" },
   fgts: { icon: Wallet, color: "from-amber-500 to-orange-500", bgLight: "bg-amber-50 dark:bg-amber-950/20" },
   insalubridade: { icon: ShieldAlert, color: "from-amber-500 to-orange-500", bgLight: "bg-amber-50 dark:bg-amber-950/20" },
-  pensao: { icon: Users, color: "from-blue-500 to-indigo-500", bgLight: "bg-blue-50 dark:bg-blue-950/20" },
-  partilha: { icon: Home, color: "from-blue-500 to-cyan-500", bgLight: "bg-blue-50 dark:bg-blue-950/20" },
-  aposentadoria: { icon: Calculator, color: "from-emerald-500 to-teal-500", bgLight: "bg-emerald-50 dark:bg-emerald-950/20" },
-  "pensao-morte": { icon: Heart, color: "from-emerald-500 to-teal-500", bgLight: "bg-emerald-50 dark:bg-emerald-950/20" },
-  "auxilio-doenca": { icon: Stethoscope, color: "from-emerald-500 to-teal-500", bgLight: "bg-emerald-50 dark:bg-emerald-950/20" },
-  "bpc-loas": { icon: HandHeart, color: "from-emerald-500 to-teal-500", bgLight: "bg-emerald-50 dark:bg-emerald-950/20" },
+  pensao: { icon: Users, color: "from-amber-500 to-amber-500", bgLight: "bg-amber-50 dark:bg-amber-950/20" },
+  partilha: { icon: Home, color: "from-amber-500 to-cyan-500", bgLight: "bg-amber-50 dark:bg-amber-950/20" },
+  aposentadoria: { icon: Calculator, color: "from-amber-500 to-teal-500", bgLight: "bg-amber-50 dark:bg-amber-950/20" },
+  "pensao-morte": { icon: Heart, color: "from-amber-500 to-teal-500", bgLight: "bg-amber-50 dark:bg-amber-950/20" },
+  "auxilio-doenca": { icon: Stethoscope, color: "from-amber-500 to-teal-500", bgLight: "bg-amber-50 dark:bg-amber-950/20" },
+  "bpc-loas": { icon: HandHeart, color: "from-amber-500 to-teal-500", bgLight: "bg-amber-50 dark:bg-amber-950/20" },
   "atualizacao-divida": { icon: TrendingUp, color: "from-red-500 to-orange-500", bgLight: "bg-red-50 dark:bg-red-950/20" },
-  aluguel: { icon: Building2, color: "from-yellow-500 to-amber-500", bgLight: "bg-yellow-50 dark:bg-yellow-950/20" },
+  aluguel: { icon: Building2, color: "from-amber-500 to-amber-500", bgLight: "bg-amber-50 dark:bg-amber-950/20" },
   "devolucao-dobro": { icon: Receipt, color: "from-orange-500 to-amber-500", bgLight: "bg-orange-50 dark:bg-orange-950/20" },
 };
-const VISUAL_PADRAO = { icon: Calculator, color: "from-emerald-500 to-teal-500", bgLight: "bg-muted/40" };
+const VISUAL_PADRAO = { icon: Calculator, color: "from-amber-500 to-teal-500", bgLight: "bg-muted/40" };
 const calculadoras = CALCULADORAS_INDICE.map((c) => ({ ...c, ...(VISUAL[c.id] ?? VISUAL_PADRAO) }));
 
 const Calculadoras = () => {
@@ -80,7 +80,7 @@ const Calculadoras = () => {
 
       <main className="min-h-screen bg-background pt-20">
         {/* Hero Section */}
-        <section className="py-12 md:py-20 bg-gradient-to-b from-primary/5 to-background">
+        <section className="painel-topo py-12 md:py-20 bg-gradient-to-b from-primary/5 to-background">
           <div className="container mx-auto px-4">
             <BreadcrumbNav 
               items={[

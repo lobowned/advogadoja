@@ -88,16 +88,16 @@ const CalculadoraPlanoSaude = () => {
 
       <main className="min-h-screen bg-background pt-20">
         {/* Hero */}
-        <section className="py-8 md:py-12 bg-gradient-to-b from-rose-500/10 to-background">
+        <section className="painel-topo py-8 md:py-12 bg-gradient-to-b from-amber-500/10 to-background">
           <div className="container mx-auto px-4">
             <BackButton to="/calculadoras" label="Voltar às calculadoras" className="mb-6" />
             <div className="max-w-3xl mx-auto text-center mb-8">
-              <div className="inline-flex items-center gap-2 bg-rose-500/10 text-rose-600 dark:text-rose-400 px-4 py-2 rounded-full text-sm font-medium mb-4">
+              <div className="inline-flex items-center gap-2 bg-amber-500/10 text-amber-600 dark:text-amber-400 px-4 py-2 rounded-full text-sm font-medium mb-4">
                 <HeartPulse className="w-4 h-4" />
                 Direito à Saúde
               </div>
               <h1 className="text-3xl md:text-4xl font-bold mb-4">
-                Calculadora <span className="text-rose-500">Plano de Saúde</span>
+                Calculadora <span className="text-amber-500">Plano de Saúde</span>
               </h1>
               <p className="text-lg text-muted-foreground">
                 Seu plano de saúde negou um procedimento, cirurgia ou internação? 
@@ -137,15 +137,15 @@ const CalculadoraPlanoSaude = () => {
             <h2 className="text-2xl font-bold text-center mb-8">Negativas mais comuns</h2>
             <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
               <Card className="p-6">
-                <div className="w-12 h-12 rounded-xl bg-rose-500/10 flex items-center justify-center mb-4">
-                  <HeartPulse className="w-6 h-6 text-rose-500" />
+                <div className="w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center mb-4">
+                  <HeartPulse className="w-6 h-6 text-amber-500" />
                 </div>
                 <h3 className="font-semibold mb-2">Cirurgia Negada</h3>
                 <p className="text-sm text-muted-foreground">
                   Negaram sua cirurgia alegando que não está no rol da ANS? O STJ já decidiu que 
                   o rol é exemplificativo, não taxativo. Você pode ter direito!
                 </p>
-                <p className="text-xs text-rose-500 mt-2 font-medium">O valor depende do caso concreto</p>
+                <p className="text-xs text-amber-500 mt-2 font-medium">O valor depende do caso concreto</p>
               </Card>
 
               <Card className="p-6">
@@ -216,10 +216,10 @@ const CalculadoraPlanoSaude = () => {
         </section>
 
         {/* CTA */}
-        <section className="py-12 md:py-16 bg-gradient-to-b from-background to-rose-500/10">
+        <section className="py-12 md:py-16 bg-gradient-to-b from-background to-amber-500/10">
           <div className="container mx-auto px-4">
-            <Card className="max-w-2xl mx-auto p-8 text-center bg-gradient-to-br from-rose-500/10 to-pink-500/10 border-rose-500/20">
-              <ShieldCheck className="w-12 h-12 text-rose-500 mx-auto mb-4" />
+            <Card className="max-w-2xl mx-auto p-8 text-center bg-gradient-to-br from-amber-500/10 to-amber-500/10 border-amber-500/20">
+              <ShieldCheck className="w-12 h-12 text-amber-500 mx-auto mb-4" />
               <h2 className="text-2xl font-bold mb-4">Precisa de uma liminar urgente?</h2>
               <p className="text-muted-foreground mb-6">
                 Nossos advogados que atuam em Direito da Saúde podem conseguir uma liminar 

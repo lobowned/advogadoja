@@ -20,10 +20,10 @@ const LINKS = [
 
 /** Barra do estilo novo: pílula escura solta do topo. */
 const NavbarNova = ({ onCta }: { onCta: () => void }) => (
-  <nav aria-label="Principal" className="fixed inset-x-2.5 top-2.5 z-50 md:inset-x-4 md:top-4">
-    <div className="mx-auto flex h-16 max-w-[1240px] items-center gap-2 rounded-full bg-[#0d0d0d]/95 pl-6 pr-2 text-white shadow-[0_10px_30px_-12px_rgba(0,0,0,0.5)] ring-1 ring-white/15 backdrop-blur-md">
+  <nav aria-label="Principal" className="barra-topo fixed inset-x-2.5 top-2.5 z-50 md:inset-x-4 md:top-4">
+    <div className="mx-auto flex h-16 max-w-[1240px] items-center gap-2 rounded-full bg-[#0d0d0d]/95 pl-4 pr-2 sm:pl-6 text-white shadow-[0_10px_30px_-12px_rgba(0,0,0,0.5)] ring-1 ring-white/15 backdrop-blur-md">
       <Link to="/" className="mr-auto flex flex-col justify-center leading-tight" aria-label="Riccio Advocacia, página inicial">
-        <span className="text-[17px] font-medium tracking-[-0.03em]">Riccio Advocacia</span>
+        <span className="whitespace-nowrap text-[15px] font-medium tracking-[-0.03em] sm:text-[17px]">Riccio Advocacia</span>
         <span className="text-xs text-[#d2d2d2]">OAB/BA 46.638</span>
       </Link>
       <div className="hidden items-center md:flex">

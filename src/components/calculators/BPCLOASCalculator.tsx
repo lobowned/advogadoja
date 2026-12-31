@@ -164,10 +164,10 @@ const BPCLOASCalculator = () => {
       </Card>
 
       {result && (
-        <Card className={`p-6 md:p-8 ${result.elegivel ? 'bg-emerald-50 dark:bg-emerald-950/20 border-emerald-300' : 'bg-red-50 dark:bg-red-950/20 border-red-300'}`}>
+        <Card className={`p-6 md:p-8 ${result.elegivel ? 'bg-amber-50 dark:bg-amber-950/20 border-amber-300' : 'bg-red-50 dark:bg-red-950/20 border-red-300'}`}>
           <div className="flex items-start gap-4 mb-6">
             {result.elegivel ? (
-              <CheckCircle className="w-8 h-8 text-emerald-500 flex-shrink-0" />
+              <CheckCircle className="w-8 h-8 text-amber-500 flex-shrink-0" />
             ) : (
               <XCircle className="w-8 h-8 text-red-500 flex-shrink-0" />
             )}
@@ -226,7 +226,7 @@ const BPCLOASCalculator = () => {
 
       <CalculatorDisclaimer />
 
-      <Card className="p-6 bg-emerald-50 dark:bg-emerald-950/20 border-emerald-200 dark:border-emerald-800">
+      <Card className="p-6 bg-amber-50 dark:bg-amber-950/20 border-amber-200 dark:border-amber-800">
         <h3 className="font-semibold mb-3">O que é o BPC/LOAS?</h3>
         <ul className="text-sm text-muted-foreground space-y-2">
           <li>• <strong>BPC:</strong> Benefício de Prestação Continuada (1 salário mínimo/mês)</li>

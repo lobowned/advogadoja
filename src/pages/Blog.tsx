@@ -129,7 +129,7 @@ const Blog = () => {
       <div className="min-h-screen bg-background">
         {/* Header */}
         <Navbar />
-        <header className="border-b bg-gradient-to-b from-primary/5 to-background pt-16 md:pt-24">
+        <header className="painel-topo border-b bg-gradient-to-b from-primary/5 to-background pt-16 md:pt-24">
           <div className="container mx-auto px-4 py-6">
             <BackButton 
               to={nicheId ? "/artigos" : "/"} 

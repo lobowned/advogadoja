@@ -46,7 +46,7 @@ const CalculadoraAluguelAtrasado = () => {
       <Navbar onCtaClick={scrollToChat} />
 
       <main className="min-h-screen bg-background pt-20">
-        <section className="py-12 md:py-20 bg-gradient-to-b from-yellow-500/10 to-background">
+        <section className="painel-topo py-12 md:py-20 bg-gradient-to-b from-amber-500/10 to-background">
           <div className="container mx-auto px-4">
             <BreadcrumbNav 
               items={[
@@ -57,12 +57,12 @@ const CalculadoraAluguelAtrasado = () => {
               className="mb-8"
             />
             <div className="text-center max-w-3xl mx-auto mb-12">
-              <div className="inline-flex items-center gap-2 bg-yellow-500/10 text-yellow-600 dark:text-yellow-400 px-4 py-2 rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center gap-2 bg-amber-500/10 text-amber-600 dark:text-amber-400 px-4 py-2 rounded-full text-sm font-medium mb-6">
                 <Building2 className="w-4 h-4" />
                 Direito Imobiliário
               </div>
               <h1 className="text-3xl md:text-5xl font-bold mb-4">
-                Calculadora de <span className="text-yellow-500">Aluguel Atrasado</span>
+                Calculadora de <span className="text-amber-500">Aluguel Atrasado</span>
               </h1>
               <p className="text-lg text-muted-foreground">
                 Calcule o valor total devido pelo inquilino, incluindo multa, juros e 
@@ -77,7 +77,7 @@ const CalculadoraAluguelAtrasado = () => {
                 { icon: Calculator, text: "Sem cadastro" },
               ].map((item, i) => (
                 <div key={i} className="flex items-center justify-center gap-2 text-sm text-muted-foreground">
-                  <item.icon className="w-4 h-4 text-yellow-500" />
+                  <item.icon className="w-4 h-4 text-amber-500" />
                   {item.text}
                 </div>
               ))}
@@ -95,7 +95,7 @@ const CalculadoraAluguelAtrasado = () => {
 
         <section className="py-12 bg-muted/30">
           <div className="container mx-auto px-4">
-            <Card className="max-w-3xl mx-auto p-8 text-center bg-gradient-to-br from-yellow-500/10 to-amber-500/5 border-yellow-500/20">
+            <Card className="max-w-3xl mx-auto p-8 text-center bg-gradient-to-br from-amber-500/10 to-amber-500/5 border-amber-500/20">
               <h2 className="text-2xl md:text-3xl font-bold mb-4">
                 Inquilino não paga o aluguel?
               </h2>

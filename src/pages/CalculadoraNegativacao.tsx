@@ -85,16 +85,16 @@ const CalculadoraNegativacao = () => {
 
       <main className="min-h-screen bg-background pt-20">
         {/* Hero Section */}
-        <section className="py-12 md:py-20 bg-gradient-to-b from-red-500/10 to-background">
+        <section className="painel-topo py-12 md:py-20 bg-gradient-to-b from-amber-500/10 to-background">
           <div className="container mx-auto px-4">
             <BackButton to="/calculadoras" label="Voltar às calculadoras" className="mb-6" />
             <div className="text-center max-w-3xl mx-auto">
-              <div className="inline-flex items-center gap-2 bg-red-500/10 text-red-600 px-4 py-2 rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center gap-2 bg-amber-500/10 text-amber-600 px-4 py-2 rounded-full text-sm font-medium mb-6">
                 <AlertCircle className="w-4 h-4" />
                 Simulação online
               </div>
               <h1 className="text-3xl md:text-5xl font-bold mb-4">
-                Calculadora de Indenização por <span className="text-red-500">Negativação Indevida</span>
+                Calculadora de Indenização por <span className="text-amber-500">Negativação Indevida</span>
               </h1>
               <p className="text-lg text-muted-foreground mb-8">
                 Seu nome foi negativado indevidamente no SPC ou Serasa? Descubra quanto você pode 
@@ -108,11 +108,11 @@ const CalculadoraNegativacao = () => {
                   <span className="text-sm">Simulação online</span>
                 </div>
                 <div className="flex items-center gap-2 bg-card px-4 py-2 rounded-full border">
-                  <Clock className="w-4 h-4 text-blue-500" />
+                  <Clock className="w-4 h-4 text-amber-500" />
                   <span className="text-sm">Resultado Instantâneo</span>
                 </div>
                 <div className="flex items-center gap-2 bg-card px-4 py-2 rounded-full border">
-                  <Shield className="w-4 h-4 text-red-500" />
+                  <Shield className="w-4 h-4 text-amber-500" />
                   <span className="text-sm">Jurisprudência Atualizada</span>
                 </div>
               </div>
@@ -138,8 +138,8 @@ const CalculadoraNegativacao = () => {
             <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
               <Card className="p-6">
                 <h3 className="font-bold text-lg mb-3 flex items-center gap-2">
-                  <div className="w-8 h-8 rounded-full bg-red-500/10 flex items-center justify-center">
-                    <AlertCircle className="w-4 h-4 text-red-500" />
+                  <div className="w-8 h-8 rounded-full bg-amber-500/10 flex items-center justify-center">
+                    <AlertCircle className="w-4 h-4 text-amber-500" />
                   </div>
                   Dívida Inexistente
                 </h3>
@@ -147,15 +147,15 @@ const CalculadoraNegativacao = () => {
                   Quando você nunca contratou o serviço ou produto que originou a suposta dívida. 
                   Comum em casos de fraude ou erro cadastral.
                 </p>
-                <p className="text-sm font-medium text-red-600">
+                <p className="text-sm font-medium text-amber-600">
                   O valor depende do caso concreto
                 </p>
               </Card>
               
               <Card className="p-6">
                 <h3 className="font-bold text-lg mb-3 flex items-center gap-2">
-                  <div className="w-8 h-8 rounded-full bg-yellow-500/10 flex items-center justify-center">
-                    <Clock className="w-4 h-4 text-yellow-600" />
+                  <div className="w-8 h-8 rounded-full bg-amber-500/10 flex items-center justify-center">
+                    <Clock className="w-4 h-4 text-amber-600" />
                   </div>
                   Dívida Já Paga
                 </h3>
@@ -163,15 +163,15 @@ const CalculadoraNegativacao = () => {
                   Quando a dívida já foi quitada mas a empresa não deu baixa na negativação. 
                   O prazo para exclusão é de até 5 dias úteis após o pagamento.
                 </p>
-                <p className="text-sm font-medium text-red-600">
+                <p className="text-sm font-medium text-amber-600">
                   O valor depende do caso concreto
                 </p>
               </Card>
               
               <Card className="p-6">
                 <h3 className="font-bold text-lg mb-3 flex items-center gap-2">
-                  <div className="w-8 h-8 rounded-full bg-purple-500/10 flex items-center justify-center">
-                    <Shield className="w-4 h-4 text-purple-500" />
+                  <div className="w-8 h-8 rounded-full bg-amber-500/10 flex items-center justify-center">
+                    <Shield className="w-4 h-4 text-amber-500" />
                   </div>
                   Sem Notificação Prévia
                 </h3>
@@ -179,7 +179,7 @@ const CalculadoraNegativacao = () => {
                   A empresa deve notificar o consumidor antes de negativar. Se você não recebeu 
                   aviso prévio, a negativação pode ser considerada abusiva.
                 </p>
-                <p className="text-sm font-medium text-red-600">
+                <p className="text-sm font-medium text-amber-600">
                   O valor depende do caso concreto
                 </p>
               </Card>
@@ -231,9 +231,9 @@ const CalculadoraNegativacao = () => {
         </section>
 
         {/* CTA Section */}
-        <section className="py-12 md:py-16 bg-gradient-to-br from-red-500/10 to-orange-500/10">
+        <section className="py-12 md:py-16 bg-gradient-to-br from-amber-500/10 to-orange-500/10">
           <div className="container mx-auto px-4">
-            <Card className="max-w-3xl mx-auto p-8 text-center border-red-500/20">
+            <Card className="max-w-3xl mx-auto p-8 text-center border-amber-500/20">
               <h2 className="text-2xl md:text-3xl font-bold mb-4">
                 Nome Sujo Indevidamente?
               </h2>

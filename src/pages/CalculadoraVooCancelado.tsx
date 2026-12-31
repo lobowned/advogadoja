@@ -85,7 +85,7 @@ const CalculadoraVooCancelado = () => {
 
       <main className="min-h-screen bg-background pt-20">
         {/* Hero Section */}
-        <section className="py-12 md:py-20 bg-gradient-to-b from-orange-500/10 to-background">
+        <section className="painel-topo py-12 md:py-20 bg-gradient-to-b from-orange-500/10 to-background">
           <div className="container mx-auto px-4">
             <BackButton to="/calculadoras" label="Voltar às calculadoras" className="mb-6" />
             <div className="text-center max-w-3xl mx-auto">
@@ -108,7 +108,7 @@ const CalculadoraVooCancelado = () => {
                   <span className="text-sm">Simulação online</span>
                 </div>
                 <div className="flex items-center gap-2 bg-card px-4 py-2 rounded-full border">
-                  <Clock className="w-4 h-4 text-blue-500" />
+                  <Clock className="w-4 h-4 text-amber-500" />
                   <span className="text-sm">Resultado Instantâneo</span>
                 </div>
                 <div className="flex items-center gap-2 bg-card px-4 py-2 rounded-full border">
@@ -153,8 +153,8 @@ const CalculadoraVooCancelado = () => {
               
               <Card className="p-6">
                 <h3 className="font-bold text-lg mb-3 flex items-center gap-2">
-                  <div className="w-8 h-8 rounded-full bg-yellow-500/10 flex items-center justify-center">
-                    <Clock className="w-4 h-4 text-yellow-600" />
+                  <div className="w-8 h-8 rounded-full bg-amber-500/10 flex items-center justify-center">
+                    <Clock className="w-4 h-4 text-amber-600" />
                   </div>
                   Voo Atrasado
                 </h3>
@@ -168,8 +168,8 @@ const CalculadoraVooCancelado = () => {
               
               <Card className="p-6">
                 <h3 className="font-bold text-lg mb-3 flex items-center gap-2">
-                  <div className="w-8 h-8 rounded-full bg-purple-500/10 flex items-center justify-center">
-                    <Plane className="w-4 h-4 text-purple-500" />
+                  <div className="w-8 h-8 rounded-full bg-amber-500/10 flex items-center justify-center">
+                    <Plane className="w-4 h-4 text-amber-500" />
                   </div>
                   Overbooking
                 </h3>

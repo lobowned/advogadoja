@@ -191,7 +191,7 @@ const SicknessAidCalculator = () => {
 
       <CalculatorDisclaimer />
 
-      <Card className="p-6 bg-emerald-50 dark:bg-emerald-950/20 border-emerald-200 dark:border-emerald-800">
+      <Card className="p-6 bg-amber-50 dark:bg-amber-950/20 border-amber-200 dark:border-amber-800">
         <h3 className="font-semibold mb-3">Regras do Auxílio-Doença</h3>
         <ul className="text-sm text-muted-foreground space-y-2">
           <li>• <strong>Valor:</strong> 91% da média de todos os salários de contribuição desde julho de 1994 (média limitada ao teto), sem passar da média dos últimos 12 salários</li>

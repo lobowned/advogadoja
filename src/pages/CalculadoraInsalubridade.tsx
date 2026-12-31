@@ -32,7 +32,7 @@ const CalculadoraInsalubridade = () => {
       <Navbar onCtaClick={scrollToChat} />
 
       <main className="min-h-screen bg-background pt-20">
-        <section className="py-8 md:py-12 bg-gradient-to-b from-amber-500/10 to-background">
+        <section className="painel-topo py-8 md:py-12 bg-gradient-to-b from-amber-500/10 to-background">
           <div className="container mx-auto px-4">
             <BreadcrumbNav 
               items={[

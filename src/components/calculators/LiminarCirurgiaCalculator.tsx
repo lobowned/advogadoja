@@ -180,7 +180,7 @@ const LiminarCirurgiaCalculator = () => {
     <TooltipProvider>
       <Card className="p-6 md:p-8 bg-card">
         <div className="flex items-center gap-3 mb-6">
-          <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-red-500 to-rose-500 flex items-center justify-center">
+          <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-red-500 to-amber-500 flex items-center justify-center">
             <Stethoscope className="w-6 h-6 text-white" />
           </div>
           <div>
@@ -341,16 +341,16 @@ const LiminarCirurgiaCalculator = () => {
 
         {result && (
           <div className="mt-6">
-            <Card className="p-6 bg-gradient-to-br from-emerald-50 to-green-50 dark:from-emerald-950/30 dark:to-green-950/30 border-emerald-200 dark:border-emerald-800 mb-6">
+            <Card className="p-6 bg-gradient-to-br from-amber-50 to-green-50 dark:from-amber-950/30 dark:to-green-950/30 border-amber-200 dark:border-amber-800 mb-6">
               <div className="grid grid-cols-2 gap-4 mb-4">
                 <div className="text-center p-4 bg-white/50 dark:bg-black/20 rounded-lg">
-                  <div className="text-3xl font-bold text-emerald-600">
+                  <div className="text-3xl font-bold text-amber-600">
                     {result.items[0].value}%
                   </div>
                   <p className="text-sm text-muted-foreground">Chance de Deferimento</p>
                 </div>
                 <div className="text-center p-4 bg-white/50 dark:bg-black/20 rounded-lg">
-                  <div className="text-3xl font-bold text-blue-600 flex items-center justify-center gap-1">
+                  <div className="text-3xl font-bold text-amber-600 flex items-center justify-center gap-1">
                     <Clock className="w-6 h-6" />
                     {result.items[1].value}h
                   </div>
@@ -358,7 +358,7 @@ const LiminarCirurgiaCalculator = () => {
                 </div>
               </div>
               
-              <div className="flex items-center justify-center gap-2 text-emerald-700 dark:text-emerald-300">
+              <div className="flex items-center justify-center gap-2 text-amber-700 dark:text-amber-300">
                 <CheckCircle className="w-5 h-5" />
                 <span className="font-medium">Alta probabilidade de sucesso!</span>
               </div>

@@ -172,7 +172,7 @@ const CityLanding = () => {
 
         <main>
           {/* Hero Section */}
-          <section className="relative bg-gradient-to-b from-primary/5 to-background py-12 md:py-20">
+          <section className="painel-topo relative bg-gradient-to-b from-primary/5 to-background py-12 md:py-20">
             <div className="container mx-auto px-4">
               {/* Breadcrumb */}
               <nav className="flex items-center gap-2 text-sm text-muted-foreground mb-6">

@@ -154,7 +154,7 @@ const PlanoSaudeCalculator = () => {
     <TooltipProvider>
       <Card className="p-6 md:p-8 bg-card">
         <div className="flex items-center gap-3 mb-6">
-          <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-rose-500 to-pink-500 flex items-center justify-center">
+          <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-500 to-amber-500 flex items-center justify-center">
             <HeartPulse className="w-6 h-6 text-white" />
           </div>
           <div>
@@ -163,11 +163,11 @@ const PlanoSaudeCalculator = () => {
           </div>
         </div>
 
-        <Card className="mb-6 p-4 bg-rose-500/10 border-rose-500/20">
+        <Card className="mb-6 p-4 bg-amber-500/10 border-amber-500/20">
           <div className="flex items-start gap-3">
-            <AlertTriangle className="w-5 h-5 text-rose-500 flex-shrink-0 mt-0.5" />
+            <AlertTriangle className="w-5 h-5 text-amber-500 flex-shrink-0 mt-0.5" />
             <div>
-              <p className="text-sm font-medium text-rose-700 dark:text-rose-300">Situação de urgência?</p>
+              <p className="text-sm font-medium text-amber-700 dark:text-amber-300">Situação de urgência?</p>
               <p className="text-xs text-muted-foreground">
                 Se seu caso é urgente, é possível conseguir uma liminar judicial em até 48h 
                 obrigando o plano a cobrir o procedimento.
@@ -289,7 +289,7 @@ const PlanoSaudeCalculator = () => {
           <Button
             onClick={handleCalculate}
             disabled={!isValid || isCalculating}
-            className="w-full bg-rose-500 hover:bg-rose-600"
+            className="w-full bg-amber-500 hover:bg-amber-600"
             size="lg"
           >
             {isCalculating ? "Calculando..." : "Calcular Minha Indenização"}
@@ -309,9 +309,9 @@ const PlanoSaudeCalculator = () => {
 
         <CalculatorDisclaimer />
 
-        <Card className="mt-6 p-4 bg-rose-500/5 border-rose-500/20">
+        <Card className="mt-6 p-4 bg-amber-500/5 border-amber-500/20">
           <h3 className="font-semibold mb-2 text-sm flex items-center gap-2">
-            <FileWarning className="w-4 h-4 text-rose-500" />
+            <FileWarning className="w-4 h-4 text-amber-500" />
             Documentos Importantes
           </h3>
           <ul className="text-xs text-muted-foreground space-y-1">

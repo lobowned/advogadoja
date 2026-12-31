@@ -154,7 +154,7 @@ const DPVATCalculator = () => {
       </Card>
 
       {result && (
-        <Card className="p-6 md:p-8 bg-gradient-to-br from-purple-500/10 to-pink-500/10 border-purple-200 dark:border-purple-800">
+        <Card className="p-6 md:p-8 bg-gradient-to-br from-amber-500/10 to-amber-500/10 border-amber-200 dark:border-amber-800">
           <h3 className="text-xl font-bold mb-4">Resultado da Estimativa</h3>
           
           <div className="bg-background/50 p-6 rounded-lg mb-6">
@@ -166,7 +166,7 @@ const DPVATCalculator = () => {
           </div>
 
           {result.observacoes.length > 0 && (
-            <div className="bg-yellow-100 dark:bg-yellow-900/30 p-4 rounded-lg mb-6">
+            <div className="bg-amber-100 dark:bg-amber-900/30 p-4 rounded-lg mb-6">
               {result.observacoes.map((obs, i) => (
                 <p key={i} className="text-sm">{obs}</p>
               ))}
@@ -209,7 +209,7 @@ const DPVATCalculator = () => {
 
       <CalculatorDisclaimer />
 
-      <Card className="p-6 bg-purple-50 dark:bg-purple-950/20 border-purple-200 dark:border-purple-800">
+      <Card className="p-6 bg-amber-50 dark:bg-amber-950/20 border-amber-200 dark:border-amber-800">
         <h3 className="font-semibold mb-3">Sobre o DPVAT / SPVAT</h3>
         <ul className="text-sm text-muted-foreground space-y-2">
           <li>• <strong>DPVAT:</strong> Seguro obrigatório de trânsito (extinto em 2020)</li>

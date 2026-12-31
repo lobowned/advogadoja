@@ -313,6 +313,9 @@ export const QUIZZES: Record<string, QuizConfig> = {
   },
 };
 
+/** Questionário da página; sem um próprio (contato, sobre), vale o geral, para o botão nunca ficar sem ação. */
+export const quizDaPagina = (quizKey: string): QuizConfig => QUIZZES[quizKey] ?? QUIZZES.home;
+
 /**
  * Monta a mensagem final do WhatsApp com as respostas do quiz.
  */
@@ -320,8 +323,7 @@ export function buildWhatsappMessage(
   quizKey: string,
   answers: [string, string, string],
 ): string {
-  const quiz = QUIZZES[quizKey];
-  if (!quiz) return "Olá! Vim pelo site.";
+  const quiz = quizDaPagina(quizKey);
 
   const q = quiz.questions;
   return [

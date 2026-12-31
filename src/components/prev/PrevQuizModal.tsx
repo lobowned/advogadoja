@@ -5,7 +5,7 @@ import { X, ArrowRight, MessageCircle, CheckCircle2 } from "lucide-react";
 import { whatsappLink } from "@/lib/prev-config";
 import { useArea } from "./PrevAreaContext";
 import {
-  QUIZZES,
+  quizDaPagina,
   buildWhatsappMessage,
   type QuizConfig,
 } from "@/lib/prev-quizzes";
@@ -52,7 +52,7 @@ export default function PrevQuizModal({
   palette = "default",
 }: PrevQuizModalProps) {
   const area = useArea();
-  const quiz: QuizConfig | undefined = QUIZZES[quizKey];
+  const quiz: QuizConfig = quizDaPagina(quizKey);
   const [step, setStep] = useState(0); // 0 = intro, 1-3 = perguntas, 4 = resultado
   const [answers, setAnswers] = useState<[string?, string?, string?]>([
     undefined,
@@ -87,8 +87,6 @@ export default function PrevQuizModal({
       };
     }
   }, [open]);
-
-  if (!quiz) return null;
 
   const handleAnswer = (value: string) => {
     const newAnswers = [...answers] as typeof answers;

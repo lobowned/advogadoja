@@ -16,3 +16,5 @@ Grupos da aposta de 29/12 sobre o bloco da home (item 72 do SEO-LOOP), endereço
 - Correção legal num grupo (29/12, item 201): na pericia-inss (aposta das 5 páginas que já tiveram posição), a regra da análise só por documentos foi corrigida (saiu "em afastamentos de até 180 dias"; o limite é a soma dos benefícios concedidos assim, 30 dias e 90 de forma transitória) e entraram a reanálise em 10 dias e o novo pedido só 30 dias depois. Título, descrição, data de atualização (2026-12-28) e links ficaram iguais.
 
 **31/12/2026, correção jurídica (sem aposta):** idade mínima da aposentadoria especial derrubada pelo STF (ADI 6309, 03/06/2026). Corrigidos os artigos aposentadoria-especial-atividades-insalubres e aposentadoria-especial-motorista-onibus, a pergunta do Polo de Camaçari e o guia previdenciário. Rever depois de 05/02/2027, fim do julgamento dos embargos.
+
+**31/12/2026, 11h10, visual novo no ar em todo o site (menos anúncios), a pedido do Dr.:** entra no meio das apostas com veredito em 04, 05 e 15/01/2027. Ao dar cada veredito, dizer que a mudança de visual se misturou; em caso de dúvida, "inconclusivo".

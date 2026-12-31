@@ -109,21 +109,21 @@ function LocalNichePage({
 
         <Navbar onCtaClick={() => { contarClique(); window.location.href = waUrl; }} />
 
-        <header className="bg-[#0f0d0c] text-[#f5efe0] pt-24 md:pt-32 pb-10 md:pb-14">
+        <header className="bg-tinta text-claro pt-24 md:pt-32 pb-10 md:pb-14">
           <div className="container mx-auto px-4 max-w-3xl">
-            <nav className="flex flex-wrap items-center gap-2 text-sm text-[#cfc6b3] mb-6">
-              <Link to="/" className="hover:text-[#e3bd55]">Início</Link>
+            <nav className="flex flex-wrap items-center gap-2 text-sm text-claro-2 mb-6">
+              <Link to="/" className="hover:text-marca-clara">Início</Link>
               <ChevronRight className="h-4 w-4" />
-              <Link to={local.areaLink.href} className="hover:text-[#e3bd55]">{areaName}</Link>
+              <Link to={local.areaLink.href} className="hover:text-marca-clara">{areaName}</Link>
               <ChevronRight className="h-4 w-4" />
-              <Link to={`/advogado/${citySlug}`} className="hover:text-[#e3bd55]">{cityName}</Link>
+              <Link to={`/advogado/${citySlug}`} className="hover:text-marca-clara">{cityName}</Link>
             </nav>
-            <p className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] uppercase text-[#e3bd55] mb-4">
-              <span className="h-px w-8 bg-[#e3bd55]" aria-hidden="true" />
+            <p className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] uppercase text-marca-clara mb-4">
+              <span className="h-px w-8 bg-marca-clara" aria-hidden="true" />
               Riccio Advocacia · OAB/BA 46.638
             </p>
             <h1 className="font-display text-4xl md:text-5xl mb-5 leading-tight">{local.h1}</h1>
-            <p className="text-lg text-[#e9e1cf] leading-relaxed mb-7">{local.intro}</p>
+            <p className="text-lg text-claro leading-relaxed mb-7">{local.intro}</p>
             <a
               href={waUrl}
               target="_blank"
@@ -134,7 +134,7 @@ function LocalNichePage({
               <MessageCircle className="h-5 w-5" />
               Conversar pelo WhatsApp
             </a>
-            <p className="text-sm text-[#cfc6b3] mt-3">Segunda a sexta, das 8h às 18h. Atendimento online.</p>
+            <p className="text-sm text-claro-2 mt-3">Segunda a sexta, das 8h às 18h. Atendimento online.</p>
           </div>
         </header>
 
@@ -246,8 +246,8 @@ function LocalNichePage({
           </section>
         </main>
 
-        <footer className="bg-[#131110] py-8">
-          <div className="container mx-auto px-4 text-center text-sm text-[#cfc6b3]">
+        <footer className="bg-tinta py-8">
+          <div className="container mx-auto px-4 text-center text-sm text-claro-2">
             <p>Riccio Advocacia · Advogado responsável: Gilberto Riccio, OAB/BA 46.638 · Trabalhista e INSS · Atendimento online em toda a Bahia</p>
           </div>
         </footer>

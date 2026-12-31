@@ -27,11 +27,11 @@ const nicheIcons: Record<string, React.ReactNode> = {
 };
 
 const nicheColors: Record<string, string> = {
-  trabalhista: "bg-[#8a6a1f]/10 text-[#6b4f17] hover:bg-[#8a6a1f]/20 border-[#8a6a1f]/30",
-  familia: "bg-[#8a6a1f]/10 text-[#6b4f17] hover:bg-[#8a6a1f]/20 border-[#8a6a1f]/30",
-  civil: "bg-[#8a6a1f]/10 text-[#6b4f17] hover:bg-[#8a6a1f]/20 border-[#8a6a1f]/30",
-  previdenciario: "bg-[#8a6a1f]/10 text-[#6b4f17] hover:bg-[#8a6a1f]/20 border-[#8a6a1f]/30",
-  penal: "bg-[#8a6a1f]/10 text-[#6b4f17] hover:bg-[#8a6a1f]/20 border-[#8a6a1f]/30",
+  trabalhista: "bg-marca/10 text-marca-escura hover:bg-marca/20 border-marca/30",
+  familia: "bg-marca/10 text-marca-escura hover:bg-marca/20 border-marca/30",
+  civil: "bg-marca/10 text-marca-escura hover:bg-marca/20 border-marca/30",
+  previdenciario: "bg-marca/10 text-marca-escura hover:bg-marca/20 border-marca/30",
+  penal: "bg-marca/10 text-marca-escura hover:bg-marca/20 border-marca/30",
 };
 
 const Blog = () => {

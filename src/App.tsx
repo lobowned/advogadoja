@@ -94,6 +94,7 @@ import {
 
 // Components
 import { FloatingWhatsApp } from "./components/FloatingWhatsApp";
+import TemaDaRota from "./components/TemaDaRota";
 
 const queryClient = new QueryClient();
 
@@ -348,7 +349,7 @@ const AnimatedRoutes = () => {
         <Route
           path="/riccioadvocacia"
           element={
-            <Suspense fallback={<div className="min-h-screen bg-[#0b0b0d]" />}>
+            <Suspense fallback={<div className="min-h-screen bg-tinta" />}>
               <RiccioAdvocacia />
             </Suspense>
           }
@@ -433,6 +434,7 @@ const App = () => (
               <BrowserRouter
                 future={{ v7_startTransition: true, v7_relativeSplatPath: true }}
               >
+                <TemaDaRota />
                 <AnimatedRoutes />
                 <ConditionalFloatingWhatsApp />
               </BrowserRouter>

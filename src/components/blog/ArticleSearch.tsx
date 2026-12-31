@@ -92,7 +92,7 @@ const ArticleSearch = ({ onResultSelect }: ArticleSearchProps) => {
                     onClick={handleSelect}
                     className="block p-3 hover:bg-muted transition-colors"
                   >
-                    <span className="text-xs font-medium text-[#6b4f17]">
+                    <span className="text-xs font-medium text-marca-escura">
                       {({ trabalhista: "Trabalhista", previdenciario: "INSS", familia: "Família", civil: "Civil", penal: "Penal", consumidor: "Consumidor" } as Record<string, string>)[article.nicheId] ?? article.nicheId}
                     </span>
                     <p className="font-medium text-sm line-clamp-1">{article.title}</p>

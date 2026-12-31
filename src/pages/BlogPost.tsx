@@ -142,11 +142,11 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
   ];
 
   const nicheColors: Record<string, string> = {
-    trabalhista: "bg-[#8a6a1f]/10 text-[#6b4f17] border-[#8a6a1f]/30",
-    familia: "bg-[#8a6a1f]/10 text-[#6b4f17] border-[#8a6a1f]/30",
-    civil: "bg-[#8a6a1f]/10 text-[#6b4f17] border-[#8a6a1f]/30",
-    previdenciario: "bg-[#8a6a1f]/10 text-[#6b4f17] border-[#8a6a1f]/30",
-    penal: "bg-[#8a6a1f]/10 text-[#6b4f17] border-[#8a6a1f]/30",
+    trabalhista: "bg-marca/10 text-marca-escura border-marca/30",
+    familia: "bg-marca/10 text-marca-escura border-marca/30",
+    civil: "bg-marca/10 text-marca-escura border-marca/30",
+    previdenciario: "bg-marca/10 text-marca-escura border-marca/30",
+    penal: "bg-marca/10 text-marca-escura border-marca/30",
   };
 
   // Schema.org Article - Enhanced for rich snippets
@@ -403,7 +403,7 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
                     <ul className="grid sm:grid-cols-2 gap-3">
                       {article.content.documents.map((doc, index) => (
                         <li key={index} className="flex items-center gap-2 text-sm">
-                          <div className="w-2 h-2 rounded-full bg-[#8a6a1f]" />
+                          <div className="w-2 h-2 rounded-full bg-marca" />
                           {doc}
                         </li>
                       ))}
@@ -513,28 +513,28 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
               {/* Links internos: guia pilar + páginas locais da área */}
               <section
                 aria-label="Continue lendo"
-                className="mb-12 grid gap-px overflow-hidden rounded-sm border border-[#d4af37]/30 bg-[#d4af37]/20 sm:grid-cols-2"
+                className="mb-12 grid gap-px overflow-hidden rounded-sm border border-marca-media/30 bg-marca-media/20 sm:grid-cols-2"
               >
-                <div className="bg-[#0b0b0b] p-6">
-                  <p className="font-sans text-[11px] uppercase tracking-[0.25em] text-[#d4af37]">Guia completo da área</p>
+                <div className="bg-tinta p-6">
+                  <p className="font-sans text-[11px] uppercase tracking-[0.25em] text-marca-media">Guia completo da área</p>
                   <Link
                     to={`/guia/${area.slug}`}
-                    className="mt-3 block font-display text-2xl leading-tight text-[#f5efe0] hover:text-[#d4af37] transition-colors"
+                    className="mt-3 block font-display text-2xl leading-tight text-claro hover:text-marca-media transition-colors"
                   >
                     Guia de {area.guide} →
                   </Link>
-                  <p className="mt-2 font-sans text-sm text-[#f5efe0]/70">
+                  <p className="mt-2 font-sans text-sm text-claro/70">
                     Visão geral dos direitos, prazos e caminhos da área, em um só lugar.
                   </p>
                 </div>
-                <div className="bg-[#0b0b0b] p-6">
-                  <p className="font-sans text-[11px] uppercase tracking-[0.25em] text-[#d4af37]">Atendimento na sua cidade</p>
+                <div className="bg-tinta p-6">
+                  <p className="font-sans text-[11px] uppercase tracking-[0.25em] text-marca-media">Atendimento na sua cidade</p>
                   <ul className="mt-3 space-y-2">
                     {LOCAL_CITIES.map((c) => (
                       <li key={c.slug}>
                         <Link
                           to={`/advogado-${area.slug}-${c.slug}`}
-                          className="font-sans text-sm text-[#f5efe0]/85 hover:text-[#d4af37] transition-colors"
+                          className="font-sans text-sm text-claro/85 hover:text-marca-media transition-colors"
                         >
                           {area.lawyer} em {c.name} →
                         </Link>

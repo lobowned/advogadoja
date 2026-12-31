@@ -42,6 +42,26 @@
     --ring: 43 55% 54%;
 
     --radius: 0.25rem;
+    --marca: 138 106 31;
+    --marca-escura: 107 79 23;
+    --marca-clara: 227 189 85;
+    --marca-media: 212 175 55;
+    --tinta: 19 17 16;
+    --claro: 245 239 224;
+    --claro-2: 207 198 179;
+    --escala-50: 251 246 233;
+    --escala-100: 245 234 208;
+    --escala-200: 236 217 163;
+    --escala-300: 224 196 118;
+    --escala-400: 199 154 46;
+    --escala-500: 159 120 29;
+    --escala-600: 134 99 26;
+    --escala-700: 107 79 23;
+    --escala-800: 87 65 27;
+    --escala-900: 63 47 20;
+    --escala-950: 42 31 13;
+    --letra-titulo: "Cormorant Garamond", Georgia, serif;
+    --letra-texto: Manrope, system-ui, sans-serif;
 
     --gradient-hero: linear-gradient(180deg, hsl(44 47% 92%) 0%, hsl(44 40% 88%) 100%);
     --gradient-card: linear-gradient(180deg, hsl(44 50% 97%) 0%, hsl(44 40% 92%) 100%);
@@ -89,6 +109,53 @@
     --prev-accent: #7F6540;
     --prev-accent-soft: rgba(139, 111, 71, 0.12);
     --prev-deep: #14110D;
+  }
+
+  /* Estilo novo (31/12/2026, modelo escolhido pelo Dr. Gilberto): preto, branco e petróleo, letra do próprio aparelho.
+     A classe entra em <html> por TemaDaRota.tsx e pelo vite-plugin-static-seo; as páginas de anúncio ficam sem ela. */
+  .tema-novo {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 5%;
+    --card: 60 5% 96%;
+    --card-foreground: 0 0% 5%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 5%;
+    --primary: 0 0% 7%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 16%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 60 4% 94%;
+    --muted-foreground: 0 0% 29%;
+    --accent: 190 82% 32%;
+    --accent-foreground: 0 0% 100%;
+    --border: 60 3% 86%;
+    --input: 60 3% 78%;
+    --ring: 190 81% 41%;
+    --radius: 1.25rem;
+    --shadow-button: none;
+    --shadow-card: none;
+    --gradient-hero: none;
+    --gradient-card: none;
+    --marca: 11 97 119;
+    --marca-escura: 8 72 88;
+    --marca-clara: 111 211 230;
+    --marca-media: 20 160 189;
+    --tinta: 13 13 13;
+    --claro: 255 255 255;
+    --claro-2: 210 210 210;
+    --escala-50: 238 248 250;
+    --escala-100: 215 238 243;
+    --escala-200: 174 221 230;
+    --escala-300: 124 199 214;
+    --escala-400: 27 145 170;
+    --escala-500: 15 127 150;
+    --escala-600: 11 97 119;
+    --escala-700: 8 72 88;
+    --escala-800: 7 59 72;
+    --escala-900: 5 43 53;
+    --escala-950: 3 27 34;
+    --letra-titulo: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+    --letra-texto: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
   }
 
   .dark {
@@ -914,3 +981,27 @@ nav.text-sm > ol > li > a {
   display: inline-flex;
   align-items: center;
 }
+
+/* === Estilo novo: ajustes que valem para o site todo, menos anúncios === */
+.tema-novo body { font-family: var(--letra-texto); }
+.tema-novo :is(h1, h2, h3, h4) { font-family: var(--letra-titulo); font-weight: 500; letter-spacing: -0.03em; text-wrap: balance; }
+.tema-novo h1 { line-height: 1.04; }
+.tema-novo h2 { line-height: 1.12; }
+/* Botões em pílula */
+.tema-novo :is(a, button).inline-flex:is(.rounded-md, .rounded-lg, .rounded-sm, .rounded-xl) { border-radius: 9999px; }
+/* Painel escuro com brilho no topo das páginas */
+.tema-novo .painel-topo {
+  position: relative; isolation: isolate; overflow: hidden; margin: 10px; border: 0; border-radius: 32px;
+  background: #080808; color: #fff;
+}
+.tema-novo .painel-topo::before {
+  content: ""; position: absolute; inset: -30%; z-index: -2; filter: blur(44px); opacity: 0.85;
+  background: linear-gradient(118deg, transparent 24%, #0b5d73 33%, #14a0bd 38%, transparent 47%, transparent 52%, #0b5d73 58%, transparent 66%);
+}
+.tema-novo .painel-topo::after {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1.3px) 0 0 / 22px 22px, linear-gradient(90deg, rgba(8, 8, 8, 0.5), rgba(8, 8, 8, 0.25) 60%, rgba(8, 8, 8, 0.5));
+}
+.tema-novo .painel-topo :is(.text-foreground, .text-primary, h1, h2) { color: #fff; }
+.tema-novo .painel-topo :is(.text-muted-foreground, .text-foreground\/80) { color: #dcdcdc; }
+@media (min-width: 960px) { .tema-novo .painel-topo { margin: 16px; border-radius: 44px; } }

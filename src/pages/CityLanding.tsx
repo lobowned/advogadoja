@@ -284,7 +284,7 @@ const CityLanding = () => {
                   <Link key={idx} to={area.href} className="block">
                     <Card className="h-full hover:shadow-lg transition-shadow">
                       <CardContent className="pt-6">
-                        <div className="w-12 h-12 rounded-lg bg-[#8a6a1f]/10 text-[#6b4f17] flex items-center justify-center mb-4">
+                        <div className="w-12 h-12 rounded-lg bg-marca/10 text-marca-escura flex items-center justify-center mb-4">
                           {area.icon}
                         </div>
                         <h3 className="font-semibold text-lg mb-2">{area.name}</h3>

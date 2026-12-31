@@ -6,7 +6,7 @@ export const waLink = (texto: string) =>
   `https://wa.me/${WHATSAPP_GUIAS}?text=${encodeURIComponent(texto)}`;
 
 const GuiaFooter = () => (
-  <footer className="border-t border-accent/30 bg-[#131110] text-[#cfc6b3] py-10 sm:py-12 safe-bottom [&_.text-foreground]:text-[#f5efe0] [&_.text-muted-foreground]:text-[#cfc6b3] [&_a:hover]:text-[#f3d98b]">
+  <footer className="border-t border-accent/30 bg-tinta text-claro-2 py-10 sm:py-12 safe-bottom [&_.text-foreground]:text-claro [&_.text-muted-foreground]:text-claro-2 [&_a:hover]:text-marca-clara">
     <div className="container mx-auto px-4">
       <div className="mb-8 pb-8 border-b border-border/60">
         <SiteLinks />

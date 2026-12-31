@@ -9,6 +9,7 @@
  * - Os arquivos de dados são carregados com ssrLoadModule num servidor Vite temporário (resolve o alias "@/"
  *   se algum dia aparecer). Se um arquivo falhar, loga aviso e segue sem aquelas rotas.
  */
+import { usaTemaNovo } from "../src/lib/tema-da-rota";
 import fs from "node:fs";
 import path from "node:path";
 import type { Plugin, ResolvedConfig } from "vite";
@@ -592,6 +593,13 @@ function renderHtml(base: string, p: Page): string {
   // só disputava a banda do celular com o que importa (texto, CSS, JS).
   if (p.route !== "/") {
     html = html.replace(/\s*<!-- Preload da foto do topo[^>]*-->\s*<link rel="preload" as="image" href="\/dr-gilberto-riccio-topo\.webp"[^>]*>/i, "");
+  }
+  // Estilo novo: a classe já vai no HTML e as fontes do Google (só as páginas de anúncio usam) saem.
+  if (usaTemaNovo(p.route)) {
+    html = html
+      .replace('<html lang="pt-BR">', '<html lang="pt-BR" class="tema-novo">')
+      .replace(/<noscript><link href="https:\/\/fonts\.googleapis\.com[^>]*><\/noscript>\s*/i, "")
+      .replace(/<link[^>]*href="https:\/\/fonts\.(?:googleapis|gstatic)\.com[^>]*>\s*/gi, "");
   }
   const head = [
     `<style id="pre-render-css">${PRERENDER_CSS}</style>`,

@@ -1,5 +1,9 @@
 import type { Config } from "tailwindcss";
 
+const escala = Object.fromEntries(
+  [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950].map((n) => [n, `rgb(var(--escala-${n}) / <alpha-value>)`]),
+);
+
 export default {
   darkMode: ["class"],
   content: ["./pages/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}", "./app/**/*.{ts,tsx}", "./src/**/*.{ts,tsx}"],
@@ -29,15 +33,23 @@ export default {
         '44': '11rem',
       },
       fontFamily: {
-        'display': ['"Cormorant Garamond"', 'Georgia', 'serif'],
-        'serif': ['"Cormorant Garamond"', 'Georgia', 'serif'],
-        'sans': ['Manrope', 'system-ui', 'sans-serif'],
+        'display': ['var(--letra-titulo)'],
+        'serif': ['var(--letra-titulo)'],
+        'sans': ['var(--letra-texto)'],
         'roman': ['Cinzel', 'Georgia', 'serif'],
       },
       colors: {
         // Laranja do desenho antigo remapeado para o dourado da marca (calculadoras e selos).
-        orange: { 50: '#fbf6e9', 100: '#f5ead0', 200: '#ecd9a3', 300: '#e0c476', 400: '#c79a2e', 500: '#9f781d', 600: '#86631a', 700: '#6b4f17', 800: '#57411b', 900: '#3f2f14', 950: '#2a1f0d' },
-        amber: { 50: '#fbf6e9', 100: '#f5ead0', 200: '#ecd9a3', 300: '#e0c476', 400: '#c79a2e', 500: '#9f781d', 600: '#86631a', 700: '#6b4f17', 800: '#57411b', 900: '#3f2f14', 950: '#2a1f0d' },
+        orange: escala,
+        amber: escala,
+        // Cores da marca: o valor muda com o tema (index.css). Dourado nas páginas de anúncio, petróleo nas outras.
+        "marca": "rgb(var(--marca) / <alpha-value>)",
+        "marca-escura": "rgb(var(--marca-escura) / <alpha-value>)",
+        "marca-clara": "rgb(var(--marca-clara) / <alpha-value>)",
+        "marca-media": "rgb(var(--marca-media) / <alpha-value>)",
+        "tinta": "rgb(var(--tinta) / <alpha-value>)",
+        "claro": "rgb(var(--claro) / <alpha-value>)",
+        "claro-2": "rgb(var(--claro-2) / <alpha-value>)",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",

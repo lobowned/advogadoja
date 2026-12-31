@@ -1,3 +1,4 @@
+import AvisoFaltaPreencher from "./AvisoFaltaPreencher";
 import { useState } from "react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -168,6 +169,7 @@ const AssetDivisionCalculator = () => {
           >
             {isCalculating ? "Calculando..." : "Calcular Partilha"}
           </Button>
+          <AvisoFaltaPreencher mostrar={!isValid} />
         </div>
 
         {result && (

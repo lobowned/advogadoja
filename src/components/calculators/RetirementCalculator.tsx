@@ -1,3 +1,4 @@
+import AvisoFaltaPreencher from "./AvisoFaltaPreencher";
 import { useState } from "react";
 import { PISO_INSS, ANO_SALARIO_MINIMO, TETO_INSS, ANO_TETO_INSS, brl } from "@/data/valores-vigentes";
 import { valorDaAposentadoria, regraGeral } from "@/lib/calculo-aposentadoria";
@@ -214,6 +215,7 @@ const RetirementCalculator = () => {
           >
             {isCalculating ? "Calculando..." : "Verificar Aposentadoria"}
           </Button>
+          <AvisoFaltaPreencher mostrar={!isValid} />
         </div>
 
         {result && (

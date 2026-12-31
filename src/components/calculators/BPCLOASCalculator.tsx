@@ -1,3 +1,4 @@
+import AvisoFaltaPreencher from "./AvisoFaltaPreencher";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { SALARIO_MINIMO, ANO_SALARIO_MINIMO, brl } from "@/data/valores-vigentes";
@@ -161,6 +162,7 @@ const BPCLOASCalculator = () => {
         >
           {isCalculating ? "Verificando..." : "Verificar Elegibilidade BPC/LOAS"}
         </Button>
+        <AvisoFaltaPreencher mostrar={!isValid} />
       </Card>
 
       {result && (

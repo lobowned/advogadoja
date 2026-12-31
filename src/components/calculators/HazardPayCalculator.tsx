@@ -1,3 +1,4 @@
+import AvisoFaltaPreencher from "./AvisoFaltaPreencher";
 import { useState } from "react";
 import { ANO_SALARIO_MINIMO, SALARIO_MINIMO, brl } from "@/data/valores-vigentes";
 import { calcularAdicional, type GrauInsalubridade } from "@/lib/calculo-adicional";
@@ -156,6 +157,7 @@ const HazardPayCalculator = () => {
         >
           {isCalculating ? "Calculando..." : "Calcular Adicional"}
         </Button>
+        <AvisoFaltaPreencher mostrar={!isValid} />
       </Card>
 
       {result && (

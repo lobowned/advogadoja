@@ -1,3 +1,4 @@
+import AvisoFaltaPreencher from "./AvisoFaltaPreencher";
 import { useState } from "react";
 import { PISO_INSS, ANO_SALARIO_MINIMO, TETO_INSS, ANO_TETO_INSS, brl } from "@/data/valores-vigentes";
 import { calcularPensaoMorte, aposentadoriaPorIncapacidade } from "@/lib/calculo-pensao-morte";
@@ -315,6 +316,7 @@ const DeathPensionCalculator = () => {
         >
           {isCalculating ? "Calculando..." : "Calcular Pensão por Morte"}
         </Button>
+        <AvisoFaltaPreencher mostrar={!isValid} />
       </Card>
 
       {result && (

@@ -1,3 +1,4 @@
+import AvisoFaltaPreencher from "./AvisoFaltaPreencher";
 import { useState } from "react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -129,6 +130,7 @@ const RentArrearsCalculator = () => {
           >
             {isCalculating ? "Calculando..." : "Calcular Débito Total"}
           </Button>
+          <AvisoFaltaPreencher mostrar={!isValid} />
         </div>
 
         {result && (

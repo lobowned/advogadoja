@@ -1,3 +1,4 @@
+import AvisoFaltaPreencher from "./AvisoFaltaPreencher";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -225,6 +226,7 @@ const AlimonyCalculator = () => {
           <Calculator className="w-4 h-4" />
           {isCalculating ? "Calculando..." : "Calcular Pensão Estimada"}
         </Button>
+        <AvisoFaltaPreencher mostrar={!isFormValid} />
 
         <CalculatorDisclaimer />
       </Card>

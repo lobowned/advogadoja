@@ -1,3 +1,4 @@
+import AvisoFaltaPreencher from "./AvisoFaltaPreencher";
 import { useState } from "react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -208,6 +209,7 @@ const OvertimeCalculator = () => {
           >
             {isCalculating ? "Calculando..." : "Calcular Horas Extras"}
           </Button>
+          <AvisoFaltaPreencher mostrar={!isValid} />
         </div>
 
         {result && (

@@ -1,3 +1,4 @@
+import AvisoFaltaPreencher from "./AvisoFaltaPreencher";
 import { useState } from "react";
 import { PISO_INSS, TETO_INSS, ANO_SALARIO_MINIMO, ANO_TETO_INSS, brl } from "@/data/valores-vigentes";
 import { calcularAuxilioDoenca } from "@/lib/calculo-auxilio-doenca";
@@ -178,6 +179,7 @@ const SicknessAidCalculator = () => {
         >
           {isCalculating ? "Calculando..." : "Calcular Auxílio-Doença"}
         </Button>
+        <AvisoFaltaPreencher mostrar={!isValid} />
       </Card>
 
       {result && (

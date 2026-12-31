@@ -1,3 +1,4 @@
+import AvisoFaltaPreencher from "./AvisoFaltaPreencher";
 import { useState } from "react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -175,6 +176,7 @@ const UnemploymentInsuranceCalculator = () => {
         >
           {isCalculating ? "Calculando..." : "Calcular Seguro-Desemprego"}
         </Button>
+        <AvisoFaltaPreencher mostrar={!isValid} />
       </Card>
 
       {result && (

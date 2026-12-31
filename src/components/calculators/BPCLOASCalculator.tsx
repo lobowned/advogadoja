@@ -115,7 +115,7 @@ const BPCLOASCalculator = () => {
           <div className="space-y-2">
             <Label htmlFor="possuiDeficiencia">Possui deficiência de longo prazo?</Label>
             <Select value={possuiDeficiencia} onValueChange={setPossuiDeficiencia}>
-              <SelectTrigger>
+              <SelectTrigger id="possuiDeficiencia">
                 <SelectValue placeholder="Selecione" />
               </SelectTrigger>
               <SelectContent>

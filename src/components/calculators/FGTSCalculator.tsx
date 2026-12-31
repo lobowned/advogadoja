@@ -117,7 +117,7 @@ const FGTSCalculator = () => {
           <div className="space-y-2">
             <Label htmlFor="tipoDemissao">Tipo de Demissão</Label>
             <Select value={tipoDemissao} onValueChange={setTipoDemissao}>
-              <SelectTrigger>
+              <SelectTrigger id="tipoDemissao">
                 <SelectValue placeholder="Selecione" />
               </SelectTrigger>
               <SelectContent>
@@ -132,7 +132,7 @@ const FGTSCalculator = () => {
           <div className="space-y-2">
             <Label htmlFor="saqueAniversario">Optou pelo Saque-Aniversário?</Label>
             <Select value={saqueAniversario} onValueChange={setSaqueAniversario}>
-              <SelectTrigger>
+              <SelectTrigger id="saqueAniversario">
                 <SelectValue placeholder="Selecione" />
               </SelectTrigger>
               <SelectContent>

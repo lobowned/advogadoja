@@ -163,9 +163,9 @@ const LaborCalculator = () => {
           </div>
 
           <div className="space-y-2">
-            <Label>Tipo de Rescisão</Label>
+            <Label htmlFor="tipoRescisao">Tipo de Rescisão</Label>
             <Select value={tipoRescisao} onValueChange={setTipoRescisao}>
-              <SelectTrigger>
+              <SelectTrigger id="tipoRescisao">
                 <SelectValue placeholder="Selecione..." />
               </SelectTrigger>
               <SelectContent>
@@ -179,9 +179,9 @@ const LaborCalculator = () => {
           </div>
 
           <div className="space-y-2">
-            <Label>Aviso Prévio</Label>
+            <Label htmlFor="avisoPrevio">Aviso Prévio</Label>
             <Select value={avisoPrevio} onValueChange={setAvisoPrevio}>
-              <SelectTrigger>
+              <SelectTrigger id="avisoPrevio">
                 <SelectValue placeholder="Selecione..." />
               </SelectTrigger>
               <SelectContent>

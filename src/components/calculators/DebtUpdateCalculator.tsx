@@ -122,11 +122,11 @@ const DebtUpdateCalculator = () => {
 
           <div className="space-y-2">
             <div className="flex items-center gap-2">
-              <Label>Índice de Correção</Label>
+              <Label htmlFor="indiceCorrecao">Índice de Correção</Label>
               <AjudaCampo><p className="max-w-xs">Índice utilizado para atualizar o valor da dívida</p></AjudaCampo>
             </div>
             <Select value={indice} onValueChange={setIndice}>
-              <SelectTrigger>
+              <SelectTrigger id="indiceCorrecao">
                 <SelectValue placeholder="Selecione o índice" />
               </SelectTrigger>
               <SelectContent>

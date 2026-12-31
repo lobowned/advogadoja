@@ -101,11 +101,11 @@ const OvertimeCalculator = () => {
 
           <div className="space-y-2">
             <div className="flex items-center gap-2">
-              <Label>Jornada semanal na época das horas extras</Label>
+              <Label htmlFor="jornadaSemanalEpoca">Jornada semanal na época das horas extras</Label>
               <AjudaCampo><p className="max-w-xs">Define o divisor do salário: 220 para 44 horas, 210 para 42 horas e 200 para 40 horas (Decreto 13.173/2026)</p></AjudaCampo>
             </div>
             <Select value={jornada} onValueChange={setJornada}>
-              <SelectTrigger>
+              <SelectTrigger id="jornadaSemanalEpoca">
                 <SelectValue placeholder="Selecione" />
               </SelectTrigger>
               <SelectContent>
@@ -166,11 +166,11 @@ const OvertimeCalculator = () => {
 
           <div className="space-y-2">
             <div className="flex items-center gap-2">
-              <Label>Banco de Horas</Label>
+              <Label htmlFor="bancoHoras">Banco de Horas</Label>
               <AjudaCampo><p className="max-w-xs">Banco de horas sem acordo válido pode mudar o cálculo das horas extras</p></AjudaCampo>
             </div>
             <Select value={bancodeHoras} onValueChange={setBancoDeHoras}>
-              <SelectTrigger>
+              <SelectTrigger id="bancoHoras">
                 <SelectValue placeholder="Selecione" />
               </SelectTrigger>
               <SelectContent>

@@ -146,9 +146,9 @@ const AlimonyCalculator = () => {
           />
 
           <div className="space-y-2">
-            <Label>Tipo de Renda</Label>
+            <Label htmlFor="tipoRenda">Tipo de Renda</Label>
             <Select value={tipoRenda} onValueChange={setTipoRenda}>
-              <SelectTrigger>
+              <SelectTrigger id="tipoRenda">
                 <SelectValue placeholder="Selecione..." />
               </SelectTrigger>
               <SelectContent>
@@ -162,9 +162,9 @@ const AlimonyCalculator = () => {
           </div>
 
           <div className="space-y-2">
-            <Label>Número de Filhos</Label>
+            <Label htmlFor="numeroFilhos">Número de Filhos</Label>
             <Select value={numeroFilhos} onValueChange={setNumeroFilhos}>
-              <SelectTrigger>
+              <SelectTrigger id="numeroFilhos">
                 <SelectValue placeholder="Selecione..." />
               </SelectTrigger>
               <SelectContent>
@@ -177,9 +177,9 @@ const AlimonyCalculator = () => {
           </div>
 
           <div className="space-y-2">
-            <Label>Situação do Alimentante</Label>
+            <Label htmlFor="situacaoAlimentante">Situação do Alimentante</Label>
             <Select value={situacaoAlimentante} onValueChange={setSituacaoAlimentante}>
-              <SelectTrigger>
+              <SelectTrigger id="situacaoAlimentante">
                 <SelectValue placeholder="Selecione..." />
               </SelectTrigger>
               <SelectContent>

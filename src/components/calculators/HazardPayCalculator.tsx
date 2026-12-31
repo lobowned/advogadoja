@@ -110,7 +110,7 @@ const HazardPayCalculator = () => {
           <div className="space-y-2">
             <Label htmlFor="tipoAdicional">Tipo de Adicional</Label>
             <Select value={tipoAdicional} onValueChange={setTipoAdicional}>
-              <SelectTrigger>
+              <SelectTrigger id="tipoAdicional">
                 <SelectValue placeholder="Selecione" />
               </SelectTrigger>
               <SelectContent>
@@ -124,7 +124,7 @@ const HazardPayCalculator = () => {
             <div className="space-y-2">
               <Label htmlFor="grauInsalubridade">Grau de Insalubridade</Label>
               <Select value={grauInsalubridade} onValueChange={setGrauInsalubridade}>
-                <SelectTrigger>
+                <SelectTrigger id="grauInsalubridade">
                   <SelectValue placeholder="Selecione o grau" />
                 </SelectTrigger>
                 <SelectContent>

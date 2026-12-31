@@ -156,7 +156,7 @@ const UnemploymentInsuranceCalculator = () => {
           <div className="space-y-2">
             <Label htmlFor="vezesRecebido">Já recebeu seguro-desemprego?</Label>
             <Select value={vezesRecebido} onValueChange={setVezesRecebido}>
-              <SelectTrigger>
+              <SelectTrigger id="vezesRecebido">
                 <SelectValue placeholder="Selecione" />
               </SelectTrigger>
               <SelectContent>

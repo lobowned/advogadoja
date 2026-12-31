@@ -109,11 +109,11 @@ const AssetDivisionCalculator = () => {
         <div className="space-y-5">
           <div className="space-y-2">
             <div className="flex items-center gap-2">
-              <Label>Regime de Bens</Label>
+              <Label htmlFor="regimeBens">Regime de Bens</Label>
               <AjudaCampo><p className="max-w-xs">O regime define como os bens serão divididos</p></AjudaCampo>
             </div>
             <Select value={regime} onValueChange={setRegime}>
-              <SelectTrigger>
+              <SelectTrigger id="regimeBens">
                 <SelectValue placeholder="Selecione o regime" />
               </SelectTrigger>
               <SelectContent>

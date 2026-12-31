@@ -138,11 +138,11 @@ const RetirementCalculator = () => {
         <div className="space-y-5">
           <div className="space-y-2">
             <div className="flex items-center gap-2">
-              <Label>Sexo</Label>
+              <Label htmlFor="sexo">Sexo</Label>
               <AjudaCampo><p className="max-w-xs">As regras de aposentadoria variam conforme o sexo</p></AjudaCampo>
             </div>
             <Select value={sexo} onValueChange={setSexo}>
-              <SelectTrigger>
+              <SelectTrigger id="sexo">
                 <SelectValue placeholder="Selecione" />
               </SelectTrigger>
               <SelectContent>
@@ -154,9 +154,9 @@ const RetirementCalculator = () => {
 
           {sexo === "masculino" && (
             <div className="space-y-2">
-              <Label>Já contribuía para o INSS antes de 13/11/2019 (reforma)?</Label>
+              <Label htmlFor="contribuiaParaInss">Já contribuía para o INSS antes de 13/11/2019 (reforma)?</Label>
               <Select value={filiadoAntes} onValueChange={setFiliadoAntes}>
-                <SelectTrigger>
+                <SelectTrigger id="contribuiaParaInss">
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>

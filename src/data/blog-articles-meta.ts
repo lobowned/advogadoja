@@ -1252,7 +1252,7 @@ export const articlesMeta: ArticleMeta[] = [
    "PPP motorista ônibus",
    "tempo contribuição motorista"
   ],
-  "updatedAt": "2026-11-05",
+  "updatedAt": "2026-12-31",
   "readingTime": 5,
   "documentsCount": 6
  },
@@ -1365,8 +1365,8 @@ export const articlesMeta: ArticleMeta[] = [
    "tempo especial",
    "atividade insalubre"
   ],
-  "updatedAt": "2026-11-05",
-  "readingTime": 5,
+  "updatedAt": "2026-12-31",
+  "readingTime": 6,
   "documentsCount": 6
  },
  {

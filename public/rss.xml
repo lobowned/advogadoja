@@ -5,13 +5,31 @@
     <link>https://riccioadvocacia.online</link>
     <description>Artigos jurídicos práticos sobre direito trabalhista, previdenciário, de família, do consumidor, cível e criminal, por Dr. Gilberto Riccio (OAB/BA 46.638).</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:26:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:45:05 GMT</lastBuildDate>
     <atom:link href="https://riccioadvocacia.online/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://riccioadvocacia.online/og-image.png</url>
       <title>Riccio Advocacia</title>
       <link>https://riccioadvocacia.online</link>
     </image>
+    <item>
+      <title>Aposentadoria Especial Motorista de Ônibus | INSS</title>
+      <link>https://riccioadvocacia.online/artigos/previdenciario/aposentadoria-especial-motorista-onibus</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/previdenciario/aposentadoria-especial-motorista-onibus</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+      <category>previdenciario</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Motorista de ônibus tem direito a aposentadoria especial? Saiba os requisitos, tempo de contribuição e como solicitar no INSS em 2025.</description>
+    </item>
+    <item>
+      <title>Aposentadoria Especial | Insalubridade INSS</title>
+      <link>https://riccioadvocacia.online/artigos/previdenciario/aposentadoria-especial-atividades-insalubres</link>
+      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/previdenciario/aposentadoria-especial-atividades-insalubres</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+      <category>previdenciario</category>
+      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
+      <description>Trabalhou em atividade insalubre ou perigosa? Saiba como conseguir aposentadoria especial: requisitos, PPP, LTCAT e como converter tempo.</description>
+    </item>
     <item>
       <title>Demissão sem justa causa: verbas, FGTS e seguro-desemprego</title>
       <link>https://riccioadvocacia.online/artigos/trabalhista/demissao-sem-justa-causa</link>
@@ -443,24 +461,6 @@
       <category>blog</category>
       <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
       <description>Agência cancelou ou mudou sua viagem? O que o CDC garante: cumprir o contratado, serviço equivalente, abatimento ou reembolso, multa de cancelamento e prazos.</description>
-    </item>
-    <item>
-      <title>Férias Vencidas e Não Pagas: Quando Recebe em Dobro</title>
-      <link>https://riccioadvocacia.online/artigos/trabalhista/ferias-nao-pagas-como-receber</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/trabalhista/ferias-nao-pagas-como-receber</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-      <category>trabalhista</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Férias vencidas: prazo para a empresa conceder, quando são pagas em dobro (art. 137 da CLT), atraso no pagamento depois da ADPF 501 e férias na rescisão.</description>
-    </item>
-    <item>
-      <title>Prisão em Flagrante | Direitos, Audiência de Custódia e Fiança</title>
-      <link>https://riccioadvocacia.online/artigos/penal/prisao-flagrante-direitos</link>
-      <guid isPermaLink="true">https://riccioadvocacia.online/artigos/penal/prisao-flagrante-direitos</guid>
-      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
-      <category>penal</category>
-      <dc:creator>Dr. Gilberto Riccio, OAB/BA 46.638</dc:creator>
-      <description>Familiar preso em flagrante? Entenda os direitos do preso, a audiência de custódia, a fiança, a liberdade provisória e o que fazer nas primeiras horas.</description>
     </item>
   </channel>
 </rss>

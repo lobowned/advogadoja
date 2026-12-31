@@ -4301,7 +4301,7 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
 
 **Aposentadoria especial**
 - 15, 20 ou 25 anos de atividade com exposição efetiva a agentes nocivos
-- Para quem começou a contribuir depois de 13/11/2019, há também idade mínima (55, 58 ou 60 anos); para os demais, há regra de transição por pontos (EC 103/2019)
+- A Reforma criou idade mínima (55, 58 ou 60 anos) para quem começou a contribuir depois de 13/11/2019, mas o STF derrubou essa exigência em 03/06/2026 (ADI 6309); há recurso em julgamento até 05/02/2027. Para os demais, há regra de transição por pontos (EC 103/2019, art. 21)
 - O PPP (Perfil Profissiográfico Previdenciário) é o principal documento de prova
 
 **Documentos importantes**
@@ -4318,7 +4318,7 @@ Exigir cheque-caução ou outra garantia como condição para atendimento emerge
     keywords: ['trabalhadores polo petroquímico camaçari', 'lei 5.811 petroleiros', 'turno de revezamento petroquímica', 'indenização saída do turno', 'sobreaviso petroleiro', 'hora noturna petroquímico', 'periculosidade camaçari', 'insalubridade polo petroquímico'],
     relatedQuestions: ['bahia-26', 'trab-7', 'trab-9'],
     metaDescription: 'Polo de Camaçari: petroquímico tem a Lei 5.811/1972 (turno de 8h, folga a cada 3 turnos, indenização ao sair do turno), periculosidade e aposentadoria especial.',
-    updatedAt: '2026-12-29',
+    updatedAt: '2026-12-31',
   },
   {
     id: 'bahia-26',

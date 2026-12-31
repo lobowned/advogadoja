@@ -5198,7 +5198,7 @@ export const blogArticles: BlogArticle[] = [
         'Declaração da empresa sobre atividade',
         'Laudos médicos (se houver problemas de saúde)',
       ],
-      deadlines: 'Direito adquirido: quem completou 25 anos de exposição até 13/11/2019 pode se aposentar sem idade mínima. Após a Reforma: exige 25 anos + 60 anos de idade ou 86 pontos.',
+      deadlines: 'Direito adquirido: quem completou 25 anos de exposição até 13/11/2019 pode se aposentar sem idade mínima. Para quem já contribuía e não completou esse tempo, a Reforma criou a transição por pontos: 25 anos de atividade especial e 86 pontos, somando idade e tempo de contribuição. A idade mínima de 60 anos da regra permanente foi derrubada pelo STF em 03/06/2026 (ADI 6309), com recurso em julgamento até 05/02/2027.',
       faq: [
         {
           question: 'Motorista de ônibus tem direito a aposentadoria especial?',
@@ -5219,7 +5219,7 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['aposentadoria', 'auxilio-doenca'],
-    updatedAt: '2025-01-01',
+    updatedAt: '2026-12-31',
   },
   {
     id: 'guarda-netos-avos',
@@ -5527,11 +5527,11 @@ export const blogArticles: BlogArticle[] = [
         'Formulários SB-40, DISES BE 5235, DSS-8030 (antigos)',
         'Laudos de insalubridade da empresa',
       ],
-      deadlines: 'Não há prazo para pedir. Porém, após a Reforma de 2019, é necessária idade mínima (55, 58 ou 60 anos) além do tempo especial. Regras de transição podem beneficiar quem já contribuía.',
+      deadlines: 'Não há prazo para pedir. A Reforma de 2019 passou a exigir idade mínima (55, 58 ou 60 anos) além do tempo especial, mas o STF derrubou essa exigência em 03/06/2026 (ADI 6309); há recurso em julgamento até 05/02/2027. Para quem já contribuía em 13/11/2019, a Reforma também criou uma transição por pontos.',
       faq: [
         {
           question: 'O que é aposentadoria especial?',
-          answer: 'É um benefício para quem trabalhou exposto a agentes nocivos. Permite aposentar com 15, 20 ou 25 anos de trabalho especial, sem idade mínima (regra antiga) ou com idade menor (regra nova).',
+          answer: 'É um benefício para quem trabalhou exposto a agentes nocivos. Permite aposentar com 15, 20 ou 25 anos de trabalho especial. A idade mínima criada pela Reforma de 2019 foi derrubada pelo STF em 03/06/2026 (ADI 6309), com recurso em julgamento até 05/02/2027.',
         },
         {
           question: 'Quais profissões dão direito?',
@@ -5539,7 +5539,7 @@ export const blogArticles: BlogArticle[] = [
         },
         {
           question: 'Posso converter tempo especial em comum?',
-          answer: 'Sim, o tempo especial pode ser convertido em tempo comum com multiplicador (1,4 para homens, 1,2 para mulheres). Isso acelera a aposentadoria comum.',
+          answer: 'Sim, mas só o tempo especial trabalhado até 13/11/2019. Na atividade de 25 anos, o multiplicador é de 1,4 para homens e 1,2 para mulheres. O tempo posterior não pode ser convertido (EC 103/2019, art. 25, § 2º).',
         },
         {
           question: 'O que é PPP e como conseguir?',
@@ -5552,7 +5552,7 @@ export const blogArticles: BlogArticle[] = [
       ],
     },
     relatedActions: ['aposentadoria-2025', 'auxilio-doenca'],
-    updatedAt: '2026-01-12',
+    updatedAt: '2026-12-31',
   },
   {
     id: 'inss-negou-beneficio',

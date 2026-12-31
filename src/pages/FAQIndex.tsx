@@ -1,3 +1,4 @@
+import LinkWhatsapp from "@/components/LinkWhatsapp";
 import { useState, useMemo } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
@@ -267,11 +268,9 @@ const FAQIndex = () => {
                 <p className="text-muted-foreground mb-6">
                   Fale diretamente com um advogado e receba orientação personalizada para seu caso.
                 </p>
-                <Link to="/">
-                  <Button size="lg">
-                    Falar com Advogado
-                  </Button>
-                </Link>
+                <Button size="lg" asChild>
+                  <LinkWhatsapp>Falar com Advogado</LinkWhatsapp>
+                </Button>
               </CardContent>
             </Card>
           </div>

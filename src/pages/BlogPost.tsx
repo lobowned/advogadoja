@@ -11,7 +11,6 @@ import BlogCard from "@/components/BlogCard";
 import ReadingProgressBar from "@/components/blog/ReadingProgressBar";
 import TableOfContents from "@/components/blog/TableOfContents";
 import SocialShare from "@/components/blog/SocialShare";
-import FloatingCTA from "@/components/blog/FloatingCTA";
 import NewsletterSignup from "@/components/blog/NewsletterSignup";
 import Breadcrumbs from "@/components/seo/Breadcrumbs";
 import { OG_IMAGE } from "@/lib/seo/schema";
@@ -586,12 +585,9 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
         {/* Footer */}
         <footer className="border-t py-6 mt-12">
           <div className="container mx-auto px-4 text-center text-sm text-muted-foreground">
-            <p>© 2025 Riccio Advocacia | OAB/BA 46.638</p>
+            <p>© {new Date().getFullYear()} Riccio Advocacia | OAB/BA 46.638</p>
           </div>
         </footer>
-
-        {/* Floating CTA */}
-        <FloatingCTA />
       </div>
     </PageTransition>
   );

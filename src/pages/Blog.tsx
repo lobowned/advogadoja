@@ -1,3 +1,4 @@
+import LinkWhatsapp from "@/components/LinkWhatsapp";
 import { Link, useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import PageTransition from "@/components/motion/PageTransition";
@@ -10,7 +11,6 @@ import { Skeleton } from "@/components/ui/skeleton";
 import BlogCard from "@/components/BlogCard";
 import { NewsCard } from "@/components/NewsCard";
 import ArticleSearch from "@/components/blog/ArticleSearch";
-import FloatingCTA from "@/components/blog/FloatingCTA";
 import NewsletterSignup from "@/components/blog/NewsletterSignup";
 // Índice leve dos artigos (sem o texto): a página não baixa o texto de todos os artigos.
 import { liveArticlesMeta } from "@/data/blog-articles-meta";
@@ -237,7 +237,7 @@ const Blog = () => {
               Conte o seu caso à equipe pelo WhatsApp, de segunda a sexta, das 8h às 18h.
             </p>
             <Button asChild size="lg">
-              <Link to="/">Falar com o escritório</Link>
+              <LinkWhatsapp>Falar com o escritório</LinkWhatsapp>
             </Button>
           </div>
         </section>
@@ -245,7 +245,7 @@ const Blog = () => {
         {/* Footer */}
         <footer className="border-t py-6">
           <div className="container mx-auto px-4 text-center text-sm text-muted-foreground">
-            <p>© 2025 Riccio Advocacia | OAB/BA 46.638</p>
+            <p>© {new Date().getFullYear()} Riccio Advocacia | OAB/BA 46.638</p>
             <div className="flex justify-center gap-4 mt-2">
               <Link to="/termos-de-uso" className="hover:text-foreground transition-colors">
                 Termos de Uso
@@ -257,8 +257,6 @@ const Blog = () => {
           </div>
         </footer>
 
-        {/* Floating CTA */}
-        <FloatingCTA />
       </div>
     </PageTransition>
   );

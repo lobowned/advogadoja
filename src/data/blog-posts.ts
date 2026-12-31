@@ -151,7 +151,7 @@ export const blogPosts: BlogPost[] = [
       <div class="bg-gradient-to-r from-primary/20 to-secondary/20 p-8 rounded-xl my-10 text-center">
         <h3 class="text-2xl font-bold text-foreground mb-3">Precisa de Ajuda com Sua Multa?</h3>
         <p class="text-muted-foreground mb-6">Um advogado pode analisar os documentos do seu caso e explicar os caminhos possíveis, sem promessa de resultado.</p>
-        <a href="/" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
+        <a href="https://wa.me/5571996335109?text=Ol%C3%A1!%20Li%20no%20site%20a%20p%C3%A1gina%20%22Como%20Recorrer%20de%20Multa%20de%20Tr%C3%A2nsito%20Indevida%3A%20Guia%20Completo%22%20e%20preciso%20de%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
           Falar com Advogado Agora
         </a>
       </div>
@@ -337,7 +337,7 @@ export const blogPosts: BlogPost[] = [
       <div class="bg-gradient-to-r from-primary/20 to-secondary/20 p-8 rounded-xl my-10 text-center">
         <h3 class="text-2xl font-bold text-foreground mb-3">Teve Problemas com Compra Online?</h3>
         <p class="text-muted-foreground mb-6">Um advogado pode analisar os documentos do seu caso e explicar os caminhos possíveis, sem promessa de resultado. Veja também o <a href="/guia/consumidor" class="text-primary underline">guia de direito do consumidor</a> e o <a href="/advogado-consumidor-salvador" class="text-primary underline">atendimento em Salvador</a>.</p>
-        <a href="/" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
+        <a href="https://wa.me/5571996335109?text=Ol%C3%A1!%20Li%20no%20site%20a%20p%C3%A1gina%20%22Direitos%20do%20Consumidor%20em%20Compras%20Online%3A%20Evite%20Fraudes%20e%20Problemas%22%20e%20preciso%20de%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
           Falar com o advogado
         </a>
       </div>
@@ -550,7 +550,7 @@ export const blogPosts: BlogPost[] = [
       <div class="bg-gradient-to-r from-primary/20 to-secondary/20 p-8 rounded-xl my-10 text-center">
         <h3 class="text-2xl font-bold text-foreground mb-3">Está Superendividado?</h3>
         <p class="text-muted-foreground mb-6">Um advogado pode analisar os documentos do seu caso e explicar os caminhos possíveis, sem promessa de resultado. Veja também o <a href="/guia/consumidor" class="text-primary underline">guia de direito do consumidor</a> e o <a href="/advogado-consumidor-salvador" class="text-primary underline">atendimento em Salvador</a>.</p>
-        <a href="/" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
+        <a href="https://wa.me/5571996335109?text=Ol%C3%A1!%20Li%20no%20site%20a%20p%C3%A1gina%20%22Superendividamento%3A%20Como%20Negociar%20D%C3%ADvidas%20e%20Sair%20do%20Vermelho%22%20e%20preciso%20de%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
           Falar com Advogado
         </a>
       </div>
@@ -743,7 +743,7 @@ export const blogPosts: BlogPost[] = [
       <div class="bg-gradient-to-r from-primary/20 to-secondary/20 p-8 rounded-xl my-10 text-center">
         <h3 class="text-2xl font-bold text-foreground mb-3">Está Enfrentando Cobranças Abusivas da Escola?</h3>
         <p class="text-muted-foreground mb-6">Um advogado pode analisar os documentos do seu caso e explicar os caminhos possíveis, sem promessa de resultado. Veja também o <a href="/guia/consumidor" class="text-primary underline">guia de direito do consumidor</a> e o <a href="/advogado-consumidor-salvador" class="text-primary underline">atendimento em Salvador</a>.</p>
-        <a href="/" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
+        <a href="https://wa.me/5571996335109?text=Ol%C3%A1!%20Li%20no%20site%20a%20p%C3%A1gina%20%22Cobran%C3%A7a%20Indevida%20em%20Mensalidades%20Escolares%3A%20O%20Que%20Fazer%20Quando%20a%20Escola%20Cobra%20Al%C3%A9m%20do%20Devido%22%20e%20preciso%20de%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
           Falar com Advogado Agora
         </a>
       </div>
@@ -887,7 +887,7 @@ export const blogPosts: BlogPost[] = [
       <div class="bg-gradient-to-r from-primary/20 to-secondary/20 p-8 rounded-xl my-10 text-center">
         <h3 class="text-2xl font-bold text-foreground mb-3">Problema com Produto Defeituoso?</h3>
         <p class="text-muted-foreground mb-6">Um advogado pode analisar os documentos do seu caso e explicar os caminhos possíveis, sem promessa de resultado. Veja também o <a href="/guia/consumidor" class="text-primary underline">guia de direito do consumidor</a> e o <a href="/advogado-consumidor-salvador" class="text-primary underline">atendimento em Salvador</a>.</p>
-        <a href="/" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
+        <a href="https://wa.me/5571996335109?text=Ol%C3%A1!%20Li%20no%20site%20a%20p%C3%A1gina%20%22Produtos%20com%20Defeito%20e%20o%20Direito%20%C3%A0%20Troca%20ou%20Devolu%C3%A7%C3%A3o%3A%20Como%20Proceder%20Legalmente%22%20e%20preciso%20de%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
           Falar com Advogado Agora
         </a>
       </div>
@@ -1028,7 +1028,7 @@ export const blogPosts: BlogPost[] = [
       <div class="bg-gradient-to-r from-primary/20 to-secondary/20 p-8 rounded-xl my-10 text-center">
         <h3 class="text-2xl font-bold text-foreground mb-3">Suspeita de Cobranças Abusivas no Seu Financiamento?</h3>
         <p class="text-muted-foreground mb-6">Um advogado pode analisar os documentos do seu caso e explicar os caminhos possíveis, sem promessa de resultado. Veja também o <a href="/guia/consumidor" class="text-primary underline">guia de direito do consumidor</a> e o <a href="/advogado-consumidor-salvador" class="text-primary underline">atendimento em Salvador</a>.</p>
-        <a href="/" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
+        <a href="https://wa.me/5571996335109?text=Ol%C3%A1!%20Li%20no%20site%20a%20p%C3%A1gina%20%22A%C3%A7%C3%B5es%20Contra%20Bancos%3A%20Contestando%20Tarifas%20e%20Encargos%20Abusivos%20no%20Seu%20Financiamento%22%20e%20preciso%20de%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
           Falar com Advogado Agora
         </a>
       </div>
@@ -1157,7 +1157,7 @@ export const blogPosts: BlogPost[] = [
       <div class="bg-gradient-to-r from-primary/20 to-secondary/20 p-8 rounded-xl my-10 text-center">
         <h3 class="text-2xl font-bold text-foreground mb-3">Problema com Compra Online?</h3>
         <p class="text-muted-foreground mb-6">Um advogado pode analisar os documentos do seu caso e explicar os caminhos possíveis, sem promessa de resultado. Veja também o <a href="/guia/consumidor" class="text-primary underline">guia de direito do consumidor</a> e o <a href="/advogado-consumidor-salvador" class="text-primary underline">atendimento em Salvador</a>.</p>
-        <a href="/" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
+        <a href="https://wa.me/5571996335109?text=Ol%C3%A1!%20Li%20no%20site%20a%20p%C3%A1gina%20%22Direito%20do%20Consumidor%20em%20Compras%20Online%3A%20Garantias%20Quando%20o%20Produto%20N%C3%A3o%20Chega%20ou%20Vem%20Errado%22%20e%20preciso%20de%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
           Falar com Advogado Agora
         </a>
       </div>
@@ -1312,7 +1312,7 @@ export const blogPosts: BlogPost[] = [
       <div class="bg-gradient-to-r from-primary/20 to-secondary/20 p-8 rounded-xl my-10 text-center">
         <h3 class="text-2xl font-bold text-foreground mb-3">Problemas com Sua Operadora?</h3>
         <p class="text-muted-foreground mb-6">Um advogado pode analisar os documentos do seu caso e explicar os caminhos possíveis, sem promessa de resultado. Veja também o <a href="/guia/consumidor" class="text-primary underline">guia de direito do consumidor</a> e o <a href="/advogado-consumidor-salvador" class="text-primary underline">atendimento em Salvador</a>.</p>
-        <a href="/" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
+        <a href="https://wa.me/5571996335109?text=Ol%C3%A1!%20Li%20no%20site%20a%20p%C3%A1gina%20%22Reclama%C3%A7%C3%B5es%20em%20Servi%C3%A7os%20de%20Telecomunica%C3%A7%C3%B5es%3A%20Como%20Proceder%20com%20Falhas%20e%20Cobran%C3%A7as%20Indevidas%22%20e%20preciso%20de%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
           Falar com Advogado Agora
         </a>
       </div>
@@ -1446,7 +1446,7 @@ export const blogPosts: BlogPost[] = [
       <div class="bg-gradient-to-r from-primary/20 to-secondary/20 p-8 rounded-xl my-10 text-center">
         <h3 class="text-2xl font-bold text-foreground mb-3">Teve Prejuízos com Recall?</h3>
         <p class="text-muted-foreground mb-6">Um advogado pode analisar os documentos do seu caso e explicar os caminhos possíveis, sem promessa de resultado. Veja também o <a href="/guia/consumidor" class="text-primary underline">guia de direito do consumidor</a> e o <a href="/advogado-consumidor-salvador" class="text-primary underline">atendimento em Salvador</a>.</p>
-        <a href="/" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
+        <a href="https://wa.me/5571996335109?text=Ol%C3%A1!%20Li%20no%20site%20a%20p%C3%A1gina%20%22A%C3%A7%C3%B5es%20Coletivas%20por%20Recall%20de%20Ve%C3%ADculos%3A%20Como%20os%20Consumidores%20Podem%20Buscar%20Indeniza%C3%A7%C3%A3o%22%20e%20preciso%20de%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
           Falar com Advogado Agora
         </a>
       </div>
@@ -1601,7 +1601,7 @@ export const blogPosts: BlogPost[] = [
       <div class="bg-gradient-to-r from-primary/20 to-secondary/20 p-8 rounded-xl my-10 text-center">
         <h3 class="text-2xl font-bold text-foreground mb-3">Problemas com Sua Viagem?</h3>
         <p class="text-muted-foreground mb-6">Um advogado pode analisar os documentos do seu caso e explicar os caminhos possíveis, sem promessa de resultado. Veja também o <a href="/guia/consumidor" class="text-primary underline">guia de direito do consumidor</a> e o <a href="/advogado-consumidor-salvador" class="text-primary underline">atendimento em Salvador</a>.</p>
-        <a href="/" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
+        <a href="https://wa.me/5571996335109?text=Ol%C3%A1!%20Li%20no%20site%20a%20p%C3%A1gina%20%22Problemas%20com%20Pacotes%20de%20Viagens%20e%20Turismo%3A%20Direitos%20do%20Consumidor%20Diante%20de%20Cancelamentos%22%20e%20preciso%20de%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
           Falar com Advogado Agora
         </a>
       </div>
@@ -1741,7 +1741,7 @@ export const blogPosts: BlogPost[] = [
       <div class="bg-gradient-to-r from-primary/20 to-secondary/20 p-8 rounded-xl my-10 text-center">
         <h3 class="text-2xl font-bold text-foreground mb-3">Problema com Compra em Marketplace?</h3>
         <p class="text-muted-foreground mb-6">Um advogado pode analisar os documentos do seu caso e explicar os caminhos possíveis, sem promessa de resultado. Veja também o <a href="/guia/consumidor" class="text-primary underline">guia de direito do consumidor</a> e o <a href="/advogado-consumidor-salvador" class="text-primary underline">atendimento em Salvador</a>.</p>
-        <a href="/" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
+        <a href="https://wa.me/5571996335109?text=Ol%C3%A1!%20Li%20no%20site%20a%20p%C3%A1gina%20%22Responsabilidade%20de%20Marketplaces%3A%20O%20Que%20Fazer%20Quando%20a%20Compra%20Mediada%20por%20um%20Intermedi%C3%A1rio%20D%C3%A1%20Errado%22%20e%20preciso%20de%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
           Falar com Advogado Agora
         </a>
       </div>
@@ -1908,7 +1908,7 @@ export const blogPosts: BlogPost[] = [
       <div class="bg-gradient-to-r from-primary/20 to-secondary/20 p-8 rounded-xl my-10 text-center">
         <h3 class="text-2xl font-bold text-foreground mb-3">Quer Sair do Consórcio?</h3>
         <p class="text-muted-foreground mb-6">Um advogado pode analisar os documentos do seu caso e explicar os caminhos possíveis, sem promessa de resultado. Veja também o <a href="/guia/consumidor" class="text-primary underline">guia de direito do consumidor</a> e o <a href="/advogado-consumidor-salvador" class="text-primary underline">atendimento em Salvador</a>.</p>
-        <a href="/" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
+        <a href="https://wa.me/5571996335109?text=Ol%C3%A1!%20Li%20no%20site%20a%20p%C3%A1gina%20%22Contratos%20de%20Cons%C3%B3rcio%20e%20Desist%C3%AAncia%3A%20Quais%20S%C3%A3o%20os%20Direitos%20do%20Consumidor%20ao%20Sair%20de%20um%20Grupo%22%20e%20preciso%20de%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-primary text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-primary/90 transition-colors">
           Falar com Advogado Agora
         </a>
       </div>

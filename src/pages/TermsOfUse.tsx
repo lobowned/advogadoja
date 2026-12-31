@@ -1,3 +1,4 @@
+import LinkWhatsapp from "@/components/LinkWhatsapp";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { Scale, FileText, Mail, Phone, AlertCircle } from "lucide-react";
@@ -35,7 +36,7 @@ const TermsOfUse = () => {
                   <Link to="/artigos">Artigos</Link>
                 </Button>
                 <Button asChild variant="outline" size="sm" className="text-xs sm:text-sm px-2 sm:px-3 min-h-[44px]">
-                  <Link to="/">Falar com Advogado</Link>
+                  <LinkWhatsapp>Falar com Advogado</LinkWhatsapp>
                 </Button>
               </div>
             </div>
@@ -340,7 +341,7 @@ const TermsOfUse = () => {
         {/* Footer */}
         <footer className="border-t py-6">
           <div className="container mx-auto px-4 text-center text-sm text-muted-foreground">
-            <p>© 2025 Riccio Advocacia | OAB/BA 46.638</p>
+            <p>© {new Date().getFullYear()} Riccio Advocacia | OAB/BA 46.638</p>
             <div className="flex justify-center gap-4 mt-2">
               <Link to="/termos-de-uso" className="hover:text-foreground transition-colors font-medium text-foreground">
                 Termos de Uso

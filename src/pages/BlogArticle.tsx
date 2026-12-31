@@ -1,3 +1,4 @@
+import LinkWhatsapp from "@/components/LinkWhatsapp";
 import { useParams, Navigate, Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { getPostBySlug, getAllPosts } from "@/data/blog-posts";
@@ -239,9 +240,9 @@ const BlogArticle = () => {
                 Conte o seu caso à equipe da Riccio Advocacia (OAB/BA 46.638) pelo WhatsApp e saiba o caminho e os documentos.
               </p>
               <Button size="lg" asChild>
-                <Link to="/">
+                <LinkWhatsapp>
                   Falar com o advogado
-                </Link>
+                </LinkWhatsapp>
               </Button>
             </section>
           </footer>

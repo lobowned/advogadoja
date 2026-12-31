@@ -1,3 +1,4 @@
+import LinkWhatsapp from "@/components/LinkWhatsapp";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { getAllPosts } from "@/data/blog-posts";
@@ -127,9 +128,9 @@ const BlogIndex = () => {
               O Dr. Gilberto Riccio (OAB/BA 46.638) pode esclarecer suas dúvidas e orientar sobre o seu caso específico.
             </p>
             <Button size="lg" asChild>
-              <Link to="/">
+              <LinkWhatsapp>
                 Falar com o advogado
-              </Link>
+              </LinkWhatsapp>
             </Button>
           </section>
         </div>

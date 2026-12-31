@@ -119,7 +119,7 @@ const BlogCard = ({ article, variant = "default" }: BlogCardProps) => {
       className="group block"
     >
       <Card className="h-full hover:shadow-lg transition-all duration-300 border-border/50 hover:border-primary/30">
-        <CardHeader className="pb-2">
+        <CardHeader className="p-4 pb-2 sm:p-6 sm:pb-2">
           <div className="flex items-center gap-2 flex-wrap">
             <Badge 
               variant="outline" 
@@ -135,21 +135,21 @@ const BlogCard = ({ article, variant = "default" }: BlogCardProps) => {
             )}
           </div>
         </CardHeader>
-        <CardContent className="space-y-2">
-          <h3 className="font-semibold text-lg line-clamp-2 group-hover:text-primary transition-colors">
+        <CardContent className="space-y-2 px-4 pb-4 sm:px-6 sm:pb-6">
+          <h3 className="font-semibold text-base sm:text-lg line-clamp-3 sm:line-clamp-2 group-hover:text-primary transition-colors">
             {article.title}
           </h3>
-          <p className="text-muted-foreground text-sm line-clamp-2">
+          <p className="hidden sm:block text-muted-foreground text-sm line-clamp-2">
             {article.excerpt}
           </p>
-          <div className="flex items-center gap-3 text-xs text-muted-foreground pt-1">
+          <div className="hidden sm:flex items-center gap-3 text-xs text-muted-foreground pt-1">
             <span className="flex items-center gap-1">
               <FileText className="w-3.5 h-3.5" />
               {documentsCount} docs
             </span>
           </div>
         </CardContent>
-        <CardFooter className="pt-0 flex items-center justify-between text-sm text-muted-foreground">
+        <CardFooter className="pt-0 hidden sm:flex items-center justify-between text-sm text-muted-foreground">
           <span className="flex items-center gap-1">
             <Clock className="w-3.5 h-3.5" />
             {readingTime} min

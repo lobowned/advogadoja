@@ -1,3 +1,4 @@
+import LinkWhatsapp from "@/components/LinkWhatsapp";
 import { Link } from "react-router-dom";
 import { Calculator, FileText, HelpCircle, ArrowRight } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
@@ -154,13 +155,12 @@ const RelatedContent = ({
 
         {/* CTA */}
         <div className="text-center mt-8">
-          <Link
-            to="/"
+          <LinkWhatsapp
             className="inline-flex items-center gap-2 text-primary hover:underline font-medium"
           >
             <span>Falar com advogado</span>
             <ArrowRight className="w-4 h-4" />
-          </Link>
+          </LinkWhatsapp>
         </div>
       </div>
     </section>

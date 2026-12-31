@@ -588,10 +588,10 @@ function renderHtml(base: string, p: Page): string {
     .replace(/<link\s+rel="canonical"[^>]*>\s*/gi, "");
   // Página com robots próprio (noindex): sai o "index, follow" genérico do index.html, para não ficarem dois.
   if (p.robots) html = html.replace(/<meta\s+name="robots"[^>]*>\s*/gi, "");
-  // O poster do vídeo só aparece na home; nas outras páginas a pré-carga com prioridade alta
+  // A foto do topo só aparece na home; nas outras páginas a pré-carga com prioridade alta
   // só disputava a banda do celular com o que importa (texto, CSS, JS).
   if (p.route !== "/") {
-    html = html.replace(/\s*<!-- Preload do poster do hero[^>]*-->\s*<link rel="preload" as="image" href="\/videos\/hero-poster\.jpg"[^>]*>/i, "");
+    html = html.replace(/\s*<!-- Preload da foto do topo[^>]*-->\s*<link rel="preload" as="image" href="\/dr-gilberto-riccio-topo\.webp"[^>]*>/i, "");
   }
   const head = [
     `<style id="pre-render-css">${PRERENDER_CSS}</style>`,

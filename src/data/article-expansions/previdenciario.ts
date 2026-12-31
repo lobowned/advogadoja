@@ -185,7 +185,7 @@ const expansions: Record<string, ArticleExpansion> = {
   },
 
   "previdenciario/aposentadoria-especial-motorista-onibus": {
-    updatedAt: U,
+    updatedAt: "2026-12-31",
     sections: [
       {
         title: "Antes e depois de 28/04/1995: o que muda na prova",
@@ -204,7 +204,7 @@ const expansions: Record<string, ArticleExpansion> = {
       {
         title: "Regras depois da Reforma da Previdência",
         paragraphs: [
-          "Quem completou 25 anos de atividade especial até 13/11/2019 tem direito adquirido às regras antigas, sem idade mínima e com cálculo mais favorável. Para quem não completou, a EC 103/2019 criou uma transição por pontos: 25 anos de atividade especial e soma de idade com tempo de contribuição igual a 86 pontos (art. 21). Na regra permanente, a idade mínima é de 60 anos para a atividade de 25 anos (art. 19, § 1º).",
+          "Quem completou 25 anos de atividade especial até 13/11/2019 tem direito adquirido às regras antigas, sem idade mínima e com cálculo mais favorável. Para quem não completou, a EC 103/2019 criou uma transição por pontos: 25 anos de atividade especial e soma de idade com tempo de contribuição igual a 86 pontos (art. 21). A regra permanente exigia também idade mínima de 60 anos na atividade de 25 anos (art. 19, § 1º), mas o STF derrubou essa exigência em 03/06/2026 (ADI 6309). Ainda há embargos de declaração, recurso que pode esclarecer ou ajustar os efeitos da decisão, em julgamento virtual até 05/02/2027.",
           "Outra mudança importante: o tempo especial trabalhado depois de 13/11/2019 não pode mais ser convertido em tempo comum (art. 25, § 2º, da EC 103/2019). Já o tempo especial anterior continua podendo ser convertido, com multiplicador de 1,4 para homens e 1,2 para mulheres, e pode antecipar uma aposentadoria comum.",
         ],
       },
@@ -300,13 +300,14 @@ const expansions: Record<string, ArticleExpansion> = {
   },
 
   "previdenciario/aposentadoria-especial-atividades-insalubres": {
-    updatedAt: U,
+    updatedAt: "2026-12-31",
     sections: [
       {
         title: "Requisitos depois da EC 103/2019",
         paragraphs: [
           "A aposentadoria especial está nos arts. 57 e 58 da Lei 8.213/1991. Para quem completou o tempo especial até 13/11/2019, valem as regras antigas: 15, 20 ou 25 anos de atividade especial, sem idade mínima. Para os demais, a EC 103/2019 criou uma transição por pontos (art. 21): 66 pontos para 15 anos, 76 para 20 anos e 86 para 25 anos, somando idade e tempo de contribuição.",
-          "Na regra permanente (art. 19, § 1º), exige-se idade mínima de 55, 58 ou 60 anos, conforme a atividade seja de 15, 20 ou 25 anos. O cálculo segue a regra geral de 60% da média com acréscimo de 2% por ano acima do tempo mínimo previsto, com regra própria para atividades de 15 anos.",
+          "A regra permanente (art. 19, § 1º) exigia também idade mínima de 55, 58 ou 60 anos, conforme a atividade fosse de 15, 20 ou 25 anos. Em 03/06/2026, no julgamento da ADI 6309, o STF declarou inconstitucional essa idade mínima. Ainda há embargos de declaração, recurso que pode esclarecer ou ajustar os efeitos da decisão, em julgamento virtual até 05/02/2027. Quem teve o pedido negado só por causa da idade deve conferir a situação do próprio processo.",
+          "O STF manteve o cálculo da Reforma e a proibição de converter em comum o tempo especial trabalhado depois de 13/11/2019. O cálculo segue a regra geral de 60% da média com acréscimo de 2% por ano acima do tempo mínimo previsto, com regra própria para atividades de 15 anos.",
         ],
       },
       {

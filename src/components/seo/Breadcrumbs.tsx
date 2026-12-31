@@ -20,8 +20,10 @@ const Breadcrumbs = ({ items, className }: BreadcrumbsProps) => {
         <ol className="flex flex-wrap items-center gap-1.5">
           {items.map((it, i) => {
             const last = i === items.length - 1;
+            // No celular a página atual já está no título logo abaixo: some daqui para não repetir.
+            const repete = items.length > 2;
             return (
-              <li key={`${it.name}-${i}`} className="flex items-center gap-1.5">
+              <li key={`${it.name}-${i}`} className={cn("items-center gap-1.5", last && repete ? "hidden md:flex" : "flex")}>
                 {it.href && !last ? (
                   <Link to={it.href} className="inline-flex items-center hover:text-foreground hover:underline underline-offset-2">
                     {it.name}
@@ -31,7 +33,7 @@ const Breadcrumbs = ({ items, className }: BreadcrumbsProps) => {
                     {it.name}
                   </span>
                 )}
-                {!last && <span aria-hidden="true">/</span>}
+                {!last && <span aria-hidden="true" className={repete && i === items.length - 2 ? "hidden md:inline" : undefined}>/</span>}
               </li>
             );
           })}

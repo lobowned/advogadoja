@@ -261,8 +261,8 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
         {/* Article Content */}
         <article className="container mx-auto px-4 py-8 md:py-12">
           <div className="flex flex-col lg:flex-row gap-4 lg:gap-8">
-            {/* Índice: o componente já mostra a barra no celular e a lateral no computador */}
-            <TableOfContents items={tocItems} />
+            {/* Índice do computador; o do celular vem depois do resumo, para a resposta aparecer primeiro */}
+            <TableOfContents items={tocItems} formato="lateral" />
 
             {/* Main Content */}
             <div className="flex-1 max-w-3xl min-w-0 overflow-hidden">
@@ -270,7 +270,7 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
               <header className="mb-8">
                 <Link 
                   to={`/artigos/${nicheId}`}
-                  className="flex w-fit items-center gap-1 text-sm text-muted-foreground hover:text-foreground mb-2"
+                  className="hidden lg:flex w-fit items-center gap-1 text-sm text-muted-foreground hover:text-foreground mb-2"
                 >
                   <ArrowLeft className="w-4 h-4" />
                   Voltar para {nicheInfo.name}
@@ -278,7 +278,7 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
                 
                 <Badge 
                   variant="outline" 
-                  className={`mb-4 ${nicheColors[nicheId]}`}
+                  className={`mb-4 hidden lg:inline-flex ${nicheColors[nicheId]}`}
                 >
                   {nicheInfo.name}
                 </Badge>
@@ -299,14 +299,18 @@ const BlogPost = ({ nicheIdOverride, slugOverride }: BlogPostProps = {}) => {
                   <span>Atualizado em {new Date(article.updatedAt.slice(0, 10) + "T12:00:00").toLocaleDateString('pt-BR')}</span>
                 </div>
 
-                {/* Social Share */}
-                <SocialShare title={article.title} url={articleUrl} excerpt={article.excerpt} nicheId={nicheId} />
+                {/* Compartilhar: no celular fica só no fim do artigo, para não se confundir com o botão de falar com o escritório */}
+                <div className="hidden lg:block">
+                  <SocialShare title={article.title} url={articleUrl} excerpt={article.excerpt} nicheId={nicheId} />
+                </div>
               </header>
 
               {/* Introduction */}
               <section id="introducao" className="prose prose-lg max-w-none mb-8">
                 <p className="text-lg leading-relaxed">{article.content.intro}</p>
               </section>
+
+              <TableOfContents items={tocItems} formato="barra" />
 
               {/* What Is Section */}
               <section id="o-que-e" className="mb-8">

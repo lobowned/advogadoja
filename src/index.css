@@ -990,6 +990,8 @@ nav.text-sm > ol > li > a {
 .tema-novo :is(h1, h2, h3, h4) { font-family: var(--letra-titulo); font-weight: 500; letter-spacing: -0.03em; text-wrap: balance; }
 .tema-novo h1 { line-height: 1.04; }
 .tema-novo h2 { line-height: 1.12; }
+/* Barra fixa no topo: sem esta folga, o título da parte escolhida no índice para atrás dela. */
+.tema-novo article section[id] { scroll-margin-top: 6rem; }
 /* Botões em pílula */
 .tema-novo :is(a, button).inline-flex:is(.rounded-md, .rounded-lg, .rounded-sm, .rounded-xl) { border-radius: 9999px; }
 /* Painel escuro com brilho no topo das páginas */

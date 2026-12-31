@@ -10,9 +10,11 @@ interface TOCItem {
 
 interface TableOfContentsProps {
   items: TOCItem[];
+  /** "lateral" = coluna do computador; "barra" = faixa que abre, no celular. */
+  formato: "lateral" | "barra";
 }
 
-const TableOfContents = ({ items }: TableOfContentsProps) => {
+const TableOfContents = ({ items, formato }: TableOfContentsProps) => {
   const [activeSection, setActiveSection] = useState<string>("");
   const [isMobileOpen, setIsMobileOpen] = useState(false);
 
@@ -39,14 +41,14 @@ const TableOfContents = ({ items }: TableOfContentsProps) => {
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
+      // Fecha a lista primeiro: aberta ela tem mais de 600 px no celular e deslocaria o destino.
       setIsMobileOpen(false);
+      requestAnimationFrame(() => requestAnimationFrame(() => element.scrollIntoView({ behavior: "smooth" })));
     }
   };
 
-  return (
-    <>
-      {/* Desktop TOC */}
+  if (formato === "lateral") {
+    return (
       <nav className="hidden lg:block sticky top-28 w-64 flex-shrink-0 self-start max-h-[calc(100vh-8rem)] overflow-y-auto scrollbar-hide">
         <div className="bg-muted/30 rounded-lg p-4 border">
           <h3 className="font-semibold text-sm mb-3 flex items-center gap-2">
@@ -72,9 +74,11 @@ const TableOfContents = ({ items }: TableOfContentsProps) => {
           </ul>
         </div>
       </nav>
+    );
+  }
 
-      {/* Mobile TOC */}
-      <div className="lg:hidden bg-card border rounded-3xl">
+  return (
+      <div className="lg:hidden bg-card border rounded-3xl mb-8">
         <div className="container mx-auto px-4 py-2">
           <Button
             variant="ghost"
@@ -110,7 +114,6 @@ const TableOfContents = ({ items }: TableOfContentsProps) => {
           )}
         </div>
       </div>
-    </>
   );
 };
 
